@@ -944,10 +944,12 @@ def extract_name(region):
     return region.strip("/").replace("/", "_")
 
 
-def run_cmd(cmd, **kw):
+def run_cmd(cmd, ok_codes=(0,), **kw):
     log("  $ %s" % " ".join(cmd))
     t0 = time.time()
-    subprocess.run(cmd, check=True, **kw)
+    r = subprocess.run(cmd, **kw)
+    if r.returncode not in ok_codes:
+        raise subprocess.CalledProcessError(r.returncode, cmd)
     log("    done in %.0fs" % (time.time() - t0))
 
 
@@ -1067,7 +1069,8 @@ def filter_pbf(src, dst, workdir):
     fmt = ["-f", "pbf,add_metadata=false", "--overwrite", "--no-progress"]
     run_cmd([osm, "tags-filter", "-R"] + fmt + ["-o", f1, src] + FILTER_EXPRESSIONS)
     run_cmd([osm, "tags-filter", "-R"] + fmt + ["-o", f2, f1, "nwr/name"])
-    run_cmd([osm, "getid", "-r", "-t"] + fmt + ["-I", f2, "-o", tmp, src])
+    # getid exits 1 when some referenced members are not in the extract (normal at a regional border)
+    run_cmd([osm, "getid", "-r", "-t"] + fmt + ["-I", f2, "-o", tmp, src], ok_codes=(0, 1))
     for f in (f1, f2):
         if os.path.exists(f):
             os.remove(f)
@@ -1224,11 +1227,15 @@ def cells_of_bboxes(bboxes):
     return cells
 
 
-def merge_spools(pbf_dir, out_dir, bboxes=None):
+def merge_spools(pbf_dir, out_dir, bboxes=None, keep_existing=False):
     """Write tiles from all finished extracts' spools.  With bboxes only those cells
     are rewritten (cells in a bbox without features are removed).  Rows seen in more
     than one extract are kept once (the first one; one with a range beats one without).
-    Returns {bbox or None: {"counts": {...}, "cells": n, "largest": (bytes, cell)}}.
+    keep_existing: rows of the tile files already in out_dir (for the cells being
+    rewritten) whose osm_id is not in the new data are kept.  Use it when the extracts
+    do not cover whole cells (regional extracts at a border), so that data published
+    earlier is not lost; the new data wins for every osm_id it has.
+    Returns the set of cell names written.
     """
     names = list_spools(pbf_dir)
     if not names:
@@ -1272,6 +1279,24 @@ def merge_spools(pbf_dir, out_dir, bboxes=None):
                         if old[11] or not p[11]:
                             continue
                     rows[oid] = p
+        if keep_existing and wanted is not None:
+            kept = 0
+            for la in range(bla * SPOOL_BLOCK_DEG, (bla + 1) * SPOOL_BLOCK_DEG):
+                for lo in range(blo * SPOOL_BLOCK_DEG, (blo + 1) * SPOOL_BLOCK_DEG):
+                    if (la, lo) not in wanted:
+                        continue
+                    path = os.path.join(tiles, cell_name(la + 0.5, lo + 0.5) + ".tsv")
+                    if not os.path.exists(path):
+                        continue
+                    with open(path, encoding="utf-8") as f:
+                        next(f, None)
+                        for line in f:
+                            p = line.rstrip("\n").split("\t")
+                            if len(p) == len(HEADER) and int(p[0]) not in rows:
+                                rows[int(p[0])] = p + ["0"]
+                                kept += 1
+            if kept:
+                log("  block %s: kept %d existing rows not in the new data" % (key, kept))
         cells = {}
         for p in rows.values():
             r = {"osm_id": int(p[0]), "kind": p[1], "lat": float(p[2]), "lon": float(p[3]),
@@ -1356,7 +1381,7 @@ def run_pbf_mode(args, bboxes):
         log("extracts processed, merge skipped (--no-merge); failed: %s" % (failed or "none"))
         return 2 if failed else 0
     try:
-        merge_spools(args.pbf_dir, args.out, bboxes)
+        merge_spools(args.pbf_dir, args.out, bboxes, args.keep_existing)
     except Fatal as e:
         log("merge FAILED: %s" % e)
         return 2
@@ -1392,6 +1417,9 @@ def main(argv=None):
                    help="all continents: " + ", ".join(WORLD_REGIONS))
     g.add_argument("--merge-pbf", action="store_true",
                    help="only merge the finished extracts under --pbf-dir into --out")
+    g.add_argument("--keep-existing", action="store_true",
+                   help="with --bbox: keep rows of the tiles already in --out that the extracts do not have "
+                        "(for regional extracts that do not cover whole cells)")
     g.add_argument("--no-merge", action="store_true", help="do not merge into --out after processing")
     g.add_argument("--pbf-dir", default="build/pbf", help="work directory for extracts (default: build/pbf)")
     g.add_argument("--keep-pbf", action="store_true", help="keep downloaded .osm.pbf files")
