@@ -1,0 +1,8 @@
+build/
+# generated; published to gh-pages only (scripts/publish.sh)
+site/v1/
+site/index.json
+site/.nojekyll
+.DS_Store
+__pycache__/
+*.pyc

@@ -1,0 +1,124 @@
+name: Build and publish tiles
+
+on:
+  schedule:
+    - cron: "0 3 1 */3 *"   # quarterly
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-tiles
+  cancel-in-progress: false
+
+env:
+  PYTHONUNBUFFERED: "1"
+
+jobs:
+  # One job per 30 degree longitude band (12 jobs), lat -60..84, resumable.
+  # The raw Overpass checkpoints are cached per quarter and band, so re-running
+  # the workflow in the same quarter continues where a job stopped.
+  build-band:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    strategy:
+      fail-fast: false
+      max-parallel: 2   # be polite to the public Overpass servers
+      matrix:
+        band:
+          - { id: "w180", west: -180, east: -150 }
+          - { id: "w150", west: -150, east: -120 }
+          - { id: "w120", west: -120, east: -90 }
+          - { id: "w090", west: -90, east: -60 }
+          - { id: "w060", west: -60, east: -30 }
+          - { id: "w030", west: -30, east: 0 }
+          - { id: "e000", west: 0, east: 30 }
+          - { id: "e030", west: 30, east: 60 }
+          - { id: "e060", west: 60, east: 90 }
+          - { id: "e090", west: 90, east: 120 }
+          - { id: "e120", west: 120, east: 150 }
+          - { id: "e150", west: 150, east: 180 }
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Quarter key
+        id: q
+        run: echo "quarter=$(date -u +%Y)-Q$(( ($(date -u +%-m) - 1) / 3 + 1 ))" >> "$GITHUB_OUTPUT"
+
+      - name: Restore raw checkpoints
+        uses: actions/cache/restore@v4
+        with:
+          path: build/raw
+          key: raw-${{ steps.q.outputs.quarter }}-${{ matrix.band.id }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            raw-${{ steps.q.outputs.quarter }}-${{ matrix.band.id }}-
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.9"
+
+      - name: Run unit tests
+        run: python3 scripts/test_build_tiles.py
+
+      - name: Build band
+        id: build
+        continue-on-error: true
+        run: |
+          python3 scripts/build_tiles.py \
+            --bbox "-60,${{ matrix.band.west }},84,${{ matrix.band.east }}" \
+            --out "site-part" --resume --max-seconds 17000
+
+      - name: Save raw checkpoints
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: build/raw
+          key: raw-${{ steps.q.outputs.quarter }}-${{ matrix.band.id }}-${{ github.run_id }}-${{ github.run_attempt }}
+
+      - name: Pack tiles
+        run: |
+          mkdir -p site-part/v1
+          tar -czf "tiles-${{ matrix.band.id }}.tar.gz" -C site-part v1
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tiles-${{ matrix.band.id }}
+          path: tiles-${{ matrix.band.id }}.tar.gz
+          retention-days: 7
+
+      - name: Fail if the band is incomplete
+        if: steps.build.outcome != 'success'
+        run: |
+          echo "::error::Band ${{ matrix.band.id }} incomplete (time budget or failed chunks). Re-run failed jobs; checkpoints are cached."
+          exit 1
+
+  publish:
+    needs: build-band
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: tiles-*
+          path: bands
+          merge-multiple: true
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.9"
+
+      - name: Merge bands and write index.json
+        run: |
+          for f in bands/tiles-*.tar.gz; do tar -xzf "$f" -C site; done
+          python3 scripts/build_tiles.py --out site --index-only
+          du -sh site; cat site/index.json
+
+      - name: Publish to gh-pages
+        env:
+          PUBLISH_URL: https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git
+          GIT_USER_NAME: github-actions[bot]
+          GIT_USER_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+        run: scripts/publish.sh
