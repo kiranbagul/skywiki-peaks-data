@@ -353,7 +353,7 @@ class RangeIndex(object):
                     continue
                 pts = _geom(m["geometry"])
                 (inners if m.get("role") == "inner" else outers).append(pts)
-            if tags.get("type") == "multipolygon" and len(outers) + len(inners) <= 3000:
+            if tags.get("type") in ("multipolygon", "boundary") and len(outers) + len(inners) <= 3000:
                 o_rings, o_open = _stitch(outers)
                 i_rings, _ = _stitch(inners)
                 for r in o_rings:
