@@ -1,0 +1,307 @@
+osm_id	kind	lat	lon	ele_m	name	name_en	alt_names	wikidata	wikipedia	prominence_m	range
+2205702608	peak	33.74851	77.55684	6400	Kang Yatse I	Kang Yatze I	Kang Yatze	Q1723714			Himalayas
+29874094188	peak	33.71652	77.56093	6300	Ibsti Kangri						Himalayas
+29874094184	peak	33.72514	77.57352	6280	Dzo Jongo West		Dzo Jongo I;Dzo Jongo 1				Himalayas
+34384895468	peak	33.72854	77.58342	6220	Dzo Jongo East		Dzo Jongo II;Dzo Jongo 2				Himalayas
+34387223424	peak	33.70195	77.58994	6200	Gapo Ri						Himalayas
+34385533676	peak	33.70208	77.56132	6200	Shan Ri						Himalayas
+7470408448	peak	33.75498	77.55123	6185	Kang Yatse II	Kang Yatze II					Himalayas
+34384993888	peak	33.73999	77.54097	6150	Kang Yatse 4 North						Himalayas
+1974010892	peak	33.98629	77.44215	6140	Stok Kangri			Q1507962			
+38924892208	peak	33.50113	77.69193	6094	NDS Kangri						Himalayas
+34384874568	peak	33.73809	77.58028	6080	Reponi Mallari Ri I						Himalayas
+48051395352	peak	33.56890	77.65026	6054	Peak 6054m						Himalayas
+30749833436	peak	33.78088	77.01678	6050	Ukharpu						
+56270516192	peak	33.65588	77.62130	6045	Peak 6045						Himalayas
+38911763404	peak	33.51210	77.69984	6030	UT Kangri						Himalayas
+34292288216	peak	33.15742	77.03574	6020	Lama Soo L8						
+56428594024	peak	33.15028	77.02638	6020	Skilma Kangri						
+34387125408	peak	33.70349	77.60613	5900	Shaldor Ri						Himalayas
+23691421964	peak	33.45651	77.00536	5823	Stongde Kangri						
+23691421956	peak	33.51495	77.05142	5752	Cheringo						
+30749833428	peak	33.84609	77.05114	5550	Nangma						
+38853942812	peak	33.92372	77.22332	4830	Namlas						Himalayas
+26725042956	peak	33.10456	77.33105		Bring						
+30838958612	peak	33.32030	77.09183		Cha						
+30749281936	peak	33.21330	77.19953		Cho Kirze						
+39645178304	peak	33.82850	77.60317		Chogdo Ri						
+30854217664	peak	33.99015	77.41747		Choksti						
+30749361952	peak	33.08419	77.39949		Clek						
+30749083036	peak	33.32360	77.57297		Djena						
+30749833460	peak	33.93543	77.48708		Golep Kangri						
+30856902476	peak	33.54581	77.67482		Gyamshu						Himalayas
+26298578432	peak	33.36898	77.00542		Gyarugo						
+18159798124	peak	33.90831	77.63415		Hemis						
+30749833444	peak	33.72473	77.55020		KY III						Himalayas
+30749833440	peak	33.73417	77.54503		KY IV South Summit						Himalayas
+30751412956	peak	33.94633	77.47895		Kangri II						
+56224578024	peak	33.51595	77.65515		Khyam III						Himalayas
+30751412952	peak	33.50202	77.65644		Khyam-I						Himalayas
+30751412948	peak	33.52303	77.66387		Khyam-II						Himalayas
+30857428344	peak	33.80970	77.93726		Kopni						
+30749833480	peak	33.88886	77.55154		Matho Kangri						
+30749655552	peak	33.66807	77.78735		Meru						
+39289992472	peak	33.88242	77.19230		Namlas						Himalayas
+30749833452	peak	33.84507	77.58136		Nyimaling Kangri						
+30749655556	peak	33.91245	77.94279		Pacheshpa						
+48677135772	peak	33.58369	77.66122		Pt 5885						Himalayas
+48677186656	peak	33.53614	77.67609		Pt 6055						Himalayas
+30749833448	peak	33.73298	77.57697		RM II						Himalayas
+30749549560	peak	33.35276	77.85362		Rokchen						Himalayas
+39160208668	peak	33.96109	77.74611		Shisher						
+30749833456	peak	33.95969	77.45528		Shuku Kangri						
+30749361948	peak	33.12626	77.33328		Shunpa						
+30838958608	peak	33.27850	77.09763		Stiang						
+30749083040	peak	33.41954	77.03327		Sulma Ri						
+30856573192	peak	33.48687	77.75842		Tanglang						Himalayas
+30752155956	peak	33.49054	77.63126		Zara-I						Himalayas
+30749361940	peak	33.15646	77.26736		Zongabar						
+39240380216	pass	33.57212	77.62166	5865	Tairi La						Himalayas
+36202896764	pass	33.99993	77.93855	5650	Ke La						
+7645310540	pass	33.15313	77.56584	5370	Marang La						
+2331571964	pass	33.50783	77.76992	5328	Tanglang La		Taglang La;Taklang La	Q729667	en:Tanglang La		Himalayas
+1554325444	pass	33.79039	77.61739	5260	Konmaru La East		Gonomaru La;Gongmaru La;Kongmaro La				
+7645307492	pass	33.69949	77.45431	5193	Zalung Karpo La						Himalayas
+23691422196	pass	33.47218	77.03343	5140	Stongde La		Tongde La				
+30696916232	pass	33.30381	77.31631	5130	Gotunta La						
+6790472372	pass	33.10354	77.62956	5070	Lachalung La			Q866326			
+7761191732	pass	33.02760	77.96567	5029	Thelakung La		Telekon La				
+7645309892	pass	33.41437	77.61516	4950	Yar La						
+2331486040	pass	33.06390	77.63293	4925	Nakee La						
+17688694088	pass	33.98331	77.52749	4912	Matho La		Slynter la				
+17688709060	pass	33.90501	77.58898	4900	Shang La						
+30549139528	pass	33.32802	77.27727	4740	Nialo Konste La		Nyalo Kuntse La				
+23175017028	pass	33.85781	77.62835	4570	Gyuncho La						
+30697926556	pass	33.13205	77.99005		Barma La						
+7645308048	pass	33.20200	77.61840		Bong La						
+30602192564	pass	33.67734	77.09280		Char Char La						
+36646772180	pass	33.76262	77.63365		Chhakchang La						
+36646420576	pass	33.16123	77.45936		Chhohama La						
+30857045952	pass	33.92681	77.80283		Chupura La						
+30601946720	pass	33.43739	77.23120		Gautang La		Rotang La				
+36646772156	pass	33.65443	77.80143		Ghochang La						
+30698856472	pass	33.92409	77.94170		Igu La						
+12189816440	pass	33.95157	77.93494		Ke La						
+36646772172	pass	33.96867	77.84474		Khepang La						
+30697529360	pass	33.79160	77.69840		Kichen La						
+30688306748	pass	33.32208	77.94507		Kongka Seru						Himalayas
+30688331716	pass	33.77392	77.54917		Konka Nongpo La						Himalayas
+30855399812	pass	33.81416	77.60369		Konmaru La West						
+36646772160	pass	33.86772	77.91543		Kulum La						
+23521381940	pass	33.53101	77.89560		Kyamar La Pass						
+36646420588	pass	33.13199	77.48536		Laol La						
+30601946728	pass	33.46883	77.21169		Lar La						
+31447731792	pass	33.34918	77.03894		Largap La East						
+31447731796	pass	33.35134	77.03200		Largap La West						
+7645874468	pass	33.75701	77.63148		Lhalung La						
+23521381140	pass	33.50494	77.91059		Mandalchan La						Himalayas
+30856573168	pass	33.65367	77.80559		Meru La						
+30601947544	pass	33.56872	77.12306		Ningri La		Padang La, Penam La				
+44913452792	pass	33.13554	77.79286		Pang La						
+36646772148	pass	33.62471	77.91278		Pangpoche La						
+26726909688	pass	33.05152	77.33621		Phirse La		Phise La;Phirtse La				
+30615525060	pass	33.71253	77.61837		Pobe La		Nimaling La				Himalayas
+26939630212	pass	33.25685	77.75791		Pogmar La		Spangmur La				
+36646772152	pass	33.63074	77.90319		Pokche La						
+30856573196	pass	33.72618	77.67830		Puja La						
+36646420572	pass	33.16680	77.44349		Punshum La						
+30602192520	pass	33.74758	77.41973		Rubarang La						Himalayas
+36646856720	pass	33.58813	77.98688		Sai La						
+36646772144	pass	33.66436	77.92832		Selung						
+44913652288	pass	33.85739	77.64306		Shangdok						
+30629072180	pass	33.57947	77.23990		Shapodak La						
+31846904864	pass	33.57524	77.24051		Shapodak La						
+30698695064	pass	33.89728	77.95998		Shera La						
+23521382340	pass	33.47182	77.94397		Shingbuk La						Himalayas
+30601946716	pass	33.43380	77.18128		Shingri La						
+30855518848	pass	33.57035	77.10834		Siachun La						
+18353997468	pass	33.03648	77.29071		Suruchin La						
+36646772168	pass	33.97280	77.87791		Tagar La						
+39283102696	pass	33.04195	77.96933		Tagurigu La						
+30838958604	pass	33.14493	77.11892		Testa La						
+30698856456	pass	33.22729	77.96944		Thagsum La						Himalayas
+30856573184	pass	33.48091	77.98683		Thratsang La						
+30838317416	pass	33.35960	77.26772		Tok La						
+36646420580	pass	33.15014	77.47236		Umlung La						
+36646420584	pass	33.14090	77.47917		Umlung La						
+36646772176	pass	33.81943	77.60527		Yogma La						
+36202337492	saddle	33.99677	77.93685	5580	Ke La		Kay La				
+26734637216	saddle	33.45078	77.29002		Saddle						
+26734637220	saddle	33.46052	77.28753		Saddle						
+26734637240	saddle	33.48830	77.38023		Saddle						
+26734641504	saddle	33.47756	77.36598		Saddle						
+1518179605	glacier	33.91399	77.89955		artificial glacier						
+1518179609	glacier	33.91051	77.90635		artificial glacier						
+1518179613	glacier	33.91412	77.90378		artificial glacier						
+1518179617	glacier	33.91367	77.90223		artificial glacier						
+1518179621	glacier	33.91422	77.89721		artificial glacier						
+1518207913	glacier	33.84838	77.93583		artificial glacier						
+1523501209	glacier	33.93942	77.89255		artificial glacier						
+48378500756	cave	33.51631	77.18448		Cave						
+48612109512	cave	33.40044	77.20658		Rain Shelter						
+48612110060	cave	33.32508	77.22579		Small Cave						
+48265180004	spring	33.52401	77.71607		Spring						Himalayas
+48378092000	spring	33.75814	77.63891		Spring						
+48378154708	spring	33.52409	77.17589		Spring						
+48378316612	spring	33.57233	77.11430		Spring						
+48378389984	spring	33.18489	77.43743		Spring						
+48378425172	spring	33.21950	77.64658		Spring						
+48378486592	spring	33.33895	77.27374		Spring						
+48378498000	spring	33.24248	77.44826		Spring						
+48378506464	spring	33.44692	77.22229		Spring						
+48378509792	spring	33.13852	77.55768		Spring						
+48378517436	spring	33.45244	77.22021		Spring						
+48378532080	spring	33.19364	77.43913		Spring						
+48378535208	spring	33.17233	77.57329		Spring						
+48378538680	spring	33.23597	77.44359		Spring						
+48378540400	spring	33.21950	77.43555		Spring						
+48378540824	spring	33.56175	77.13343		Spring						
+48611989268	spring	33.30974	77.20990		Spring						
+48612021096	spring	33.27628	77.18070		Spring						
+48612048640	spring	33.38846	77.21893		Spring						
+48612078064	spring	33.41438	77.19293		Spring						
+48612078452	spring	33.40055	77.20652		Spring						
+48612084312	spring	33.41491	77.19280		Spring						
+48612084316	spring	33.43627	77.10740		Spring						
+48612084320	spring	33.47067	77.03723		Spring						
+48612085720	spring	33.26605	77.18287		Spring						
+39871401536	spring	33.10938	77.25735		Spring (dried)						
+48378379820	spring	33.29946	77.32879		Water Pond						
+3858542557	lake	33.99939	77.98482		Ke Tso		Kay tso				
+5454349653	lake	33.55310	77.66248		Khayam Tso						Himalayas
+3302849509	lake	33.29182	77.36984		Nyatsang Tso						
+3858535201	lake	33.49684	77.70252		Shagrot Tso						Himalayas
+3858510221	lake	33.12704	77.06705		Shanka Lake						
+3858528697	lake	33.67241	77.60840		Stargyuk Tso						Himalayas
+3285010549	lake	33.34473	77.31287		Tok Lake						
+3302912725	lake	33.34695	77.29013		Tso Tokphu						
+3858528693	lake	33.61911	77.61500		Yabat Tso						Himalayas
+32847289672	viewpoint	33.04763	77.33594	5500	Phritse La						
+21423378084	viewpoint	33.92296	77.16446		Bakula Cave						Himalayas
+21435640092	viewpoint	33.91236	77.05587		Day 2 Lunch Break						
+21444780484	viewpoint	33.91118	77.06698		Hortong						
+21427814492	viewpoint	33.92753	77.18143		Lower Shingra						Himalayas
+21444780488	viewpoint	33.91739	77.15138		Makalaka Campsite						Himalayas
+21435729284	viewpoint	33.90845	77.12437		Nabuk Chumik						Himalayas
+52304445424	viewpoint	33.93642	77.55720		Network Point						
+27547166340	viewpoint	33.98346	77.52778		SlynteR la Pass (5007m)						
+21440106892	viewpoint	33.91385	77.03177		Tibb Cave						
+17449253556	viewpoint	33.32523	77.95714		Tso Kar View						Himalayas
+21428620484	viewpoint	33.91580	77.14139		Upper Shingra						Himalayas
+21444671688	viewpoint	33.99493	77.69988		View on Shey Palace						
+21435640088	viewpoint	33.90911	77.13352		Waterfall						Himalayas
+21440106500	viewpoint	33.91477	77.03953		Waterfall						
+44782257868	shelter	33.59589	77.80095		Alpine Hut						Himalayas
+44913668188	shelter	33.73378	77.47516		Open shelter						Himalayas
+57129113784	shelter	33.95596	77.59024		Open shelter						
+57129260148	shelter	33.95427	77.59671		Shelter						
+57129280440	shelter	33.95125	77.58340		Shelter						
+48612064300	shelter	33.36719	77.25594		Shepherd Camp (No water)						
+48714575460	shelter	33.58721	77.72629		Shepherd shelter						Himalayas
+44782216660	shelter	33.28058	77.97828		Stone Hut						Himalayas
+44790345316	shelter	33.56765	77.66897		Stone shelter						Himalayas
+1969654660	village	33.83044	77.66908	3950	Chogdo		Chokdo				
+14517329804	village	33.90793	77.83546		Anche		Intse				
+39316162040	village	33.89648	77.79363		Angopa						
+47035515728	village	33.24782	77.07348		Anmu		Anmo				
+13683914944	village	33.88079	77.77257		Arpa						
+47035515732	village	33.24396	77.12609		Cha		Char				
+7833163796	village	33.91848	77.36474		Chalak						Himalayas
+31439105296	village	33.93444	77.72547		Changga						
+39316162060	village	33.90997	77.83436		Chasur						
+39316162024	village	33.83359	77.92723		Chekhar						
+13382002072	village	33.94955	77.78342		Chemre		Chemrey;Chemde				
+23714903436	village	33.55934	77.00583		Chilingkit		Chilingkik;Shilikhit				
+30762175308	village	33.83076	77.66149		Chukirmo						
+37078514720	village	33.82646	77.65269		Chuskurmo		Chushkurma				
+7645309064	village	33.50149	77.51509		Damgo		Dat				
+1368467592	village	33.61499	77.76593		Danglas Chan						Himalayas
+39316162032	village	33.88855	77.78096		Dango						
+31448493328	village	33.50985	77.50896		Dat		Dad				
+8143678520	village	33.84203	77.50905		Doltal		Dottoklung				
+31447725168	village	33.29147	77.01678		Dorzong						
+31449352556	village	33.90820	77.81578		Gorkog		Orakh				
+1368465388	village	33.65305	77.73516		Gya						
+7852182324	village	33.83160	77.50585		Hankar						
+52659955928	village	33.83624	77.50153		Hankar Yokma						
+26720798252	village	33.91330	77.70400		Hemis						
+39316162064	village	33.90733	77.81048		Igoo						
+22128911272	village	33.75583	77.92794		Ikpadok						
+39316162044	village	33.89880	77.79436		Jarapa						
+47035515760	village	33.06366	77.22680		Kargyak		Kargiakh;Kurgiakh;Kargyakh				
+39567887952	village	33.63651	77.74239		Kartse						Himalayas
+39322380952	village	33.94192	77.76428		Karu		Kharu				
+7769857224	village	33.98973	77.24454		Kaya						Himalayas
+39318515224	village	33.95238	77.78208		Khaltsiyognos						
+31447725160	village	33.23785	77.15047		Khangsar						
+47035515724	village	33.24882	77.06645		Khangsar						
+3707899504	village	33.07939	77.21367		Khing		Sking;King	Q115326302			
+30857428340	village	33.85604	77.84647		Kulung		Kulum				
+3707025020	village	33.16448	77.18329		Kuru						
+3706699344	village	33.23716	77.10970		Kyalbok		Kelbok				
+31449352560	village	33.90382	77.80695		Kyaro		Kyerog;Kyero				
+31447900048	village	33.12534	77.21421		Lalung						
+13378701296	village	33.92134	77.86942		Langkor		Lankor				
+44913469476	village	33.67991	77.72788		Lato						
+1368465008	village	33.72725	77.95434		Likche		Liktse				
+1554324764	village	33.88600	77.42335		Markha		Skiumarkha	Q24912786			Himalayas
+3706997228	village	33.20066	77.15834		Marling						
+1554325776	village	33.90636	77.73705		Martselang						
+39160208664	village	33.90609	77.73691		Martselang						
+39316371272	village	33.89842	77.79131		Math						
+9164360752	village	33.99680	77.64321		Matho		Masho				
+1368467388	village	33.73975	77.75642		Miru		Meru;Miroo;Meroo				
+31449352564	village	33.96919	77.65106		Mirutse		Miruche				
+39158545968	village	33.93710	77.33614		Nakding						Himalayas
+14517329808	village	33.91867	77.85357		Nakhlay		Nakhle;Nakle;Nangla				
+39318515236	village	33.99270	77.63906		Nolabuk						
+7276049700	village	33.24035	77.99150		Nuruchang		Nuruchan				Himalayas
+7645304424	village	33.84666	77.70556		Ozang						
+39318515232	village	33.99744	77.65375		Pani						
+13683872372	village	33.82008	77.90985		Phuktse						
+13376582868	village	33.83044	77.92098		Phuktse Phu						
+39318515220	village	33.96981	77.79883		Piyo						
+31449352552	village	33.89484	77.78498		Pokche		Pogza				
+39316371268	village	33.90089	77.80110		Pura						
+47035515736	village	33.23449	77.14427		Purne						
+3707089492	village	33.11953	77.21849		Rallakh						
+31449352416	village	33.63187	77.75509		Rumtse						Himalayas
+1368466616	village	33.97380	77.80688		Sakti		Shakti;Serthi				
+39163123536	village	33.99249	77.81139		Sakti Tukchu						
+39316162036	village	33.89286	77.78316		Sale		Sele				
+30855518844	village	33.52271	77.55159		Samartse		Tsemartsey;Chamarche				
+1974299032	village	33.92808	77.35390		Sara						Himalayas
+5715753740	village	33.63909	77.74229		Sasoma						Himalayas
+39316162048	village	33.90094	77.80904		Sewachan						
+25361756772	village	33.40545	77.23969		Shadey		Shunshade				
+9680917228	village	33.86576	77.65993		Shang						
+1554325656	village	33.85354	77.70757		Shang Sumdo						
+13683872376	village	33.78355	77.89015		Shara						
+16345426996	village	33.77311	77.88920		Sharnos						
+39316162028	village	33.84288	77.93088		Sheroph						
+31449352544	village	33.80668	77.90504		Skarnos						
+39158545972	village	33.97689	77.27658		Skyu						Himalayas
+39158545976	village	33.98373	77.25652		Skyu		Skiu				Himalayas
+3706695844	village	33.23668	77.09105		Surle						
+39144342084	village	33.13662	77.21419		Tangze Kongma		Tangze Gongma;Tangze Goma;Tangtse Gongma;Tangtse Goma				
+3707090840	village	33.14061	77.21103		Tangze Yogma		Tangze Yokma;Tangtse Yogma;Tangtse Yokma				
+30856630576	village	33.69976	77.93832		Tarchit						
+30856630572	village	33.70621	77.96176		Tarchitdo		Tarchit Dho				
+3706999856	village	33.17820	77.16668		Testa		Tesur;Thesur				
+9976051400	village	33.07851	77.19084		Thangso						
+47035515744	village	33.11301	77.22080		Thaple						
+7833166216	village	33.89689	77.39426		Thinles-Pa						Himalayas
+30857418728	village	33.99908	77.85232		Tiense						
+39316162052	village	33.90581	77.82847		Tokposuru		Tokpo Suru				
+983096252	village	33.59106	77.00971		Tsazar		Chazar				
+3706666368	village	33.24899	77.06484		Tsetang		Setang				
+18138846556	village	33.74573	77.98456		Tugla		Tukla				
+31449352540	village	33.76767	77.86397		Tunah		Tuna				
+1974341448	village	33.86877	77.46379		Umlung						
+13381877452	village	33.83020	77.81363		Upshi			Q4476462			
+3706998052	village	33.20938	77.15049		Yal		Yall				
+9888349944	village	33.26648	77.18276		Yugar		Yougar				
+25361755512	village	33.23099	77.09107		Yulgog						
+3706740640	village	33.23921	77.12185		Zamdang		Zamthang;Dzamtang;Dzamthang				
+31449352548	village	33.89143	77.78639		Zando		Zardong				
+14517329800	village	33.90336	77.82736		Zugur		Sugur				

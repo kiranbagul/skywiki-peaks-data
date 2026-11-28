@@ -1,0 +1,1128 @@
+osm_id	kind	lat	lon	ele_m	name	name_en	alt_names	wikidata	wikipedia	prominence_m	range
+29601812844	peak	18.28008	73.97430	1387	Purandar			Q3824072	en:Purandar fort		
+4260332376	peak	18.27572	73.62264	1383	Torna			Q7825964	en:Torna Fort		
+29601969544	peak	18.28438	73.98914	1355	Vajragad						
+4260332368	peak	18.24524	73.68289	1324	Rajgad						
+4260329224	peak	18.36519	73.75499	1310	Sinhagad		Sinhagarh				
+3897322496	peak	18.63198	73.51250	1087	Tikona peak						
+4617799872	peak	18.65984	73.46360	1075	Tung			Q7852984	en:Tung Fort		
+3241511120	peak	18.72176	73.49276	1064	Visapur			Q14238582	en:Visapur Fort		
+28647664196	peak	18.39997	73.87210	1050	Ambil Hill Top						
+3241511140	peak	18.70966	73.47689	1032	Lohgad			Q6667935	en:Lohagad		
+28798323676	fort	18.56246	73.33516	1012	Tail-Baila						
+4511808716	peak	18.62485	73.38475	924	Korighad			Q378531	en:Korigad		
+23654965064	peak	18.23696	73.44716	862	Raigad						
+43928671508	peak	18.60356	73.70061	834	Marunji tekdi						
+43423863528	peak	18.69200	73.70581	820	Ghoradeshwar						
+4511782644	peak	18.82745	73.40001	815	Shrivardhan						
+4876575120	peak	18.83157	73.39499	779	Manranjan						
+49107989596	peak	18.53454	73.75492	754	pointy hill						
+4271617136	peak	18.74078	73.35979	736	Duke's Nose						
+4260260764	peak	18.53564	73.75626	736	Pointy Hill						
+4260210336	peak	18.52556	73.81534	703	Vetal Tekdi			Q4117772	en:Vetal Hill		
+4271929844	peak	18.67003	73.75785	690	Durga Tekdi						
+4260220536	peak	18.53870	73.77723	688	Sutarwadi Hill						
+4255276112	peak	18.54933	73.78644	678	Baner Hill			Q4854833	en:Baner Hill		
+4263476416	peak	18.54835	73.78154	672	Pashan Hill						
+57522944596	peak	18.60328	73.96963	625	Wagholi North Hill						
+4263133892	peak	18.54039	73.32063	574	Sudhagad						
+28802129356	peak	18.68872	73.36462	533	Mrugagad						
+23643488816	fort	18.93483	73.23259	511	Irshalgad						
+3658934008	peak	18.54297	73.22713	443	Sarasghar						
+31120318604	peak	18.88135	73.11817	439	Karnala						
+28825484820	peak	18.29234	73.13547	304	Talagad						
+28825443836	peak	18.47526	73.11822	297	Avchitgad						
+28825571560	peak	18.36387	73.09093	260	Ghosalgad						
+23654965036	peak	18.30838	73.44560		Ambe Hill						
+54596201596	peak	18.86304	73.30117		Bhairi Cha Dongar						
+53347174900	peak	18.80168	73.76041		Bhamchandra Hill						
+36538040924	peak	18.75185	73.73338		Bhandara Dongar						
+21800696248	peak	18.00122	73.61946		Chandragad						
+43423908892	peak	18.71066	73.66995		Chauraicha Dongar						
+38869475056	peak	18.24156	73.68692		Duba						
+42883180168	peak	18.29508	73.41395		Duba Hill						
+39573228916	peak	18.56315	73.33461		Durg Dongar						
+42955289852	peak	18.51475	73.39713		Jambhala Dongar						
+4875936964	peak	18.98285	73.21985		Kalavantin Durg			Q16508414	en:Kalavantin Durg		
+42883180140	peak	18.35929	73.44373		Kapsa Hill						
+21801001128	peak	18.13865	73.60821		Kavlya Gad						
+21800795300	peak	18.02534	73.74513		Kenjalgad						
+42955289856	peak	18.52094	73.42378		Ketai Dongar						
+54596061560	peak	18.91098	73.71224		Kundeshwar Peak						
+28971031028	peak	18.37386	73.41901		Kurdugad/Vishramgad						
+21798388412	peak	18.25293	73.50193		Lingana Peak						
+42955289848	peak	18.53947	73.36938		Mahar Thana						
+42955239200	peak	18.57328	73.37193		Mhasha Dongar						
+21800755780	peak	18.07746	73.62075		Mohangad/Durgadi						
+32307243616	peak	18.66497	73.42032		Morgiri fort						
+42835770252	peak	18.03619	73.65438		Nakinda						
+53347318028	peak	18.82818	73.67370		Navlakhya Dongar						
+21800998816	peak	18.13985	73.61143		Nhavin Pinnacle						
+42955289240	peak	18.60838	73.35988		Pan Dongar						
+42955289860	peak	18.53398	73.41084		Paruda Dongar						
+42955289840	peak	18.50360	73.41571		Phadai Dongar						
+42955289836	peak	18.47816	73.42534		Ponda						
+36788590904	peak	18.91672	73.43125		Saidongar						
+42955289256	peak	18.58125	73.34071		Saltar						
+12891814128	peak	18.95237	73.64463		Shingi						
+2714911004	peak	18.86249	73.33215		Songiri						
+54596208648	peak	18.99670	73.56333		Takira						
+50976267204	peak	18.26792	73.62709		Torna Fort - Trek Start Point						
+50976290804	peak	18.26860	73.62807		Torna Fort - Trek Start Point						
+42883180360	peak	18.39798	73.84735		Zorali Shikhar						
+36788289268	peak	18.72436	73.51378		bhatrashi peak						
+21800720400	peak	18.05109	73.57871		मंगळगड/कांगोरिगड	Mangalgad	Kangorigad				
+863995357	fort	18.55261	73.90157		Aga Khan Palace			Q2344976	en:Aga Khan Palace		
+32320752588	fort	18.61156	73.33661		Anghai Fort						
+36787994664	fort	18.47444	73.11804		Avchitgad Fort						
+36787994660	fort	18.42428	73.04121		Birwadi fort						
+36788099008	fort	18.00134	73.61946		Chandragad Fort						
+36788071884	fort	18.09423	73.42919		Fort Mahendragad		Chambhargad				
+2505629277	fort	18.23611	73.41790		Fort Pachad Kot						
+36788112208	fort	18.45051	73.41183		Garudmaachi						
+42961791888	fort	18.54545	73.35927		Ghangad Fort						
+36787994656	fort	18.45520	73.22650		Ghera Surgad Fort						
+36788112220	fort	18.52975	73.34592		Ghondand						
+36787963992	fort	18.36482	73.09062		Ghosalgad Fort						
+4633077061	fort	18.73673	73.71476		Induri Fort						
+36788112212	fort	18.51871	73.47907		Kailasgad Fort						
+36787886620	fort	18.96051	73.22819		Kala buruj of prabalgad						
+1257464333	fort	18.88025	73.11811		Karnala Fort (कर्णाळा किल्ला)			Q3827807	en:Karnala Fort		
+36788099020	fort	18.13884	73.60698		Kavlya Fort						
+36788099036	fort	18.02524	73.74521		Kenjalgad Fort						
+28971015992	fort	18.29481	73.42149		Konkan Diva						
+389567765	fort	18.61827	73.38762		Korighad Fort						
+3889269769	fort	18.99180	73.51286		Kothaligad		Peth Killa	Q6433988	en:Kothaligad		
+36788112204	fort	18.37393	73.41931		Kurdugad						
+36788071888	fort	18.25307	73.50191		Lingana Fort						
+36787964236	fort	18.15161	73.02520		Madgad Fort						
+3375120892	fort	18.82982	73.39547		Manaranjan Fort						
+36794918504	fort	18.31193	73.35115		Mangad Fort						
+36787949084	fort	18.82618	73.19350		Manikgad Fort						
+36788099016	fort	18.07763	73.62083		Mohangad Fort						
+36788289280	fort	18.68801	73.36269		Mrughagad fort						
+36787886616	fort	18.98159	73.22161		Prabalgad			Q7237204	en:Prabalgad		
+1127193529	fort	18.27987	73.98261		Purandar Fort						
+36788099028	fort	18.04578	73.72072		Raireshwar Fort						
+32332238384	fort	18.68566	73.17252		Ratnagad						
+696865469	fort	18.10142	73.82101		Rohida Fort		Vichitragad	Q19895881	en:Rohida fort		
+54596234640	fort	18.84601	73.28998		Sabai Fort						
+4633049845	fort	18.75751	73.86296		Sangramdurga Fort		Chakan Fort				
+35747082108	fort	18.78661	73.13188		Sankshi fort						
+36787994652	fort	18.54287	73.22804		Sarasgad Fort			Q7423205	en:Sarasgad		
+4580356817	fort	18.51865	73.85513		Shaniwar Wada	Shaniwarwada		Q1351060	en:Shaniwar Wada		
+3375120840	fort	18.82676	73.39990		Shriwardhan Ballekilla	Shrivardhan Fort	Rajmachi				
+505571437	fort	18.36418	73.75749		Sinhagad Fort		Sinhagarh Fort				
+8660039580	fort	18.36515	73.75522		Sinhagad Fort						
+36787949076	fort	18.94589	73.29590		Sondai Fort						
+36788590900	fort	18.86264	73.33264		Songiri Fort						
+36788112224	fort	18.53731	73.32136		Sudha Gad Fort						
+366841397	fort	18.56298	73.33444		Tail Baila						
+3610205641	fort	18.29298	73.13417		Talagad Fort			Q19807538	en:Talagad		
+1127193857	fort	18.28468	73.99206		Vajragad Fort						
+36788289272	fort	18.72085	73.48898		Visapur Fort						
+6278315009	fort	18.24528	73.68235		राजगड	Rajgad Fort		Q7286112	en:Rajgad		
+2418113901	fort	18.23399	73.43629		रायगड	Raigad Fort		Q3626515	en:Raigad Fort		
+36788289276	fort	18.70987	73.47600		लोहगड	Lohagad Fort		Q6667935	en:Lohagad		
+54871241516	hill	18.93194	73.67257		Kude Shikhar						
+53347065168	pass	18.91550	73.58693		Ambhu Khind						
+54596061564	pass	18.91559	73.58695		Ambhu Khind						
+54596067944	pass	18.04328	73.64305		Aswal Khind						
+26508690024	pass	18.77790	73.36503		Bhor Ghat Pass			Q4902044	en:Bhor Ghat		
+54596177952	pass	18.92972	73.69292		Chor Khind						
+42891095252	pass	18.99432	73.57398		Gadekhind Pass						
+54596077136	pass	18.71410	73.48131		Gayamukh Khind						
+54596067004	pass	18.92611	73.70534		Hadruj Khind						
+45619479584	pass	18.22552	73.44443		Kalkai Khind						
+54596061588	pass	18.26928	73.60068		Kanand Khind						
+42883180172	pass	18.29833	73.41912		Kavle pass						
+54596207308	pass	18.31756	73.80813		Kus Khind						
+54596130872	pass	18.99684	73.24643		Matarichi Khind						
+54596178928	pass	18.33603	73.67297		Pabe Khind						
+45619502796	pass	18.35522	73.45034		Rhedekhind						
+32321281380	pass	18.55820	73.32324		Savasni Pass						
+54596196852	pass	18.98650	73.23861		Vaje Khind						
+42955289844	pass	18.57135	73.32317		Waghjai Pass						
+37550594408	pass	18.96312	73.53711		Wandrekhind pass						
+45162266988	saddle	18.33553	73.43341		Hemlai Khind						
+42955289832	saddle	18.42402	73.42687		Pangul Khind						
+4511782648	cave	18.82769	73.39946	763	Dhanya kothar						
+19928542288	cave	18.83936	73.38441	128	Kondane Cave						
+28829173916	cave	18.24222	73.67442		Alu Dharwaja | Diversion to Torna						
+54596057192	cave	18.60571	73.33412		Cave Entrance						
+36788590896	cave	18.87495	73.42810		Dhak Buddhist Caves						
+53438198036	cave	18.51022	73.34473		Khadsamble Caves						
+1256997625	cave	18.28201	73.07614		Kuda Caves			Q15040928	en:Kuda Caves		
+42955289232	cave	18.56968	73.31906		Pandavachi Caves						
+45899233420	cave	18.04638	73.73102		Pandavlini Cave						
+49859621332	cave	18.99174	73.51304		Rock cut cave						
+28829176816	cave	18.27615	73.62235		Torna						
+54445796080	cave	18.72686	73.20036		Vakrul Caves						
+48156287476	spring	18.41957	73.99831		Mastani Lake (मस्तानी लेक)	Mastani Lake					
+56857420804	spring	18.98871	73.26310		Pond						
+45618816196	spring	18.54300	73.32559		Spring						
+45619480524	spring	18.43069	73.43561		Spring						
+45619524236	spring	18.14157	73.58485		Spring						
+45899137280	spring	18.05524	73.69841		Spring						
+45899313208	spring	18.03104	73.67304		Spring						
+46266932532	spring	18.01139	73.69178		Spring						
+49859571268	spring	18.88415	73.40228		Spring						
+49859612460	spring	18.87497	73.42258		Spring						
+54596061576	spring	18.34819	73.42896		Spring						
+54596077144	spring	18.58523	73.33400		Spring						
+54596077148	spring	18.31821	73.44360		Spring						
+54596111040	spring	18.96534	73.22552		Spring						
+54596130900	spring	18.34861	73.43123		Spring						
+54596212276	spring	18.98222	73.27158		Spring						
+24678880344	spring	18.55715	73.21847		Unhere Kund		Ramkund				
+45753859220	spring	18.07349	73.71343		Water Tank						
+57522140276	waterfall	18.41329	73.88564		Gujarwadi waterfall						
+54445761952	waterfall	18.67469	73.13425		Kasmal Waterfalls						
+21403188284	waterfall	18.81487	73.40601		Kataldhaar Waterfall						
+51357411608	waterfall	18.78808	73.42246		Valvan Waterfall						
+51357450404	waterfall	18.78884	73.41334		Valvan Waterfall						
+23641426704	waterfall	18.79904	73.35833		Zenith Wateralls						
+4469217741	lake	18.56657	73.97103		AGRI POND						
+5825809425	lake	18.53535	73.22415		Ballal Tirth						
+216915041	lake	18.99601	73.11171		Ballaleshwar Lake						
+5825809401	lake	18.53516	73.22420		Ballaleshwar Temple Lake						
+879508629	lake	18.69401	73.00638		Bhairav Tale						
+6319059421	lake	18.41137	73.86041		Bhilarwadi Talav						
+547574089	lake	18.65652	73.80107		Bird Valley Lake						
+333073073	lake	18.72094	73.39830		Bushi Dam Reservoir						
+2259703829	lake	18.96866	73.01823		CIDCO Pond						
+547574309	lake	18.60768	73.85006		CME Lake						
+5852275153	lake	18.60380	73.84619		CME Middle Lake						
+4109456737	lake	18.49239	73.75956		CP Chondhe Lake						
+4934152037	lake	18.05515	73.74026		Cattle Drinking Water						
+4224891829	lake	18.24571	73.68280		Chandra lake						
+861415481	lake	18.99123	73.74140		Chaskaman						
+885880905	lake	18.09508	73.35751		Dasgaon Lake						
+2202752877	lake	18.26324	73.92104		Devadi reservoir						
+547543197	lake	18.78677	73.25546		Donvat						
+4934152601	lake	18.05302	73.74346		Dry Pond						
+5948677837	lake	18.52351	73.73170		FLAME Koond						
+369487677	lake	18.65516	73.76290		Ganesh Talav						
+5559559489	lake	18.23465	73.44131		Gangasagar Talav						
+6319059413	lake	18.40927	73.87699		Gujarwadi Lake						
+975988217	lake	18.29584	73.59505		Gunjavani Reservoir		Chapet Reservoir				
+466248681	lake	18.60579	73.51849		Hadshi Talav						
+690319613	lake	18.09795	73.94259		Halcyon Lake						
+3088620305	lake	18.60428	73.94189		Harantale						
+5825809429	lake	18.54174	73.21731		Hataleshwar Lake						
+4447366353	lake	18.54994	73.82998		Hathi Jheel						
+4229083493	lake	18.24943	73.68276		Hatti Take						
+313998013	lake	18.70943	73.47619		Hatti Talav						
+5559579229	lake	18.23589	73.44117		Hatti talav						
+2219132981	lake	18.98266	73.11577		Istreal Talav						
+1563779897	lake	18.78621	73.71779		Jadhavwadi Lake						
+2211111993	lake	18.02531	73.69877		Jambali Lake						
+219752005	lake	18.43959	73.84480		Jambhulwadi Lake		Ambegaon Lake				
+1322135125	lake	18.89591	73.79579		Kadus Dam						
+1116644969	lake	18.99509	73.66027		Kalmodi Dam Reservoir						
+219751773	lake	18.45037	73.86116		Katraj Lake						
+91299681	lake	18.43675	73.75444		Khadakwasla Reservoir		Lake Fife				
+1011394789	lake	18.62018	73.38565		Koraigad fort pond						
+5580603193	lake	18.70884	73.98465		Koyali lake						
+216911349	lake	18.98686	73.10994		Krishna Lake						
+2581133253	lake	18.76776	73.28152		Lagoon						
+213095153	lake	18.52978	73.84257		Lakaki Talav						
+866025185	lake	18.52170	73.87456		Macchi Garden Talav						
+4860828505	lake	18.37383	73.11526		Madhuban Farm Pond						
+366760285	lake	18.49334	73.73430		Manas Lake						
+1706243025	lake	18.91051	73.95669		Muktai pond						
+1882858325	lake	18.51463	73.93091		O2 zone						
+4647997361	lake	18.62575	73.85547		PCMC Water Tank						
+4224891809	lake	18.25127	73.68350		Padmavati Talav						
+1902535213	lake	18.51317	73.43399		Pajhar talav						
+829881953	lake	18.32014	73.50638		Panshet						
+216917221	lake	18.98179	73.07514		Pargaon Talaab						
+1874734841	lake	18.38171	73.90592		Patharwadi Lake						
+1117247033	lake	18.72663	73.87477		Pazhar Talav						
+1329433861	lake	18.63787	73.60852		Pusane Reservoir						
+6318935737	lake	18.38989	73.89571		Raghav Lake						
+4081007705	lake	18.60636	73.87603		Rainwater Harvesting						
+1725369689	lake	18.90315	73.07786		Ransai Reservoir						
+547574421	lake	18.71483	73.68945		Talegaon sanskruti Lake						
+829881961	lake	18.45483	73.50207		Temghar						
+4696590585	lake	18.63142	73.51281		Tikona Fort Lake						
+788708493	lake	18.77405	73.41199		Tungarli Lake						
+1264739181	lake	18.75878	73.42298		Valvan Lake						
+2504106177	lake	18.78552	73.35120		Vireshwar Lake						
+886393665	lake	18.15439	73.29516		Vishnu Lake						
+547574141	lake	18.57801	73.88359		Vishrantwadi Lake						
+1879240061	lake	18.51743	73.94251		amanora lake						
+502123241	lake	18.01118	73.95375		chandak pazar talav						
+1135699013	lake	18.08102	73.41409		hapus talav						
+5559579249	lake	18.23782	73.44704		kolimb talav						
+5559579237	lake	18.23291	73.44290		kushawarth						
+5146136113	lake	18.76753	73.42432		valvan dam						
+6195202637	lake	18.49901	73.84880		water tank						
+560194257	lake	18.82076	73.39406		उदयसागर तलाव	Udaysagar Lake					
+9978781384	viewpoint	18.97660	73.27232		Alexander Point						
+40321199372	viewpoint	18.96746	73.26317		Belvedere Point						
+28676824820	viewpoint	18.41540	73.90559		Bhopdeo Ghat Viewpoint						
+9978781424	viewpoint	18.95926	73.26520		Big Chowk Point		Big Chouk Point				
+9978781440	viewpoint	18.99302	73.25763		Coronation Point						
+41083281324	viewpoint	18.85560	73.43166		Dhak Bahiri Viewpoint						
+8389162548	viewpoint	18.98622	73.26114		Echo Point						
+56870480404	viewpoint	18.97692	73.27075		Echo point						
+9978781448	viewpoint	18.98443	73.28917		Garbut Point						
+40320828952	viewpoint	18.98981	73.26138		Honeymoon point						
+45753688252	viewpoint	18.02768	73.70371		Jambali Dam viewpoint						
+14884232264	viewpoint	18.36256	73.75382		Kalyan Gate						
+41074277588	viewpoint	18.98373	73.27099		Khandala Point						
+2561893625	viewpoint	18.50822	73.41301		Kundalika Valley view point						
+1132577576	viewpoint	18.70411	73.38762		Lion Point						
+9978781468	viewpoint	18.96258	73.27102		Little Chouk Point						
+18039798756	viewpoint	18.98036	73.26030		Lord's Viewpoint						
+9978781480	viewpoint	18.98719	73.25568		Louisa Point						
+20729854248	viewpoint	18.98157	73.26085		Lumney Seat						
+40370455728	viewpoint	18.98664	73.27139		Madhavji Point						
+40320828956	viewpoint	18.99091	73.25662		Malang Point						
+9978781500	viewpoint	18.99888	73.26821		Maldunga Point						
+9978781512	viewpoint	18.99577	73.27608		Maria Point						
+40321199356	viewpoint	18.96665	73.26356		Marjorie's Nook						
+29006431760	viewpoint	18.70131	73.38853		Monkey Point						
+54596207304	viewpoint	18.38555	73.42552		Mumbai Point						
+2198195465	viewpoint	18.38419	73.61856		Mutha River view point						
+9978781536	viewpoint	18.99982	73.27769		Myra Point						
+7396937468	viewpoint	18.18520	73.89626		Necklace Point						
+54596179364	viewpoint	18.83819	73.42262		Network Point (Jio)						
+45899194696	viewpoint	18.05615	73.69830		Nira Deoghar Dam						
+40320828916	viewpoint	18.96058	73.26486		One Tree Hill Point						
+42816143628	viewpoint	18.96338	73.26301		One Tree Hill Point						
+8325945260	viewpoint	18.49777	73.84711		Parvati						
+14884232268	viewpoint	18.36557	73.75922		Pune Gate						
+9978783032	viewpoint	18.97427	73.26941		Rambaug Point						
+40320829144	viewpoint	18.99441	73.25799		Rustomjee Point						
+27669647924	viewpoint	18.37732	73.76886		Sinhagad Valley						
+29006431756	viewpoint	18.69588	73.38520		Tiger Point						
+54596235224	viewpoint	18.27525	73.53392		Viewpoint						
+30440224976	shelter	18.68096	73.73543		Dehu Road Railway Station						
+49859563688	shelter	18.89453	73.40442		Hut						
+4428121569	shelter	18.59004	73.76981		Mount Vert Society Wakad						
+647827201	shelter	18.54325	73.58312		Pagoda						
+40995174208	shelter	18.52085	73.77610		Ranwara Katta						
+40995174212	shelter	18.52086	73.77603		Ranwara Katta						
+14582174812	shelter	18.55537	73.82523		SPPU Guest Houe						
+6033640685	shelter	18.57251	73.80741		Sangvi Phata BRTS						
+5713265345	shelter	18.57674	73.81956		Slum Area						
+54596234804	shelter	18.90559	73.71904		Tourist Shelter						
+3897322920	village	18.64249	73.50737	785	Tikona Peth		Gavhande				
+3897321576	village	18.62103	73.50733	746	Jhavan						
+4511684180	village	18.82582	73.39469	638	Rajmachi village						
+3899971480	village	18.58182	73.53358	616	Kolvan						
+19572629892	village	18.47752	73.49044	611	Palase						
+3899971528	village	18.58032	73.54007	606	Chinmaya Vibhooti						
+3899992712	village	18.56970	73.54683	599	Hotale						
+42771242576	village	18.65815	73.59951		Aadhale Budruk						
+43422956316	village	18.65086	73.62447		Aadhale Khurd						
+43422956296	village	18.69887	73.61326		Aadhe Khurd						
+27496419984	village	18.54491	73.39750		Adgaon						
+54871235044	village	18.92935	73.65797		Adgaon						
+42955289804	village	18.43342	73.40039		Adharwadi						
+43631389576	village	18.23668	73.01333		Adi Thakur						
+43642515604	village	18.18046	73.04231		Adiwasiwadi						
+54596196504	village	18.75891	73.33052		Adoshi						
+40910327860	village	18.43115	73.71814		Agalambe						
+43694451584	village	18.15115	73.07921		Agarwada						
+25871700136	village	18.87946	73.69830		Ahire						
+40910327832	village	18.45639	73.71783		Ahire						
+27496419972	village	18.53111	73.43679		Ahirwadi						
+39351241524	village	18.53802	73.68561		Ainalwasti						
+12949741824	village	18.67724	73.89811		Alandi			Q589653	en:Alandi		
+54596177968	village	18.61616	73.36786		Ambavane						
+46328922852	village	18.35546	73.67998		Ambed						
+9160197512	village	18.73886	73.12287		Ambeghar						
+45753859228	village	18.13330	73.79961		Ambeghar						
+54596179380	village	18.17720	73.61190		Ambenali						
+54596232064	village	18.16360	73.62086		Ambeshivtar						
+16368344560	village	18.62143	73.37842		Ambevane						
+42899855128	village	18.93992	73.26143		Ambewadi						
+25871700220	village	18.93473	73.59047		Ambhu						
+13597646280	village	18.56344	73.23149		Ambolewadi						
+42883180180	village	18.26363	73.42009		Amdoshiwadi						
+13598290448	village	18.71107	73.30168		Anandnagar						
+32587275700	village	18.50448	73.58186		Andeshe						
+36639335432	village	18.61589	73.56254		Andhalegaon						
+26155448072	village	18.91467	73.55433		Ansute						
+28405023532	village	18.85407	73.12831		Apta						
+10744431276	village	18.76686	73.18970		Arav						
+51046458252	village	18.54174	73.56026		Asade						
+53350863656	village	18.98442	73.31532		Asal						
+42955239204	village	18.51510	73.30173		Asanchiwadi						
+54596218240	village	18.52230	73.37578		Asanwadi						
+42899855020	village	18.95354	73.32280		Ashane						
+36656028280	village	18.11472	73.62504		Ashimpi						
+42883180376	village	18.40087	73.89887		Askarwadi						
+25892041476	village	18.82564	73.77032		Askhed Budruk						
+42899855068	village	18.95242	73.31082		Asnolwadi						
+25872180212	village	18.90860	73.55049		Asutane						
+27669647928	village	18.38022	73.76748		Atekar Vasti						
+54871227680	village	18.95082	73.69381		Audar						
+54707456360	village	18.72699	73.44591		Aundhe		Aawandhe				
+54707456356	village	18.72577	73.45154		Aundholi						
+25804864360	village	18.26548	73.70318		Avali						
+42883180340	village	18.36119	73.78688		Awasarewadi						
+31510762692	village	18.88377	73.63845		Awlewadi						
+26154975004	village	18.85781	73.60176		Awrewada						
+54871065056	village	18.92040	73.69799		Bachiwadi						
+28970888564	village	18.33480	73.39364		Badademachi						
+54596234652	village	18.44573	73.37465		Bahudawadi						
+42955239216	village	18.55595	73.30561		Bairampada						
+12673296656	village	18.09199	73.82524		Bajarwadi						
+37183904116	village	18.79425	73.09807		Balavali						
+42883180252	village	18.23126	73.62183		Balawadi						
+42883180076	village	18.04636	73.56222		Balmachi						
+13597505864	village	18.51195	73.15011		Balsai						
+31510762696	village	18.88240	73.64253		Balshigwadi						
+27704288492	village	18.25148	73.96978		Bandalwadi						
+43694591400	village	18.15005	73.06763		Banoti						
+43955444300	village	18.06247	73.06169		Bapavan						
+27496419976	village	18.54898	73.40570		Bapre Khurd						
+10652136296	village	18.17091	73.83593		Basarapur						
+45061642892	village	18.70630	73.57075		Baur						
+26022940916	village	18.50742	73.76741		Bavdhan						
+28956993144	village	18.26693	73.43545		Bawle						
+43422956312	village	18.69168	73.64732		Bebed Ovhal						
+42955289816	village	18.41791	73.37707		Bedgaon						
+2068604012	village	18.71774	73.54019		Bedsa						
+42899855032	village	18.99295	73.31756		Bekare						
+53350805864	village	18.98971	73.31687		Bekare						
+42899855044	village	18.99527	73.29658		Bekhryachiwadi						
+9214954284	village	18.25805	73.14212		Belghar						
+55902248228	village	18.93593	73.08239		Belwadi						
+42881967420	village	18.90060	73.46871		Bendwadi						
+9523974504	village	18.54782	73.53596		Bhadas						
+42899855012	village	18.93146	73.29428		Bhagatwadi						
+25797126664	village	18.19870	73.89441		Bhairavnath Nagar						
+35997687996	village	18.99743	73.47967		Bhalewadi						
+28024889824	village	18.34376	73.53189		Bhalwqdi						
+42955289268	village	18.55139	73.37693		Bhambarde						
+42955289272	village	18.54821	73.37121		Bhambarde						
+25865849708	village	18.78609	73.76411		Bhamboli						
+54871229264	village	18.94613	73.67241		Bharmalwadi						
+51476751040	village	18.93485	73.16141		Bhatan			Q96417830	en:Bhatan		
+32373799756	village	18.28213	73.60676		Bhatti Vagdara						
+43642515820	village	18.19065	73.01535		Bhave						
+42955289812	village	18.41879	73.36228		Bhavuchiali						
+42883180104	village	18.17717	73.48549		Bhawaninagar						
+53438176820	village	18.68227	73.35798		Bheliv						
+54596057188	village	18.68205	73.35803		Bheliv						
+42883180328	village	18.35083	73.75405		Bhilarwadi						
+42883180316	village	18.34118	73.75724		Bhilwadi						
+42955289800	village	18.45456	73.38822		Bhira Camp						
+42955289796	village	18.45309	73.38455		Bhirawadi						
+35997671076	village	18.94285	73.44788		Bhivpuri			Q4901852	en:Bhivpuri		
+42846437132	village	18.93698	73.43384		Bhivpuri						
+27704777616	village	18.39036	73.93185		Bhiwari						
+26155448064	village	18.86383	73.59827		Bhiyere						
+42850475320	village	18.22727	73.56759		Bhordi						
+26219397696	village	18.73584	73.92026		Bhose						
+43806731204	village	18.06885	73.04047		Bhoste						
+26155448052	village	18.81537	73.60544		Bhoyre						
+26022940912	village	18.50001	73.75011		Bhugaon						
+26022940920	village	18.49454	73.72140		Bhukum						
+40207024892	village	18.29949	73.73235		Bhurukwadi						
+42899855028	village	18.97801	73.31473		Bhutivali						
+42883180272	village	18.21311	73.65078		Bhutonde						
+3841184476	village	18.84020	73.34182		Bid Khurd						
+42863514176	village	18.42309	73.03608		Birwadi						
+42836931508	village	18.35424	73.40142		Boravali						
+44872699552	village	18.92661	73.27785		Borgaon Khurd						
+42883180064	village	18.02957	73.58153		Borghar						
+9215170152	village	18.21944	73.14107		Boricha Maal						
+14920540548	village	18.17007	73.00520		Borli Panchatan						
+28971028172	village	18.33832	73.40883		Bormachi						
+31364755840	village	18.73214	73.03480		Borve						
+54724222484	village	18.67585	73.50207		Bramhonoli						
+42955289284	village	18.52546	73.31254		Buddhawada						
+19492866816	village	18.86479	73.37552		Buddhawadi						
+36655973504	village	18.15362	73.53808		Buddhawadi						
+42883180100	village	18.14981	73.52926		Buddhawadi						
+42899855112	village	18.94934	73.28080		Burujwadi						
+44136124628	village	18.55328	73.59806		Chaale						
+25733974464	village	18.46272	73.44380		Chachivali						
+27704735160	village	18.36951	73.97563		Chambli						
+5405337312	village	18.55501	73.70543		Chande						
+46328922848	village	18.35264	73.72081		Chandewadi						
+43422956320	village	18.64830	73.64882		Chandkhed						
+42883180056	village	18.02898	73.60166		Chandle						
+54596067016	village	18.95347	73.29121		Changwadi						
+9214954560	village	18.24876	73.15451		Charai						
+42883180160	village	18.25881	73.43714		Chatri Nizampur						
+42883180164	village	18.25234	73.43678		Chatri Nizampur						
+27496419988	village	18.31012	73.91271		Chavan Basti						
+54596067028	village	18.14847	73.62332		Cheraavwadi						
+26211867692	village	18.87967	73.97805		Chichbaiwadi						
+9765355808	village	18.09351	73.01906		Chikhalap						
+30372034204	village	18.98431	73.70281		Chikhalgaon						
+42899855064	village	18.96251	73.30676		Chinchwadi						
+26155448032	village	18.90278	73.46286		Chirekhani Kusur						
+25804864356	village	18.26589	73.71618		Chirmodi						
+2068506684	village	18.28203	73.95963		Chivhewadi						
+35997688004	village	18.98971	73.48501		Choudhanwadi						
+3841184532	village	18.90055	73.23979		Chowk						
+9160382456	village	18.68970	73.00195		Chowkicha Pada						
+54870995544	village	18.77878	73.47913		Dahivali						
+36655973516	village	18.14340	73.52935		Dahiwadi						
+42886052492	village	18.89780	73.47980		Dahuli						
+9765347968	village	18.13144	73.01397		Dandguri						
+42899855108	village	18.94828	73.27878		Dandwadi						
+11509236988	village	18.23409	73.49684		Dapoli						
+28971057340	village	18.33357	73.44743		Dapsare						
+42883180292	village	18.25886	73.70286		Dardewadi						
+31953566180	village	18.36655	73.89362		Darewadi						
+38026365476	village	18.65045	73.68538		Darumbre						
+3653823644	village	18.09846	73.32948		Dasgaon			Q28174126	en:Dasgaon		
+54795017600	village	18.09330	73.35654		Dasgaon						
+4263133848	village	18.40103	73.50042		Dasve						
+43422956340	village	18.62183	73.69069		Dattawadi						
+25891869692	village	18.86339	73.65748		Deshmukhwadi						
+9311753952	village	18.19897	73.49132		Devghar						
+33523802772	village	18.69229	73.66598		Dhamane			Q24884999	en:Dhamane		
+54595705096	village	18.83722	73.73899		Dhamane						
+42863017712	village	18.39489	73.43830		Dhamanvohal						
+49859622500	village	18.99409	73.49215		Dhamni						
+35399166444	village	18.31074	73.62877		Dhanep						
+40910327848	village	18.43422	73.71431		Dhanewadi						
+42899855000	village	18.97362	73.28132		Dhangarwada						
+42854145316	village	18.18449	73.56235		Dhangarwadi						
+42854465068	village	18.06297	73.62801		Dhangarwadi						
+42883180156	village	18.26208	73.41567		Dhangarwadi						
+42899855004	village	18.98574	73.29791		Dhangarwadi						
+42899855052	village	18.98135	73.29875		Dhangarwadi						
+54596067940	village	18.33369	73.75200		Dhangarwadi						
+54596111032	village	18.86944	73.50434		Dhangarwadi						
+45753724948	village	18.05974	73.70771		Dhanivali (Lower)						
+45753675144	village	18.05747	73.69889		Dhanivali (Upper)						
+45753881680	village	18.07202	73.72274		Dharambe						
+9160197516	village	18.74095	73.10721		Dhavate						
+54596061592	village	18.00220	73.60731		Dhawalewadi						
+42955289220	village	18.55129	73.30133		Dhondase						
+54596178916	village	18.29440	73.49614		Dighewasti						
+21739141032	village	18.96633	73.32349		Diksal						
+35997671040	village	18.96778	73.32973		Diksal						
+19629443584	village	18.53029	73.53090		Disli						
+35747082500	village	18.70231	73.04690		Dolvi						
+42827832220	village	18.72517	73.62621		Dongarwadi						
+19629443588	village	18.46475	73.40895		Dongerwadi						
+9160197520	village	18.77861	73.25259		Donwat						
+54707549412	village	18.70458	73.46443		Dudhivare						
+42883180308	village	18.36271	73.72974		Durgadara						
+42854465072	village	18.08320	73.64295		Durgadi						
+42863096620	village	18.79691	73.12056		Durgawadi						
+13597609764	village	18.54144	73.20873		Ekalghar						
+41242198816	village	18.47263	73.97911		Fursungi						
+54871039108	village	18.90293	73.62141		Gabarwadi						
+26155448048	village	18.84647	73.56044		Gabhlewadi						
+35747082496	village	18.67940	73.06133		Gadab						
+9160197524	village	18.74837	73.18234		Gagode						
+38026812140	village	18.66682	73.70208		Gahunje						
+9215169828	village	18.21714	73.13392		Gaimuk						
+43955444412	village	18.04825	73.06790		Galsure						
+43830381412	village	18.04394	73.05705		Galsure Kathi						
+55902248260	village	18.92985	73.08302		Garada Thakurwadi						
+27580152508	village	18.34997	73.92907		Garade						
+54596132784	village	18.98480	73.28622		Garbut						
+28971060808	village	18.30547	73.42797		Garjaiwadi						
+46328922696	village	18.39154	73.74033		Gateshwar Wasti						
+43830381520	village	18.03463	73.07777		Gaulwadi						
+9523974784	village	18.54919	73.54280		Gavadewadi						
+42883180212	village	18.28938	73.58083		Gevande						
+25804864296	village	18.27166	73.72873		Ghavar						
+54596242808	village	18.27314	73.57149		Ghelghaniwasti						
+42883347224	village	18.02240	73.74002		Ghera Kenjal						
+45618816200	village	18.03020	73.73403		Ghera Kenjal						
+42883180216	village	18.29260	73.55825		Ghisar						
+28024889800	village	18.33884	73.49715		Ghodkhal						
+55902248236	village	18.93330	73.07866		Ghodmal						
+13597666068	village	18.57660	73.25845		Ghodyachadoh						
+28971026192	village	18.31956	73.43442		Ghol						
+31556420184	village	18.82098	73.58552		Ghonshet						
+44135146028	village	18.54959	73.66256		Ghotawade						
+42955289764	village	18.53330	73.38118		Ghutake						
+27496419980	village	18.31826	73.91707		Gire Vasti						
+28024889856	village	18.34453	73.57338		Givshi						
+28024889848	village	18.33827	73.48691		Godarval						
+42955289788	village	18.45530	73.37553		Godsewad						
+43422956324	village	18.66932	73.68028		Godumbre						
+42883180368	village	18.37932	73.87340		Gogalwadi						
+43631392848	village	18.20033	73.01480		Gondghar						
+26155448096	village	18.95402	73.47687		Gontewadi						
+10202061132	village	18.42095	73.75579		Gorhe						
+26211756224	village	18.83286	73.98178		Gosasi						
+42854465064	village	18.06558	73.59501		Gothvali						
+42883180032	village	18.00881	73.57402		Govele						
+42246566316	village	18.80510	73.51740		Govitri						
+54596015688	village	18.06298	73.67334		Gudhe						
+42883180264	village	18.22629	73.63599		Guhini						
+26211756228	village	18.85595	73.96979		Gulani						
+4262950984	village	18.25385	73.70516		Gunjavane						
+42899855016	village	18.92458	73.31645		Halavali						
+42899855164	village	18.95523	73.25059		Hamlet						
+42899855168	village	18.97133	73.24798		Hamlet						
+42899855172	village	18.96372	73.24560		Hamlet						
+34903436616	village	18.19690	73.83590		Harnas						
+42883180200	village	18.26283	73.54553		Harpud						
+42899855288	village	18.99240	73.25333		Hashachi Pati						
+12758323560	village	18.10481	73.84378		Hathnoshi						
+25797164676	village	18.23184	73.84391		Hatve Khurd						
+10296427700	village	18.97210	73.43806		Hedavali						
+23657251296	village	18.22959	73.43560		Hirkaniwadi						
+54596235220	village	18.28300	73.56248		Hirwewasti						
+34890186888	village	18.35955	73.99772		Hiware						
+27739224940	village	18.43894	73.93997		Holkarwadi						
+51046458236	village	18.53054	73.59818		Hulawalewadi						
+42846437136	village	18.93442	73.42800		Humgaon						
+1368481320	village	18.30692	73.23900		Indapur						
+43086979600	village	18.73690	73.71620		Induri			Q24894384	en:Induri		
+25872164136	village	18.91241	73.56517		Inglun						
+23643488812	village	18.93287	73.23446		Irshalwadi						
+43422956332	village	18.64185	73.72315		Jaambe						
+9311754272	village	18.18452	73.49177		Jadhavpur						
+42846206536	village	18.99122	73.48369		Jadhavwadi						
+42885066952	village	18.83315	73.34061		Jamarung						
+27256096292	village	18.38907	73.65656		Jambhali						
+42883347260	village	18.02669	73.71616		Jambhali						
+42883347264	village	18.03053	73.70457		Jambhali						
+45689386512	village	18.02936	73.70450		Jambhali						
+32319977368	village	18.26025	73.84148		Jambhli						
+43745742076	village	18.10706	73.08252		Jambhul						
+13597783040	village	18.65197	73.29646		Jambhulpada						
+3841184380	village	18.83343	73.33857		Jambrung						
+43806731724	village	18.06900	73.04776		Jasvali						
+43955361360	village	18.04406	73.08780		Javele						
+27837651212	village	18.07916	73.92465		Jawale						
+9311717488	village	18.16908	73.50543		Jholichakond						
+10892465340	village	18.35792	73.40217		Jite						
+42883180080	village	18.05921	73.58668		Jogalewadi						
+34903436620	village	18.21309	73.81119		Jogawadi						
+42883180128	village	18.28201	73.36575		Jor						
+42883180116	village	18.26876	73.36604		Jordhangarwadi						
+13597706488	village	18.62674	73.28287		Kaansal						
+31556420296	village	18.82800	73.57215		Kacharewadi						
+35995436824	village	18.96292	73.37442		Kadav						
+18502875084	village	18.89454	73.81270		Kadus			Q6345782	en:Kadus		
+35399166440	village	18.33659	73.61836		Kadve Khind						
+27844786180	village	18.15340	73.89589		Kahandala						
+52542961776	village	18.62696	73.32214		Kalamb						
+54658947312	village	18.86624	73.03599		Kalambusare						
+27704288496	village	18.24838	73.98654		Kaldari						
+3897342332	village	18.68529	73.50040		Kale Colony		Pawana Nagar	Q25248290	en:Kale, Mawal		
+49859558396	village	18.97618	73.48352		Kalkaraiwadi						
+30372168624	village	18.99880	73.68406		Kalmodi						
+43631392836	village	18.22352	73.03900		Kalsuri						
+26222762828	village	18.76185	73.91904		Kalus						
+4262950948	village	18.35004	73.76478		Kalyan Gaon						
+9160197532	village	18.72839	73.16437		Kamarli						
+27618624852	village	18.23968	73.75109		Kambare Budruk						
+28024889852	village	18.35589	73.54703		Kambegi						
+26155448036	village	18.88977	73.49428		Kambre						
+42835770248	village	18.03708	73.60548		Kamthe						
+1368478280	village	18.62722	73.28362		Kanasal						
+45753724944	village	18.07556	73.71705		Kankwadi						
+42886079740	village	18.94822	73.43785		Karalewadi						
+42854145320	village	18.18472	73.58410		Karanavdi						
+53347213788	village	18.82166	73.72477		Karanjvihire						
+2068604036	village	18.75926	73.48011		Karli	Karla					
+36655819964	village	18.28825	73.39423		Karmar						
+51037578964	village	18.53503	73.60718		Karmoli						
+42415444052	village	18.70961	73.54713		Karunj						
+26006895472	village	18.62780	73.67548		Kasarsai						
+36656018264	village	18.15937	73.62861		Kasbe Shivtar						
+28024889812	village	18.34020	73.50994		Kasedi						
+43144361892	village	18.61937	73.52096		Kashing						
+44288011624	village	18.64234	73.07705		Kasu						
+9225328080	village	18.42187	73.36654		Katkarwadi						
+42955289792	village	18.44503	73.38005		Katkarwadi						
+36655819960	village	18.28167	73.40765		Kavle						
+10128552012	village	18.20623	73.58306		Kelad						
+27872233984	village	18.18671	73.94042		Kenjal						
+15637880712	village	18.26034	73.93799		Ketkawale						
+26155448028	village	18.92571	73.48196		Khaandi						
+13542287464	village	18.43924	73.77577		Khadakwasla			Q26787499			
+40910327840	village	18.45745	73.69819		Khadewadi						
+42838863764	village	18.50468	73.32941		Khadsamble						
+6267766828	village	18.91943	73.30002		Khairat						
+9209682976	village	18.26836	73.14591		Khairat						
+26222789332	village	18.76557	73.93807		Khaire Vasti						
+982609180	village	18.83217	73.28525		Khalapur						
+23459026716	village	18.26709	73.04282		Khamade						
+9225452652	village	18.45232	73.20231		Khamb						
+40206793500	village	18.29052	73.73903		Khambavad						
+25804864364	village	18.28322	73.74087		Khambawadi						
+15967527496	village	18.23387	73.08082		Khamde						
+24737425180	village	18.33945	73.68557		Khamgaon						
+18704969600	village	18.40066	73.73183		Khanapur						
+42881967412	village	18.93675	73.46345		Khand Colony						
+42883180028	village	18.00545	73.58861		Khandaj						
+3658014888	village	18.75599	73.37469		Khandala	खंडाला					
+54794909076	village	18.14262	73.32869		Khandpale						
+35996236232	village	18.83324	73.30556		Khandroli						
+28971055204	village	18.28972	73.48250		Khanu						
+42846362828	village	18.29061	73.48313		Khanu						
+54596218260	village	18.05555	73.58982		Kharapwaadi						
+25864756952	village	18.29713	73.67724		Khariv						
+40207020416	village	18.29322	73.67239		Khariv						
+36655973500	village	18.15376	73.53330		Kharkwadi						
+9225708128	village	18.81040	73.10218		Kharoshi						
+43685049896	village	18.15697	73.06469		Kharsai						
+42886052480	village	18.85752	73.37919		Kharvandi						
+45519280228	village	18.45445	73.59111		Kharwade			Q31739614			
+32400716904	village	18.48665	73.60312		Khechare						
+13979672220	village	18.33911	73.83927		Khed Shivapur						
+42883180248	village	18.24616	73.62350		Khopadewadi						
+51046458248	village	18.54408	73.57107		Khubavali						
+43685216020	village	18.14862	73.00763		Khujare						
+42883180268	village	18.22036	73.64857		Khulshi						
+27669956684	village	18.20090	73.94406		Kikvi						
+42899855080	village	18.94117	73.31063		Kiravafiwadi						
+42899855072	village	18.92823	73.31574		Kiravali						
+9160197536	village	18.78410	73.26315		Kirkhindi						
+42883347248	village	18.00435	73.70307		Kironde						
+25892041480	village	18.84968	73.80345		Kiwale						
+26155448068	village	18.88890	73.58443		Kiwle						
+42883180088	village	18.07125	73.59106		Kiye						
+27580152504	village	18.34449	73.97938		Kodit Budruk						
+3657748692	village	18.40594	73.20725		Kolad						
+42883180196	village	18.24877	73.56804		Kolambi						
+54871200908	village	18.30416	73.75665		Kolavdi						
+42955289808	village	18.41433	73.36127		Kolawadi						
+42883180356	village	18.40644	73.83199		Kolewadi						
+18502867244	village	18.96335	73.88791		Kolharwadi						
+43631392844	village	18.18608	73.05120		Koliwada						
+27909501564	village	18.81870	73.50381		Kolwadi						
+23641427156	village	18.85220	73.37586		Kondane						
+27669647844	village	18.34859	73.79404		Kondanpur						
+42883180152	village	18.25886	73.40365		Kondaranwadi						
+24737425172	village	18.35926	73.71149		Kondgaon						
+42955289236	village	18.59292	73.31499		Kondgaon						
+42883347244	village	18.00086	73.72315		Kondhavale						
+40207038084	village	18.28669	73.70588		Kondhavali						
+35399166448	village	18.30872	73.63349		Kondhawale						
+51062256140	village	18.51376	73.59326		Kondhawale						
+43695051976	village	18.16611	73.02513		Kondhe Panchatan						
+4899613568	village	18.45762	73.88658		Kondhwa Budruk						
+54596015680	village	18.49824	73.36293		Kondiwadi						
+54659372500	village	18.85734	73.01735		Koproli						
+42883347232	village	18.04048	73.75390		Korle						
+35997688812	village	18.99548	73.43918		Kothimbe						
+40900942816	village	18.52979	73.71478		Kudalewasti						
+45182389620	village	18.41644	73.31068		Kudali						
+45619444740	village	18.06259	73.65378		Kudali Khurd						
+54871226032	village	18.96626	73.67167		Kude Khurd						
+43642555968	village	18.20766	73.00661		Kudki						
+28971049232	village	18.34304	73.42483		Kumbarmachi						
+43694591464	village	18.24835	73.09161		Kumbet						
+42883180136	village	18.31668	73.37387		Kumbhe						
+9311800476	village	18.15890	73.62240		Kumbheshivtar						
+48266918180	village	18.97397	73.06312		Kundevahal						
+25872180216	village	18.91808	73.54679		Kunegaon						
+32377365796	village	18.38838	73.62701		Kuran Budruk						
+25892041484	village	18.85230	73.78422		Kurkundi						
+42883180284	village	18.21941	73.71659		Kurunji						
+28024889816	village	18.38108	73.60197		Kurvati						
+42850475324	village	18.24343	73.55278		Kusarbet						
+54871210052	village	18.87287	73.51400		Kusawali						
+43422956276	village	18.61249	73.65756		Kusgaav						
+27669647776	village	18.32852	73.81687		Kusgaon						
+32071874592	village	18.91171	73.45198		Kusur						
+40910327844	village	18.43562	73.71066		Labadewadi						
+13056264580	village	18.13363	73.32388		Lakhapale						
+4260257784	village	18.52302	73.72240		Lavale						
+40206757516	village	18.27432	73.69267		Lavi Budruk						
+27837651224	village	18.04778	73.89911		Limbachiwadi						
+28971033928	village	18.25381	73.49563		Lingana Machi		Kadsarilingana				
+2152072568	village	18.70862	73.47951		Lohagadwadi						
+27837651216	village	18.06301	73.90836		Lohom						
+9225271948	village	18.16197	73.32081		Lonere						
+36639422208	village	18.57462	73.70925		Maan						
+54596111056	village	18.03403	73.60439		Madachiwadi						
+34358205508	village	18.80945	73.30243		Mahad						
+42883180036	village	18.01747	73.59063		Mahadevmora						
+9214893960	village	18.24867	73.11778		Mahluk						
+12758323564	village	18.15037	73.76019		Mahuda						
+34903436624	village	18.20974	73.82057		Majgaon						
+42955289248	village	18.59809	73.36548		Majgaon						
+42883180276	village	18.21641	73.69622		Male						
+26155448076	village	18.92522	73.53113		Malegaon						
+35997688816	village	18.98392	73.46738		Malegaon						
+42846206540	village	18.94782	73.49954		Malegaon						
+25872234836	village	18.93572	73.52120		Malegaon Budruk						
+42827832216	village	18.72601	73.50879		Malewadi						
+42883180280	village	18.21830	73.70217		Malewadi						
+42883180288	village	18.23273	73.70110		Malewadi						
+28024889844	village	18.39296	73.70105		Malkhed						
+34903613456	village	18.17977	73.87679		Malwadi						
+45619404104	village	18.05163	73.70093		Malwadi						
+46066033120	village	18.68524	73.72261		Mamurdi						
+15967523072	village	18.29686	73.06031		Mandad						
+24327011028	village	18.95812	73.43727		Mandavne						
+46328922832	village	18.38253	73.72949		Manerwadi						
+28024889832	village	18.32955	73.52968		Mangaon						
+42881967440	village	18.87356	73.39567		Mangaon						
+42899855036	village	18.99761	73.32271		Mangaon						
+45619351468	village	18.68173	73.34502		Mangaon Budruk						
+54596207300	village	18.67519	73.35146		Mangaon Khurd						
+49859613744	village	18.87862	73.39603		Mangaon Thakarwadi						
+55902248180	village	18.96085	73.07437		Manghar						
+42883180108	village	18.20188	73.48772		Mangrun						
+33021663332	village	18.52362	73.98717		Manjari						
+18871430880	village	18.52580	73.99204		Manjari Khurd						
+42883180132	village	18.31118	73.36164		Manjurne						
+27679032172	village	18.46565	73.96187		Manter Wadi						
+32319977372	village	18.28388	73.74179		Margasani						
+38026755192	village	18.61167	73.71565		Marunji						
+42854430432	village	18.12473	73.59660		Mazeri						
+42883180092	village	18.13117	73.60020		Mazeri						
+43642515708	village	18.18295	73.04452		Mendadi Kond						
+40206793504	village	18.27336	73.70243		Meravane						
+49081321768	village	18.98115	73.49809		Meskarwadi						
+42883180228	village	18.26489	73.63438		Met						
+50976260004	village	18.27304	73.62705		Met Pilavare						
+26155448092	village	18.95642	73.48217		Methalwadi						
+42955289784	village	18.44489	73.36365		Mhasewadi						
+12588393168	village	18.13202	73.10679		Mhasla						
+15637880912	village	18.26635	73.94991		Misalwadi						
+46328922844	village	18.34846	73.71827		Mogarwadi						
+17478597608	village	18.87194	73.34174		Mohili						
+50476763528	village	18.94159	73.19774		Mohope						
+42883180040	village	18.02840	73.55128		Morasade						
+9243732744	village	18.21051	73.24816		Morba						
+45619479580	village	18.67971	73.33872		Morba						
+42883180324	village	18.35385	73.76685		Mordari						
+34656922652	village	18.45898	73.64252		More Wadi						
+54871227684	village	18.82501	73.54252		Mormarewadi						
+42881967448	village	18.90499	73.45086		Mormatewadi						
+55902248184	village	18.95412	73.07769		Mosare						
+9160197540	village	18.73613	73.12846		Mouje Dhamani						
+25733996512	village	18.41798	73.47293		Mugaon						
+42881967428	village	18.87141	73.38026		Mulgaon						
+39351197528	village	18.54008	73.68695		Mulkhed						
+982582756	village	18.50002	73.51374		Mulshi						
+42886079756	village	18.92245	73.41878		Munal						
+29001455152	village	18.90057	73.22723		Nadhai						
+42955289224	village	18.56634	73.29525		Nadsur						
+54871235048	village	18.87397	73.52805		Nagathali						
+42955289776	village	18.48550	73.34612		Nagshet						
+42883180188	village	18.25372	73.58183		Nalvatwadi						
+42955289296	village	18.49271	73.33069		Nanavli						
+5405337848	village	18.55829	73.71463		Nande						
+982585104	village	18.48172	73.29711		Nandgaon						
+54596232048	village	18.64740	73.39200		Nandgaon						
+31556420304	village	18.79262	73.57779		Nanoli						
+1368478188	village	18.68042	73.29900		Nanose						
+55902248232	village	18.93774	73.07778		Nanoshi						
+4262820952	village	18.30154	73.97482		Narayanpur		Datta Kshetra Narayanpur				
+34903436612	village	18.19200	73.85945		Narhe						
+2068506700	village	18.24880	73.88818		Nasrapur						
+45753928524	village	18.11250	73.79371		Natambi						
+42883180048	village	18.02057	73.56896		Navale						
+38026812224	village	18.63371	73.69568		Nere						
+43713079796	village	18.10740	73.10104		Nevrul						
+46328922840	village	18.37898	73.68939		Nigde Mose						
+43830381524	village	18.03748	73.06988		Nigdi						
+43830381516	village	18.04049	73.06272		Nigdi Kathi						
+42899855096	village	18.95305	73.29095		Nigdiwadi						
+42899855116	village	18.94594	73.27547		Nimbarwadi						
+42881967416	village	18.92894	73.47901		Nisalwadi						
+45689274456	village	18.05807	73.67914		Nivangan						
+45753929572	village	18.05807	73.67918		Nivangan						
+25733974400	village	18.49178	73.42592		Nive						
+54596196860	village	18.31099	73.50073		Nivguni						
+42883180184	village	18.29474	73.58308		Nivi						
+1368482400	village	18.31856	73.30109		Nizampur						
+42883347228	village	18.03461	73.74500		Oholl						
+43422956292	village	18.70768	73.59927		Ozharde						
+31336791248	village	18.32132	73.66519		Pabe						
+23654965028	village	18.23656	73.42061		Pachad						
+43422956284	village	18.62364	73.63501		Pachane						
+42955289280	village	18.52889	73.30636		Pachchapur						
+42881967404	village	18.95770	73.47578		Padarwadi						
+32071874576	village	18.97470	73.54554		Padharwadi						
+36655973512	village	18.13937	73.54548		Padvi						
+42883180096	village	18.15172	73.56076		Padvipathar						
+25871700132	village	18.87883	73.72173		Pait						
+45753772880	village	18.02733	73.74813		Pakirewadi						
+3654684792	village	18.54164	73.21977		Pali						
+42846437140	village	18.93310	73.41564		Pali						
+42883180256	village	18.25658	73.66691		Pali						
+42883180260	village	18.25780	73.66300		Pali						
+25871700140	village	18.90219	73.69030		Palu						
+33345082608	village	18.21411	73.49869		Panderi						
+9160382508	village	18.68084	73.00172		Pandvadevi						
+28971086292	village	18.24964	73.48049		Pane						
+42885066960	village	18.78207	73.40114		Pangalolochi						
+13500043672	village	18.90709	73.77909		Panmandwadi						
+54871200904	village	18.84830	73.67590		Papalewadi						
+1368478260	village	18.66713	73.29605		Parali						
+43422956304	village	18.69805	73.65964		Parandawadi						
+54084115656	village	18.91004	73.95584		Pargaon Tarf Khed						
+25872164140	village	18.89814	73.56186		Parithewadi						
+45619516376	village	18.65299	73.33014		Pasalwadi						
+34890186884	village	18.38088	73.90112		Patharwadi						
+55902248188	village	18.95062	73.07990		Patnoli						
+9225337572	village	18.44647	73.37378		Patnus						
+9150607424	village	18.68545	73.50899		Pawna Chowk						
+43694451380	village	18.13870	73.07393		Pedhambe						
+11504444292	village	18.99736	73.50894		Peth						
+42883180320	village	18.34668	73.75766		Peth						
+4617939680	village	18.63021	73.38352		Peth Shahpur						
+42955289824	village	18.37259	73.41580		Petwadi						
+54596218236	village	18.69095	73.35402		Phalyan						
+40207038088	village	18.26434	73.69476		Phansi						
+35997687988	village	18.98388	73.45983		Pimpalpada						
+42883180084	village	18.06345	73.57977		Pimpalwadi						
+25872180220	village	18.93026	73.53851		Pimpari						
+43422956308	village	18.69055	73.61176		Pimplekute						
+42955289292	village	18.49109	73.32567		Pimploll						
+18774472048	village	18.50974	73.42633		Pimpri						
+26155448080	village	18.93783	73.52160		Pimpri						
+7051199788	village	18.51128	73.67901		Pirangut						
+54596077140	village	18.96492	73.24732		Pirkharwadi						
+31585352864	village	18.12759	73.99799		Pisalwadi						
+12758323568	village	18.13893	73.79065		Pisaware						
+42899855084	village	18.94055	73.27992		Pokharwadi						
+42846533456	village	18.33026	73.52451		Pole						
+40050483056	village	18.56332	73.46722		Pomgaon						
+49859612168	village	18.94015	73.40766		Potal						
+4876013604	village	18.98139	73.21699		Prabalgad Machi						
+54596218256	village	18.20331	73.59791		Pudchayawaadi						
+45753811276	village	18.04830	73.72274		Pudchewadi						
+9225452644	village	18.43376	73.20733		Pugaon						
+9237441040	village	18.27418	73.40273		Punade						
+2765025388	village	18.63829	73.74619		Punawale						
+43422956280	village	18.63281	73.61471		Pusane						
+54449969140	village	18.29945	73.09123		Rahatad						
+54871255764	village	18.34084	73.79375		Rahatved						
+54595705104	village	18.29147	73.54079		Raidandwaadi						
+45565578140	village	18.16235	73.98219		Rajapur						
+35785181244	village	18.49636	73.57041		Ramwadi						
+10365208528	village	18.27931	73.14116		Ranichi wadi						
+43806511824	village	18.06662	73.05585		Ranvali						
+42854145312	village	18.17778	73.57892		Ranwadi						
+13597646284	village	18.56199	73.23287		Rasalwadi						
+51046458244	village	18.53046	73.58567		Ravade		Raode				
+10355450492	village	18.04249	73.79007		Ravadi						
+12591334080	village	18.64327	73.74506		Ravet						
+45689276480	village	18.07308	73.73360		Rayri						
+42883180148	village	18.35049	73.45253		Redekhind						
+45689314048	village	18.06637	73.72951		Renuswadi						
+25871700128	village	18.85640	73.70997		Rondhalwadi						
+43694591780	village	18.25870	73.07402		Rowala						
+54596235208	village	18.72516	73.31203		Saakwadi						
+43422956328	village	18.65213	73.70818		Saangawade						
+42883180052	village	18.03555	73.56329		Sade						
+42883180072	village	18.03846	73.57254		Sade						
+31556420300	village	18.80911	73.57269		Sai						
+42836931512	village	18.35603	73.40551		Sakalyachiwadi						
+38818209964	village	18.27618	73.72509		Sakhar						
+43955361612	village	18.04328	73.07980		Sakhari						
+43745742904	village	18.11238	73.09918		Saklap						
+28024889808	village	18.33274	73.55907		Salekar Wadi						
+42886052484	village	18.86101	73.39489		Salpe						
+42955289252	village	18.58203	73.35378		Saltar						
+38026589828	village	18.66648	73.69240		Salumbre						
+42886079748	village	18.97955	73.42260		Salve						
+46328922700	village	18.39340	73.73890		Sambarewadi						
+54724098080	village	18.53602	73.51988		Sambhave						
+27581269956	village	18.39900	73.82478		Sanas Nagar						
+42883180348	village	18.36891	73.81342		Sanaswadi						
+42955289820	village	18.41068	73.37143		Sanaswadi						
+28971032116	village	18.27776	73.42310		Sandoshi						
+21735605904	village	18.87228	73.40212		Sandshi						
+34903613452	village	18.18839	73.87300		Sangamner						
+27256055924	village	18.39961	73.67681		Sangrun						
+9160197544	village	18.72535	73.15362		Sapoli						
+25733974460	village	18.47525	73.44234		Sarole						
+40900942820	village	18.52875	73.71280		Satavwasti						
+54871202732	village	18.85563	73.53437		Satwaiwadi						
+45565578136	village	18.18206	73.96801		Savardare						
+51046458240	village	18.54462	73.59462		Savargaon						
+9160197548	village	18.73337	73.14204		Savarsai						
+36655819952	village	18.27630	73.40751		Savrat						
+36655819956	village	18.28117	73.40319		Savratwadi						
+3875267672	village	18.80783	73.28561		Savroli						
+26155448088	village	18.95470	73.48858		Sawla						
+13500038064	village	18.90217	73.78864		Sendewadi						
+31938734140	village	18.18433	73.54068		Sevte						
+9160382524	village	18.69207	73.00623		Shahabaj						
+1368469996	village	18.73559	73.94843		Shel Pimpalgaon						
+40910327852	village	18.43113	73.71082		Shelarwadi						
+35764276912	village	18.49525	73.56287		Shelkevasti						
+42883180060	village	18.03142	73.59539		Shembi						
+36655973508	village	18.13869	73.54037		Shendurmali						
+51046458256	village	18.54201	73.54819		Shileshwar						
+36656028276	village	18.13094	73.63833		Shilimb						
+15763962740	village	18.77396	73.73851		Shinde						
+42883180352	village	18.37713	73.85641		Shindewadi						
+43145552444	village	18.62183	73.51709		Shindewadi						
+54707549416	village	18.68884	73.47456		Shindgaon						
+9160197552	village	18.77397	73.21391		Shiravli						
+27909501556	village	18.85606	73.44917		Shirde						
+10355183636	village	18.09806	73.62902		Shirgaon						
+19585382432	village	18.48976	73.48654		Shirgaon						
+38026812092	village	18.67887	73.68688		Shirgaon	Shirgaav					
+28024889872	village	18.33510	73.56297		Shirkoli						
+2068506576	village	18.14791	73.97665		Shirwal						
+9311717372	village	18.18114	73.49767		Shivaji Valen						
+49228483460	village	18.67403	73.53183		Shivali						
+42883180312	village	18.34617	73.77633		Shivatarwadi						
+13979672224	village	18.34313	73.84418		Shriramnagar						
+43422956288	village	18.70345	73.68058		Somatane						
+50476763532	village	18.95020	73.15031		Somatne						
+20135882512	village	18.39114	73.67087		Sonapur						
+40910327828	village	18.45390	73.71468		Sonarwadi						
+40910327856	village	18.43218	73.70889		Sonarwadi						
+42899855092	village	18.94877	73.28941		Sondewadi						
+42854251148	village	18.16983	73.64453		Sukdara						
+1368484916	village	18.48595	73.18763		Sukeli						
+54871264804	village	18.93499	73.64527		Supe						
+39742356112	village	18.51513	73.65584		Sutarwadi						
+54596133380	village	18.29607	73.50323		Taakiwasti						
+26155465004	village	18.80623	73.60865		Takve						
+54871220856	village	18.88502	73.75292		Talawade						
+9214918172	village	18.23366	73.14705		Talegaon						
+42854430736	village	18.11235	73.58366		Taliye						
+42854430740	village	18.10341	73.58522		Taliye						
+26155448084	village	18.94376	73.51160		Talpewadi						
+10744431288	village	18.79159	73.26264		Tambati						
+35996528348	village	18.98500	73.57241		Tambdewadi						
+9214946820	village	18.26549	73.15616		Tamde						
+19629443576	village	18.44523	73.42810		Tamhini						
+40207016980	village	18.30061	73.71874		Tamkadwadi						
+19480047416	village	18.88409	73.34431		Tamnath						
+42886079752	village	18.94658	73.44123		Tapkirwadi						
+18502875080	village	18.90867	73.78122		Tarukwadi						
+42881967408	village	18.93287	73.48678		Tata Colony						
+43422956336	village	18.61540	73.75019		Tathawade						
+13597666064	village	18.60147	73.27308		Teevre						
+54596133376	village	18.32464	73.47312		Tekpole						
+42955289260	village	18.57037	73.33627		Telbaila						
+54794908944	village	18.13985	73.32259		Tempale						
+43713079800	village	18.07804	73.14374		Thakroli						
+3202356812	village	18.78192	73.40726		Thakurwadi						
+6481898248	village	18.83588	73.36411		Thakurwadi						
+12782742316	village	18.97451	73.20088		Thakurwadi						
+17224786648	village	18.96498	73.21395		Thakurwadi						
+31470469052	village	18.83952	73.37579		Thakurwadi						
+39578237228	village	18.96735	73.30164		Thakurwadi						
+42885066956	village	18.82666	73.35376		Thakurwadi						
+42885066964	village	18.78424	73.39047		Thakurwadi						
+42899855008	village	18.97460	73.30366		Thakurwadi						
+42899855060	village	18.97296	73.30112		Thakurwadi						
+42899855076	village	18.94246	73.31233		Thakurwadi						
+42955289288	village	18.51567	73.32343		Thakurwadi						
+44873113508	village	18.85789	73.18665		Thakurwadi						
+49859633680	village	18.88441	73.40560		Thakurwadi						
+54596015676	village	18.62390	73.33574		Thakurwadi						
+42955289228	village	18.57562	73.30554		Thanale						
+28024889820	village	18.33750	73.53970		Thangaon						
+46328922828	village	18.38149	73.71665		Thopatewadi						
+7043618912	village	18.69529	73.56294		Thugaon						
+44872699560	village	18.93140	73.28106		Tinghar						
+10355464480	village	18.03461	73.76966		Titeghar						
+54596242804	village	18.34795	73.38421		Titve						
+42881967432	village	18.87407	73.38891		Tivne						
+33077932896	village	18.09941	73.32416		Tol Bk						
+54871224732	village	18.95547	73.56090		Torne						
+23309966232	village	18.88899	73.68179		Torne Budruk						
+8889830888	village	18.66994	73.99544		Tulapur						
+3241235428	village	18.76574	73.40738		Tungarli						
+43631392832	village	18.23948	73.02076		Turumbadi						
+27909501568	village	18.83014	73.51124		Uksan						
+42899855024	village	18.95873	73.32396		Umarali						
+42854430428	village	18.10894	73.61469		Umbarde						
+25733993152	village	18.37485	73.40026		Umbardi						
+42899855124	village	18.94449	73.26840		Umbarwadi						
+54596234812	village	18.81594	73.48815		Umbarwadi						
+54596179376	village	18.28975	73.51780		Umberped						
+54596212272	village	18.82462	73.36458		Umbervido						
+54445796100	village	18.55880	73.21898		Unhere Budruk						
+54596067936	village	18.30519	73.52541		Upshalwasti						
+39268354652	village	18.48270	73.66364		Urawade						
+43422956300	village	18.70400	73.63913		Urse						
+12199419080	village	18.42193	73.07777		Usar						
+43745742844	village	18.11450	73.09485		Vadambe						
+49859540940	village	18.91274	73.37417		Vadap						
+54871239988	village	18.91355	73.37808		Vadap						
+42243584544	village	18.81075	73.51327		Vadavali						
+42883180068	village	18.03595	73.59093		Vadghar Budruk						
+9160197560	village	18.71225	73.05117		Vadkhal						
+44872699556	village	18.93108	73.27789		Vadvihir 1						
+10744431296	village	18.78064	73.27302		Vadwal						
+42883180220	village	18.29266	73.61473		Vagdare						
+42872949756	village	18.24716	73.46367		Vagheri						
+42883180112	village	18.20697	73.46478		Vagholi						
+45619587996	village	18.21888	73.45371		Vagholi						
+26155448040	village	18.88034	73.52127		Vahangaon						
+42886079744	village	18.94299	73.42146		Vaijnath						
+42955239212	village	18.53498	73.29233		Vaitakwadi						
+42955239208	village	18.53772	73.28857		Vakanwadi						
+9160197564	village	18.72870	73.17242		Vakrul						
+9311717576	village	18.17316	73.49316		Valan Budruk						
+54724098084	village	18.54060	73.51664		Valane						
+23641428544	village	18.83723	73.42322		Valvand						
+23641433544	village	18.82865	73.41644		Vanati Kakurwardi						
+18774495416	village	18.52056	73.45879		Vandre						
+25733993156	village	18.50741	73.45824		Vandre						
+13597495940	village	18.50790	73.14279		Vangni						
+54871120228	village	18.30293	73.77101		Vangni						
+54871264808	village	18.31448	73.77671		Vangniwadi						
+13597754520	village	18.64515	73.29408		Vanhaad						
+28024889868	village	18.35994	73.56270		Vanjarwadi						
+25733974848	village	18.46603	73.46734		Varak						
+45619161820	village	18.14040	73.57347		Varand (Kumbharkond)						
+982573452	village	18.13220	73.57186		Varandh						
+42899855132	village	18.90576	73.22126		Varose						
+42883180192	village	18.24284	73.57943		Varoti						
+54596133372	village	18.66016	73.35130		Vasande						
+32062432560	village	18.93536	73.73483		Vashere						
+45619524228	village	18.66586	73.33828		Vasonde						
+24737425176	village	18.37197	73.71190		Vaswewadi						
+54871229268	village	18.78436	73.46512		Vehergaon						
+12072863732	village	18.29775	73.63632		Velhe						
+13597625336	village	18.54398	73.22024		Vile						
+25797169916	village	18.25155	73.79387		Vitthalwadi						
+51062256148	village	18.51193	73.62146		Vitthalwadi						
+54871239984	village	18.94017	73.69617		Vitthalwadi						
+51062256144	village	18.52066	73.62480		Vitthalwadi Phata						
+26155448044	village	18.85585	73.55047		Wadeshwar						
+2068603988	village	18.74045	73.63756		Wadgaon			Q2719142	en:Vadgaon Maval		
+27679032168	village	18.43002	73.98075		Wadki						
+42883347256	village	18.01918	73.72642		Wadoli						
+54794908808	village	18.12597	73.32614		Wadpale						
+45689302060	village	18.05024	73.76723		Wadtumbi						
+43631392852	village	18.19941	73.00471		Wadvali						
+42883347220	village	18.01383	73.74084		Wadwadi						
+15518999100	village	18.88180	73.98986		Wafgaon						
+42899855088	village	18.94160	73.28585		Wagheshwar						
+31510762700	village	18.86336	73.65920		Wahagaon						
+9214905488	village	18.28614	73.15986		Wahve Haveli						
+43695151512	village	18.12878	73.00650		Wakalghar						
+42854187952	village	18.18231	73.54975		Waki Budruk						
+36334691200	village	18.76363	73.45275		Waksai				mr:वाकसई		
+11504421960	village	18.97548	73.55951		Wandrey						
+40207038584	village	18.29117	73.69065		Wanjale						
+40910327836	village	18.45932	73.71025		Wanjalewadi						
+43631392840	village	18.20736	73.04956		Waral						
+28956965316	village	18.25577	73.45397		Warangi						
+27580152512	village	18.35318	73.88996		Warwadi						
+42854572824	village	18.10470	73.65867		Warwand						
+43694590364	village	18.14298	73.07824		Warwathane						
+46328922836	village	18.38561	73.69894		Wasavewadi						
+42883347252	village	18.00618	73.71914		Washivali						
+13597650544	village	18.57377	73.24663		Wave						
+45619452680	village	18.67443	73.33553		Wave						
+27844826748	village	18.15925	73.91610		Wing						
+40206798000	village	18.29757	73.72260		Winjhar						
+42955289264	village	18.54940	73.36354		Yekola						
+36655819968	village	18.32319	73.38729		Yelonawadi						
+54596111028	village	18.96814	73.60030		Yeramchiwadi						
+27837651220	village	18.05364	73.89695		Zagalwadi						
+52742550088	village	18.31891	73.60480		antroli						
+13056264836	village	18.32771	73.12611		tokarde						
+52742550092	village	18.32406	73.61860		vihir						
+44251384624	village	18.44577	73.14758		संगाडे	Sangade					

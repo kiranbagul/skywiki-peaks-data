@@ -1,0 +1,96 @@
+osm_id	kind	lat	lon	ele_m	name	name_en	alt_names	wikidata	wikipedia	prominence_m	range
+50372066232	fort	21.75562	72.11757		Bhavvilaa Palace						
+38939422072	fort	21.21352	72.85723		HARIKRISHNA PALACE						
+3458472741	fort	21.76532	72.13169		Nilambag Palace						
+26390129028	fort	21.31377	72.72441		Pathan the Royal Family						
+2215402697	fort	21.19654	72.81770		Surat Castle		Surat Old Fort	Q28153959	en:Surat Castle		
+5504656357	lake	21.21738	72.75752		Bhesan Lake						
+5878530861	lake	21.57156	72.96964		Fish Pond						
+5878530865	lake	21.57090	72.96962		Fish Pond						
+1417087461	lake	21.63635	72.99055		GIDC water reservoir						
+1260164269	lake	21.77422	72.14491		Gangajalia Talav						
+2239402405	lake	21.73069	72.11756		Gaurishankar Talav			Q2732828	gu:ગૌરીશંકર તળાવ		
+602726257	lake	21.18775	72.82995		Gopi Talav						
+3355835237	lake	21.22409	72.83654		Katargam Lake						
+1030925017	lake	21.16456	72.78120		Lake View lake						
+528253177	lake	21.71332	72.98343		Matariya Talav						
+5504314417	lake	21.20611	72.76943		Palanpur Lake						
+2236868349	lake	21.56254	72.97956		Panoli Lake		GIDC Pond				
+2186948189	lake	21.16512	72.77564		Piplod Lake						
+2180673369	lake	21.04535	72.88936		Ponsra water tank						
+5253855617	lake	21.69990	72.99088		RATAN TALAV						
+555859849	lake	21.09408	72.85261		Sachin INA Water Storage						
+2987683593	lake	21.73200	72.17062		Tarasmiya Lake						
+4167615941	lake	21.75059	72.12730		કૃષ્ણકુંજ તળાવ	Krishnakunj Lake					
+18744951996	viewpoint	21.20983	72.84456		ARISTRON INSTRUMENTION						
+1615591981	viewpoint	21.08079	72.71588		Dumas Chowpati						
+17311671568	viewpoint	21.21969	72.87508		Magic heart dj						
+1610979177	viewpoint	21.22604	72.78885		botonical garden						
+1616444357	shelter	21.24140	72.79109		Cowshed						
+1730957237	shelter	21.77748	72.14297		Pathikashram						
+4143731816	village	21.48056	72.83228	22	Sunev Kalla						
+4143267176	village	21.55742	72.85890	15	Kalam						
+4143278700	village	21.53595	72.86053	14	Rohit village						
+4143243592	village	21.57564	72.85654	13	Mangrol						
+4143908772	village	21.33601	72.75165	13	Olpad						
+4143278676	village	21.53471	72.84088	13	Valnar						
+4143282764	village	21.51831	72.81835	6	Rayama						
+56726968988	village	21.71991	72.15727		Adhewada						
+49152526752	village	21.26172	72.74549		Ambheta						
+49152526756	village	21.22135	72.70792		Barbodhan						
+49152526772	village	21.68391	72.84501		Bhadbhut						
+56726884092	village	21.45958	72.00259		Bhadraval - 2						
+56726968980	village	21.58714	72.13186		Bhandaria						
+49152526748	village	21.28104	72.66559		Bhandut						
+24515565220	village	21.52476	72.06978		Bharoli						
+7446119300	village	21.37512	72.74154		Bhatgam						
+19761272632	village	21.68789	72.15546		Budhel			Q15133472	gu:બુધેલ (તા. ભાવનગર)		
+982772868	village	21.15456	72.96099		Chalthan						
+7446119312	village	21.31835	72.87272		Delad						
+982807452	village	21.99737	72.57575		Devla						
+7446119316	village	21.01368	72.93527		Dhaman						
+24174166276	village	21.33865	72.92396		Ghaludi						
+22985206872	village	21.29512	72.87929		Gothangam	गोठनगाम					
+21576024748	village	21.58583	72.81014		Hansot			Q2777153	en:Hansot		
+22985207304	village	21.50068	72.96691		Hathuran						
+4828518592	village	21.09561	72.64660		Hazira						
+49152526776	village	21.69938	72.90040		Hinglot						
+49152526764	village	21.44845	72.79908		Ilav						
+3114140920	village	21.27978	72.94827		Kamrej						
+982779692	village	21.46650	72.67833		Kantiyajal						
+49115840620	village	21.02527	72.82818		Karankhat						
+6405009904	village	21.28846	72.94037		Kathor						
+13112369616	village	21.55911	72.24147		Khadshaliya						
+49115840612	village	21.42618	72.76852		Koba						
+56726968984	village	21.63856	72.14453		Kobadi						
+6272057892	village	21.60962	72.26781		Kuda						
+49152526744	village	21.31491	72.66900		Kundiyana						
+32003700432	village	21.24942	72.92656		Laskana						
+6767187484	village	21.08112	72.98766		Makhinga						
+6271915768	village	21.41485	72.16421		Manar						
+22985206616	village	21.02120	72.88736		Maroli						
+56726681108	village	21.46266	72.11557		Pachpipla						
+49115840624	village	21.08594	72.97805		Palsana						
+22985207416	village	21.53406	72.97534		Panoli						
+49115840608	village	21.42124	72.68068		Pardi Zankri						
+49115840616	village	21.25655	72.66528		Pinjarat						
+49115840636	village	21.34829	72.95832		Pipodara						
+6248999888	village	21.73130	72.00149		Rajapara						
+56726681112	village	21.48405	72.11560		Rajapara no.2						
+22985206620	village	21.07840	72.87901		Sachin						
+49152526760	village	21.44331	72.82036		Sahol						
+7446119348	village	21.61702	72.90620		Sajod						
+49152526796	village	21.87078	72.92420		Samni						
+7446119352	village	21.32905	72.82327		Sandhier						
+6405015520	village	21.31824	72.88566		Sayan						
+46113693408	village	21.43425	72.20262		Sosiya						
+7446119360	village	21.48115	72.82089		Sunavkharad						
+6819969436	village	21.16931	72.63996		Sunwali						
+56726784356	village	21.51461	72.12116		Tansa						
+27069061540	village	21.42382	72.10746		Trapaj						
+982769660	village	21.01508	72.73661		Umbhrat						
+49152526768	village	21.51721	72.75750		Vaghvan						
+982802108	village	21.84476	72.84487		Vagra						
+7446119368	village	21.09208	72.90349		Vanz						
+6248999892	village	21.73974	72.06449		Vartej						
+49152526780	village	21.68634	72.71322		Vegni						

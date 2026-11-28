@@ -1,0 +1,544 @@
+osm_id	kind	lat	lon	ele_m	name	name_en	alt_names	wikidata	wikipedia	prominence_m	range
+1152719696	peak	28.35176	85.78207	8027	希夏邦马峰	Shishapangma	Gosainthān	Q105124	en:Shishapangma	2907	
+47119896272	peak	28.35551	85.77788	8008	希夏邦马中央峰	Shishapangma Central	高僧赞峰	Q21839283			Himalayas
+47120075876	peak	28.35670	85.77240	7966	希夏邦马西峰	Shishapangma West					Himalayas
+3968400912	peak	28.35647	85.80848	7703	摩拉门青峰	Molamenqing		Q4300251	zh:摩拉門青峰	453	Himalayas
+13428024800	peak	28.33396	85.79416	7486	彭巴日峰	Pungpa Ri	彭帕日峰	Q25378678			Himalayas
+16340896356	peak	28.39172	85.12704	7422	央然康日峰	Yangra Kangri		Q1660406	zh:央然康日峰	2329	
+13427989476	peak	28.37159	85.77505	7365	野博康加日峰	Yebokangal Ri					Himalayas
+3968400900	peak	28.38947	85.71992	7292	勃隆利峰	Porong Ri	次姆日，泊隆日，波容日峰	Q4373106			
+3968400952	peak	28.55186	85.54491	7281	岗彭庆	Gang Benchhen	Kangboqen	Q1493410			
+45589723824	peak	28.55982	85.53889	7230	岗布峰	Kangbu Peak					
+13705524552	peak	28.25635	85.51665	7227	लाङटाङ लिरुङ	Langtang Lirung	Langtang Ⅰ	Q1551402	zh:藍塘里壤峰	1567	
+8477341356	peak	28.38210	85.68376	7205	朗当日	Langtang Ri	Lāṅṭāṅ Ri;Lantan Ri	Q29625317			
+13428024796	peak	28.30707	85.80642	7119	聂朗日峰	Nyanang Ri		Q25378704			Himalayas
+24742225288	peak	28.37890	85.05519	7118	Ganesh NW		Ganesh II	Q5520839			Lower Himalayan Range
+14482840884	peak	28.34521	85.07958	7104	Pabil		Ganesh Ⅲ				Lower Himalayan Range
+8477341320	peak	28.37276	85.72226	7050	富曲峰	Fuqu Peak	利松				
+14482840880	peak	28.33640	85.12049	7043	扎拉松果	Salasungo	象头神Ⅳ峰，戈乃斯雪山	Q7403706			Lower Himalayan Range
+18172662044	peak	28.19644	85.80019	6979	仑坡岗	Loenpo Gang	Big White Peak;Leonpo Gang;Dorle Pahad，伦波岗，多尔雷	Q20191017			
+3928808496	peak	28.17541	85.77865	6966	दोर्जे ल्हाक्पा	Dorje Lhakpa		Q3695890	en:Dorje Lhakpa		
+14061070872	peak	28.26012	85.49867	6918	Luri Himal						
+24742225280	peak	28.36973	85.06147	6908	Ganesh V						Lower Himalayan Range
+18172662048	peak	28.21174	85.77363	6891	多尔雪山	Gurkarpo Ri	古尔卡波日 Gur Karpo Ri	Q20999893			
+47120075880	peak	28.37342	85.82352	6891	热强 I	Reqiang I					Himalayas
+18172662052	peak	28.24911	85.74790	6865	佩当卡波日	Pemthang Karpo Ri	Dome Blanc, Ramthang Karpo Ri				
+22370462476	peak	28.43444	85.65935	6846	达曲峰	Daqu Peak	普热普日，普日普日				
+14533526892	peak	28.33124	85.16283	6816	色吉恰普康圭		象头神 Ⅵ				Lower Himalayan Range
+13703881716	peak	28.27226	85.55263	6781	चाङबु	Kimshung	Tsangbu Ri	Q19287915			
+47119885284	peak	28.33140	85.16117	6772	扎拉松果康日						Lower Himalayan Range
+22371288088	peak	28.44472	85.64557	6769	普热峰	Pure Peak	岗普日，普日也				
+22371299468	peak	28.65862	85.43172	6767	Chalung Ri			Q25378749			
+47120075884	peak	28.37537	85.83774	6761	热强 II	Reqiang II					Himalayas
+18172662056	peak	28.29926	85.73602	6757	佩当日	Pemthang Ri					
+18172662040	peak	28.20270	85.81509	6700	仑坡岗东峰	Loenpo Gang East	Bhairav Takura				
+45589723800	peak	28.57321	85.50370	6698	夏当峰	Xatang Peak					Himalayas
+45589723808	peak	28.56725	85.50419	6681	夏当南峰	Xatang Soutn Peak					
+47120075888	peak	28.37586	85.84124	6681	热强 III	Reqiang III					Himalayas
+24742225276	peak	28.39165	85.18680	6676	普拥 Puyung	Puyung	象头神Ⅷ				Himalayas
+45589723836	peak	28.49889	85.58892	6671	郭巴隆峰	Gobarung Peak					
+13720845852	peak	28.27068	85.63052	6669	加萨坚日	Shalbachum	沙尔巴穷	Q134600289			
+45589723812	peak	28.55560	85.50779	6662	纳淌峰	Natang Peak	张中康日				Himalayas
+24742225284	peak	28.49749	85.15730	6648	朗勃岗日	Langbo Kangri	日吾班巴	Q21000021			
+45589723804	peak	28.58125	85.49812	6643	夏当北峰	Xatang North Peak					
+13983399084	peak	28.12668	85.86655	6637	普尔波加竹雪山		普比恰楚峰	Q56305304			Lower Himalayan Range
+45589723816	peak	28.53395	85.51051	6637	达热坚峰	Darajan Peal					Himalayas
+13720000816	peak	28.35219	85.65881	6609	曲松多日	Chusumdo Ri	宇热				
+13693002944	peak	28.29641	85.66791	6601	Kyunga Ri 1		Kyungka Ri 1;Kyuṅgāri̇̄	Q31653526			
+14061070804	peak	28.24646	85.47020	6600	Lirung Ⅱ		Ghenge Liru				
+18172662024	peak	28.17555	85.81749	6591	Madiya Peak						
+45589723796	peak	28.59095	85.49736	6578	吉纳巴杂峰	Jinabaza Peal					
+13962434008	peak	28.25649	85.60553	6567	珍括萨孜	Yansa Tsenji	岩萨岑吉，Dogpache;Dragpoche;Dhagpahe;Dāgpāche				
+45589723840	peak	28.46622	85.60009	6557	郭洛峰	Golo Peak					
+45589723784	peak	28.64267	85.43907	6513	都当峰	Dudang Peak					
+18172662020	peak	28.17028	85.81749	6510	6510						
+13693003048	peak	28.30320	85.66221	6506	昆嘎日 Ⅱ峰	Kyunga Ri Ⅱ	Kyungka Ri 2				
+13983399092	peak	28.14319	85.87134	6500	卒戈尔 जुगल	Jugal	久嘎尔	Q29405105			
+45589723848	peak	28.69718	85.42237	6440	扎峰	Chag Peak					
+18199587600	peak	28.21778	85.71461	6420	Langshisa Ri		Lansisa Ri	Q19288846			
+14533526888	peak	28.33049	85.14287	6410	加当康加康日		象头神Ⅴ峰				Lower Himalayan Range
+45589723832	peak	28.52500	85.57470	6405	郭洛强峰	Golochang Peak					
+13987799452	peak	28.16939	85.67854	6378	Ganchenpo		Ganchempo	Q19283615			Lower Himalayan Range
+45589723792	peak	28.60128	85.48733	6370	拉峰	La Peak					
+48787822068	peak	28.30492	85.60707	6352	错嘎康日	Kibhyu Ri					
+45589723820	peak	28.51117	85.51638	6330	达热坚南峰	Darajan South Peak					Himalayas
+45589723844	peak	28.68579	85.43989	6310	查果那莫	Chagonagmo					
+18193917240	peak	28.27300	85.74109	6270	三角峰	Triangle					
+13703808344	peak	28.26982	85.57412	6264	युब्रा	Ubra	Yubra Himal				
+18172662036	peak	28.19168	85.81943	6256	Gumba Chuli		Ladies Peak				
+14482840892	peak	28.39957	85.01252	6250	Lumbo Himal						Lower Himalayan Range
+18274900556	peak	28.33450	85.66481	6250	星美堆						
+45589723788	peak	28.62306	85.45475	6248	色玛然峰	Sermaran Peak					
+3928782344	peak	28.32533	85.66150	6200	Dragmarpo Ri		Pagmorpo;Dragmorpa Ri	Q29638881			
+56532748052	peak	28.53274	85.16640	6177	卓当岗日	Zhogdam Kangri	巴束沃				
+18172662032	peak	28.18360	85.83843	6151	Gyaltsen			Q28951067			
+18199587568	peak	28.16855	85.71270	6151	Urkinmag		Urgyenmang;Urkeminmang				
+18242604204	peak	28.27214	85.66353	6150	Bhemdang Ri		Morimoto Peak	Q31653510			
+18312710636	peak	28.35338	85.72133	6150	Peri			Q29631092			
+13983399080	peak	28.11864	85.87510	6125	古林钦康日						Lower Himalayan Range
+45589723852	peak	28.72937	85.42310	6110	卡穷	Kaqung					Himalayas
+18242604212	peak	28.30708	85.59255	6079	塞多波科里雪山						
+18172662016	peak	28.17138	85.74110	6078	Kanshurm						
+34677938024	peak	28.10389	85.89935	6050	错多巴						Lower Himalayan Range
+57431384556	peak	28.66657	85.13681	6049	普成雪山	Puchen					
+47119936320	peak	28.41075	85.00276	6030	Lumbo Himal North						
+34755349972	peak	28.25377	85.65645	5995	Ghāṅnā		Ghangna	Q31653495			
+55923170700	peak	28.65617	85.03048	5969	扎当康日						
+56532786832	peak	28.34546	85.68621	5964	朗杰日						
+14006759396	peak	28.32613	85.04668	5961	Phyaphala Danda						Lower Himalayan Range
+18211655048	peak	28.16268	85.61296	5928	Pongen Dopku		Pangen Dopku;Ponggen Dopku	Q111010303			Lower Himalayan Range
+53080627020	peak	28.34900	85.68031	5909	星美隆						
+14533526876	peak	28.27738	85.18718	5903	Paldor		Bharange	Q19298179			Lower Himalayan Range
+13987799472	peak	28.16862	85.54839	5846	Naya Kanga			Q19297118			Lower Himalayan Range
+18196586148	peak	28.15851	85.85843	5800	Ladies Peak						
+13920986896	peak	28.63199	85.18476	5740	察玛桑斯						
+3928839900	peak	28.24087	85.62203	5732	Yala Peak		Tserko Peak;Tserku Peak;Tsorku Peak;Tsergo Peak;Dorothea Peak	Q3695952			
+13685324092	peak	28.24563	85.61514	5719	Penzom Himal		Tserko Peak				
+18193534652	peak	28.13362	85.63374	5712	Tembalthang		Tenbathang;Drosakhang				Lower Himalayan Range
+13703909784	peak	28.16759	85.53338	5710	Baden-Powell Scout Peak			Q4840748	en:Baden-Powell Peak		Lower Himalayan Range
+18242604200	peak	28.27260	85.68770	5691	भेम्डाङ कर्प	Bhemdang Karpo	Bhemlang Karpu	Q49752181			
+22360618692	peak	28.15692	85.57544	5652	Kāṅjā Lā Chuli		Kanja La Chuli;Ganja La Chuli;Ganga La Chuli				Lower Himalayan Range
+34766120440	peak	28.06926	85.89583	5580	科拉乃 खराने	Kharane	章尼巴，却克苏木山，克拉内				Lower Himalayan Range
+8477343472	peak	28.68695	85.11483	5559	科姜康日						
+16325382420	peak	28.05007	85.90877	5540	章尼巴康日						Lower Himalayan Range
+13694144828	peak	28.22933	85.62765	5520	Yala Peak (south)						
+13921003600	peak	28.59816	85.17349	5510	杰古贡斯						
+34708303460	peak	28.28517	85.15961	5450	Dilpu						Lower Himalayan Range
+12077204576	peak	28.91204	85.39339	5435	马拉山	Jakyungla peak					
+18242604244	peak	28.18035	85.53328	5296	Gochenpo						Lower Himalayan Range
+48819468004	peak	28.22714	85.54506	5262	Pangshungtramo						
+13999287676	peak	28.08380	85.44343	5150	Surya Peak						Lower Himalayan Range
+38292369704	peak	28.08992	85.44335	5140	SN-5140						Lower Himalayan Range
+38292369828	peak	28.08319	85.43935	5090	SN-5090						Lower Himalayan Range
+38292369688	peak	28.09218	85.44004	5080	SN-5080						Lower Himalayan Range
+38292076864	peak	28.09923	85.44437	5070	SN						Lower Himalayan Range
+38292076800	peak	28.08031	85.43202	5053	Gosainkund Ri						Lower Himalayan Range
+48787519380	peak	28.18697	85.55193	4992	Donagpo						Lower Himalayan Range
+2529572568	peak	28.21324	85.60045	4985	Tserko Ri		Cherko Ri	Q113714118			
+18211655056	peak	28.18105	85.61078	4943	Dshabu Ri						Lower Himalayan Range
+31611168596	peak	28.08318	85.42663	4930	SN						Lower Himalayan Range
+34697290824	peak	28.22921	85.19806	4850	Lari						Lower Himalayan Range
+13999287680	peak	28.08864	85.41591	4788	Cholangpatidanda						Lower Himalayan Range
+38292370460	peak	28.10404	85.42060	4770	SN						Lower Himalayan Range
+56532748328	peak	28.28739	85.27322	4705	嘎罗山	Kāloṭuppā		Q28832206			Lower Himalayan Range
+2529560036	peak	28.22359	85.57577	4604	Kyāṅjiṅ Ri		Kyangjing Ri;Kyanjin Ri				
+56532748076	peak	28.36164	85.40464	4522	陇卓						Himalayas
+2529559588	peak	28.21767	85.57069	4300	Lower Kyāṅjiṅ Ri		Lower Kyangjing Ri;Lower Kyanjin Ri				
+55659694032	peak	28.14218	85.98579	4025	恰沙						Himalayas
+22831589836	peak	28.01425	85.56929	3771	Ama Yangri	Amayangri (3771m)					
+40829032432	peak	28.02125	85.39377		Lalit Peak						
+38292370220	peak	28.08695	85.40630		SN						Lower Himalayan Range
+38292370524	peak	28.09144	85.42442		SN						Lower Himalayan Range
+53233004600	peak	28.32830	85.37309		亚丁						Himalayas
+57123608624	peak	28.32795	85.29209		仓帮						
+56549942312	peak	28.51957	85.16356		保学雪山						
+56532748048	peak	28.30924	85.57618		保日						
+57123608528	peak	28.27372	85.63603		兰坦康日						
+57123608524	peak	28.28741	85.64438		兰坦麦孜						
+57123608576	peak	28.34459	85.56152		准巴血尧						Himalayas
+57123608676	peak	28.32838	85.25010		加当日斯						
+57123608712	peak	28.60530	85.18919		古木贡嘎斯						
+57123608540	peak	28.36394	85.65168		吉中热琼						
+57123608556	peak	28.38164	85.63453		吉中热相木						Himalayas
+55659693808	peak	28.53741	85.56811		吉切峨日						
+8477335084	peak	28.09054	85.90275		吉姆雄						Lower Himalayan Range
+57123608596	peak	28.32662	85.54908		吉草孜						
+57123608604	peak	28.34408	85.52698		吴巴堆萨						
+56549958460	peak	28.33732	85.31110		唐纠日						Himalayas
+57123608648	peak	28.37123	85.31166		嘎贡切						Himalayas
+57123608600	peak	28.34384	85.53830		嘎隆扎江						
+52767873872	peak	28.48253	85.14684		基布康日	Kibu Kangri					
+8477342540	peak	28.63705	85.00924		塔普勒康日						
+57123608560	peak	28.39349	85.61201		塘仁木康日						Himalayas
+8477343164	peak	28.67269	85.07822		央卓康日						
+57123608656	peak	28.36062	85.28706		夺南竹						Himalayas
+57123608680	peak	28.32454	85.24438		夺唐						
+57123608692	peak	28.33973	85.16345		察日边松						Lower Himalayan Range
+34723793912	peak	28.31918	85.25998		岗再	Gongjer					
+57123608672	peak	28.33487	85.24736		巴朗巴萨						
+56549958448	peak	28.32241	85.29578		帮拉						
+57123608716	peak	28.66298	85.14322		年布勒孜						
+57123608588	peak	28.34062	85.56384		康米嘎						
+57123608592	peak	28.32964	85.56076		康米嘎相						
+57123608580	peak	28.34198	85.55439		康米那						
+52767873892	peak	28.31455	85.31232		思桑岗						
+57123608644	peak	28.36092	85.30441		恰曲拉嘎						Himalayas
+57123608700	peak	28.44342	85.11371		惹列康日						
+55659694048	peak	28.25497	85.82727		扎加乌						Himalayas
+57123608696	peak	28.36411	85.12368		扎拉康兄						
+56532797808	peak	28.33165	85.13766		扎拉康琼						Lower Himalayan Range
+57123608608	peak	28.35229	85.52847		扎西加						
+57123608704	peak	28.52622	85.18574		扎铛普						
+52767911344	peak	28.31326	85.56712		扛桑北萨						
+56532803480	peak	28.47315	85.11271		拉臧康日						
+57123608652	peak	28.36811	85.29075		措嘎措那日孜						Himalayas
+55659694044	peak	28.22569	85.89647		擦莎						Himalayas
+57123608668	peak	28.35074	85.24778		日大拉果						Himalayas
+56549958452	peak	28.31772	85.30492		日桑						
+56532777152	peak	28.60979	85.48856		日玛						Himalayas
+57123608532	peak	28.26109	85.61970		日珍怎						
+57123608620	peak	28.31724	85.32799		旦拍						
+13720000700	peak	28.34749	85.66557		普热孜						
+56530078092	peak	28.37078	85.64375		普热康日						Himalayas
+18274900488	peak	28.37589	85.68055		朗塘麦日						
+57123608664	peak	28.35437	85.25974		杂玛普萨		仙女峰				Himalayas
+57015379268	peak	28.00877	85.99468		杂门拉						Himalayas
+57123608660	peak	28.35555	85.27101		杂青日苏						Himalayas
+8477342896	peak	28.64925	85.15452		桑日						
+57123608520	peak	28.39777	85.72959		次吴拉日						
+57123608720	peak	28.64327	85.00620		欧嘎玉						
+57123608564	peak	28.37572	85.60058		比热						Himalayas
+57123608584	peak	28.35230	85.55612		比热岗						Himalayas
+56549958464	peak	28.34383	85.38280		江巴	Chyamba					Himalayas
+56549958440	peak	28.30757	85.27228		洞瓦日	Bware					Lower Himalayan Range
+57123608552	peak	28.40121	85.68294		浪庆日						
+57123608536	peak	28.27316	85.60711		珍括萨玉						
+55659694036	peak	28.20577	85.90483		班赤						Himalayas
+56532802572	peak	28.53320	85.18622		琉切康日						
+57123608632	peak	28.34860	85.28801		确伟论珠康日		五指峰				Himalayas
+57123608628	peak	28.34370	85.28325		确伟论珠日斯						Himalayas
+57123608636	peak	28.34960	85.29617		确姆贵都						Himalayas
+56532748056	peak	28.46420	85.10718		竹尔盖康日	Churke Kangri					
+8477338056	peak	28.28743	85.28875		纳格山		黑山头 Kala Tuppa				Lower Himalayan Range
+57123608544	peak	28.37384	85.65518		美朵努日						
+57123608548	peak	28.37847	85.66468		美朵康						
+57123608616	peak	28.30804	85.33031		色金马						
+8477341604	peak	28.45976	85.10411		许萨康日						
+53233004604	peak	28.30610	85.37822		谢勤坡						
+56532748060	peak	28.56213	85.18540		贡南康日						
+57123608688	peak	28.34206	85.18743		贵布察						
+57123608516	peak	28.36756	85.68344		踏仓日						
+57123608708	peak	28.54941	85.18854		达亚康日						
+55659694040	peak	28.16841	85.96166		邦仁						Himalayas
+57123608572	peak	28.34872	85.58206		错沃叠						Himalayas
+56570905384	peak	28.53362	85.45372		阳江						Himalayas
+56499862244	peak	28.58502	85.21972		阿屋琼琼						Himalayas
+57123608640	peak	28.35256	85.30691		阿热西萨						Himalayas
+57123608568	peak	28.38245	85.57985		雄巴孜						Himalayas
+57123608612	peak	28.42514	85.60815		顿珠日						Himalayas
+18172662060	peak	28.32810	85.72649		高尔顿	Goldum	Pangri Goldumba				
+22448770628	pass	28.15894	85.67703	5710	Gangchempo						Lower Himalayan Range
+22448770600	pass	28.20336	85.70886	5500	Langshisa glat						
+13694144912	pass	28.23248	85.62549	5500	Yala						
+13428040340	pass	28.16282	85.70199	5350	Tilman's Pass						
+36805636184	pass	28.68313	85.12035	5326	央卓拉						
+36805636188	pass	28.58409	85.18215	5297	曲果拉 Chhyuko Bhanjyang	Chhyuko Bhanjyang					
+3968400872	pass	28.93116	85.39840	5236	孔塘拉山口	Ma La	马拉;孔唐拉姆;孔塘拉	Q28794700			
+14102829260	pass	28.16412	85.56317	5122	Kāṅjā Lā		Kanja La;Ganja La;Kangja La	Q49140948			Lower Himalayan Range
+3968400876	pass	28.64781	85.02222	5104	塔普勒拉	Thaple Pass					
+13920650812	pass	28.61350	85.19350	5093	麦拉扎青拉	Mailatasaching Bhanjyang	Salbu				
+2412420664	pass	28.07331	85.42928	4646	Laurebina Pass						Lower Himalayan Range
+2529558924	pass	28.22418	85.57978	4550	Kyāṅjiṅ pass		Kyangjing pass;Kyangjin pass;Kyanjin pass;Kyanjing pass				
+5375293912	pass	28.08451	85.40005	4380	Ganesh gauda						Lower Himalayan Range
+56532748068	pass	28.38694	85.41201	4056	拉拓拉山口	Ladu La	拉朵拉山口				Himalayas
+14764154632	pass	28.16279	85.17159	3863	Pangsang Bhanjyang	Pangsang Pass					Lower Himalayan Range
+12971446524	pass	28.16553	85.21267	3719	Khurpu Bhanjyang	Khurpu Pass	Khurpu La				Lower Himalayan Range
+22448770596	pass	28.20686	85.72961		Langshisa Ri east						
+47753454336	pass	28.16662	85.32176		Ronga Bhaniyan						Lower Himalayan Range
+13562721168	saddle	28.34552	85.72756	5950	Hagen's Col						
+13562727176	saddle	28.35809	85.66545	5759	伦珠	Tilman's Col					
+11339916088	saddle	28.90101	85.38518	5235	马拉山口						
+32373130348	saddle	28.06529	85.82738	4620	Namaskar Pass		Chaksalo				Lower Himalayan Range
+38284411876	saddle	28.18806	85.57168	4300	Tangbu Pass						Lower Himalayan Range
+42089717076	saddle	28.66294	85.33923		Gonpa Sarpa La	Gompa Sarpa La					Himalayas
+42177423856	saddle	28.97579	85.47662		Gya La						Himalayas
+8477342644	saddle	28.64260	85.18535		Ublung La						
+42176254372	saddle	28.78448	85.39593		卡拉	Ka La		Q28825823			
+52763535884	saddle	28.69903	85.12218		夺拉						
+55923170756	saddle	28.31108	85.26084		拉多拉		拉斗				Lower Himalayan Range
+53233004596	saddle	28.35061	85.39181		拉比拉						Himalayas
+57436527692	saddle	28.58927	85.17970		曲果拉						
+56532748324	saddle	28.28896	85.27261		纳拉	Na La					Lower Himalayan Range
+14790121692	saddle	28.38992	85.57724		雄巴勒						Himalayas
+6212751805	ridge	28.28629	85.43162		Machhuwā Ḍā̃ḍā		Machhuwa Danda				
+3751393329	ridge	28.27736	85.48951		Naubyāsu Lek						
+6212786289	ridge	28.30339	85.47289		Nājaltā Ḍā̃ḍā						
+3749623557	ridge	28.28593	85.28608		Nāk Ḍā̃ḍā		Nak Danda				Lower Himalayan Range
+6107156669	ridge	28.66994	85.43171		佩枯岗日						
+1368022113	ridge	28.30835	85.65925		兰坦康日						
+1849667469	ridge	28.24221	85.74760		兰坦雪山						
+3741985305	ridge	28.35046	85.72596		兰坦雪山						
+3752692001	ridge	28.11691	85.88507		兰坦雪山						Lower Himalayan Range
+6107156677	ridge	28.38508	85.70705		兰坦雪山						
+6107156685	ridge	28.16043	85.85740		兰坦雪山						
+3391645533	ridge	28.33142	85.16420		扎拉松果康日						Lower Himalayan Range
+6215545301	ridge	28.33633	85.12368		扎拉松果康日						Lower Himalayan Range
+6215545297	ridge	28.63709	85.00993		扎热央岗						
+3752691997	ridge	28.05355	85.90026		章尼巴康日						Lower Himalayan Range
+3470904085	glacier	28.17037	85.74105		Glacier						
+1325466125	glacier	28.20501	85.75039		Langshisa Glacier			Q34842110			
+2662797665	glacier	28.40137	85.00937		Lumbo Glacier						Lower Himalayan Range
+43703242	glacier	28.51881	85.14731		Poshyop Glacier						Himalayas
+1340005485	glacier	28.22875	85.64298		Shalbachum Glacier		Phrul Rangtshan Glacier				
+85152406	glacier	28.28490	85.53681		Tabo Glacier		Yubra Glacier				Himalayas
+1426285013	glacier	28.37864	85.06423		Toro Gompa Glacier						Lower Himalayan Range
+1340948521	glacier	28.24710	85.60590		Yala Glacier			Q64144856			
+1341946593	glacier	28.25296	85.57057		चाङबु हिमनदी	Kimshung Glacier		Q64143927			
+18738114	glacier	28.16090	85.83679		जुगल हिमनदी	Jugal Glacier					Himalayas
+1327901541	glacier	28.15238	85.81248		दोर्जे ल्हाक्पा हिमनदी	Dorje Lakpa Glacier					
+15502058	glacier	28.29812	85.70498		लाङटाङ हिमनदी	Langtang Glacier		Q25100562			Himalayas
+6212169349	glacier	28.22412	85.56180		लिरुङ हिमनदी	Lirung Glacier		Q64143928			
+105224221	glacier	28.38534	85.83412		协布普冰川	Xiebupu Glacier					Himalayas
+1316410517	glacier	28.34137	85.81418		吉惹冰川	Gyira Glacier					Himalayas
+1334697465	glacier	28.15736	85.86520		嘉岑冰川	Gyatsen Glacier					
+43529534	glacier	28.45712	85.11594		孔久冰川	Kongju Glacier					Himalayas
+1167261645	glacier	28.30848	85.74767		富曲 (聂朗普) 冰川	Fuqu (Nyanang Pu) Glacier					
+1920381001	glacier	28.43221	85.13832		帕屋冰川	Pawu Glacier					
+1920380981	glacier	28.40951	85.16993		惹玛冰川	Rama Glacier					Himalayas
+3132615305	glacier	28.40927	85.18069		惹玛冰川	Rama Glacier					Himalayas
+20569154	glacier	28.40258	85.64114		普热普冰川	Purepu glacier					Himalayas
+19009178	glacier	28.30887	85.61895		曲松多冰川 छयुसुम्दो हिमनदी	Chumsundo Glacier					Himalayas
+1922604381	glacier	28.51492	85.16354		朗勃冰川	Langpo Glacier					
+1312205441	glacier	28.35737	85.13753		桑青冰川	Sangqên Glacier					Lower Himalayan Range
+1313969349	glacier	28.36326	85.83566		热强冰川	Reqiang Glacier					Himalayas
+592083909	glacier	28.40048	85.68152		达曲 (泊隆) 冰川	Daqu (Porong) Glacier					
+18402714	glacier	28.40046	85.74657		野博康加勒冰川	Yebokangal Glacier					Himalayas
+19386214	glacier	28.32249	85.60441		错嘎冰川	Cogar Glacier					Himalayas
+1922604361	glacier	28.54636	85.17311		龙安 (龙囊) 冰川	Longan (Longnang) Glacier					
+22843069996	cave	28.01991	85.52069		Cave						
+14764263792	spring	28.20195	85.06950		Tatopani (Hot Spring)						Lower Himalayan Range
+11088697780	spring	28.22066	85.29903		hot springs						Lower Himalayan Range
+13909382400	waterfall	28.18013	85.13542		Dhungsel Jharna						Lower Himalayan Range
+51823212164	waterfall	28.48146	85.22383		开热瀑布						
+1375530121	lake	28.15588	85.26082	2600	Parvati Kund						Lower Himalayan Range
+98876249	lake	28.08091	85.40999		Bhairab Kund						Lower Himalayan Range
+4805962981	lake	28.06979	85.42228		Chandra Kund						Lower Himalayan Range
+1370135281	lake	28.05219	85.83889		Cheyati Pokhari						Lower Himalayan Range
+1364802545	lake	28.04414	85.39840		Chhera Kund						
+1162572229	lake	28.18151	85.30513		Chilime Peaking Reservoir						Lower Himalayan Range
+1836299745	lake	28.12008	85.70078		Dudh Pokhari						Lower Himalayan Range
+1370374557	lake	28.04498	85.84092		Dungma pokhari						Lower Himalayan Range
+1364803005	lake	28.04337	85.38962		Ekle Kund						
+306693161	lake	28.12381	85.47000		Ganesh Kund						Lower Himalayan Range
+4805962977	lake	28.07535	85.42621		Ganesh Kund						Lower Himalayan Range
+1111175817	lake	28.22356	85.56239		Hydro Plant Water Reservoir						
+3744506833	lake	28.21768	85.21826		Jageshwar Kund						Lower Himalayan Range
+306693145	lake	28.04067	85.39723		Jyakunchuli Kund						
+1362490749	lake	28.29343	85.17327		Kalopokhari			Q35720767			Lower Himalayan Range
+2017612689	lake	28.04222	85.71355		Paanchpokhari						Lower Himalayan Range
+2017612693	lake	28.04065	85.71759		Paanchpokhari						Lower Himalayan Range
+2017612697	lake	28.04111	85.71510		Paanchpokhari						Lower Himalayan Range
+2017612701	lake	28.04193	85.71418		Paanchpokhari						Lower Himalayan Range
+2017612705	lake	28.04240	85.71852		Paanchpokhari		Panch Pokhari;Paanch Pokhari	Q13183162	en:Panch Pokhari		Lower Himalayan Range
+2102800469	lake	28.05889	85.39368		Rani Kund						
+1364800705	lake	28.03985	85.40265		Tinchuli Kund						
+3416495153	lake	28.11033	85.30516		Trout male stock pond						Lower Himalayan Range
+1367524317	lake	28.11022	85.30482		Trout mother stock						Lower Himalayan Range
+4463942053	lake	28.11030	85.30478		Trout mother stock						Lower Himalayan Range
+1367524313	lake	28.11042	85.30453		Trout pond						Lower Himalayan Range
+3416495157	lake	28.11049	85.30524		Trout seedlings pond						Lower Himalayan Range
+3416495161	lake	28.11058	85.30527		Trout seedlings pond						Lower Himalayan Range
+1364867261	lake	28.58627	85.09577		Tsho Shyong		Shyong Lake				
+1369942953	lake	28.05066	85.82502		big blue lake						Lower Himalayan Range
+3387622725	lake	28.10983	85.43798		glacier						Lower Himalayan Range
+3387622729	lake	28.10788	85.43638		glacier						Lower Himalayan Range
+306693165	lake	28.06639	85.42354		आमा कुण्ड	Aama kunda					Lower Himalayan Range
+98876233	lake	28.08152	85.41341		गोसाइँकुण्ड	Gosaikunda	Gosain Kund	Q2565308			Lower Himalayan Range
+1301587877	lake	28.28082	85.70177		चन्द्रशेखर ताल						
+306693181	lake	28.02890	85.39744		झ्याकुङ् कुण्ड	jhyakung kunda					
+1364801841	lake	28.06052	85.40698		झ्याकुङ् कुण्ड	Jhyakung kunda					
+306693141	lake	28.05075	85.39482		नौ कुण्ड	Naukunda					
+2733846897	lake	28.06902	85.41904		रगत कुन्ड	Ragatkunda					Lower Himalayan Range
+306693117	lake	28.05482	85.39757		राजा कुण्ड	Rajakunda					
+98876269	lake	28.06514	85.38837		लामु कुण्ड	Lamu kunda					
+306693129	lake	28.07223	85.42864		सूर्य कुण्ड	Suryakunda					Lower Himalayan Range
+3129066041	lake	28.34096	85.23136		错嘎						
+3129066045	lake	28.34620	85.22712		错那						
+5561507592	viewpoint	28.10893	85.28943		ACAP / TIMS Checkpost						
+16634491960	viewpoint	28.00585	85.10592		Barchet Bomotang -1						
+57145678804	viewpoint	28.15755	85.33172		Cable Car to Cross River [max 2 Person]						Lower Himalayan Range
+57154613604	viewpoint	28.15666	85.33206		Cable Car to Cross River [max 2 Person]						Lower Himalayan Range
+24084441540	viewpoint	28.16211	85.38596		Noesagang						Lower Himalayan Range
+5747939965	viewpoint	28.17420	85.39702		Pangthompo Sharpo 3130mtr						Lower Himalayan Range
+57145854808	viewpoint	28.15798	85.33266		Pedestrian Bridge - improvised						Lower Himalayan Range
+57104936804	viewpoint	28.17309	85.11560		Trail to Guesthouses						Lower Himalayan Range
+40187257848	viewpoint	28.10926	85.34409		Viewtower						Lower Himalayan Range
+57222723604	shelter	28.09545	85.72204		Bivouac - walls no roof						Lower Himalayan Range
+57222724004	shelter	28.08867	85.72383		Bivouac - walls no roof						Lower Himalayan Range
+57222724008	shelter	28.05303	85.71624		Bivouac - walls no roof						Lower Himalayan Range
+57222724404	shelter	28.08814	85.72373		Bivouac - walls no roof						Lower Himalayan Range
+57222724408	shelter	28.08186	85.72699		Bivouac - walls no roof						Lower Himalayan Range
+57130824004	shelter	28.16877	85.21337		Emergency Bivouac  - walls half roof						Lower Himalayan Range
+53510648804	shelter	28.20853	85.31429		Himalayan Guest House						Lower Himalayan Range
+3387635021	shelter	28.08390	85.41029		Hotel Namaste						Lower Himalayan Range
+40187228096	shelter	28.11049	85.34046		Hotel Red Panda						Lower Himalayan Range
+9289583144	shelter	28.05711	85.45833		Hotel Taj Mahal						Lower Himalayan Range
+16634491972	shelter	28.00097	85.09631		Jyar Gang Hight						
+9289583224	shelter	28.03471	85.48132		Mendo Hotel						
+2412419948	shelter	28.03446	85.48147		Namaste Hotel & Lodge						
+3744435329	shelter	28.16273	85.17210		Pangsang Lodge						Lower Himalayan Range
+57145938404	shelter	28.13716	85.32458		Roof  - half walls						Lower Himalayan Range
+1362441813	shelter	28.23208	85.32911		Seasonal Roofless Shelter						Lower Himalayan Range
+5689652681	shelter	28.23714	85.31817		Seasonal Roofless Shelter						Lower Himalayan Range
+5689652685	shelter	28.23711	85.31860		Seasonal Roofless Shelter						Lower Himalayan Range
+57233495204	shelter	28.04037	85.75834		Shelter  - roof walls a bit of trash						Lower Himalayan Range
+57233496404	shelter	28.04306	85.77230		Shelter  - roof walls clean - bus stop						Lower Himalayan Range
+57233495604	shelter	28.04055	85.76470		Shelter - roof walls very clean						Lower Himalayan Range
+52287301004	shelter	28.17685	85.64131		Shepherds Seasonal Shelter						Lower Himalayan Range
+43179272420	shelter	28.06077	85.45215		Teenapati						Lower Himalayan Range
+38897500068	shelter	28.11059	85.33953		Three Sister Restaurant & Lodging						Lower Himalayan Range
+25344757944	shelter	28.11070	85.34010		होटल ग्रिन हिल						Lower Himalayan Range
+2406085380	village	28.08394	85.40983	4430	गोसाइँकुण्ड	Gosainkund	Gosāinkund				Lower Himalayan Range
+2406085364	village	28.09240	85.37984	3925	लौरिबिना	Laurebina					Lower Himalayan Range
+2529559504	village	28.21538	85.52642	3550	सिङ्ग्दुम	Siṅdum	Singdum;Sindum				Lower Himalayan Range
+2529559560	village	28.21572	85.52058	3540	मुण्डु	Mundu					Lower Himalayan Range
+2406377124	village	28.11087	85.34016	3300	चंदन बाडी	Chandanbari	Sing Gomba				Lower Himalayan Range
+13961558476	village	28.52965	85.09547	3279	Pangdun						
+19346577460	village	28.50629	85.07427	3205	Lamagaun						
+6188272640	village	28.16250	85.39705	2563	शेर्पागाउँ	Sherpagaun		Q7495305	en:Sherpagaun		Lower Himalayan Range
+3971822168	village	28.27777	85.37778	1879	रसुवागढी	Rasuwa Gadhi		Q13185283	en:Rasuwa Fort		
+13984053352	village	28.22011	85.13357		Awan						Lower Himalayan Range
+18858928100	village	28.02834	85.08680		Bagale						
+13961557804	village	28.51137	85.07841		Bursi						
+33513537904	village	28.58382	85.11619		Chhokangparo			Q103824266	en:Chhokangparo		
+13920070036	village	28.49803	85.06641		Chhokāng						
+12880200132	village	28.48959	85.04219		Chokhangparo  - Chekumpar						
+19374181176	village	28.54063	85.10836		Chule						
+13978164436	village	28.25576	85.34215		Dalgaun						Lower Himalayan Range
+18858928128	village	28.02953	85.08829		Dimdungkhor						
+19380311632	village	28.47204	85.00266		Dramba						
+13685774080	village	28.19489	85.58781		Kigurchiṅ		Kingur Chin;Kigurching				Lower Himalayan Range
+15456916484	village	28.11779	85.01866		Kokhim						
+13906154580	village	28.00532	85.58014		Lagang						
+13961557864	village	28.51686	85.08731		Lar						
+40828749080	village	28.11041	85.30472		National Rainbow Trout Research Station, Dhunche						Lower Himalayan Range
+19374181180	village	28.54369	85.10553		Nile						
+40828894980	village	28.11239	85.30212		Pasture and Fodder Research Station, Dhunche						Lower Himalayan Range
+19029897876	village	28.13255	85.02870		Percho, Jharlang						
+38563901844	village	28.19773	85.45676		Pering Kharka						Lower Himalayan Range
+13961558424	village	28.52383	85.08990		Phurbe						
+13984053372	village	28.18727	85.11179		Phyang Gaon		Phyangau				Lower Himalayan Range
+13984053344	village	28.19813	85.11638		Puru						Lower Himalayan Range
+1070259980	village	28.18997	85.19948		Somdang						Lower Himalayan Range
+18858928096	village	28.01752	85.08170		अम्बुचेट	Ambuchet					
+13662099992	village	28.01704	85.17650		अर्चले	Archale					
+14764144332	village	28.17067	85.06924		अवोइ गाउँ	Awoi Gaun					
+52971509768	village	28.17058	85.31309		आमाछोदिङ्मो	Aamachhodingmo					Lower Himalayan Range
+43619935016	village	28.00524	85.45601		इन्दुम गाउँ	Indum village					
+14764144336	village	28.16929	85.06131		इसिम गाउँ	Isim Gaon					
+52971509760	village	28.01161	85.19517		उत्तरगया	Uttargaya					
+43693423992	village	28.00258	85.26367		एक्पाखे	Ekpakhe					
+15457020704	village	28.12899	85.00171		कराङ	Karang					
+15457020700	village	28.11466	85.01298		कलामरङ	Kalamrang					
+43619935020	village	28.01883	85.46379		कसेरी गाउँ	Kaseri village					
+34702882336	village	28.18337	85.10040		कामिं गाउँ	Kamingau	Kamigaun				Lower Himalayan Range
+16905721376	village	28.00017	85.17269		कार्की गाउँ	Karki Gaun					
+52971509764	village	28.00594	85.21343		कालिका	Kalika					
+53476294340	village	28.00425	85.13777		किस्पाङ	Kispang					
+43693653776	village	28.00921	85.25378		कोमु	Komu					
+13685774076	village	28.21239	85.56659		क्याङजिन गोँपा	Kyāṅjiṅ Gompā	Kyangjing Gompa;Kyangjin Gumba;Kyanjin Gumba				
+52941041440	village	28.04291	85.00448		खनियाबास	Khaniyabash					
+13974712796	village	28.17696	85.09121		खरसा	Kharsa					
+11315494704	village	28.17681	85.35914		खाङजिम	Khangjim					Lower Himalayan Range
+14764144340	village	28.16672	85.06267		ख्यादार	Khyadar					
+13910554032	village	28.00062	85.60030		गङ्गखर्क	Gang Kharka					
+1078268200	village	28.13383	85.02912		गार्सयोङ	Garsyong					
+11302744340	village	28.21506	85.49687		गुम्बा	Gumba					Lower Himalayan Range
+16905721368	village	28.01957	85.08420		गुम्सा	Gumsa					
+14017908696	village	28.08887	85.22226		गोगने	Gogne					
+11088697724	village	28.19892	85.29772		गोङ्गाङ	Gongang					Lower Himalayan Range
+1078276136	village	28.15804	85.25710		गोठेन		faگوتِن				Lower Himalayan Range
+1078277900	village	28.15739	85.27684		गोदाम	Godam					Lower Himalayan Range
+14764144328	village	28.17926	85.06903		गोब्रे गाउँ	Gobre gaun					
+52971509780	village	28.11036	85.29852		गोसाइँकुण्ड	Gosaikunda					Lower Himalayan Range
+13662202740	village	28.05735	85.22600		ग्राङ	Grang					
+13662185788	village	28.14250	85.29557		ग्रे	Gre					Lower Himalayan Range
+16905721364	village	28.02846	85.08683		घले गाउँ	Ghale Gau					
+43693642924	village	28.00587	85.28716		घिचेत	Ghichet					
+43693686036	village	28.00303	85.28416		घिचेत घटेलुङ	Ghichet Ghattelung					
+42413904964	village	28.01350	85.25260		घोर्मु	Ghormu					
+13974712812	village	28.18515	85.08326		चालिस गाउँ	Chalish Gaon					Lower Himalayan Range
+16905721360	village	28.01916	85.08783		चिपुट	Chiput					
+13662131224	village	28.06211	85.19955		चिप्लेटी	Chipleti					
+18858928124	village	28.02866	85.08817		चोखोर	Chokhor					
+15457033788	village	28.09351	85.00004		चोगे गाउँ	Chogegaon					
+15457020680	village	28.12425	85.03197		च्यामथली	Chyamthali					
+43693604992	village	28.02685	85.28696		च्युपर खोला	Chyupar Khola					
+15457020688	village	28.12485	85.03915		छप्चेत	Chhapchet					
+13982580040	village	28.16286	85.24300		जर्सा डाँडा	Jarsadada					Lower Himalayan Range
+18858928156	village	28.03724	85.09344		जोङ्सा	Jongsa					
+19688007184	village	28.11052	85.02400		झरलाङ	Jharlang		Q3417986	en:Jharlang		
+14017908700	village	28.02808	85.17144		झर्कलेरी	Jharkaleri					
+13920993884	village	28.11227	85.02392		टिंगचेट	Tingchet					
+13983537676	village	28.13270	85.01599		टेङ्चेट	Tenchet					
+13628749424	village	28.01972	85.78430		टेम्पाथाङ	Tempathang					Lower Himalayan Range
+13662212752	village	28.07756	85.24409		ठाडे	Thade					
+1078278768	village	28.12978	85.31212		ठुलो भार्खु	Thulo Bharkhu					Lower Himalayan Range
+13983430684	village	28.14304	85.36069		ठुलो स्याप्रु	Thulo Syābru	Thulo Syabru				Lower Himalayan Range
+13662175604	village	28.22901	85.35316		डाल्फेडी	Dalphedi					Lower Himalayan Range
+13952031904	village	28.03588	85.30818		डोग्लाङ	Doglāng					
+42413867808	village	28.01424	85.20310		ढुङ्गे	Dhunge					
+10216003136	village	28.22007	85.29882		तातोपानी	Tatopani					Lower Himalayan Range
+43619935024	village	28.02407	85.45767		तालु गाउँ	Talu village					
+13983001560	village	28.21507	85.28144		तेटाङचेट	Tetanchet					Lower Himalayan Range
+43693626752	village	28.00768	85.30378		थाङ्सेन युवा	Thangsen Yubra					
+11296934332	village	28.20759	85.47628		थाङ्स्याप	Thangshyap					Lower Himalayan Range
+9289583256	village	28.01360	85.49271		थाडेपाटी	Thadepati	Irung				
+16905721388	village	28.02957	85.08806		थुलो गाउँ	Thulo gaun					
+13628749412	village	28.04338	85.77264		दिपु गाउँ	Dipu Gaun					Lower Himalayan Range
+13628749404	village	28.03838	85.78271		दीप गाउँ	Deep Gaun					Lower Himalayan Range
+2404424824	village	28.13448	85.35574		दुर्सागाङ	Dursagang					Lower Himalayan Range
+19871750956	village	28.00215	85.21124		धइबुङ	Dhaibung					
+42414337904	village	28.06642	85.20017		धर्नाभदौरे	Dharna bhadaure					
+13910554996	village	28.00858	85.53566		नाकोटे	Nakote	Nakotegau				
+10216364108	village	28.20790	85.31583		नागथली	Nagthali					Lower Himalayan Range
+14764284660	village	28.00394	85.13400		नुचेत गाउँ	Nyuchet Gaon	Nujet Gaon				
+19029892324	village	28.10239	85.01235		नेप्राङ्चेट	Neprangchet					
+52971509756	village	28.01080	85.27659		नौकुण्ड	Naukunda					
+41066513104	village	28.04123	85.71708		पाँचपोखरी थाङ्पाल	Panchpokhari Thangpal					Lower Himalayan Range
+21645866560	village	28.13125	85.28106		पाङलिङ	Pangling					Lower Himalayan Range
+43334597168	village	28.18689	85.32722		पाजुङ	Pajung					Lower Himalayan Range
+15457020696	village	28.10840	85.02317		पातिचो	Paticho					
+42413945436	village	28.01151	85.27362		पारच्याङ्ग	Parchyang					
+43619935012	village	28.00219	85.45489		पोलोखर्क गाउँ	Polokharka village					
+9289583232	village	28.05730	85.45824		फेदी	Phedi					Lower Himalayan Range
+14779430756	village	28.23891	85.13765		बाबिल खर्क	Babil Kharka					Lower Himalayan Range
+1078277908	village	28.16655	85.32194		बाहुनडाँडा	Bahun Danda					Lower Himalayan Range
+18858928112	village	28.03250	85.09375		बोल्डोगाङ	Boldogang					
+11282210052	village	28.14357	85.33916		ब्राबल	Brabal					Lower Himalayan Range
+11088697916	village	28.20364	85.30989		ब्रिमडाङ	Brimdang					Lower Himalayan Range
+44744618416	village	28.16862	85.35520		भञ्ज्याङ	Bhanjyang					Lower Himalayan Range
+13983019172	village	28.18785	85.31759		भ्रजम	Bhrajam					Lower Himalayan Range
+19029902820	village	28.11121	85.01263		मेयाम	Meyam					
+13910527140	village	28.01828	85.52351		मेलम्ची गाउँ	Melamchigaon	Malemchigjyang				
+13662135836	village	28.07177	85.20700		मैलुङ	Mailung					
+43619935028	village	28.01033	85.45065		यर्पापानी गाउँ	Yerpapani village					
+15457020692	village	28.12293	85.03772		यामचेट	Yamchet					
+18858928216	village	28.03022	85.08750		यार्सा	Yarsa					
+13906035936	village	28.00493	85.30091		युब्रा	Yubra					
+19722147788	village	28.17031	85.07083		रुवी भ्याली	Rubi Valley					
+15457020684	village	28.11993	85.03435		लाक्चो	Lakcho					
+34702882332	village	28.17346	85.11616		लावाडुङ	Lawadun					Lower Himalayan Range
+10218349212	village	28.21085	85.35770		लिङलिङ	Lingling					Lower Himalayan Range
+13984053340	village	28.21254	85.12529		लिङ्जो	Linjo					Lower Himalayan Range
+13662099996	village	28.01726	85.18141		शान्ति बजार	Shanti Bazar					
+42414367888	village	28.00424	85.24816		सरसिउ	Sarsyu					
+1078268196	village	28.09366	85.01978		साङ्ग्योङ	Sangyung					
+14764263808	village	28.00365	85.16381		सातदोबाटो	Satdobato					
+13662122520	village	28.13748	85.31967		सानाे भार्खु	Sano Bharkhu					Lower Himalayan Range
+13662145928	village	28.12417	85.27015		सानो हाकु	Sano Haku					Lower Himalayan Range
+42413833704	village	28.02356	85.18173		सालिम भित्ता	Salim Bhitta					
+13662100900	village	28.02920	85.19120		सिम्ले	Simle					
+42414360184	village	28.07144	85.19857		सिरुचेत	Siruchet					
+44744618420	village	28.17107	85.36193		सुर्का	Surka					Lower Himalayan Range
+1070259964	village	28.16367	85.33725		स्याप्रु बेसी	Shyaphru		Q3425512	ne:स्याफ्रु		Lower Himalayan Range
+56509654144	village	28.16457	85.34274		स्याफ्रु बेसी	Shyaphru Bensi					Lower Himalayan Range
+13983537692	village	28.13998	85.03295		स्युपचेट	Syupchet					
+13662122424	village	28.11648	85.27907		हाकु बेसी	Haku Besi					Lower Himalayan Range
+14764263788	village	28.21565	85.08038		हिन्दुङ्ग	Hindung					Lower Himalayan Range
+18858928148	village	28.01897	85.09024		होप	Hop					
+13442094548	village	28.31967	85.54162		吉草		基柱				
+51943460108	village	28.34138	85.46225		嘎隆	Galong					
+13441653444	village	28.34454	85.45220		巴学曲安	Baxuequ’an	冷地				
+51825407068	village	28.33104	85.52130		帮锦						
+24354871868	village	28.35827	85.51941		扎西塘						
+10110684432	village	28.32031	85.40256		拉比村	Labi		Q14296316			
+51825314840	village	28.31275	85.55888		曲松多	Qusumdo					
+51943460104	village	28.33691	85.46393		本波		板包				
+51943460112	village	28.33758	85.45377		林底奶搞						
+24354871872	village	28.35485	85.51024		梯布						
+13441653448	village	28.33515	85.49936		江达	Jiangda					
+51943460120	village	28.33728	85.49172		热匈						
+13441653452	village	28.33851	85.42913		色琼村	Sêrqung		Q14296292			
+13442092524	village	28.31434	85.55442		贡布	Gongbu					
+13441917876	village	28.33760	85.49877		隆姆康巴	Longmukangba					

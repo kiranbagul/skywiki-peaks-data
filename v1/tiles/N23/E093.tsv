@@ -1,0 +1,79 @@
+osm_id	kind	lat	lon	ele_m	name	name_en	alt_names	wikidata	wikipedia	prominence_m	range
+52021762992	peak	23.97666	93.13390	1580	Kholel range						
+45414394704	peak	23.08666	93.14018		Pallavi						
+46443364460	peak	23.98075	93.79334		Yangdung						
+4739401681	spring	23.98287	93.55879		Chivu salt spring		Dil Lake				
+982874380	village	23.98932	93.55323		Behiang		Chibu;Chivu				
+8543952128	village	23.31741	93.36512		Bulfekzawl						
+982846600	village	23.07913	93.29470		Farkawn						
+46443943592	village	23.87613	93.98943		Hengjang		Hiangzang				
+982861748	village	23.69746	93.38216		Hnahlan						
+24824316560	village	23.87115	93.30700		Kawlbem						
+10005497516	village	23.61841	93.08277		Kawlkulk						
+22809023300	village	23.40369	93.31884		Kelkang						
+52021762996	village	23.99601	93.12696		Khawlian		Kholel				
+24824083696	village	23.81766	93.20561		Lamzawl						
+982851476	village	23.24284	93.27057		Leitham						
+46443943688	village	23.90522	93.79242		Lenikot		Lenacot;Lenakot				
+24824316536	village	23.75773	93.30529		Luagphunllan						
+982850080	village	23.21276	93.08430		Lungdar						
+51245879708	village	23.38122	93.00146		Lungpho						
+39669874868	village	23.42092	93.33311		Mualkawi						
+24822054748	village	23.65960	93.28483		Murlen						
+982857640	village	23.54440	93.31119		N. Kawbung						
+10004280856	village	23.88505	93.21119		Ngopa			Q7022555	en:Ngopa		
+24823683552	village	23.53846	93.37370		Ngur						
+24824316540	village	23.72597	93.23753		Pamcheng						
+982871100	village	23.84871	93.04496		Phullen						
+24823683996	village	23.68321	93.20196		Rapung						
+24824316532	village	23.80425	93.29238		Selam						
+46445614528	village	23.89463	93.98211		T. Molbem						
+982872728	village	23.94863	93.30217		Teikhang						
+39669831780	village	23.46136	93.36010		Tiangsam						
+39291318328	village	23.99229	93.55872		Tonjang						
+24823752660	village	23.72461	93.30357		Tualcheng						
+24823687656	village	23.58843	93.24378		Tuapui						
+982846356	village	23.13022	93.06348		Vantaiphai						
+24823683992	village	23.61950	93.34963		Vapar						
+982847632	village	23.14807	93.32537		Vaphai						
+23291205432	village	23.16950	93.20243		Zawsei						
+39669874528	village	23.44573	93.33881		Zotlang						
+14773869552	village	23.95846	93.54300		ခင်မန်း	Khengman					
+14790116628	village	23.28959	93.38901		ခေါ်ထီရ်	Khuathlir	Khawlhlir				
+14790116728	village	23.54012	93.44549		ငင်သဲ	Ngente					
+52623290568	village	23.90954	93.89009		စိပက်	Sihpek					
+52623290588	village	23.91889	93.42570		ဆက်ပီး	Seekpi					
+52422268976	village	23.08923	93.39038		ဆယ်လောန်	Selawn					
+52623290540	village	23.88880	93.42663		ဆဲလ်ဘုန်း	Selbung					
+52623290556	village	23.92384	93.59185		ဆွောင်းဇန်	Suangzang					
+49313683692	village	23.96578	93.37480		ဆွောင်းဘင်း	Suangbem					
+14790116632	village	23.42190	93.42321		ဇိမ်ပီး	Zimpi					
+52624049972	village	23.43476	93.41146		ဇိမ်သဲ	Zimte					
+46443943596	village	23.87073	93.99188		တိန်ဇန်	Tiangzing					
+52623290584	village	23.94838	93.49011		တွီပျဲလ်ဇန်	Tuipialzang					
+51065632052	village	23.78919	93.47596		တွီးမန်	Tuimang					
+51065632056	village	23.85317	93.42455		တွီးမွီ	Tuimui					
+50819996240	village	23.88290	93.80766		ထွမ်ဘွာလ်	Thuambual					
+14790116604	village	23.62746	93.45923		ဒါရ်ခိုင်း (က)	Darkhai (A)					
+52676805680	village	23.00775	93.18025		ဒွန်း	Dawn					
+52422269024	village	23.18844	93.40520		ဒွေ့ခဲလ်	Dolhkhel					
+52624050000	village	23.50294	93.42618		ဖါရ်တလန်း	Pharthlang					
+39291318324	village	23.94581	93.68013		ဖိုင်ဆတ်	Phaisat					
+52422269044	village	23.25571	93.40916		ဖွန်သဲ	Phunte					
+14773870400	village	23.95462	93.55320		ဗန်လိုင်	Vanglai					
+52623290548	village	23.83614	93.46683		ဗိုင်းဗက်	Vaivet					
+51065631884	village	23.72788	93.44761		ဘပီး	Bapi					
+14790116596	village	23.49726	93.44426		ဘုတ်ဖီရ်	Bukphil					
+52624131604	village	23.49989	93.39753		ဘူလ်ဖက်	Bulfek					
+52422269016	village	23.17474	93.40013		မှောင်ကွန်သစ်	Hmawngkawn (new)					
+52422269064	village	23.32676	93.39435		ရိခေါ်ဒါရ်	Rihkhawdar					
+52623290580	village	23.90720	93.80011		လင်နှကွတ်	Lennakot					
+52623290544	village	23.89852	93.45033		လိန်ထုတ်	Lingthuk					
+52422268980	village	23.11930	93.38208		လေးလက်	Leilet					
+52422269068	village	23.34735	93.40931		လျန်နှာ (သစ်)	Lianhna (New)					
+52422269072	village	23.32570	93.42754		လျန်နှာ (ဟောင်း)	Lianhna (Haung)					
+52623290564	village	23.91148	93.96496		သန်ရှက်	Thansial					
+51065631892	village	23.95999	93.43386		ဟိုင်ကျင်း	Haiciin					
+52624049976	village	23.37549	93.41310		ဟိုင်မွာလ် (သ)	Haimual (New)					
+52422269076	village	23.30464	93.42142		ဟိုင်ဟဲင်း	Haiheng					
+52623290560	village	23.97582	93.64150		အိုင်းစီ	Aisih					

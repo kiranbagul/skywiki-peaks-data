@@ -1,0 +1,67 @@
+osm_id	kind	lat	lon	ele_m	name	name_en	alt_names	wikidata	wikipedia	prominence_m	range
+20963902044	peak	35.14215	77.57739	7516	Mamostong Kangri			Q937361	en:Mamostong Kangri	1796	
+20961930000	peak	35.58010	77.07854	7462	特拉木坎力峰 I / Teram Kangri I	Teram Kangri I		Q1397780		1698	
+19082102880	peak	35.29545	77.02187	7428	K12			Q1148854		1978	
+20961931892	peak	35.57105	77.08756	7407	Teram Kangri II/特拉木坎力峰 Ⅱ	Teram Kangri Ⅱ					
+20963684388	peak	35.35457	77.36829	7385	Rimo I						
+20961935956	peak	35.60029	77.05110	7380	Teram Kangri III/特拉木坎力峰 Ⅲ	Teram Kangri Ⅲ					
+54727386156	peak	35.53610	77.16951	7245	Apsarasas Kangri I			Q9158701			
+54727386160	peak	35.53914	77.14979	7245	Apsarasas Kangri I			Q9158701			
+30751967888	peak	35.55599	77.12840	7245	Apsarasas Ⅲ						
+20963704484	peak	35.37482	77.36182	7233	Rimo III						
+20963706428	peak	35.37780	77.37976	7169	Rimo IV						
+21001652344	peak	35.19454	77.58473	7071	Chong Kumdan Ri I						
+20962920864	peak	35.44178	77.18117	7030	Padmanabh			Q20191132			
+21001631612	peak	35.07790	77.63645	7016	Skyampoche Ri		Aq Tash	Q25378306			
+21001654056	peak	35.19786	77.53894	7004	Chong Kumdan Ri II						
+20963356716	peak	35.40950	77.21806	6940	Mahashrung			Q61790312			
+20957688280	peak	35.17072	77.82851	6934	Shahi Kangri			Q25378455	de:Shahi Kangri	1684	
+21001635908	peak	35.14823	77.62066	6864	Thangman Kangri			Q25378310	de:Thangman Kangri		
+21223433320	peak	35.39868	77.31414	6863	Terong Kangri						
+51810855824	peak	35.46270	77.17609	6850	Lakshmi		Laxmi	Q61791271			
+18299282880	peak	35.02664	77.14822	6826	La Yongma Ri			Q25380796	de:La Yongma Ri		
+18299282884	peak	35.13650	77.06630	6727	Gyong Kangri			Q25380766	de:Gyong Kangri		
+11893494048	peak	35.02391	77.00581	6389	NJ9842			Q3334454	en:NJ9842		
+9772006664	peak	35.16783	77.08701	6330	Crane						
+21223437668	peak	35.31953	77.43077	6309	Lharimo						
+33554246056	peak	35.48404	77.93958		分水脊						
+8475321956	peak	35.49067	77.85364		界上峰						
+54357146484	peak	35.77547	77.02321		阿吉里山						
+39718717904	pass	35.36883	77.46355	6050	Dzomsa Col						
+11592947144	pass	35.17441	77.07021	5686	Gyong La		Ga Yuong;Gayuong	Q1558481			
+10549858408	pass	35.51346	77.82270	5540	喀喇昆仑山口 / Karakoram Pass	Karakoram Pass		Q784798	en:Karakoram Pass		
+11783456328	pass	35.03663	77.73142	5411	Saser La		Sasser Pass	Q1130068			
+14133921420	saddle	35.46724	77.31918	5920	Col D'Italia		Col Italia				
+31528972432	saddle	35.23921	77.98192	5380	Depsang La						
+35718202428	saddle	35.49532	77.98092	3530	DBO Pass						
+53088496024	saddle	35.51378	77.80034		卡德帕冈波拉山口						
+2203079945	glacier	35.21348	77.54475		Central Chong Kumdan Glacier						
+119530265	glacier	35.41103	77.44268		Central Rimo Glacier			Q20190878	de:Mittlerer Rimogletscher		
+1094850313	glacier	35.08398	77.66278		Chong Āq Tāsh						
+2221354933	glacier	35.18166	77.15283		Dzingrulma Glacier						
+1094850397	glacier	35.13950	77.61243		Kichik Kumdan						
+2221375561	glacier	35.03345	77.15266		La Yongma Glacier						
+2178126841	glacier	35.04510	77.52725		Mamostong Glacier						
+1102998133	glacier	35.26398	77.54417		North Chong Kumdan Glacier						
+1490008413	glacier	35.29700	77.04726		North Hasrhat Glacier						
+2244692309	glacier	35.02982	77.27170		North Kailas Glacier						
+971279229	glacier	35.31587	77.30179		North Terong Glacier						
+119523749	glacier	35.13073	77.11216		Rayang Glacier						
+971279493	glacier	35.29555	77.35685		Shelkar Chorten Glacier		North Terong Glacier				
+2202880825	glacier	35.19584	77.54348		South Chong Kumdan Glacier						
+2244882673	glacier	35.00485	77.27125		South Kailas Glacier						
+119530333	glacier	35.27060	77.48316		South Rimo Glacier			Q19589495	de:Südlicher Rimogletscher		
+971279233	glacier	35.18781	77.48662		South Terong Glacier						
+2206366325	glacier	35.06237	77.48267		Takhung Glacier						
+1387717081	glacier	35.58098	77.02903		Teram Glacier			Q135089259			
+2237724741	glacier	35.05183	77.45492		Warshi Glacier						
+1094850401	glacier	35.06522	77.72178		Āq Tāsh						
+2168072093	glacier	35.65004	77.05298		东特拉木坎力冰川	East Singhi Glacier		Q135089110			
+2178034793	glacier	35.61364	77.02024		中特拉木坎力冰川	West Singhi Glacier		Q135089210			
+4681795161	glacier	35.55705	77.19025		克亚吉尔冰川	Kyagar Glacier					
+971277673	glacier	35.45745	77.50901		昆仑冰川	North Rimo Glacier		Q34843980			
+2672012193	glacier	35.66744	77.03952		特拉木坎力冰川	Teram Kangri Glacier					
+39275133492	village	35.02960	77.34605		Gonbo		Gonboo;Gombo				
+37435655552	village	35.04138	77.93715		Murgo						
+39275213872	village	35.19065	77.21880		Tsamskangchan		Tsamkangchan				
+20994580872	village	35.06389	77.33751		Warshi						

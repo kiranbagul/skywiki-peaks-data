@@ -1,0 +1,325 @@
+osm_id	kind	lat	lon	ele_m	name	name_en	alt_names	wikidata	wikipedia	prominence_m	range
+18536231564	fort	28.04848	73.31582		Dudi						
+507992557	fort	28.02160	73.31633		Junagarh Fort			Q6311597	en:Junagarh Fort		
+507992565	fort	28.03934	73.32906		Lalgarh			Q2771350	en:Lalgarh Palace		
+884256741	fort	28.04045	73.33195		Lallgarh Palace			Q2771350	en:Lalgarh Palace		
+884256745	fort	28.04002	73.33152		Laxmi Niwas Palace			Q2771126	en:Laxmi Niwas Palace		
+18536226276	fort	28.04829	73.31453		Lyner Garh						
+5706357093	lake	28.34531	73.59092		Dabla Talab						
+783705349	lake	28.04573	73.07918		Kodamdesar Pond						
+562279969	lake	28.11713	73.24207		Sobsar Water Reservoir						
+782521845	lake	28.02462	73.32090		Sur Sagar						
+18536130280	lake	28.04939	73.31580		Synthia Water Reserve						
+2672587073	lake	28.04886	73.31534		Tube Chata						
+2696132309	lake	28.00114	73.33337		over head water tank bikaner						
+38129674316	village	28.77625	73.15696		1 Arm (Surjanwali)						
+40558890696	village	28.71923	73.18105		1 CHTM						
+40558890712	village	28.71637	73.15444		1 CHTM						
+38834791620	village	28.98355	73.06376		1 GD-A						
+38128981432	village	28.98171	73.03526		1 GD-B						
+29343232952	village	28.78064	73.26327		1 KM						
+40558890672	village	28.81054	73.15191		1 KWM						
+38128981416	village	28.90753	73.05116		1 MLK-C						
+40558890680	village	28.77859	73.22165		1 RJD(B)						
+38129266284	village	28.84705	73.23355		10 Gm						
+38834791608	village	28.94565	73.24332		10 SM						
+40560923344	village	28.68910	73.00424		11 AWM						
+38128981460	village	28.91336	73.00087		11 MLD						
+40558890748	village	28.88778	73.23795		12 SLD						
+38129674324	village	28.77704	73.05941		13 RJD						
+38128981396	village	28.92430	73.13971		13 ZWM						
+40558890752	village	28.88522	73.19170		14 SLD						
+38129674328	village	28.75935	73.01884		15 RJD						
+38129805328	village	28.70723	73.92992		18 Mkd						
+38129674332	village	28.73198	73.01337		18 RJD						
+40558890724	village	28.74166	73.03372		18 RJD						
+40560923316	village	28.60289	73.12174		2 DOL						
+38128981412	village	28.96121	73.05846		2 MLD-B						
+38834791612	village	28.92591	73.02934		2 MLK-A						
+38834791528	village	28.96954	73.31473		2 SSM						
+40560847596	village	28.19587	73.15899		23 JMD						
+40560847600	village	28.16731	73.11803		27 JMD						
+38128981400	village	28.98584	73.09193		28 AS-B						
+38129111320	village	28.86332	73.05569		3 4 RSM						
+40558890692	village	28.73141	73.15919		3 CHTM						
+38129266300	village	28.94782	73.09557		3 MLD-A						
+38129266304	village	28.89053	73.06704		3 MLK-D						
+38128981392	village	28.95979	73.16755		3 PM						
+40558890676	village	28.78595	73.19618		3 RJD						
+38129266292	village	28.79894	73.19685		3 Rjd						
+40558890744	village	28.90281	73.22817		3 ZWM(A)						
+40558890732	village	28.75348	73.11129		4 ARM						
+40560923328	village	28.67029	73.09253		4 AWM						
+40558890736	village	28.83898	73.28437		4 GM						
+38128981428	village	28.96328	73.03833		4 MLD-B I						
+38128981420	village	28.90706	73.02073		4 MLK-A						
+38129674320	village	28.83123	73.13194		4 RJM						
+40560923284	village	28.54689	73.01750		45 DWMU						
+40560923332	village	28.67421	73.07187		5 AWM						
+40558890688	village	28.73033	73.13326		5 CHTM						
+40558890740	village	28.86606	73.28392		5 GM						
+40558890756	village	28.84638	73.17935		5 KWSM						
+38129111324	village	28.80048	73.01973		5 MGM						
+38128981424	village	28.94182	73.04654		5 MLD-A						
+40560923336	village	28.68125	73.04591		6 AWM						
+40558890716	village	28.71080	73.06966		6 CHD						
+40558890760	village	28.82796	73.04165		6 MGM						
+38128981452	village	28.95450	73.01583		6 MLD-B						
+38129266296	village	28.84107	73.09486		6 RJM						
+38128981388	village	28.91320	73.20367		6 ZWM						
+33158489728	village	28.77251	73.09020		7 Arm						
+38128981456	village	28.93543	73.01284		7 MLD-A						
+38128981372	village	28.91318	73.32005		7 Sld						
+40558890668	village	28.73782	73.24070		8 DOL						
+38834791604	village	28.94263	73.27121		8 SM						
+38128981356	village	28.99525	73.85454		85 300 RDL						
+40558890728	village	28.75280	73.06919		9 ARM						
+40560923340	village	28.66884	73.03239		9 AWM						
+40558890720	village	28.71696	73.08882		9 CHTM						
+38128981404	village	28.98198	73.11861		9 DD						
+40558890664	village	28.72323	73.21360		9 DOL						
+38128981448	village	28.98018	73.02131		9 GM						
+38835287000	village	28.80140	73.13390		9 RJD						
+38128981360	village	28.97850	73.85340		92.600 RDR						
+7640448164	village	28.32156	73.89654		Adsar						
+9209739764	village	28.56507	73.38827		Ajeetmana						
+29343211176	village	28.31657	73.37833		Akadeeyawala						
+9209739768	village	28.52161	73.50837		Aludia						
+7641757784	village	28.93244	73.86808		Arjunsar Station						
+33159270652	village	28.19997	73.64580		Asera						
+9210952824	village	28.88519	73.78104		Asrasar						
+7644503268	village	28.69630	73.02152		Awa						
+9210952828	village	28.69194	73.76426		Baderan						
+7644973584	village	28.17974	73.18242		Badrasar						
+9210952832	village	28.82698	73.76557		Baladesar						
+29343232948	village	28.82571	73.29834		Balugwala Dhora						
+7641182716	village	28.36145	73.51808		Bamanwali						
+29343211220	village	28.12767	73.51235		Bambloo						
+38129939640	village	28.26370	73.05949		Bandarewala						
+33159270660	village	28.34205	73.56205		Bandha						
+7640892964	village	28.07450	73.90281		Banisar						
+38129939636	village	28.32792	73.12945		Barala						
+40558890684	village	28.75549	73.17433		Baranwali Talai						
+39107697140	village	28.42583	73.08734		Bariya						
+7645068164	village	28.35588	73.15895		Barju						
+33159270644	village	28.08900	73.35410		Beechhwal						
+7640448196	village	28.27288	73.86809		Beejhansar						
+38129674312	village	28.70231	73.87364		Beer Sangreu						
+9209739772	village	28.47424	73.54546		Bhadwan						
+50632046820	village	28.24817	73.53982		Bhagthali Dhora						
+1412116400	village	28.20019	73.19974		Bhairupawa						
+40560923308	village	28.59127	73.22712		Bhangrala ki Dhani						
+9210952836	village	28.96372	73.48989		Bhansar						
+40468701636	village	28.19532	73.24821		Bharu Khiran						
+9210952840	village	28.68028	73.63199		Bheekhnera						
+7640892976	village	28.06082	73.89900		Bhojasar						
+7641182728	village	28.20086	73.64017		Bhojera						
+40560923304	village	28.54732	73.18491		Bhojolaiwala Dhora						
+40560923324	village	28.65904	73.10987		Bhuranwala Dhora						
+9209739776	village	28.46293	73.46045		Binjharwali						
+9210952848	village	28.59247	73.51872		Birmana						
+29343232932	village	28.88436	73.42532		Bodiyanwali						
+29352913684	village	28.93343	73.82915		Chak Asrasar						
+33149929880	village	28.88226	73.84787		Chak Bhanwariya						
+38129992636	village	28.11177	73.26298		Chak Garbi (Rural)						
+40560804128	village	28.92005	73.84395		Chak Jaswantsar						
+33149929888	village	28.98292	73.81199		Chak Jor						
+33149929900	village	28.53869	73.71212		Chak Phooldesar						
+9211042736	village	28.35416	73.97952		Chandsar						
+6791027392	village	28.67077	73.12545		Chattargarh						
+51182458432	village	28.48986	73.74453		Choudhary colony						
+52456745620	village	28.34666	73.59193		Dabla Talab						
+7644973652	village	28.06295	73.11940		Daiya						
+7644681000	village	28.23153	73.47129		Dandoosar						
+29343211184	village	28.30759	73.42116		Daudsar						
+9210952852	village	28.59027	73.61314		Delana Bara						
+9210952856	village	28.57129	73.66106		Delana Chhota						
+7640448208	village	28.27933	73.96120		Delwan						
+7641000704	village	28.02585	73.76814		Derajsar						
+53065244120	village	28.01872	73.38946		Devikundsagar						
+8409741848	village	28.75156	73.98775		Dhani Chhilan						
+7641757788	village	28.57374	73.97508		Dheerdan						
+29352913644	village	28.36319	73.59685		Dheereran Station						
+29352913648	village	28.41088	73.59110		Dhirera						
+33159270664	village	28.22784	73.33668		Dholeramagji Hissa						
+8409695076	village	28.97221	73.93786		Didwana						
+9209739780	village	28.45442	73.53077		Doodiwali						
+29352913652	village	28.42701	73.61752		Dulmera						
+7239200140	village	28.40573	73.65386		Dulmera Station						
+38128981376	village	28.91956	73.27813		Gabna @ Lalanwali						
+40560923280	village	28.59726	73.10428		Gaglai						
+40560847588	village	28.04639	73.15902		Gandhiyan ki Pyau						
+7641182720	village	28.15647	73.45578		Gersar						
+38129266288	village	28.82313	73.25217		Gheghara						
+29352913668	village	28.81311	73.86559		Ghesura						
+40558890704	village	28.68829	73.16779		Ghulamwali Dhani						
+7641000708	village	28.02309	73.79233		Gopalsar						
+7641757828	village	28.61125	73.92871		Gopalyan						
+29343232956	village	28.69454	73.22671		Gourisar						
+9210952844	village	28.80844	73.74207		Gusaina						
+9253606936	village	28.24881	73.94099		Gusainsar						
+7641000712	village	28.06478	73.63604		Gusaisar						
+7641182768	village	28.19851	73.65810		Hamera						
+29352913656	village	28.43715	73.64123		Hanseran						
+29343211196	village	28.36531	73.43549		Haphasar						
+40468893484	village	28.07183	73.94434		Hemasar						
+40560923320	village	28.64702	73.11936		Hemrajwala Dhora						
+38130480420	village	28.02207	73.46511		Himtasar						
+7644973596	village	28.15671	73.41412		Husangsar						
+40558890700	village	28.67009	73.15768		Hussainwali Dhani						
+29343211188	village	28.30653	73.46940		Jagdewala						
+29343211172	village	28.32467	73.27923		Jagnathtal						
+1412321324	village	28.11361	73.03535		Jaimalsar						
+29343211144	village	28.43168	73.53531		Jaisan						
+39107697144	village	28.46020	73.67822		Jakharwala						
+33159270668	village	28.24493	73.37605		Jalalsar						
+983058788	village	28.27214	73.17763		Jalwali						
+29343211160	village	28.28715	73.26130		Jalwali Dhani						
+7641182908	village	28.25485	73.39944		Jamsar						
+9210952876	village	28.87556	73.78721		Jaswantsar						
+51239541004	village	28.04682	73.33168		Jat Colony						
+52162660584	village	28.20010	73.35970		Jato Ki Dhani						
+7640893004	village	28.09240	73.77746		Jhanjheu						
+40560847592	village	28.02392	73.15450		Jiwansingh ki Dhani						
+7640893016	village	28.10165	73.81907		Jodhasar						
+33149929852	village	28.41809	73.76719		Jogiyasan						
+29343211204	village	28.37252	73.30954		Kalasar						
+7641757884	village	28.49022	73.77718		Kalwas						
+29343232960	village	28.71182	73.26031		Kamisar						
+7644681016	village	28.13408	73.31003		Kanasar						
+9210952880	village	28.61108	73.72463		Kankarwala						
+7641757856	village	28.64337	73.92216		Kapoorisar						
+9209739788	village	28.57189	73.35686		Karnali						
+1412116412	village	28.34318	73.05543		Karnisar						
+29352913636	village	28.27704	73.58949		Karnisar Beekan						
+29352913628	village	28.21665	73.56265		Katariyasar						
+7641182936	village	28.21317	73.57499		Katriasar						
+7644973772	village	28.14836	73.09713		Kawni						
+9209739792	village	28.46309	73.25856		Kelan						
+9211042768	village	28.36549	73.99478		Khapharsar						
+7644681028	village	28.20026	73.38862		Khara						
+9210952884	village	28.94123	73.41439		Kharbara						
+29352913616	village	28.29875	73.78461		Kharda						
+29352913640	village	28.34291	73.63767		Khari						
+33158489732	village	28.74031	73.11470		Kharwali						
+29343211212	village	28.24398	73.36097		Kheechiya						
+9209739796	village	28.53962	73.52351		Kheeleriya						
+9209739800	village	28.47803	73.56340		Kheenyera						
+9209739816	village	28.55108	73.57108		Khokharana						
+40558890708	village	28.69838	73.15543		Khuwala Tibba						
+33149929876	village	28.81531	73.93430		Kishandas Ki Dhani						
+7641757868	village	28.51291	73.89273		Kishnasar						
+40558890656	village	28.79075	73.29608		Kishnovyas ki Dhani						
+29343211192	village	28.33005	73.48452		Kisturiya						
+1412334888	village	28.04876	73.08083		Kodam Desar						
+33149929856	village	28.35153	73.68839		Kujti						
+9209739828	village	28.53683	73.29250		Kunda						
+33159270656	village	28.21990	73.51180		Ladera						
+29343232940	village	28.87373	73.34752		Lakhansar						
+7640892992	village	28.10218	73.87118		Lakhasar						
+9209739840	village	28.55415	73.42647		Lakhawar						
+1411946640	village	28.32911	73.19172		Lakhusar						
+33149929884	village	28.86170	73.82317		Lalera Patta Mahajan						
+9209739860	village	28.53011	73.56282		Laleran						
+29343211180	village	28.30170	73.41453		Lalsar						
+9210952896	village	28.61252	73.71303		Laxminarayansar						
+7640448220	village	28.27525	73.90935		Lodheran						
+29343232964	village	28.70790	73.30760		Mahadeowali						
+7577048768	village	28.78574	73.84285		Mahajan						
+29343211148	village	28.42396	73.54930		Maharana						
+29343201536	village	28.42133	73.37224		Makrasar						
+7641182952	village	28.23079	73.50564		Malasar						
+40558890660	village	28.71050	73.21253		Maler Tala						
+29352913664	village	28.67613	73.91327		Malkisar						
+7641757900	village	28.65392	73.90562		Malkisar Bara						
+7641757904	village	28.55383	73.97473		Manafarsar						
+7640893020	village	28.21861	73.86175		Manakrasar						
+9210952904	village	28.75836	73.77155		Manoria						
+40468701640	village	28.00228	73.02732		Mansar Talai						
+29343211164	village	28.21554	73.13685		Mehrasar						
+8409695092	village	28.94590	73.92115		Mithriya						
+40560847584	village	28.01006	73.04037		Modiya Talai						
+8409695096	village	28.99778	73.90295		Mokalsar						
+9210952908	village	28.69981	73.83666		Mokhampura						
+29352913632	village	28.25984	73.57304		Molaniya						
+9209739872	village	28.48352	73.47694		Moosalki						
+1411946500	village	28.48398	73.11475		Motigarh						
+7644973848	village	28.13111	73.43054		Nagasar Pawaran						
+9211042752	village	28.60703	73.82301		Nai Bhadera						
+51388937068	village	28.01716	73.40469		Naino Ka Bass						
+17102329300	village	28.02228	73.18893		Nal Chhoti						
+9909748224	village	28.04692	73.19958		Nalbari						
+7641000720	village	28.04530	73.71159		Narsisar						
+33149929860	village	28.38030	73.94387		Nathusar						
+29343211156	village	28.50733	73.26306		Nathuwas						
+7641757944	village	28.53279	73.83064		Nathwana						
+52832002052	village	28.56560	73.81708		Nathwana Station						
+40560804132	village	28.95876	73.80572		Naya Chak Jhor						
+33149929896	village	28.81065	73.99992		Nora Dhani						
+7641000716	village	28.07649	73.54512		Norang Desar						
+29343211168	village	28.23272	73.21727		Nursar						
+29343211216	village	28.10962	73.48422		Panpalsar						
+7641757896	village	28.64871	73.86866		Peepera						
+7644973852	village	28.07928	73.41740		Pemasar						
+7600520368	village	28.97830	73.16269		Phulan						
+13257935660	village	28.02795	73.97797		Pundalsar						
+7640893024	village	28.21075	73.79005		Punrasar						
+29352913620	village	28.34365	73.75907		Purana Sahajrasar						
+52169596512	village	28.21070	73.65488		Purera						
+40560847640	village	28.39029	73.18343		Pyau						
+38129805332	village	28.58352	73.84066		RD 247.800						
+40560923312	village	28.57425	73.04226		RD 620 Colony						
+7644978784	village	28.04965	73.48027		Raisar						
+9209739884	village	28.49523	73.34574		Rajasar Bhatiyan						
+7641183268	village	28.21760	73.69543		Rajera Ananpura						
+29352913612	village	28.28316	73.77757		Rajpura						
+7641758016	village	28.51712	73.91891		Rajpura Hudan						
+29352913672	village	28.85291	73.89722		Rambagh						
+38129266280	village	28.80482	73.38412		Ramnagar						
+8409796532	village	28.93448	73.77054		Ramsara						
+29343232936	village	28.88633	73.28389		Raner Damolai						
+29343232944	village	28.86399	73.32816		Raner Damolai						
+7641183288	village	28.14468	73.56958		Ranisar						
+8409695056	village	28.90536	73.94630		Ranisar						
+9210953352	village	28.84231	73.79487		Ratnisar						
+38129805336	village	28.56022	73.20880		Rawalpura						
+9211042780	village	28.35196	73.95355		Rawansar						
+38129992632	village	28.13400	73.28761		Rawatsar Kumharan						
+9210953356	village	28.64082	73.59636		Rekh Megana						
+53065244124	village	28.02195	73.39635		Ridmalsar Purohitan						
+33159270636	village	28.00775	73.40071		Ridmalsar Sipahiyan						
+9210953364	village	28.53395	73.70365		Rojhan						
+7644504324	village	28.80586	73.07245		Rojri						
+7641183312	village	28.21194	73.65804		Roopera						
+7641182740	village	28.21662	73.63767		Runiya Bada Bass						
+29343211152	village	28.42713	73.56501		Sadhera						
+9209739896	village	28.61712	73.26782		Sadolai						
+29352913624	village	28.34597	73.74530		Sahajarasar						
+7640893060	village	28.16700	73.84674		Samandsar						
+7645068184	village	28.41072	73.13226		Sardarpura						
+7641183452	village	28.19414	73.64867		Sarera						
+7545265384	village	28.59499	73.07437		Sattasar						
+29343211200	village	28.38136	73.34661		Sawalsar						
+29343211208	village	28.27676	73.32048		Sharah Dholera						
+52162474972	village	28.17180	73.17476		Sharah Jatan						
+38130480424	village	28.00359	73.01647		Sharah Kishnayat						
+33159270672	village	28.12040	73.38661		Sharah Koojiya						
+7641758020	village	28.60457	73.97812		Shekhsar						
+8409741928	village	28.76836	73.91532		Sherpura						
+38128981368	village	28.94610	73.34541		Sherpura						
+7640893072	village	28.08017	73.72343		Sheruna						
+1412116396	village	28.11960	73.23311		Shobhasar						
+8409695120	village	28.96476	73.98465		Singrasar						
+9209739912	village	28.52059	73.47987		Sobhalai						
+29343211140	village	28.41828	73.48564		Sodhwali						
+9210953360	village	28.67099	73.66388		Soolera						
+7641002272	village	28.01449	73.78326		Sudsar						
+29352913660	village	28.44930	73.69560		Surnana						
+38128981364	village	28.99090	73.40798		Takhatpura						
+38835239760	village	28.62141	73.78289		Tejana						
+7641002276	village	28.02342	73.66363		Tejrasar						
+52910182428	village	28.56745	73.78665		Udana						
+33159270676	village	28.04019	73.37975		Udasar						
+33149854428	village	28.46903	73.65050		Udeshiyan						
+33149854432	village	28.49276	73.62651		Unchaira						
+33149929848	village	28.35221	73.56497		Uttamdesar						

@@ -1,0 +1,82 @@
+osm_id	kind	lat	lon	ele_m	name	name_en	alt_names	wikidata	wikipedia	prominence_m	range
+534993801	lake	25.43248	88.30386		Altadighi						
+1258230545	lake	25.39900	88.53942		Dhaldighi						
+534993797	lake	25.42341	88.31549		Gourdighi						
+1563844773	lake	25.39298	88.54735		Kaladighi						
+5800315205	lake	25.21493	88.76350		Khidirpur Talpukur						
+3388174737	lake	25.60681	88.11972		Kulik Pond						
+703170305	lake	25.51150	88.48663		Mahipaldighi						
+534993793	lake	25.43982	88.33010		Malyandighi						
+4296760629	lake	25.44506	88.61111		Pransagar						
+935653241	lake	25.01533	88.13495		Railway Lake						
+1564779013	lake	25.21627	88.76819		Srijoni Talpukur						
+1564766269	lake	25.29532	88.57066		Tapandighi						
+3396418237	lake	25.60699	88.12628		gol pukur						
+3472233813	lake	25.61629	88.12235		municipality pond						
+6772079756	village	25.13114	88.15121		Adina						
+53337691168	village	25.25960	88.12786		Aiho						
+53337691148	village	25.27637	88.11241		Aminhat						
+53337691160	village	25.27124	88.14314		Bahadol						
+982921700	village	25.16879	88.33952		Bamangola						
+11680556564	village	25.39036	88.39402		Bansihari						
+15873768116	village	25.36701	88.83034		Bansipur						
+53337691092	village	25.31005	88.23438		Bara Kundana (H)						
+53337691096	village	25.29918	88.24322		Beldangi (H)						
+48302717824	village	25.74190	88.02268		Bhikanpur						
+48302526236	village	25.71760	88.02155		Botolbari						
+15873768112	village	25.36176	88.84328		Chak-Bansi						
+49413768956	village	25.11412	88.01670		Chakla						
+15873406208	village	25.35695	88.85011		Chandmoua						
+53337691084	village	25.32634	88.20760		Chhayghara (H)						
+53337691164	village	25.26007	88.13902		Chhoto Bahadol						
+53337691132	village	25.29670	88.13936		Dakshin Maheshpur						
+15873406200	village	25.32273	88.87779		Dangbiral						
+39416272348	village	25.30713	88.53983		Daudpur						
+15928098856	village	25.33058	88.32705		Daulatpur						
+15928099344	village	25.28222	88.29200		Deotala						
+53337691152	village	25.27512	88.12580		Dharampur						
+39432024496	village	25.90822	88.08475		Dumuria						
+15928148188	village	25.17031	88.10121		Eklakhi						
+39432024492	village	25.91281	88.08044		Goamdighi						
+53337691128	village	25.29654	88.12855		Golhat						
+32593051788	village	25.42281	88.73782		Gopalganj						
+982915524	village	25.01093	88.29991		Habibpur						
+15873406204	village	25.31052	88.86576		Harigram						
+15928099016	village	25.37695	88.26597		Harirampur						
+982947912	village	25.67953	88.21686		Hemtabad						
+28105619940	village	25.45405	88.17509		Itahar						
+53337691136	village	25.29018	88.13782		Jagadal						
+53337691140	village	25.28490	88.11911		Jayahat						
+39432024504	village	25.93024	88.04589		Jinnatpur						
+39432024500	village	25.91066	88.07595		Kadarganj						
+19842478208	village	25.63706	88.32810		Kaliyaganj						
+39432024508	village	25.92180	88.03524		Kalugoan						
+39416348960	village	25.29527	88.48383		Kardaha						
+15873406196	village	25.32195	88.86542		Karmalpur						
+15928613400	village	25.42506	88.08970		Kharba			Q6400593	en:Kharba		
+53337691100	village	25.30896	88.24759		Khorna (H)						
+53337691088	village	25.32075	88.21584		Kochpara (H)						
+15928099008	village	25.33671	88.31817		Kokil						
+15928098832	village	25.36295	88.36123		Krishnapur						
+15928494692	village	25.21334	88.06345		Kumargan						
+982942792	village	25.52553	88.36751		Kushmandi						
+53337691120	village	25.30430	88.13833		Maghiapara						
+15928099352	village	25.25006	88.25140		Mahanagar						
+28627445208	village	25.32936	88.02057		Malatipur						
+53337691112	village	25.30042	88.26399		Mulahat (H)						
+53337691124	village	25.30353	88.14468		Nahanipur						
+53337691116	village	25.30430	88.12700		Panchadebati						
+982929620	village	25.33276	88.76432		Patiram						
+39432024488	village	25.92043	88.07971		Pouti						
+28627399756	village	25.14136	88.01577		Pukhuria						
+15928099012	village	25.34984	88.29335		Pundari						
+48302738120	village	25.78630	88.03146		Purba Mohanpur						
+48302761916	village	25.84807	88.03861		Rasakhowa						
+15928494704	village	25.27817	88.00934		Samsi						
+53337691144	village	25.28180	88.13541		Sarishatuli						
+53337691156	village	25.26938	88.13353		Shasan						
+53337691108	village	25.30686	88.26047		Simuldanga (H)						
+28106350104	village	25.30776	88.57085		Tapan						
+53337691104	village	25.29848	88.25626		Tiabari (H)						
+39432024484	village	25.93292	88.08186		Tilan Muslimpara						
+9729389500	village	25.17936	88.70425		আগ্রাদ্বিগুন	Agradigun					

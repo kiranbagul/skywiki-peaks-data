@@ -1,0 +1,964 @@
+osm_id	kind	lat	lon	ele_m	name	name_en	alt_names	wikidata	wikipedia	prominence_m	range
+31515326728	peak	20.33086	82.45080	1006	Barepāt Dongar	Barepat Dongar					
+5876400240	peak	20.89881	82.88321	990	Gandhamardhan hill			Q5520650	en:Gandhamardhan hills		
+31716403884	peak	20.24908	82.46895	989	Māhul Dongri	Mahul Dongri					
+31655908164	peak	20.46415	82.50838	932	Chaura Dongar						
+32042832028	peak	20.13336	82.77110	925	Chaora Dongar						
+31655090516	peak	20.50548	82.39703	881	Supkon Dongar						
+31913032740	peak	20.17735	82.42264	877	Bolki Dongri						
+31515326724	peak	20.34660	82.48458	848	Deo Dongri						
+31655090528	peak	20.56772	82.37044	827	Mahua Dongri						
+32663007656	peak	20.93204	82.92495	822	Singa Dongar						
+31655090524	peak	20.56333	82.39536	801	Gosain Dongri						
+31655090636	peak	20.63306	82.42230	791	Solhan Dongar						
+31655908172	peak	20.57416	82.50721	784	Deol Pagār	Deol Pagar					
+31655908168	peak	20.52529	82.51031	780	Gharisil Pathār	Gharisil Pathar					
+31654518360	peak	20.69075	82.49466	765	Mānikgarh Parbat	Manikgarh Parbat					
+31655090644	peak	20.62280	82.39117	737	Kodāl Dongar	Kodal Dongar					
+31515326720	peak	20.37597	82.56251	730	Guru Dongar						
+31654518364	peak	20.69710	82.48664	727	Burhārās Parbat	Burharas Parbat					
+31655090640	peak	20.61069	82.37575	716	Deota Dongri						
+31655090628	peak	20.59344	82.36646	676	Chendra Dongri						
+32039125472	peak	20.14850	82.73449	652	Bāgdeo Dongri	Bagdeo Dongri					
+31714987040	peak	20.45760	82.56879	627	Pāti Dongar	Pati Dongar					
+31716423160	peak	20.41965	82.69250	617	Chāndil Pahār	Chandil Pahar					
+31600567860	peak	20.79528	82.37118	615	Musrangi Dongar						
+31515326716	peak	20.37533	82.60124	611	Bājni Dongar	Bajni Dongar					
+31914130220	peak	20.05294	82.42988	560	Arkholi Pahār	Arkholi Pahar					
+31913610556	peak	20.06012	82.39506	542	Bhanes Pahār	Bhanes Pahar					
+32043677644	peak	20.20925	82.72686	542	Cholmachi Dongar						
+32149393572	peak	20.23208	82.83217	527	Khāsbāl Dongri						
+31671270592	peak	20.74040	82.56485	522	Ghochki Dongar						
+31601453964	peak	20.69228	82.39277	517	Rānīmai Rock	Ranimai Rock					
+31600910020	peak	20.77330	82.35743	510	Behrāni Dongar	Behrani Dongar					
+31704638996	peak	20.50578	82.61680	494	Gaijhar Pahār	Gaijhar Pahar					
+31601299584	peak	20.75258	82.40038	442	Supāli Dongar	Supali Dongar					
+31425602500	peak	20.87983	82.97405		Bakhll Dongar						
+31779606936	peak	20.29118	82.55148		Guru Dongar						
+32043677648	peak	20.18272	82.69592		Kachki Dongri						
+32064090672	peak	20.23935	82.71296		Kudāl Dongar	Kudal Dongar					
+31655090520	peak	20.55328	82.36463		Panr Dongri						
+31655090512	peak	20.51279	82.41649		Rās Dongri	Ras Dongri					
+32590131748	peak	20.75292	82.74010		Satbeni Pahār	Satbeni Pahar					
+31611580068	peak	20.79465	82.66710		Āra Dongar	Ara Dongar					
+31704384008	pass	20.49543	82.55573		Bhainsāghāti Pass	Bhainsaghati Pass					
+31716403888	pass	20.25869	82.46387		Tāngigota Pass	Tangigota Pass					
+31654871132	spring	20.65727	82.48762		Chandrasil Springs						
+31716783280	spring	20.25153	82.52946		Patālganga Spring	Patalganga Spring					
+31515326732	waterfall	20.35688	82.45269	662	Parewadara Falls						
+31515343188	waterfall	20.38222	82.45924	524	Bhātadara Falls	Bhatadara Falls					
+31515326736	waterfall	20.41992	82.46417	481	Kawaldara Falls						
+31655147344	waterfall	20.61444	82.47108		Beniadhas Falls						
+31601298716	waterfall	20.66706	82.43948		Gaidhas Falls						
+11047182704	waterfall	20.64529	82.46183		Kharaldhas Falls						
+2443422609	lake	20.04750	82.65771		Brahmanpada Badbandh						
+32149728452	village	20.19630	82.81091		Abhiraranpur		Artatranapur				
+31704845604	village	20.49253	82.63421		Agren	Agrayan	Agrāyan				
+31992023412	village	20.02304	82.52015		Akhadabhata						
+31600687768	village	20.81070	82.40220		Amanara	Amanala	Āmānāla				
+5876400144	village	20.89764	82.95327		Amarakhol		Amarākhol;Amrakhol				
+5876400148	village	20.76516	82.76651		Ambabahal						
+31789198688	village	20.24381	82.59746		Ambaguda						
+31779699860	village	20.33517	82.62194		Amera						
+31913666032	village	20.13809	82.38998		Amli						
+31592037088	village	20.92087	82.54665		Amlidādar	Amlidadar					
+32093018888	village	20.33282	82.84148		Amlāpāli	Amlapali	Amalapali				
+32478662432	village	20.99778	82.81284		Amthi						
+32554949048	village	20.98758	82.79748		Anadibahal		Amādibahāl;Amadibahal				
+32149691080	village	20.24108	82.79996		Anchalpur						
+31704845628	village	20.54333	82.70296		Anurūpgarh	Anurupgarh	Anupgarh				
+31823879868	village	20.18575	82.59150		Aolābhāta	Aolabhata	Ainlabhata				
+31779699880	village	20.29473	82.60366		Aonlābhāta	Aonlabhata					
+32093018896	village	20.32278	82.81511		Aoreda		Arada;Areda				
+31790308756	village	20.20429	82.59807		Arjunāpāra	Arjunapara					
+31929383472	village	20.15160	82.52009		Armela						
+31592944772	village	20.81115	82.63904		Aurājoba	Aurajoba	Anlajuba				
+31823879896	village	20.14514	82.61599		Babebir						
+31434873044	village	20.74104	82.84892		Badgurjibhata						
+31781590124	village	20.33498	82.65231		Badiamura						
+31992323136	village	20.05022	82.60246		Badibahāl	Badibahal					
+32149393576	village	20.24344	82.82842		Bahalpadar						
+31715745880	village	20.44164	82.68582		Bahābal	Bahabal					
+31929585032	village	20.11509	82.51360		Baijalpur						
+31789198704	village	20.22108	82.61443		Baklikhunti		Bakulikhunti				
+31716956164	village	20.42713	82.61526		Balda		Bolda				
+31592037096	village	20.91528	82.56255		Baloda						
+32016785896	village	20.02509	82.63334		Bamnīgura	Bamnigura	Brahmaniguda				
+32675595464	village	20.96477	82.92946		Banamāl	Banamal	Banmal				
+31315277544	village	20.80997	82.94333		Banjīpāli	Banjipali					
+31600395284	village	20.88150	82.49987		Banka						
+31592603580	village	20.88097	82.67735		Banwāpāra	Banwapara					
+32076327492	village	20.37725	82.68397		Bar Mahesar		Badmaheswar				
+31704845660	village	20.52544	82.60819		Barandāpāt	Barandapat					
+31783558956	village	20.22571	82.55093		Barbhāta	Barbhata					
+31823982524	village	20.16915	82.59692		Barbhāta	Barbhata					
+31715566716	village	20.45377	82.65642		Barchhapar		Bodachhapar				
+32755422336	village	20.87696	82.98944		Bardhāpāli	Bardhapali	Baradapali;Bardapali				
+982750796	village	20.24405	82.20912		Bardula						
+32091459008	village	20.36680	82.80701		Baresbahal		Baresbahali				
+31823712728	village	20.12151	82.67944		Bargaon						
+32076665160	village	20.34320	82.68855		Bargaon						
+31592037064	village	20.90694	82.61383		Barhābhāta	Barhabhata					
+31671699916	village	20.75385	82.69166		Barkimahul						
+31704366408	village	20.54212	82.55448		Barkot						
+32093018892	village	20.33895	82.82061		Barmūla	Barmula	Badamula;Badmula				
+32030599588	village	20.07079	82.70838		Barpadar						
+32077902816	village	20.32988	82.73476		Barpadar						
+32589930820	village	20.76811	82.70711		Barparia		Baraparlia;Barapalia				
+32588522696	village	20.89406	82.74589		Barpāli	Barpali					
+31823879900	village	20.14376	82.63370		Bartansīl	Bartansil					
+32588921984	village	20.84453	82.74794		Bartunda		Bartund				
+31704366412	village	20.54127	82.56844		Batibahāl	Batibahal					
+5876400164	village	20.89049	82.93865		Batipathar		Balipathar				
+5876400172	village	20.79273	82.78327		Beherapani						
+31592037084	village	20.91754	82.53356		Beherādih	Beheradih	Beheradihi				
+31672100320	village	20.63086	82.54337		Belardona		Belardana				
+31714987012	village	20.45868	82.62382		Belgaon						
+28588218560	village	20.58900	82.97292		Belpāra	Belpara	Belapāra;Belapara				
+31823266868	village	20.21944	82.66681		Belpāra	Belpara	Belpada				
+31672802444	village	20.67068	82.63716		Belpātipāra	Belpatipara					
+32686680232	village	20.97410	82.95785		Bhagatour		Bhagatpur				
+31578905056	village	20.81622	82.48288		Bhainsmuri		Bhinsmundi				
+31589610500	village	20.94990	82.56874		Bhainsmuri		Bhusri;Bhusudi				
+31716494652	village	20.28391	82.50994		Bhainsādāni	Bhainsadani					
+31592037048	village	20.89626	82.55958		Bhainsātāl	Bhainsatal					
+31601782044	village	20.77770	82.45026		Bhaira		Bhera				
+32064170044	village	20.23031	82.72516		Bhairajpur		Bhaerajpur				
+31011244712	village	20.74729	82.35608		Bhaisadadar		Bhinsadadar				
+32092103276	village	20.32431	82.77052		Bhaludungari		Bhaludungri;Bhaludongri				
+31592037052	village	20.90299	82.56664		Bhandārpuri	Bhandarpuri					
+5875462148	village	20.93058	82.85322		Bhankhoti		Bhanakhuti				
+31654870792	village	20.64693	82.40802		Bhaosil						
+31601782228	village	20.70488	82.41954		Bharuamunda	Bharuamura					
+31704845620	village	20.50588	82.70306		Bharuamunda						
+32030019596	village	20.06493	82.70131		Bharuamura		Bharuamunda				
+31704845656	village	20.52930	82.64134		Bhela		Bhella				
+32589277568	village	20.81274	82.73631		Bheluamūnda	Bheluamunda	Bheruamunda;Beruamunda				
+32675403864	village	20.96340	82.89311		Bhengārājpur	Bhengarajpur					
+31564743796	village	20.83266	82.53788		Bhera	Bhaira					
+32063799468	village	20.21719	82.74200		Bhimakhol						
+31716783260	village	20.41221	82.55582		Bhoipāni	Bhoipani	Bhuinpani				
+31823982528	village	20.18283	82.57316		Bhoipāra	Bhoipara					
+32091849744	village	20.33404	82.76610		Bhojapur		Bhojpur				
+31671270524	village	20.74284	82.57178		Bhojpurghati						
+31589610508	village	20.92445	82.60865		Bhotha						
+31601453952	village	20.70005	82.40366		Bhotha						
+32574826504	village	20.96039	82.71944		Bhubneshwarpur		Bhubaneswarpur;Bhubeneshwarpur				
+32608072828	village	20.83711	82.76143		Bhuikhār	Bhuikhar	Bhuinkhar				
+5910384836	village	20.95770	82.89072		Bhuliabandh						
+32091459016	village	20.36185	82.78889		Bhuliasikuan		Sikwa;Sikuan				
+31914165460	village	20.07736	82.49301		Bhuliābhāta	Bhuliabhata					
+31671431544	village	20.73643	82.61035		Bhurka Dhora		Bhurkadodha				
+5876400184	village	20.83790	82.88956		Bhursibanji						
+31673240144	village	20.66394	82.70010		Bhursipāli	Bhursipali					
+31673240152	village	20.63027	82.64229		Bhurāmura	Bhuramura					
+32588765072	village	20.85909	82.69832		Bhutamunda		Bhutmunda				
+31552322428	village	20.83370	82.49509		Bhājipāla	Bhajipala					
+32064170048	village	20.24105	82.73391		Bhāludongri	Bhaludongri	Bhalundungari				
+31592037056	village	20.89956	82.60598		Bhālukona	Bhalukona					
+31672100332	village	20.65944	82.54510		Bhālukona	Bhalukona					
+31589610540	village	20.92835	82.66216		Bhānpur	Bhanpur					
+31914130196	village	20.09268	82.44377		Bhātapāni	Bhatapani					
+32091203492	village	20.24722	82.76276		Bichhanapali		Bichhāpāli				
+32088739692	village	20.28693	82.74808		Bijepur						
+32064091980	village	20.23423	82.69695		Bikrampur						
+31715566728	village	20.46673	82.67346		Bilanjor		Bilienjore				
+982757060	village	20.48139	82.18205		Bindra Nawagarh						
+32076665156	village	20.34605	82.69984		Bindrābahāl	Bindrabahal	Bendrabahal				
+31715614744	village	20.48403	82.65766		Biranpadar		Birunpadar				
+32064170056	village	20.25863	82.72545		Birighāt	Birighat					
+31592037100	village	20.91469	82.59726		Biromāl	Biromal					
+31704366404	village	20.53084	82.56891		Bisibahāl	Bisibahal	Bishibahal				
+31589610580	village	20.98458	82.62486		Bisora		Bishora				
+31704845624	village	20.51416	82.68099		Biswanāthpur	Biswanathpur					
+32092978624	village	20.25913	82.79804		Boddohal		Badadohel;Baddohel				
+28588312212	village	20.24707	82.57222		Boden		Boran				
+31789198696	village	20.23476	82.61278		Bodlapāra	Bodlapara					
+31592603556	village	20.87329	82.60766		Boirbhādi	Boirbhadi					
+31671699912	village	20.74167	82.67613		Bongāmura	Bongamura					
+31671382332	village	20.70000	82.61519		Borpadar						
+5876400188	village	20.94238	82.94959		Borāsāmbar	Borasambar					
+31783558952	village	20.22177	82.54475		Boīrgaon	Boirgaon					
+5876400196	village	20.87275	82.90822		Brahmani						
+31600689336	village	20.84584	82.37502		Brahmani	Bamhni					
+27116100936	village	20.04604	82.65652		Brahmanpada	Bamhanpara	Bāmhanpāra				
+5876400200	village	20.82246	82.76835		Brahmantal		Brāhmantāl				
+32609212648	village	20.94324	82.76469		Brāmandihi	Bramandihi	Brahmandihi				
+31703181872	village	20.58716	82.67138		Budhikomna	Burhikamna	Burhi Komna				
+31592037076	village	20.90968	82.54568		Budhipali	Burhipali	Burhipāli				
+31789198720	village	20.22817	82.59023		Budīpadar	Budipadar					
+31611580080	village	20.84316	82.68400		Buheldihi						
+31782036136	village	20.30407	82.66622		Burhāpāra	Burhapara					
+5876400208	village	20.87865	82.94209		Buromal						
+31823879904	village	20.13201	82.67604		Butpāli	Butpali	Botopali				
+32609212636	village	20.91298	82.78241		Butrākhamar	Butrakhamar	Buturakhamar				
+31673240140	village	20.66074	82.68571		Bābupāli	Babupali					
+31672802436	village	20.65459	82.64564		Bābīghāti	Babighati	Balipati				
+32092372816	village	20.31589	82.78574		Bādi	Badi					
+5876400160	village	20.84310	82.77321		Bādibahāl	Badibahal					
+31779699888	village	20.30901	82.59534		Bāgbahāl	Bagbahal					
+31592603592	village	20.90057	82.68255		Bāggora	Baggora					
+31783558928	village	20.21851	82.51254		Bāglor	Baglor	Baglore				
+31672133140	village	20.66993	82.55981		Bāgmura	Bagmura	Bagmunda				
+31704845640	village	20.51391	82.65212		Bāgmura	Bagmura	Baghamunda				
+31779699876	village	20.30199	82.62050		Bājibahāl	Bajibahal	Banjibahal				
+31672100316	village	20.63343	82.55912		Bāl Khamār	Bal Khamar	Balikhamar				
+31704845652	village	20.53102	82.64570		Bāmhanpadar	Bamhanpadar					
+32149393568	village	20.22302	82.84949		Bānkapur		Bankapur				
+31783558936	village	20.23566	82.50173		Bānpāra	Banpara					
+32042950580	village	20.11386	82.81103		Bāranjhor						
+31589610556	village	20.96544	82.59867		Bāwankera	Bawankera	Babankera				
+31783207716	village	20.25052	82.58451		Bīnāpur	Binapur	Binopur				
+31783207708	village	20.23640	82.57404		Bīriskela	Biriskela	Bireskela				
+5876400216	village	20.88830	82.95642		Chabribhala						
+32030599584	village	20.08528	82.71591		Chachrābhāta	Chachrabhata	Chacharabhata				
+32076845616	village	20.31834	82.72513		Chalanpāra	Chalanpara	Chalanpada				
+32030599580	village	20.09890	82.71509		Chalna		Chalana				
+32093018880	village	20.30054	82.85002		Chanatamal		Chanutmal				
+31671699884	village	20.70405	82.65622		Chancharajharan		Chacharairan				
+31716783272	village	20.25570	82.52907		Chandargiri						
+32149393580	village	20.24506	82.84388		Chandel						
+31599613820	village	20.86334	82.55516		Chanābera	Chanabera	Chanabeda				
+32091271832	village	20.33019	82.75015		Chanābera	Chanabera	Chanabeda				
+31671270576	village	20.76972	82.67036		Chanāmura	Chanamura	Chanmunda				
+32038287500	village	20.09074	82.76623		Charpali		Chārpāli				
+32149728464	village	20.20508	82.83350		Chatrabhāta		Chancharabhata				
+31978050760	village	20.10630	82.61972		Chatīāgura	Chatiagura	Chatiaguda				
+32042950592	village	20.11079	82.77194		Chaunra		Chaora;Choura				
+31656361792	village	20.53620	82.53775		Cherechankhol		Cherechuan				
+32588908316	village	20.84069	82.73105		Cherengājhānj	Cherengajhanj	Cherangajhang;Cherangajhanj				
+5876400224	village	20.84956	82.87407		Chhanchanabahali						
+32091849740	village	20.33700	82.78756		Chhata						
+32687596088	village	20.94491	82.75771		Chhatgaon		Chhatagaon;Chhetgaon				
+31704845648	village	20.52279	82.63223		Chhatriapāra	Chhatriapara					
+31611580060	village	20.77661	82.60510		Chherilenri		Chhelilendi				
+32589454808	village	20.79597	82.71352		Chhindekelai		Chhindeikela;Chhindekalai				
+31592603596	village	20.90733	82.66873		Chhindpāni	Chhindpani					
+31671431540	village	20.73095	82.63229		Chhindpāni	Chhindpani	Chindapani				
+31600395248	village	20.86330	82.39772		Chhotkendubahara						
+31601782220	village	20.69305	82.41549		Chhotlodra						
+31716783264	village	20.38385	82.54488		Chhuipāni	Chhuipani					
+31714987048	village	20.49456	82.59829		Chhāta	Chhata					
+31716403880	village	20.22391	82.43649		Chhātapāni	Chhatapani					
+32091195868	village	20.26394	82.75724		Chicher		Chichar				
+31592603600	village	20.91456	82.64717		Chichripāni	Chichripani	Chichiripani				
+32077902824	village	20.29748	82.72875		Chindagura		Chindaguda				
+31589610560	village	20.96515	82.57575		Chingrāsarār	Chingrasarar	Chingrasara				
+31716494656	village	20.27175	82.51399		Chiprikhol						
+31602033712	village	20.78036	82.47487		Chipājhar	Chipajhar					
+31913666024	village	20.10408	82.41027		Chitārāma	Chitarama					
+31671270548	village	20.71177	82.57912		Chohakpāra	Chohakpara	Chahakopada;Chowkpada				
+32574830680	village	20.89801	82.70642		Chuharipāra	Chuharipara					
+31589610544	village	20.96569	82.67798		Chuhura						
+31592639264	village	20.88732	82.59573		Chuhuri		Darripāli;Darripali;Darlipali ORF Chuhuri				
+32687321036	village	20.98939	82.81634		Chuhāpāli	Chuhapali					
+31601299576	village	20.73775	82.39319		Chulhābhāt	Chulhabhat	Chulabhat				
+32149691076	village	20.24962	82.82138		Chāndgīri	Chandgiri	Chandagiri				
+31716423144	village	20.39063	82.70592		Chāndopala	Chandopala					
+31671270564	village	20.74700	82.61903		Chārgharia	Chargharia					
+31783558932	village	20.22957	82.50095		Chīkhalchua	Chikhalchua	Chikalchuan				
+31914165456	village	20.06560	82.49594		Dabhra		Dabda;Dauda				
+32043828088	village	20.21584	82.71504		Dabri						
+31600687764	village	20.81556	82.38190		Daldali						
+31671270536	village	20.70324	82.59401		Daldali						
+31600567868	village	20.79673	82.35817		Dalipathna		Dalipakhan				
+31781590128	village	20.33250	82.67032		Damjhar		Domjhar				
+32662769760	village	20.90439	82.81951		Dandapat		Dandpat				
+31780044984	village	20.39028	82.63984		Dargaon						
+32077741908	village	20.31004	82.71448		Darlipāra	Darlipara	Darlipada;Darlipali;Darlipāli				
+31783558944	village	20.21353	82.54790		Darlīpāra	Darlipara					
+31980845384	village	20.08720	82.56238		Darlīpāra	Darlipara	Darlipada				
+31592944780	village	20.82616	82.62854		Darrimunda		Darlimunda				
+31592639260	village	20.89830	82.58319		Darrinawāpāra	Darrinawapara	DarliNuapada				
+31703553160	village	20.61892	82.56823		Darripāra	Darripara	Darlipada				
+31992023416	village	20.02640	82.54287		Darripāra	Darripara	Darlipada;Baddarlipada				
+31589610564	village	20.97376	82.58870		Datto		Doto				
+31779699864	village	20.31879	82.62623		Debri		Dabri				
+31671699876	village	20.69079	82.68916		Dedenga						
+31980704500	village	20.06537	82.59559		Dengmācha	Dengmacha					
+32076545676	village	20.36072	82.70146		Deobahāl	Deobahal	Debahal				
+31714987032	village	20.44483	82.58011		Deodarha		Deodarah				
+31655259472	village	20.60672	82.42939		Deosil						
+31600910012	village	20.76862	82.40751		Dhajābhāta	Dhajabhata	Dhwajabhata				
+31783558948	village	20.21630	82.55545		Dhamnāpāra	Dhamnapara	Dhamanpada				
+31315277540	village	20.79694	82.92877		Dhandāmunda	Dhandamunda					
+31589610552	village	20.96054	82.62889		Dhanora						
+31601299572	village	20.73233	82.41783		Dharambandha						
+31672651488	village	20.66293	82.59793		Dharampur						
+31716423152	village	20.40379	82.68484		Dharamsāgar	Dharamsagar	Daramsagar				
+31823879888	village	20.13771	82.59811		Dharnīmāl	Dharnimal					
+5876400228	village	20.89357	82.98030		Dhaulibahal		Dhulibahāl				
+31714987036	village	20.47488	82.57644		Dhaurābhāta	Dhaurabhata	Dhanrabhata				
+31655428584	village	20.53963	82.40626		Dhekunpani						
+32576193628	village	20.88112	82.68811		Dhenkimunda						
+31716494644	village	20.27245	82.53105		Dhobai		Dhobei				
+31716403908	village	20.32457	82.47129		Dhobghāt	Dhobghat					
+32149691072	village	20.23740	82.77784		Dhoksar		Dhanksar				
+32043516032	village	20.16598	82.71622		Dhonrāpāra	Dhonrapara					
+31929269396	village	20.16961	82.53870		Dhugīāmura	Dhugiamura	Dhingiamunda;Dhungiamunda				
+31589610504	village	20.91691	82.61831		Dhumābhāta	Dhumabhata					
+31703181876	village	20.59223	82.65920		Dhumābhāta	Dhumabhata					
+31992029716	village	20.03497	82.55361		Dhungiamunda		Dhingiamunda				
+32037812456	village	20.07411	82.75961		Dhungiamunda		Dhingiamunda;Dhingiamura				
+31655363572	village	20.60090	82.47967		Dhākali	Dhakali					
+31611580036	village	20.75854	82.55641		Dhāmanpuri	Dhamanpuri					
+31914130208	village	20.13306	82.45069		Dhāngritāl	Dhangrital					
+32589148540	village	20.82177	82.69849		Dhārol	Dharol					
+31671270528	village	20.67934	82.55279		Diyāmura	Diyamura	Diamunda;Diyamunda				
+31704312288	village	20.56982	82.66140		Dohalpāra	Dohalpara	Dohelpada				
+32149393564	village	20.23446	82.85206		Dohelpada						
+31823879876	village	20.16601	82.59723		Dohnapāli	Dohnapali	Dahanapali				
+31914165452	village	20.06190	82.51338		Dongargaon		Dangargaon				
+31977832896	village	20.09261	82.62839		Dongargaon		Dangargaon				
+31703181856	village	20.57567	82.68346		Dongripāli	Dongripali	Dungripali				
+32686887716	village	20.97859	82.95053		Dongripāli	Dongripali					
+31992365140	village	20.05439	82.60269		Dongrīgura	Dongrigura	Dangriguda				
+31930649412	village	20.11341	82.58436		Dongrīmunda	Dongrimunda					
+31783043052	village	20.26779	82.57911		Donrebasa						
+31714987056	village	20.50562	82.58049		Dorlāmura	Dorlamura	Dhorlamunda				
+31823607240	village	20.17287	82.63711		Doto		Dotto				
+32589454800	village	20.78932	82.73826		Dudkijharia						
+31914464436	village	20.11343	82.48436		Dumarbahal		Dumerbahal				
+31715566724	village	20.46248	82.65895		Dumarbahāl	Dumarbahal	Dumerbahal				
+32076761548	village	20.32641	82.71246		Dumarbahāl	Dumarbahal	Dumerbahal				
+32588765068	village	20.85275	82.71337		Dumarbahāl	Dumarbahal	Dumerbahal				
+31600395308	village	20.90706	82.51694		Dumardihi						
+31671699904	village	20.72682	82.69566		Dumardihi						
+32064291192	village	20.27689	82.69089		Dumarjor		Dumerjore;Dumerjor				
+31672218016	village	20.62651	82.57345		Dumarpāni	Dumarpani	Dumerpani				
+31823607224	village	20.17075	82.63323		Dumerpadar						
+31552322444	village	20.85334	82.50271		Dumerpani		Dumarpāni				
+31656588340	village	20.42997	82.56028		Dunda Āma	Dunda Ama					
+32609212632	village	20.91130	82.79329		Dungripali		Dunguripali				
+5910384932	village	20.89731	82.82580		Durgapali		Durgapāli				
+31780044988	village	20.36755	82.63669		Durkapāra	Durkapara					
+31782036132	village	20.29678	82.64390		Durkāmura	Durkamura	Durkamunda (KH)				
+32088734400	village	20.23413	82.74830		Duājhar	Duajhar					
+31703251272	village	20.65056	82.70613		Dābri	Dabri					
+31592944764	village	20.85893	82.64933		Dādargaon	Dadargaon					
+32077902828	village	20.29925	82.72944		Dāmāpāla	Damapala					
+31703251264	village	20.63080	82.67741		Dānujhola	Danujhola	Danojhola				
+31611580040	village	20.77529	82.53029		Dīwānmura	Diwanmura	Dianmunda				
+31600395152	village	20.88014	82.35806		Farfod		Forfouj				
+32687321032	village	20.97711	82.85661		Fraserpur		Frezerpur;Frejarpur				
+31655904972	village	20.54454	82.51198		Gadgada						
+32609082524	village	20.87752	82.75042		Gadgaon						
+31930823240	village	20.10078	82.60764		Gadramāl	Gadramal					
+32064170052	village	20.24935	82.72828		Gadāpadar	Gadapadar					
+31589610520	village	20.94262	82.60157		Gaherendihi		Gerendihi				
+31672651484	village	20.65953	82.61427		Gaherāpadar	Gaherapadar	Gohirapadar				
+31704845608	village	20.51093	82.62954		Gaijhar		Goijore				
+31348762592	village	20.72212	82.94147		Gambhāri	Gambhari					
+32038790968	village	20.14507	82.68054		Gamhargura		Gambhariguda				
+32030339136	village	20.05007	82.70258		Gamārgura	Gamargura					
+32038838832	village	20.13414	82.69244		Gandābahāli	Gandabahali					
+31703251252	village	20.62749	82.72897		Gania						
+31703393928	village	20.59235	82.62552		Ganiari		Ganiary				
+32590131764	village	20.73996	82.69877		Ganjādābar	Ganjadabar					
+31672802452	village	20.68921	82.64083		Gargarbahāl	Gargarbahal	Gadgadbahli				
+31655853392	village	20.50531	82.46411		Garhbhāta	Garhbhata					
+31564683424	village	20.80956	82.51638		Garhtor						
+32077902808	village	20.29888	82.74466		Garrāmura	Garramura	Gadaramunda;Gadramunda				
+5876400244	village	20.83178	82.76816		Gaupapur						
+32663063280	village	20.91106	82.82340		Georgegarh		Deorgegarh				
+32076568504	village	20.35704	82.67666		Ghardhara						
+31703553156	village	20.61379	82.58806		Ghatmāl	Ghatmal					
+31704312276	village	20.53205	82.66681		Ghorsar		Ghotsar				
+31789198724	village	20.20129	82.58686		Ghotguda						
+31789198728	village	20.20801	82.58068		Ghotgura		Ghantiguda				
+32018209116	village	20.09668	82.70036		Ghotgura		Ghotuguda;Ghantiguda				
+31434772468	village	20.73548	82.83373		Ghunsar						
+31914130204	village	20.12056	82.44580		Ghātmāl	Ghatmal					
+32037844584	village	20.09274	82.75481		Gidhamal		Gidmal				
+31600687772	village	20.82875	82.35206		Gidhnipāni	Gidhnipani	Gidhinipani				
+31714987052	village	20.49332	82.57972		Girijor						
+31611580028	village	20.71899	82.54335		Gobra		Gobara				
+31655319456	village	20.57320	82.48727		Godma						
+31978129724	village	20.08077	82.64304		Godāl	Godal					
+32686954012	village	20.98196	82.97107		Goebahali		Goibahali				
+31779699868	village	20.32008	82.59863		Goherāpadar	Goherapadar					
+31992520740	village	20.02940	82.59035		Gohrāpadar	Gohrapadar					
+32151012120	village	20.32628	82.72614		Goimundi						
+28588330124	village	20.05740	82.78913		Golamunda			Q5578381			
+31611580016	village	20.70263	82.51204		Golāband	Golaband	Golabandh				
+31783043060	village	20.27077	82.59877		Golābhāta	Golabhata					
+32686515952	village	20.97601	82.97864		Gondpali		Gandpali				
+31991203036	village	20.08266	82.54320		Gondpāra	Gondpara					
+32088446788	village	20.26588	82.73480		Gordhāpadar	Gordhapadar	Godadhapadar;Goddhuapadar				
+31930162264	village	20.11870	82.53010		Gorla		Garla				
+31564743784	village	20.81846	82.56255		Gorphula		Godfulla				
+31599613804	village	20.87171	82.50096		Gotma						
+32030411728	village	20.05699	82.69097		Govindapur		Gobindpur;Govindpur				
+31929354976	village	20.14770	82.53636		Govindpur		Gobindpur				
+32687596092	village	20.95675	82.76179		Guchhāpāli	Guchhapali	Ghuchapali				
+31978297012	village	20.08667	82.58976		Guchāgura	Guchagura	Ghuchaguda				
+31823607252	village	20.17126	82.67034		Gumābahāl	Gumabahal					
+32088739688	village	20.24121	82.74923		Gurbheli		Gudabheli				
+31704312280	village	20.54346	82.66398		Gurmājor	Gurmajor					
+32149691084	village	20.24853	82.78994		Gurtola		Godatala;Godtala				
+31611580092	village	20.81770	82.66347		Gurujhar						
+31600395252	village	20.85042	82.41134		Gurujibhāta	Gurujibhata					
+31611580076	village	20.84148	82.66669		Gurujibhāta	Gurujibhata					
+5876400248	village	20.90145	82.79894		Gurunda		Goranda				
+31703251268	village	20.63620	82.69868		Gānrāmer	Ganramer	Gandamer				
+31655935612	village	20.53162	82.43568		Gātibera	Gatibera	Gatibeda				
+31670964216	village	20.61372	82.51816		Halbāpāli	Halbapali	Haluapali				
+31552322440	village	20.83879	82.47645		Haldi	Hardi					
+32038871416	village	20.01978	82.67260		Haldīkhol	Haldikhol					
+31991429404	village	20.07442	82.56293		Haldīmura	Haldimura	Haldimunda				
+31564743788	village	20.82173	82.55151		Hanspuri						
+5876400256	village	20.87396	82.93287		Hanupali						
+32686679540	village	20.96258	82.97199		Hardātāl	Hardatal	Haridatal				
+31578905040	village	20.80557	82.48852		Harnāmura	Harnamura	Hernamunda				
+32037791084	village	20.09815	82.74361		Hathbandha		Hatibandha				
+32687596104	village	20.96020	82.82580		Hirapur						
+31929941016	village	20.14687	82.55334		Hirāpur	Hirapur					
+31672218004	village	20.64149	82.58377		Hāthisar	Hathisar	Hatisara				
+31703393920	village	20.59441	82.58341		Inchhāpur	Inchhapur	Ichhapur				
+31703393924	village	20.58687	82.60968		Jadamunda	Jaramura	Jarāmura				
+31703543944	village	20.54643	82.68028		Jagannāthpāli	Jagannathpali					
+31978050228	village	20.09909	82.63755		Jagānpadar	Jaganpadar	Jogenpadar				
+31823266856	village	20.20018	82.64016		Jaibahāl	Jaibahal	Jayabahal				
+5876400264	village	20.88583	82.99136		Jaipur		Jaypur;Jayapur				
+31703181860	village	20.57113	82.66667		Jalan Kata		Jalamkata				
+32590131772	village	20.75445	82.71602		Jalgarh						
+31929509584	village	20.16568	82.54705		Jaljalīpāra	Jaljalipara					
+31655261564	village	20.63686	82.46791		Jalmari		Jalmadhai;Jalamadai				
+5876400268	village	20.79037	82.81973		Jamunapali						
+31704312272	village	20.54864	82.61542		Jandhramunda	Jorhramura	Jorhrāmura;Jodharamunda				
+31592037072	village	20.90611	82.54213		Jangula						
+31589610536	village	20.94391	82.66392		Jaochua						
+31600395272	village	20.81176	82.43628		Jarhidihi						
+32030411720	village	20.05579	82.71172		Jarālpadar	Jaralpadar	Jarelpadar				
+31672802440	village	20.64389	82.63433		Jatgarh						
+31592037080	village	20.91369	82.53298		Jenjra		Jenjera				
+31703543952	village	20.56022	82.66760		Jethupāli	Jethupali					
+31704845672	village	20.52102	82.59320		Jhagrāhi	Jhagrahi					
+32042950588	village	20.11506	82.78546		Jhankarguda						
+5910384960	village	20.95064	82.85755		Jharmunda						
+31716956160	village	20.43070	82.58401		Jharnāmāl	Jharnamal					
+32687048076	village	20.97963	82.89549		Jhengnadihi		Jhengandihi				
+32091446548	village	20.34387	82.75996		Jhidiridhoda		Jhithridoda				
+31602308436	village	20.78299	82.52015		Jhilmila						
+31672100336	village	20.67446	82.54211		Jhipābahāl	Jhipabahal					
+31789198732	village	20.20001	82.57333		Jhirnikhol						
+32574830688	village	20.91160	82.73735		Jhitaki		Jhitiki				
+31589610588	village	20.99250	82.60822		Jhitki						
+31992412100	village	20.01852	82.61652		Jholanbar		Jhulenbar				
+32076327480	village	20.37750	82.71926		Jholpathar						
+31611580096	village	20.77521	82.64783		Jhājhimura	Jhajhimura					
+31599613828	village	20.85230	82.58245		Jhālbahāl	Jhalbahal					
+31716423164	village	20.42686	82.66383		Jhālkusum	Jhalkusum					
+31992412108	village	20.02392	82.59392		Jhārband	Jharband	Jharbandh;Jharbandha				
+32590131760	village	20.73767	82.72085		Jhārband	Jharband	Jharbandh;Jharbandha				
+31654871128	village	20.63498	82.38210		Jhārlāma	Jharlama	Jharlamba				
+32064507072	village	20.27519	82.71457		Jhārsaram	Jharsaram					
+31913023528	village	20.17247	82.49069		Jogbhāta	Jogbhata	Yogabhata				
+32574826868	village	20.97939	82.72044		Jogendranāthpur	Jogendranathpur	Jogendanathpur				
+31656129336	village	20.51038	82.47424		Jogimura						
+32042759344	village	20.11821	82.72243		Jogībahāl	Jogibahal					
+28588218576	village	20.90045	82.50971		Jonk						
+31789198684	village	20.24039	82.62161		Jugrājpur	Jugrajpur	Jubarajpur				
+31655525044	village	20.50971	82.43103		Junapani						
+31564743780	village	20.83156	82.58418		Junwāni	Junwani	Junani				
+32093018904	village	20.30824	82.79889		Junwāni	Junwani	Junen;Junani				
+32062970912	village	20.19772	82.73122		Junāpāni	Junapani					
+31672218008	village	20.62781	82.59131		Jāmbahāl	Jambahal					
+31783043056	village	20.27379	82.57231		Jāmbahāl	Jambahal					
+31611580100	village	20.77744	82.63135		Jāmdarha	Jamdarha					
+31655853380	village	20.54793	82.51700		Jāmgaon	Jamgaon					
+31783832044	village	20.21617	82.56776		Jāmgaon	Jamgaon					
+31823982508	village	20.13212	82.64706		Jāmgaon	Jamgaon					
+31592037104	village	20.91596	82.58184		Jāmli	Jamli	Jamuli				
+31592603584	village	20.87710	82.66738		Jāmpāni	Jampani					
+31991782700	village	20.05345	82.54598		Jāmpāni	Jampani					
+32589218604	village	20.82339	82.72607		Jāmset	Jamset	Jamseth				
+5876400272	village	20.94328	82.96530		Kadalijharan						
+32607974004	village	20.83854	82.71778		Kadoghucha						
+32687311036	village	20.97611	82.83644		Kaenchhodadar		Kechhodadar				
+32076845620	village	20.31710	82.71620		Kainspāla	Kainspala	Kasipala				
+31611580012	village	20.68043	82.50989		Kakermanji	Kankarbinji	Kānkarbinji;Kankermanji				
+31011244736	village	20.75926	82.37549		Kalamidadar		Kalmidadar				
+31992029720	village	20.04056	82.54768		Kaliapāthar	Kaliapathar					
+31599613808	village	20.86448	82.53471		Kalyānpur	Kalyanpur					
+31823607228	village	20.14030	82.65972		Kalīngāmāl	Kalingamal	Kulingamal				
+31823266876	village	20.22443	82.65342		Kamlāmāl	Kamlamal	Kamalamal				
+31789198708	village	20.22250	82.60016		Kanakpur						
+31672802448	village	20.67626	82.63886		Kanaujipāra	Kanaujipara					
+5876400276	village	20.82897	82.84366		Kandiabhata						
+9647099000	village	20.46769	82.91968		Kantabanji						
+32574830692	village	20.92917	82.73239		Kapilāspur	Kapilaspur					
+31980704496	village	20.06646	82.59956		Karanbahali						
+32150422688	village	20.25515	82.70934		Karandoba		Karandaba				
+31823607232	village	20.15470	82.63080		Karangamāl	Karangamal					
+31672100312	village	20.66438	82.57808		Karangābhāta	Karangabhata					
+31703181868	village	20.58639	82.65580		Karbai						
+31601782032	village	20.78167	82.49002		Karchhul		Karchul				
+31930649416	village	20.11222	82.56168		Karlakhamār	Karlakhamar					
+31780044992	village	20.38080	82.62490		Karlākot	Karlakot	Karlakote				
+32609452672	village	20.93908	82.79331		Karlāmal	Karlamal	Kerlamal				
+32018159612	village	20.07910	82.68050		Karlāpāni	Karlapani	Karalapani				
+31783043044	village	20.24423	82.55884		Karlāpāra	Karlapara					
+31715566732	village	20.47534	82.67716		Karāmahul	Karamahul	Karamohul				
+32017734320	village	20.01235	82.66250		Kasaipāni	Kasaipani	Kaseipani				
+32609212640	village	20.92132	82.77168		Katangpāli	Katangpali					
+31716403892	village	20.24798	82.43892		Kathpār	Kathpar					
+31991203048	village	20.10292	82.53451		Kathīwādi	Kathiwadi	Kathibadi				
+31601782232	village	20.65005	82.42500		Katingpāni	Katingpani					
+31780044976	village	20.40763	82.62975		Katāmāl	Katamal	Kotamal				
+31703251276	village	20.64415	82.68857		Katāpāli	Katapali	Kantapali				
+28588330128	village	20.10145	82.89476		Kegaon						
+31823879884	village	20.15455	82.60300		Kekarsar		Kekadsar				
+32662769768	village	20.93583	82.80400		Kenabura		Kenabuda				
+5876400280	village	20.91111	82.80079		Kendhubhata						
+31600395244	village	20.85899	82.38727		Kendubahara		Tendubahra				
+31703251256	village	20.62603	82.71754		Kendubhāta	Kendubhata					
+32064250476	village	20.28003	82.64811		Kenduguda						
+32030339120	village	20.03451	82.72303		Kendugura						
+31991782708	village	20.07013	82.57236		Kendumura		Kendumunda				
+32064291772	village	20.28601	82.68197		Kendupati						
+31611580024	village	20.71761	82.50861		Kermel	Kirmili	Kermeli				
+5876400292	village	20.96505	82.96870		Kermelabahal		Kermelibahāl				
+31592639252	village	20.84197	82.60086		Kermeli		Kermel				
+31783207704	village	20.23119	82.57142		Kerāpadar	Kerapadar					
+31779699884	village	20.29951	82.61269		Kesrājpur	Kesrajpur					
+31823982512	village	20.18642	82.61424		Keāburla	Keaburla					
+5876400304	village	20.95618	82.99548		Khadsībānji	Khadsibanji	Khandsibanji;Khandisibanji;Khansibanji				
+31779699872	village	20.31837	82.60757		Khaira						
+32686954016	village	20.99895	82.97712		Khaira						
+31348762596	village	20.74835	82.94358		Khairabhāndi	Khairabhandi					
+31704312296	village	20.56899	82.62280		Khairbhāri	Khairbhari	Khairbhadi				
+31823879892	village	20.13095	82.61357		Khairbhāri	Khairbhari	Khairbhadi				
+32105444184	village	20.27667	82.85088		Khairbhāri						
+31981174476	village	20.09117	82.54819		Khairpadar						
+31611580064	village	20.78563	82.67713		Khairāni	Khairani					
+31980845388	village	20.08900	82.56959		Khaitpadar		Kaintapadar				
+31671270588	village	20.75898	82.59439		Khajurbahra		Khajurbahal				
+5876400296	village	20.95077	82.94636		Khalabahal						
+32609082520	village	20.90505	82.73778		Khaliamunda						
+31779606948	village	20.35721	82.57294		Khaliamura						
+31592944768	village	20.85039	82.64650		Khaliapāni	Khaliapani					
+31600395276	village	20.82714	82.44612		Khalna						
+31977832892	village	20.09250	82.60993		Khalna						
+31783043040	village	20.23759	82.55722		Khalīābhāta	Khaliabhata					
+32149772596	village	20.21627	82.75404		Khamtari		Khamatarai				
+5876400300	village	20.91672	82.84931		Khandijharan		Khandijaran				
+28588218568	village	20.75043	82.86201		Khaprakhol	Khaparakhal	Khaparākhal				
+31930162256	village	20.12314	82.54951		Khaprimāl	Khaprimal	Khiprimal				
+31601782036	village	20.78991	82.48195		Khaprāpāra	Khaprapara					
+32687781224	village	20.86126	82.76258		Khaprīdih	Khapridih	Khapuridihi				
+5876400308	village	20.81293	82.75316		Kharamal		Kharāmāl				
+9095040584	village	20.29305	82.76104		Khariār	Khariar	Kharhial;Kharhiāl	Q2120387	en:Khariar		
+32077038848	village	20.29458	82.71482		Kharpadar		Khairpadar				
+31930427532	village	20.11845	82.57884		Kharsayal		Kharsel				
+31716403876	village	20.21228	82.48723		Kharupāni	Kharupani	Khadupani				
+31611580048	village	20.76824	82.54667		Khoksa						
+31670963844	village	20.58402	82.52145		Kholigaon						
+31823607244	village	20.16315	82.65611		Khorla						
+31991203052	village	20.10181	82.53948		Khotlabhāta	Khotlabhata					
+31823607256	village	20.17584	82.67900		Khurdguma		Khurd Guma				
+5876400312	village	20.79480	82.80781		Khuripani						
+31716403900	village	20.30709	82.47963		Khursikobha						
+31704366416	village	20.55411	82.58528		Khāmbāhi	Khambahi	Khambahai				
+32149728468	village	20.22133	82.82938		Khāsbahāl	Khasbahal					
+31823266864	village	20.20936	82.65903		Khīrmāl	Khirmal					
+32076890812	village	20.29621	82.69724		Kikiribeda						
+31779699852	village	20.35733	82.61260		Kirejhola						
+31780044980	village	20.39321	82.61461		Kirekala		Kirekela				
+32043055936	village	20.15452	82.72085		Kirkita		Kirikita				
+31980545028	village	20.06850	82.61857		Kodobeda	Kodobera					
+31589610576	village	20.98197	82.64712		Kodomeri		Kadamberi				
+31592639256	village	20.87579	82.57950		Kodomeri						
+32149728456	village	20.19841	82.84470		Koirbāri	Koirbari	Khairbhadi;Khairabhadi				
+32609452668	village	20.92980	82.79219		Koknāra	Koknara					
+32030358680	village	20.04449	82.72963		Kokpadar						
+31600395280	village	20.86205	82.49367		Kolda						
+32017184248	village	20.03809	82.64373		Koliārbahāl	Koliarbahal	Kuliaribahal				
+19816126712	village	20.50353	82.67318		Komna		Komana				
+31703393912	village	20.55458	82.59842		Komtimura		Kumutimunda				
+31929941020	village	20.15569	82.56191		Kondāmudīa	Kondamudia					
+31715566720	village	20.45925	82.64599		Konābira	Konabira					
+32042759340	village	20.12049	82.72571		Kopia						
+31716403896	village	20.29190	82.47665		Koptiāma	Koptiama					
+31704845664	village	20.54088	82.59782		Korribhahāl	Korribhahal					
+31655302964	village	20.57125	82.41834		Korrābera	Korrabera	Kotrabeda				
+31929646796	village	20.12829	82.51718		Kosamkhuta		Kusumkhunta				
+31716783276	village	20.25386	82.52754		Kot						
+31611580104	village	20.78815	82.60591		Kotanchua		Kotenchuan				
+32091459004	village	20.34725	82.78813		Kotanmura		Kotenmunda				
+31714987044	village	20.50191	82.60797		Kotinpāra	Kotinpara					
+32092372820	village	20.31226	82.76197		Kotipadar		Kortipadar				
+31980370300	village	20.06460	82.65476		Kotāmāl	Kotamal					
+32149772604	village	20.19257	82.76864		Kotāmāl	Kotamal					
+31704845644	village	20.53743	82.65163		Krishna	Kisna					
+5876400324	village	20.87256	82.79247		Kudhariphāsa	Kudharipasa	Kuradhiphasa				
+31601453960	village	20.71413	82.40219		Kudopāli	Kudopali	Kodopali				
+32076890816	village	20.31465	82.69439		Kudpej		Khudpej				
+32064090664	village	20.24306	82.72046		Kudāldongri	Kudaldongri	Kudaldungari;Kodaldongri				
+31592037112	village	20.93366	82.58611		Kukrimuri						
+31671699920	village	20.73918	82.63779		Kukrimuri						
+31600910096	village	20.78847	82.40524		Kukrātāl	Kukratal	Kukuratal				
+31600910016	village	20.77238	82.39049		Kukurimundi	Kukrimura					
+31790308748	village	20.17405	82.61412		Kulekela						
+31589610524	village	20.94202	82.62537		Kuliabāndha	Kuliabandha					
+32076327496	village	20.36697	82.67208		Kuligaon						
+31980704504	village	20.07623	82.59991		Kulihadongri		Kuliadungri				
+31716783292	village	20.24680	82.50047		Kumharpāra	Kumharpara					
+31703251232	village	20.58838	82.70476		Kumkera		Kamkeda				
+31913023536	village	20.18540	82.44049		Kundanjharia						
+31714987024	village	20.44910	82.59302		Kunjalpāra	Kunjalpara					
+31704312292	village	20.54985	82.64205		Kuresar		Kureswar				
+31578905060	village	20.82131	82.47424		Kurrubhāta	Kurrubhata					
+31600395296	village	20.90618	82.49267		Kurrumura						
+31671270556	village	20.72239	82.59620		Kurumpuri						
+32017184256	village	20.02283	82.64800		Kusamjhor		Kusumjore;Kusumjor				
+32576193624	village	20.88084	82.72559		Kusara		Kansada				
+31671270552	village	20.71876	82.56706		Kusdona		Kusdahan;Kusadona;Kusadahana				
+32064405020	village	20.28197	82.70919		Kusmāl	Kusmal	Kusumal				
+5876400328	village	20.82926	82.86264		Kuthurla						
+32687596096	village	20.96737	82.77357		Kutrāmāl	Kutramal	Kuturamal				
+32686887712	village	20.97943	82.93648		Kuāpāli	Kuapali					
+31703251240	village	20.60086	82.71592		Kālimāti	Kalimati					
+31714987004	village	20.42842	82.64908		Kālimāti	Kalimati					
+31823607248	village	20.16113	82.66510		Kāmpur	Kampur					
+31703181884	village	20.61209	82.67797		Kāndetara	Kandetara					
+31991782704	village	20.06666	82.56713		Kāndulkona	Kandulkona					
+31992412096	village	20.00565	82.61684		Kāndāmura	Kandamura	Kandamunda				
+31782036120	village	20.28880	82.61983		Kāntāpāra	Kantapara					
+32017184244	village	20.10024	82.65465		Kāpsi	Kapsi					
+31672133148	village	20.68499	82.58538		Kāsipāla	Kasipala					
+32469743196	village	20.99845	82.71134		Kāsipāni	Kasipani					
+32478677256	village	20.99820	82.76207		Labāntānd	Labantand					
+32092978620	village	20.27025	82.79348		Lachīipur	Lachhipur					
+31823607236	village	20.18777	82.63534		Lahsūnpāli	Lahsunpali	Lesunpali				
+31671699924	village	20.73343	82.65123		Lakhna		Lakhana				
+31823607268	village	20.19765	82.66850		Larka						
+31703251260	village	20.62124	82.70855		Larki						
+31671270544	village	20.70492	82.56802		Latkanpāra	Latkanpara	Latkanpada				
+32608541936	village	20.87690	82.78050		Laudimāl	Laudimal	Laudmal				
+5876400332	village	20.94001	82.87744		Lergan		Lergaon				
+32042950584	village	20.11133	82.79632		Liad		Liār				
+31671270540	village	20.70290	82.57490		Limdihi						
+31823879872	village	20.17499	82.58369		Litisargi						
+31601782224	village	20.68738	82.42737		Lodra						
+31914130200	village	20.11299	82.43568		Lodwapāra	Lodwapara					
+32590131752	village	20.73187	82.73141		Loharanbeli						
+32017184252	village	20.03520	82.63434		Loharapali						
+31703251244	village	20.60927	82.71963		Loharipāli	Loharipali					
+32077902820	village	20.31709	82.74096		Loharāpāli	Loharapali					
+31930274548	village	20.14662	82.57773		Lohrāpāli	Lohrapali					
+31589610584	village	20.99091	82.59915		Lukupāli	Lukupali					
+31611580052	village	20.77469	82.55942		Lukupāli	Lukupali					
+32063962444	village	20.26753	82.67205		Lānji	Lanji					
+31578905036	village	20.80039	82.46002		Lānjimār	Lanjimar					
+31601299564	village	20.72858	82.35779		Lānjīmār	Lanjimar					
+32030680484	village	20.07409	82.72575		Lītīgura	Litigura	Litiguda				
+31930188168	village	20.15533	82.55090		Madiarucha		Mandiarucha				
+5876400336	village	20.93914	82.87151		Magurmal						
+31929354980	village	20.15957	82.53786		Mahesar		Maheswar				
+31592037040	village	20.88678	82.55422		Mahtamtora		Mohatamtora				
+31611580044	village	20.78794	82.54787		Mahuabhāta	Mahuabhata					
+31703181888	village	20.62051	82.66987		Mahuabhāta	Mahuabhata	Mahulbhata				
+31704845636	village	20.53936	82.67924		Mahuabhāta	Mahuabhata	Mahulbhata				
+32150286016	village	20.23979	82.67954		Mahulapada		Mahulpada				
+32091267532	village	20.20198	82.74932		Mahulkot		Mahulkote				
+31779699892	village	20.30286	82.56973		Mahulpadar						
+31783832048	village	20.20270	82.56285		Mahulpāra	Mahulpara	Mahulpadar				
+31978050756	village	20.12794	82.62803		Mahulpāra	Mahulpara					
+32674945996	village	20.94709	82.83824		Mahārānīmeripur	Maharanimeripur					
+26791405332	village	20.29160	82.23488		Mainpur						
+31670963848	village	20.59686	82.51976		Majhāgaon	Majhagaon					
+31671791948	village	20.67434	82.66333		Makhapadar						
+32589454804	village	20.78505	82.69665		Makhnāmura	Makhnamura	Makhanamunda				
+32042629244	village	20.11649	82.74565		Makhāpadar	Makhapadar	ମଖାପଦର				
+5876400340	village	20.95502	82.93468		Malda						
+32042950596	village	20.11451	82.75488		Malpada						
+5876400344	village	20.87819	82.80403		Manabhāng	Manabhang	Manbhang				
+32687596100	village	20.97490	82.79331		Mandiādhipa	Mandiadhipa					
+32609082848	village	20.89131	82.77685		Manmathpāli	Manmathpali					
+32043777892	village	20.22238	82.68512		Mantrītarai	Mantritarai	Mantritarai (Kala)				
+31781590132	village	20.32003	82.65696		Margaon						
+5876400348	village	20.84102	82.78540		Marjādapāli	Marjadapali	Mariyadapali				
+32077902804	village	20.27833	82.73350		Marosil		Mandosil;Modasil				
+31589610548	village	20.96338	82.65238		Masānkura	Masankura	Masankunda				
+31600910172	village	20.78158	82.42444		Mata Nawāpāra	Mata Nawapara	MotaNuapada				
+31714987020	village	20.43978	82.61198		Matiapadar						
+31578905032	village	20.79409	82.49321		Maulibhāta	Maulibhata					
+31671791952	village	20.69125	82.67401		Mendhatal	Meratal	Merātāl				
+32590131756	village	20.73123	82.72111		Menkāmura	Menkamura	Menkamunda;Menakamunda				
+31704366420	village	20.55700	82.56878		Michhopāli	Michhopali	Michhapali				
+32608782996	village	20.90232	82.79357		Mithāpāli	Mithapali					
+31980370304	village	20.07595	82.66107		Mohgaon		Mahagaon				
+31600395260	village	20.81130	82.41962		Mohra						
+32093018884	village	20.31457	82.84541		Mohura		Mahura				
+31823982532	village	20.25122	82.64449		Muchenamal		Machenmal				
+32038838828	village	20.12815	82.70677		Mudāpāla	Mudapala	Mundapala				
+32077902812	village	20.31036	82.74389		Muktāpur	Muktapur					
+32609082844	village	20.90075	82.76117		Munaikel		Muneikel;Munikel				
+31671270532	village	20.69092	82.55645		Mundapala	Murapali	Murāpāli				
+32609212644	village	20.94356	82.78130		Mundhella		Mundhela;Mundela				
+31592037044	village	20.89055	82.56940		Murhela		Mudhela				
+31671699900	village	20.71526	82.69251		Murlibahāl	Murlibahal					
+31779699844	village	20.35364	82.65648		Murābirli	Murabirli					
+31600395288	village	20.89101	82.49775		Murāgaon	Muragaon					
+31671270572	village	20.76482	82.68127		Murāpāla	Murapala	Mundapala				
+31779606952	village	20.37215	82.58386		Murāpāra	Murapara					
+31600567852	village	20.79045	82.38699		Musarangi		Musrangi				
+31703181880	village	20.60339	82.66490		Musāpāli	Musapali	Mushapali				
+5876400356	village	20.85315	82.78399		Mutipāli	Mutipali	Motipali				
+31592603560	village	20.85207	82.62658		Māgurpāni	Magurpani					
+32675260344	village	20.95302	82.88680		Mājhīpāli	Majhipali					
+31779606940	village	20.32672	82.56360		Mākarbilli	Makarbilli	Makarbirli				
+31779606944	village	20.34390	82.57366		Mākarbilli	Makarbilli					
+31716956152	village	20.39257	82.58917		Mālbhāta	Malbhata					
+31714987016	village	20.46888	82.60352		Mālikmura	Malikmura					
+31704845668	village	20.52743	82.58749		Mālimura	Malimura					
+31703181892	village	20.62732	82.68561		Mālpāra	Malpara	Malpada				
+31714987028	village	20.45984	82.58275		Mālpāra	Malpara					
+31929383476	village	20.14061	82.52834		Mālpāra	Malpara	Malpda				
+31992412104	village	20.01845	82.60650		Mālpāra	Malpara	Malpada				
+32105444180	village	20.26091	82.84597		Mālpāra						
+32589218608	village	20.80468	82.69537		Mālpāra	Malpara	Malpada				
+31914464444	village	20.02071	82.50775		Mālpāra Naya	Malpara Naya	Nuamalpada				
+32588744360	village	20.83596	82.70589		Māndhosil	Mandhosil	Mandosil;Mārosile;Mārosili				
+31703543940	village	20.61166	82.61897		Mānikgura	Manikgura	Maniguda				
+31716956156	village	20.40553	82.58527		Nagpada	Nagpara	Nāgpāra				
+32018209120	village	20.11428	82.69791		Nandgaon		Nandigaon				
+31552322436	village	20.84634	82.48713		Nandpur		Nakti				
+5876400360	village	20.83740	82.86757		Nandupāla	Nandupala	Nanduapala				
+31914130192	village	20.08121	82.45373		Nangalbor		Nangalbod				
+31564683432	village	20.82119	82.51803		Nartor						
+31783558940	village	20.23939	82.51924		Nawapāra	Nawapara					
+32687781228	village	20.83236	82.75102		Nawādih	Nawadih	Nuadihi				
+31703251224	village	20.60538	82.69472		Nawāgaon	Nawagaon	Nuagaon				
+32662769764	village	20.93831	82.81563		Nawāgaon	Nawagaon	Nuagaon				
+32017469468	village	20.02622	82.66361		Nawāgura	Nawagura	Nuaguda				
+31992190272	village	20.05423	82.59636		Nawāpāra	Nawapara					
+32030357604	village	20.04621	82.71719		Nawāpāra	Nawapara	Nuapda;Nuapada (A);Nuapara				
+32105444208	village	20.28438	82.80932		Nawāpāra						
+32574830684	village	20.90052	82.69928		Nawāpāra	Nawapara					
+32092978628	village	20.25865	82.76928		Nehna		Nehena				
+32588941304	village	20.85458	82.74211		Nilethar		Nilathar				
+31592037060	village	20.90702	82.60646		Nuadihi						
+31600395312	village	20.88346	82.52274		Nuadihi						
+32091459012	village	20.37060	82.79829		Nuapara		Nawāpāra;Nuapada				
+32149728460	village	20.19775	82.82332		Nuarajpur		Rajpur				
+32687048080	village	20.98310	82.91094		Nāgdihi	Nagdihi	Nagdiha				
+31672100308	village	20.67045	82.58642		Nāyakpāra	Nayakpara					
+31703393932	village	20.59664	82.63533		Nāyakpāra	Nayakpara	Naikpada				
+31930649408	village	20.10225	82.59362		Nīlji	Nilji					
+31783043036	village	20.23317	82.54898		Nīmna	Nimna					
+31930162260	village	20.12884	82.54082		Nīyelpāra	Niyelpara					
+31564743792	village	20.82356	82.54758		Padampuri						
+31564743776	village	20.82951	82.59444		Pagārpāni	Pagarpani					
+5876400364	village	20.92548	82.81223		Paikmāl	Paikmal	Paikamal				
+31704845632	village	20.53207	82.69030		Pair		Poinr				
+32105649312	village	20.25352	82.80668		Pakhansara		Pakhansar				
+31823607264	village	20.20138	82.69199		Palenbasa						
+32149772612	village	20.16480	82.77360		Palma		Palama				
+32686954004	village	20.98862	82.95290		Palsada						
+31672133144	village	20.67836	82.61342		Palsipāni	Palsipani					
+31716423156	village	20.40963	82.70543		Palsipāni	Palsipani					
+31977832900	village	20.09112	82.62588		Palsāpāra	Palsapara	Palsapada				
+31601782048	village	20.79192	82.45427		Panchampur						
+31913023532	village	20.18567	82.49283		Pandhripāni	Pandhripani					
+31601299568	village	20.72394	82.38858		Pandripāni	Pandripani					
+31601782040	village	20.78858	82.47550		Pandripāni	Pandripani					
+31703181864	village	20.57705	82.65596		Pandrāpathar	Pandrapathar					
+32609082516	village	20.92761	82.75812		Paraskhandi						
+31610761868	village	20.80862	82.57406		Paraskhol						
+31592037108	village	20.93123	82.56807		Parkod	Parkor	Parkorh				
+31782036140	village	20.30761	82.68113		Parsada		Palsad;Palsada				
+31592037092	village	20.92669	82.54352		Parsābhadar	Parsabhadar	Palsabhadar				
+31610761872	village	20.81203	82.56493		Parsābura	Parsabura					
+31600567856	village	20.78797	82.35708		Pasamara						
+32574830696	village	20.92558	82.70954		Patharel		Pathrel				
+32018201464	village	20.02157	82.70308		Patiālpāra	Patialpara	Patielpada;Patelpada;Patalpada				
+31601782068	village	20.74628	82.44054		Patora						
+31564743800	village	20.84738	82.54380		Patparpāli	Patparpali	Patparpalli				
+31671382324	village	20.70927	82.64199		Patparpāli	Patparpali					
+32589930824	village	20.77611	82.72812		Patrāgora	Patragora	Patrapali				
+31600395264	village	20.82492	82.43068		Patālghutkuri	Patalghutkuri					
+31991203044	village	20.10950	82.54687		Patīālpāra	Patialpara					
+31600395268	village	20.80246	82.43587		Pawartala		Pawartola				
+31578905048	village	20.81326	82.46941		Pelnāpāra	Pelnapara					
+32016913968	village	20.05583	82.61809		Pendrayan		Pendraban;Pendren				
+31715614740	village	20.47392	82.65699		Pendrābahāl	Pendrabahal	Pandelbahali				
+31716423168	village	20.43986	82.67794		Pendrāwan	Pendrawan	Pendraban				
+31783832036	village	20.22333	82.57524		Phalsāmāl	Phalsamal					
+32030339124	village	20.03820	82.71422		Phalsāpāra	Phalsapara					
+31783832032	village	20.21791	82.58854		Pharsara		Farsara:Pharasara				
+31991203040	village	20.09072	82.50839		Phulchīh	Fulchi	Phulchih				
+31978297016	village	20.08883	82.59987		Phursund						
+32608782992	village	20.88069	82.78853		Pipalkhunta						
+31348661676	village	20.95214	82.87728		Pipalpali						
+31611580072	village	20.80025	82.68014		Piparchheri		Pipalchhendi				
+31611580020	village	20.71555	82.50346		Pithiapāli	Pithiapali	Pethiapali				
+31671699908	village	20.72856	82.68487		Pithiapāli	Pithiapali					
+31914130212	village	20.14942	82.46132		Porāpadar	Porapadar					
+32076761544	village	20.34253	82.72416		Porāpāli Khurd	Porapali Khurd	Podapali (Kala)				
+31930274544	village	20.15753	82.57764		Puranbāsa	Puranbasa					
+32608541940	village	20.86912	82.75366		Purena						
+31779699856	village	20.33679	82.60917		Purākhut	Purakhut					
+31783558924	village	20.20023	82.52200		Putīāpāra	Putiapara					
+31789198712	village	20.20766	82.61081		Putūpār	Putupar	Putupada				
+31600910024	village	20.76648	82.37158		Pāregaon	Paregaon					
+31716180328	village	20.34485	82.46117		Pātdarha	Patdarha	Patdarah				
+31601782064	village	20.75555	82.43627		Pātharpunji	Patharpunji					
+31703181852	village	20.56226	82.70608		Pātpāni	Patpani					
+5876400368	village	20.85962	82.78326		Pātrapāli	Patrapali					
+31823982516	village	20.17159	82.60388		Pīpalchhāpar	Pipalchhapar					
+31703553152	village	20.58927	82.57067		Pīpalpadar	Pipalpadar					
+32030339132	village	20.03791	82.70068		Pīthpāra	Pithpara					
+31823879880	village	20.15898	82.61262		Pītāpāni	Pitapani					
+31704845600	village	20.49426	82.64457		Raghupāli	Raghupali					
+31600567864	village	20.81099	82.37206		Rajibnagar						
+31714987008	village	20.44099	82.62512		Rajna		Rajana				
+32038838836	village	20.14483	82.69367		Rampur						
+32043677640	village	20.19967	82.70445		Rampurguma		Rāmpur;Gūma;Rmpurguma				
+32675283112	village	20.93050	82.85971		Ranjitpur						
+5876400372	village	20.95104	82.90561		Rasmunda						
+31578905044	village	20.80640	82.48475		Ratapali		Ratipāli				
+31602308440	village	20.78726	82.51347		Ratipāli	Ratipali					
+31672218012	village	20.63549	82.57722		Rengābahāl	Rengabahal					
+31930274540	village	20.13240	82.56465		Rewdi		Rebadi;Rebedi;Rebidi				
+32105444192	village	20.26536	82.82031		Risgaon		Risigaon				
+32091195860	village	20.34982	82.74177		Rohanpadar		Rohenpadr				
+31823266872	village	20.21832	82.64032		Rokāl	Rokal					
+31716494648	village	20.31716	82.51998		Ruri		Rundi				
+31783832040	village	20.21497	82.57163		Rājpur	Rajpur					
+32076545680	village	20.36488	82.68292		Rājāmura	Rajamura	Rajamunda				
+31592944776	village	20.83210	82.64826		Rāmpur	Rampur					
+31704312284	village	20.55423	82.66002		Rāng	Rang	Reng				
+32092978632	village	20.27665	82.77582		Rānipur	Ranipur					
+31589610528	village	20.94508	82.68821		Rānīdarha	Ranidarha					
+31930274536	village	20.13004	82.58921		Rānīdongri	Ranidongri	Ranidunguri;Ranidungari				
+31930188160	village	20.16549	82.58041		Rānīmunda	Ranimunda					
+32149772608	village	20.18365	82.78623		Rānīmura		Ranimunda				
+31655351800	village	20.62651	82.50000		Rūpi Ām	Rupi Am	Rupiam;Rupiamba				
+32675595468	village	20.95988	82.92060		Sadanandapur						
+31716403904	village	20.31149	82.47180		Sainipāra	Sainipara					
+31611580084	village	20.82765	82.67693		Saipāla	Saipala	Sahipala				
+31789198692	village	20.26161	82.63615		Salepada						
+31930188164	village	20.15949	82.56264		Salīāpāra	Saliapara					
+31930188172	village	20.15931	82.55978		Samarthpāra	Samarthpara					
+31673240136	village	20.63452	82.72332		Samelpāli	Samelpali	Semelpali				
+32091203496	village	20.21495	82.74683		Samserpadar						
+32093018900	village	20.30217	82.81466		Sandbahali		Sandhibahali;Sandibahali				
+32030358676	village	20.00723	82.70622		Sandhibahali						
+32554949052	village	20.98259	82.76712		Sankri		Sakri				
+5876400380	village	20.81227	82.81225		Sapamund						
+31592603564	village	20.86704	82.64019		Saraipāli	Saraipali					
+21408839276	village	20.23840	82.85730		Saram						
+31671699880	village	20.69513	82.68476		Sarasmal						
+31589610568	village	20.97098	82.62096		Sardhāpur	Sardhapur					
+32017469472	village	20.09807	82.68245		Sardhāpur	Sardhapur	Sharadhapur				
+32149772600	village	20.21571	82.78239		Sardhāpur	Sardhapur					
+31782036124	village	20.27346	82.61402		Sardāpur	Sardapur					
+32105444204	village	20.27756	82.80458		Sargadi						
+32589218612	village	20.81451	82.69068		Sargidih						
+21408839272	village	20.17418	82.98901		Sargigora						
+31789198700	village	20.22683	82.61478		Sargiguda						
+31779699848	village	20.35019	82.63628		Sargimura						
+31589610512	village	20.94873	82.58608		Semeria						
+31589610516	village	20.95389	82.60281		Senbhāta	Senbhata					
+31913666020	village	20.09756	82.40544		Sendursil		Sindursil				
+31600689732	village	20.86045	82.35462		Seragirhi		Sirigidi				
+31600910028	village	20.77921	82.36870		Sethjāmpāni	Sethjampani					
+31655090620	village	20.56903	82.34580		Sheonārāyanpur	Sheonarayanpur	Sivnarayanpur;Sibanarayanpur				
+31673240128	village	20.66476	82.71545		Shālingpāra	Shalingpara					
+31610761860	village	20.78891	82.58405		Sialati						
+31716783268	village	20.32089	82.53594		Siallāta	Siallata					
+32043516028	village	20.17733	82.70231		Sikuan (Khurd)		Khurdh Sikuan				
+32043182328	village	20.15742	82.69126		Sikwa		Sikuan (kala);Sunari Sikuan				
+32755422332	village	20.86474	82.99448		Silatpāli	Silatpali	Siletpali				
+31552322432	village	20.84262	82.52694		Silda		Shilda				
+31703553164	village	20.60888	82.54840		Silhatpāni	Silhatpani	Siletpani				
+31671382336	village	20.70069	82.62882		Silva	Silbha					
+31601453956	village	20.71302	82.39331		Silyāribahra	Silyaribahra	Siliaribahara				
+982748668	village	20.09838	82.64757		Sinapali		Sināpāli				
+21408839280	village	20.22813	82.94068		Sindhekala						
+32016913688	village	20.05767	82.63802		Singjhar		Singhaar				
+31655924308	village	20.54160	82.43489		Sinmuri						
+31779606956	village	20.37851	82.58325		Sirli						
+31602308432	village	20.79333	82.53414		Sirtor						
+31672100324	village	20.64948	82.56079		Siyālati	Siyalati	Sialati				
+31704845612	village	20.50470	82.65575		Solbandh						
+31992412112	village	20.04286	82.61574		Sonbarsa		Sonabarsa;Sonbharsa				
+31716783284	village	20.24699	82.52858		Sonāmundi	Sonamundi	Sunamundi				
+32076327488	village	20.37148	82.69165		Sonāmuri	Sonamuri	Sunamundi				
+31782036128	village	20.27425	82.59774		Sonāpur	Sonapur	Sunapur				
+31589610532	village	20.92826	82.67405		Sorādera	Soradera					
+31655319460	village	20.58853	82.47426		Soseng						
+31671270580	village	20.75635	82.64152		Suabahāl	Suabahal					
+31673240148	village	20.66985	82.70436		Suklimuri		Sukulimundi				
+31790308752	village	20.19037	82.60376		Suklībhāta	Suklibhata	Sukulibhata				
+31655853396	village	20.51049	82.45924		Sunabeda	Sunaberha	Sunāberha;Sonābera;Sonabera				
+31611580056	village	20.77172	82.59129		Sunarital	Sonaritar	Sonāritār				
+31704845596	village	20.46904	82.63321		Sunābahāli	Sunabahali	Sanbahali				
+31601299580	village	20.75018	82.40395		Supāli	Supali	Supuli				
+31592603588	village	20.89851	82.66778		Surupāra	Surupara					
+31978050232	village	20.11050	82.63365		Sāgonbhāri	Sagonbhari	Sagunbhadi				
+32077732020	village	20.30943	82.73451		Sāgundongri	Sagundongri	Sagundungri;Sagundungari				
+31672802456	village	20.67364	82.62872		Sāhajat	Sahajat					
+31564683428	village	20.81292	82.51982		Sākhātora	Sakhatora					
+31610761876	village	20.80261	82.54674		Sālebhāta	Salebhata	Salepada				
+31703251236	village	20.59599	82.71258		Sālebhāta	Salebhata					
+31930274532	village	20.13015	82.59224		Sālebhāta	Salebhata					
+32039139152	village	20.10957	82.65144		Sālekela	Salekela					
+31611580088	village	20.82694	82.66612		Sālepāra	Salepara					
+31671699896	village	20.72790	82.66430		Sālepāra	Salepara					
+32674946000	village	20.93222	82.83434		Sālhepāli	Salhepali	Salepali				
+31599613824	village	20.85907	82.56528		Sāliha	Saliha					
+31671270568	village	20.75104	82.60082		Sāmarsinghi	Samarsinghi	Samarsing;Samarasingh				
+32076327484	village	20.37781	82.70645		Sān Mahesar	San Mahesar	Sanmaheswar				
+32105649308	village	20.26626	82.78009		Sāndohal		Sanadohel;Sandohel				
+31578905052	village	20.81331	82.46330		Sārābong	Sarabong	Sarabang;Sarābang;Sarabanga				
+31703393936	village	20.61296	82.63119		Sīnāmura	Sinamura	Sihinamunda				
+31671270560	village	20.73648	82.58882		Sīnāpāli	Sinapali					
+32042629248	village	20.12620	82.73424		Sītlīkhalia	Sitlikhalia	Sitalikhalia				
+31914130224	village	20.07826	82.41711		Talākot	Talakot	Talakote				
+31672651480	village	20.63960	82.61388		Tarbod		Tarbor;Taraborh;Tarabod				
+31600740636	village	20.79597	82.42717		Tariamahuabhata		Mahuabhāta				
+31671699888	village	20.70130	82.68183		Telenpali						
+32590131768	village	20.76033	82.72944		Temarimāl	Temarimal	Temrimal				
+31783043048	village	20.26664	82.56950		Temri						
+31671270584	village	20.76507	82.61251		Tengnābāsa	Tengnabasa					
+5876400384	village	20.94454	82.97914		Tetelkhunti		Tentulkhuntj				
+31672100328	village	20.65509	82.56776		Tetelpada		Telenpada				
+31783207712	village	20.24261	82.58695		Tetelpāra	Tetelpara	Tetelpada				
+31592037068	village	20.91266	82.60564		Tetengpāra	Tetengpara					
+31673240132	village	20.64703	82.72219		Thagpāli	Thagpali	Thakpali				
+32077741912	village	20.30505	82.71623		Thagpāli	Thagpali	Thakpali				
+32076696024	village	20.32035	82.70868		Thalkodebri		Thelakodabari;Thelkodungri				
+31599613816	village	20.88692	82.53881		Thelkobera		Thelkobeda				
+31703393916	village	20.56947	82.58085		Thongo						
+31672218000	village	20.64987	82.59314		Thugnumāl	Thugnumal					
+31703251248	village	20.61717	82.72865		Thutibar						
+5876400388	village	20.87692	82.95008		Thuttibhatta						
+31671382328	village	20.71714	82.61953		Thākurpāli	Thakurpali					
+32076275276	village	20.37626	82.66489		Tikhāli	Tikhali					
+31655853388	village	20.50130	82.45595		Tikrāpāra	Tikrapara					
+31703251228	village	20.61326	82.69998		Tikrāpāra	Tikrapara					
+31703543948	village	20.55355	82.67623		Tikrāpāra	Tikrapara	Tikrapada				
+31610761864	village	20.80655	82.59685		Tilaijhar		Tileijhar				
+31992023408	village	20.03604	82.57170		Tilaimāl	Tilaimal	Tileimal				
+31592603572	village	20.87387	82.65343		Tongopāni	Tongopani	Haldi				
+31914130188	village	20.06278	82.47075		Tonkamal		Tankamal				
+32088732352	village	20.25419	82.74597		Torli						
+31600910008	village	20.77250	82.42583		Torra						
+32105444188	village	20.26671	82.83812		Tukla		Tukula				
+31823982520	village	20.17657	82.59889		Tulsīpāra	Tulsipara					
+982757320	village	20.50492	82.79956		Turekela						
+5876400392	village	20.85264	82.89304		Turla						
+32030411724	village	20.05640	82.69636		Tālpadar	Talpadar					
+31654539328	village	20.66784	82.47592		Tālābera	Talabera	Talbela				
+31611580032	village	20.75453	82.53883		Tānwat	Tanwat					
+31823266860	village	20.20827	82.63731		Tārāpur	Tarapur					
+31929941012	village	20.13777	82.57502		Tīmanpur	Timanpur					
+31704845616	village	20.50919	82.64912		Ulbha		Ulva				
+32064091984	village	20.24815	82.65874		Uparpīta	Uparpita					
+31789198716	village	20.23592	82.59015		Āmguda	Amguda					
+31599613812	village	20.87477	82.53850		Āmsena	Amsena					
+31823607260	village	20.18765	82.66240		Ānkāpur	Ankapur					
+32030339128	village	20.03774	82.70796		Ārsāpāra	Arsapara					

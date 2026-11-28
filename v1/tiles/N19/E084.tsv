@@ -1,0 +1,882 @@
+osm_id	kind	lat	lon	ele_m	name	name_en	alt_names	wikidata	wikipedia	prominence_m	range
+26952171768	peak	19.38457	84.90858	180	Rishisring Mountain						
+26952286172	peak	19.39509	84.93705	170	Ugratara Temple hill						
+27499400028	peak	19.48270	84.74142	154	Mendhakhai Peak						
+27499440408	peak	19.48132	84.74713	70	Maa Gayatri Temple						
+27060343664	peak	19.44356	84.96328	66	Baranga Hill						
+27499400664	peak	19.48215	84.73189		110						
+27541063700	peak	19.59496	84.83362		Athagada Mountain Range						
+26905628252	peak	19.45891	84.95204		BadaMadhaPur Hill						
+27541065152	peak	19.54104	84.86599		Bhutasarsing range						
+27541064656	peak	19.57982	84.84081		RajpurHill						
+48281625200	peak	19.48879	84.89845		Tara Tarini Temple Hill						
+18153509956	spring	19.48473	84.39364		Taptapani (hot spring)						
+41109293220	waterfall	19.25588	84.23322		Khasada Waterfall						
+55788582148	waterfall	19.80421	84.07069		Midhubandha Waterfall						
+1408021141	lake	19.36114	84.98601		Alkata Pond						
+4905711517	lake	19.14686	84.70689		Ankamma Cheruvu						
+4905711437	lake	19.06819	84.67071		Ashivani Cheruvu						
+3170506745	lake	19.10187	84.61427		Avarula Cheruvu						
+2946190637	lake	19.54620	84.86056		Baamunia Bandha						
+5704956317	lake	19.39283	84.77653		Bado Bandho						
+1496935949	lake	19.12262	84.38798		Baghalati Reservoir						
+5704956313	lake	19.38895	84.77365		Bali Bandho						
+2738038709	lake	19.36524	84.97741		Bireswer Pond						
+2850588905	lake	19.96855	84.77735		Budha Bandha						
+5133156757	lake	19.01835	84.61695		Chalama Cheruvu (Chinna Cheruvu)						
+2738038717	lake	19.38061	84.98503		Chikalkhandi Pond						
+4905711461	lake	19.14986	84.68231		Chinna Cheruvu						
+2890262101	lake	19.04897	84.67247		Damuni Cheruvu						
+4905711485	lake	19.15593	84.67729		Devalaya Cheruvu						
+952850053	lake	19.31201	84.78133		Diamond Tank						
+4905711413	lake	19.06572	84.66533		Doopana Vani Cheruvu						
+5920829833	lake	19.24990	84.67937		Ghatakeswar Water Reservoir						
+1379823333	lake	19.31581	84.79734		Gokarneswar Temple Pond						
+4905666913	lake	19.03431	84.55576		Golla Banda						
+4905666917	lake	19.03297	84.55882		Golla Banda						
+4905666933	lake	19.03882	84.56439		Golla Banda						
+5816818461	lake	19.52146	84.88287		Gopala Bandha						
+4905666949	lake	19.04264	84.57351		Gusara Banda						
+2850766617	lake	19.96953	84.77998		Haguri Bandha						
+1105988221	lake	19.32162	84.76742		Haridakhandi Pond						
+4905711297	lake	19.02128	84.58583		Hetha Cheruvu						
+4934099149	lake	19.05317	84.62813		Hetta Cheruvu						
+4942256025	lake	19.04893	84.55076		Hetta Cheruvu						
+3139326017	lake	19.04836	84.66345		Ingilla Cheruvu						
+4905711321	lake	19.02660	84.58523		Jangala Cheruvu						
+2946190641	lake	19.55016	84.86893		Jharana Bandha						
+4905666801	lake	19.01567	84.55642		Jora Cheruvu						
+3170506789	lake	19.15395	84.68694		Konda Gedda Cheruvu						
+4905667045	lake	19.03572	84.58052		Kondavari Banda						
+4905711381	lake	19.01286	84.60457		Kotha Cheruvu						
+4905667049	lake	19.03779	84.57814		Koti Gummi						
+2877901737	lake	19.99725	84.77614		Lanka Gada Reservoir						
+2333564693	lake	19.35503	84.99063		Line Street pond						
+3169897993	lake	19.12314	84.66906		Marri Cheruvu						
+2850766577	lake	19.96997	84.78100		Matha Bandha						
+4905711473	lake	19.14667	84.68557		Naidu Cheruvu						
+4860381517	lake	19.06166	84.65313		Nakka Cheruvu						
+4905711477	lake	19.14908	84.69173		Nalla Cheruvu						
+5816501141	lake	19.53826	84.85751		Nelia Bandha						
+3406175145	lake	19.35654	84.62920		Oor Seravu (ga bondho)						
+4495242153	lake	19.27022	84.26403		Padma Sarovar						
+3172991933	lake	19.12821	84.67434		Peta Cheruvu						
+1416985457	lake	19.35722	84.98798		Pilli Pond						
+4905666973	lake	19.05859	84.57375		Poleruvani Cheruvu						
+2862924205	lake	19.39068	84.99465		RajanaPAlli Pond						
+903033257	lake	19.31307	84.78564		Ramalingam Tank						
+5734412109	lake	19.38826	84.77198		Rani Bandho						
+5734412113	lake	19.38775	84.77107		Rani Bandho						
+2873918477	lake	19.70432	84.96985		Ratanikondhill Reservoir						
+957096325	lake	19.30793	84.77592		Salia Tank						
+3406175149	lake	19.34774	84.62948		Santara Seravu (Santara Bondho)						
+2862924241	lake	19.41330	84.99437		Sarabhimapur Reservoir						
+4905666953	lake	19.04807	84.57205		Sondi Cheruvu						
+5816818457	lake	19.52310	84.87594		Swapneswara bandha (ସ୍ଵପ୍ନେଶ୍ୱର୍ ବନ୍ଧ)						
+471061157	lake	19.33755	84.98806		Tampara Lake						
+5854920025	lake	19.64859	84.84825		Temple pond						
+3138454477	lake	19.07222	84.70443		Usthika Cheruvu						
+4905711481	lake	19.15396	84.68030		Vaddi Cheruvu						
+3170300293	lake	19.11046	84.66500		Voora Cheruvu						
+4905667033	lake	19.02527	84.57250		Vura Cheruvu						
+4905711385	lake	19.01911	84.61001		Vura Cheruvu (Chakali Cheruvu)						
+2898058301	lake	19.05616	84.68172		Yerra Cheruvu						
+4942256033	lake	19.05092	84.55319		Yerra Cheruvu						
+3128833969	shelter	19.34962	84.98532		Cycle Parking						
+3128833973	shelter	19.34965	84.98524		Cycle Parking						
+14832250948	village	19.16759	84.76567	9	Bahadur Pentho			Q4842263	en:Bahadur Pentho		
+52526041332	village	19.13703	84.00408		Abada						
+27036641040	village	19.09945	84.52646		Abhayapur						
+15088884504	village	19.48665	84.16436		Adaba						
+21940662060	village	19.00355	84.59884		Akkururu						
+46931046012	village	19.13770	84.78052		Aladipur						
+46509138688	village	19.47486	84.96073		Alarigan						
+27099026568	village	19.28266	84.89761		Alipur						
+46492189932	village	19.49005	84.79768		Alipur						
+11850388092	village	19.33444	84.75648		Ambagada						
+6746613904	village	19.31722	84.84732		Ambapua						
+55041250056	village	19.60713	84.72964		Ambapua						
+46764641612	village	19.25058	84.79614		Ambapur						
+45141955888	village	19.01187	84.43137		Ambatikhambaram						
+21635627424	village	19.14098	84.69848		Ammasahebpentha						
+46963080492	village	19.21134	84.49115		Ananga Krupamayapur						
+27054351696	village	19.50175	84.89966		Anchuli						
+27054178796	village	19.46698	84.92337		Angu						
+11850388096	village	19.36447	84.75697		Ankushpur						
+46752132696	village	19.29339	84.88902		Antarbatia						
+46492189712	village	19.49163	84.80537		Antirigan						
+9862906696	village	19.32807	84.72712		Antoi						
+21635627364	village	19.10437	84.61503		Arakabhadra			Q12990658			
+27571778412	village	19.58419	84.88012		Arakhapur						
+27571778224	village	19.57892	84.89266		Arakhpur						
+21940661836	village	19.03384	84.57713		Arjunapuram						
+21940661016	village	19.02784	84.51699		Arkhapadu						
+46764641376	village	19.27669	84.84394		Aruapalli						
+25653420776	village	19.31361	84.97141		Aryapalli						
+52526033412	village	19.34974	84.02122		Asaragudi						
+27541295372	village	19.60386	84.81616		Athagada Patna						
+21635624472	village	19.06422	84.66192		Avadbalaram Puram						
+21635627360	village	19.08231	84.66699		Ayyavaripeta						
+29669916168	village	19.14724	84.61791		B Ch Pur						
+21635627368	village	19.08765	84.64066		B Nuagam						
+46736014020	village	19.35348	84.92445		B Totapalli						
+46955604864	village	19.21724	84.55228		BLN Pur						
+27584253128	village	19.58456	84.83572		Baauribagada						
+27036640824	village	19.02597	84.41215		Babanasahi						
+10558391300	village	19.62606	84.68491		Babanpur						
+30338765148	village	19.22557	84.49388		Bada Kelajhari						
+46509138668	village	19.49620	84.98432		Bada Ramachandrapur						
+27571780112	village	19.58837	84.79007		Badaagula						
+27571779412	village	19.60187	84.89973		Badaakhapalli						
+46711839160	village	19.54005	84.91576		Badabaragaon						
+9910644924	village	19.30180	84.58938		Badadumula						
+46955760020	village	19.20244	84.57361		Badagam						
+46764475452	village	19.32858	84.83453		Badagumula						
+14452548080	village	19.42183	84.73621		Badakhandi						
+27016640728	village	19.54984	84.83593		Badakharida						
+26905628248	village	19.45462	84.95871		Badamadhapur						
+27571778912	village	19.60492	84.86593		Badamahuri						
+13348984044	village	19.05400	84.09236		Badapada						
+46953196936	village	19.17614	84.63015		Badapalanka						
+46509138684	village	19.47521	84.97175		Badapalli						
+46752132700	village	19.30394	84.88430		Badapur						
+27099026540	village	19.30330	84.94079		Badaputi						
+47182024416	village	19.27198	84.66618		Badasolia						
+47182022196	village	19.36184	84.71895		Baghajhari						
+27054294064	village	19.45504	84.92760		Baghala						
+47182025908	village	19.25741	84.74482		Baghalati						
+27571779408	village	19.60638	84.88625		Bahalapalli						
+27054317728	village	19.43520	84.95082		Bahulagam						
+55837230552	village	19.66624	84.89728		Baidipada						
+30338765168	village	19.24600	84.51142		Baidyanala Sasan						
+47182021800	village	19.38214	84.71167		Baiganabadi						
+54635039584	village	19.03388	84.71512		Bairadlaputtuga						
+21635624436	village	19.03448	84.71839		Bairedlaputtuga						
+9910644920	village	19.36029	84.61820		Bajipalli						
+53360402168	village	19.56376	84.88200		Baksipalli						
+11850388100	village	19.37044	84.85666		Balajipalli						
+21635627464	village	19.13815	84.67846		Balakrishna Puram			Q16316309	te:బాలకృష్ణపురం		
+46638168100	village	19.36023	84.96392		Balakrishnapur						
+27571684156	village	19.57156	84.85893		Balakrushnapur						
+46491998184	village	19.46355	84.81881		Balakrushnapur						
+47181926980	village	19.41882	84.72799		Balarampalli						
+46963080328	village	19.23833	84.48291		Balarampur						
+25653420640	village	19.46609	84.98420		Balasingapalli						
+46509138988	village	19.49526	84.95159		Balia						
+47182024408	village	19.22902	84.65189		Baliagada						
+29669916156	village	19.16440	84.60955		Baliarsinghipalli						
+26876297352	village	19.36526	84.95235		Balibagad						
+10580241312	village	19.37963	84.69479		Balipada						
+46965974816	village	19.23369	84.58444		Balipadar						
+9523650364	village	19.73735	84.70779		Ballipadar						
+26982761144	village	19.34896	84.92604		Banabulapalli						
+27584218564	village	19.56034	84.80800		Banae						
+26751599296	village	19.22574	84.45700		Banamali						
+27016640732	village	19.55563	84.82360		Bananai						
+27036640844	village	19.02220	84.45193		Banapur						
+52526039360	village	19.33640	84.01008		Bandagudi						
+47182022876	village	19.32988	84.71610		Bandhaguda						
+47182024972	village	19.23326	84.67234		Banjamari						
+47181926740	village	19.39899	84.82651		Bankiapali						
+45880698852	village	19.00357	84.67207		Bannuputtuga						
+47182023272	village	19.31403	84.71907		Banthapalli						
+46953196944	village	19.14606	84.65028		Barada						
+10575342280	village	19.60281	84.68158		Baragan						
+27054046716	village	19.44341	84.96575		Baranga						
+47181926752	village	19.39439	84.81826		Barapalli						
+47182023268	village	19.30622	84.71405		Barapalli						
+47181926748	village	19.38841	84.82295		Barapalli H						
+46509140984	village	19.49680	84.83489		Barhaputu						
+21635627440	village	19.12555	84.63673		Barkhali			Q13004409	te:బొద్దకలి		
+27099026560	village	19.28736	84.91584		Basanaputi						
+9910644928	village	19.35457	84.62930		Basudebpur						
+47182024400	village	19.21418	84.62258		Batapalli						
+46752131456	village	19.18923	84.77453		Bayali						
+21940662168	village	19.02060	84.62339		Belagam			Q13004293	te:బెలగాం		
+46764642112	village	19.21202	84.79436		Belakudi						
+30338765160	village	19.24635	84.51548		Belapanthi						
+47182023280	village	19.31587	84.69826		Bellapada						
+21940661812	village	19.02851	84.56635		Bellupada			Q16317964	te:బెల్లుపడ		
+47182025920	village	19.28652	84.76124		Bendalia						
+46509138644	village	19.45711	84.99497		Benigauri						
+53342873856	village	19.55189	84.88653		Benipuru						
+21635627436	village	19.15369	84.68219		Bennugam						
+54631157432	village	19.13121	84.66600		Bennuganipeta						
+55837230616	village	19.64209	84.89669		Beruanbadi						
+21940662148	village	19.03068	84.60983		Besavakotturu						
+47182024628	village	19.25707	84.66700		Betaljhari						
+27054381640	village	19.42002	84.86551		Bhabandha						
+47182021784	village	19.34252	84.73111		Bhagabanpur						
+27054257224	village	19.42961	84.96259		Bhagirathpur						
+21635627312	village	19.04977	84.68427		Bhairipuram			Q16342653	te:భైరిపురం (కవిటి)		
+21940661796	village	19.05027	84.55222		Bhairipuram			Q16342652	te:భైరిపురం (కంచిలి)		
+46965972484	village	19.19157	84.72613		Bhaliagada						
+27054322264	village	19.43922	84.87421		Bhatakumarada						
+27054355456	village	19.48031	84.87743		Bhatakusumapur						
+10575342288	village	19.53379	84.74501		Bhetasingi						
+26982761152	village	19.37478	84.93564		Bhikaripalli						
+53342915136	village	19.56189	84.87155		Bhimapalli (Gouda gaon)						
+21940661844	village	19.01922	84.58733		Bhinnala Kotturu						
+21635627384	village	19.10024	84.62818		Bhirlangi			Q16316795	te:బిర్లంగి		
+29669916120	village	19.19329	84.58715		Bholasingi						
+30335238708	village	19.18775	84.45615		Bhramarpur						
+46509138680	village	19.48277	84.97554		Bhuanbhuin						
+21635627308	village	19.05738	84.72723		Bhurjapadu			Q16317381	te:బుర్జపాడు		
+27016640720	village	19.53823	84.86114		Bhutasarasingi						
+21940661824	village	19.01512	84.54704		Bhuvanapuram						
+46711839188	village	19.54245	84.90998		Bijaya Balunkeswarpur						
+46963080324	village	19.23577	84.46838		Bijayalaxmi Narayanpur						
+47182023736	village	19.30327	84.69180		Bikashpur						
+46752132100	village	19.27120	84.87826		Bikrampur						
+47629024676	village	19.02620	84.58127		Binnala						
+25653347080	village	19.40225	84.96920		Bipulingi						
+11850388104	village	19.37606	84.80281		Bira Krishna Chandrapur						
+46963081720	village	19.20593	84.51872		Biramekhapur						
+30338765184	village	19.28309	84.54106		Birapitambarpursasan						
+15088884508	village	19.47778	84.09684		Birikota						
+46736156720	village	19.43394	84.94769		Biripur						
+46752131672	village	19.16050	84.77305		Biswanathpur						
+21635627456	village	19.13117	84.60415		Boddavada			Q13004422	te:బొద్దబడ		
+11850388108	village	19.35803	84.80570		Borigam						
+46965973028	village	19.17280	84.68096		Boripada						
+21635624468	village	19.03441	84.69181		Borraputugu						
+47182021796	village	19.40071	84.71633		Boulajholi						
+47182021984	village	19.36138	84.67517		Bounsiapalli						
+46752131936	village	19.24953	84.88365		Boxipalli						
+25662211384	village	19.36844	84.93641		Brahamanipalli						
+30338765156	village	19.23492	84.51080		Brahmana Nuapada						
+21006699404	village	19.65641	84.07131		Brahmanigaon						
+46764641380	village	19.28741	84.82134		Brahmapalli						
+47182025924	village	19.31763	84.80870		Braja Nagar						
+21635627432	village	19.12288	84.66501		Buddepupeta						
+47182022724	village	19.34596	84.71800		Budhalundi						
+10573696412	village	19.62156	84.86291		Budhamba						
+27036640836	village	19.02165	84.43218		Burasahi						
+9939040216	village	19.35500	84.71580		Buribadha						
+46963081708	village	19.20090	84.51081		Buripadara						
+46764641388	village	19.26708	84.81195		Burukudi						
+10558391304	village	19.49320	84.71540		Burupada						
+21940661032	village	19.02313	84.53348		Burupada						
+27036641048	village	19.11052	84.53935		Burupada						
+27036641032	village	19.07063	84.50483		Chadheigan						
+46711839156	village	19.51795	84.91025		Chadhiya Palli						
+30338765180	village	19.26150	84.53067		Chaitanyaprasad						
+11818431304	village	19.33838	84.93125		Chamakhandi						
+27095313644	village	19.33005	84.92389		Chamakhandi						
+27036640868	village	19.04464	84.48566		Chanchadakhola						
+47182023264	village	19.30795	84.72176		Chanchadapalli						
+46931046004	village	19.14414	84.78729		Chandanabada						
+46963080348	village	19.23788	84.51709		Chandapada						
+30338765164	village	19.24053	84.51555		Chandapur						
+46764642128	village	19.24434	84.75136		Chandapur						
+47181926696	village	19.40048	84.84406		Chandipadar A						
+25662194700	village	19.32966	84.94961		Chandrapada						
+54634686276	village	19.00587	84.62039		Chandru Putuga						
+25662194704	village	19.32617	84.94957		Chasa						
+27016640712	village	19.52149	84.85333		Chatamundali						
+21635624460	village	19.02162	84.72152		Chepala Kapasukudi						
+10558391308	village	19.56255	84.69258		Cheramaria						
+25653347076	village	19.38096	84.98376		Chikalakhandi						
+46764642144	village	19.22687	84.77160		Chikarada						
+43423569960	village	19.06797	84.66112		Chikiti Balarama Puram						
+29669916140	village	19.17699	84.59517		Chiladi						
+46711839168	village	19.58342	84.92362		Chingudi Ghai						
+54631157028	village	19.06006	84.72269		Chinna Burjapadu						
+21940662164	village	19.00316	84.61921		Chinna Khojiria			Q12997032	te:చిన్నఖోజిరియ		
+21940661800	village	19.06452	84.58052		Chinnapoleru						
+30335238732	village	19.19924	84.47557		Choudhuritikarapada						
+9862547064	village	19.11468	84.58365		Chudialanji						
+46963080352	village	19.24159	84.52152		D Purushottampur						
+11850388112	village	19.34565	84.74897		Dakhinapur						
+29669916152	village	19.17279	84.61896		Dalapalanka						
+46509140276	village	19.48996	84.92464		Dalasharakhandi						
+27054363476	village	19.46170	84.88929		Damodarapalli						
+27036641016	village	19.07181	84.49504		Damodarpalli						
+26982761156	village	19.38791	84.92890		Danai Berhampur						
+26982761164	village	19.39719	84.93136		Danai Berhampur						
+46965973496	village	19.16708	84.69515		Danapur						
+53689630432	village	19.42529	84.79506		Darubhadra						
+46764641608	village	19.24262	84.79532		Dasapur						
+54635039580	village	19.03891	84.63420		Dasariputtuga						
+53042943008	village	19.45616	84.42698		Daseipur						
+27016640724	village	19.54294	84.84953		Dasiamaripalli						
+55788557488	village	19.81300	84.07796		Dasingbadi						
+30335238736	village	19.21401	84.47649		Dauni						
+46931045996	village	19.14767	84.77437		Dayanidhi Pentho						
+46491998188	village	19.48659	84.83393		Dayanidhipur						
+47181926944	village	19.38725	84.79318		Dayapalli						
+10580728912	village	19.28968	84.54920		Dekhali						
+10595869320	village	19.46384	84.63530		Dengadi						
+47182022188	village	19.37792	84.68206		Dengapadar						
+21635627404	village	19.14300	84.67953		Deppuru						
+46963080356	village	19.24141	84.51812		Deuliapada						
+46963080340	village	19.24060	84.52308		Devara						
+46963080332	village	19.24669	84.49568		Devipur						
+10580190944	village	19.19075	84.61991		Dhanaghar						
+46963081704	village	19.22621	84.52091		Dhanarasi Sasan						
+10573966596	village	19.64156	84.57966		Dharakot						
+21635627304	village	19.06698	84.67995		Dharmapuram			Q13000301	te:ధర్మపురం (ఇచ్ఛాపురం)		
+46752131904	village	19.18003	84.80009		Dhepa Nuapada						
+46965974408	village	19.22420	84.59374		Dhepagam						
+30335238728	village	19.19567	84.46825		Dhepapentha						
+21940661048	village	19.01721	84.51300		Dhepasai						
+46711839180	village	19.58635	84.91499		Dhobapalli						
+46509140356	village	19.45841	84.84134		Dhobarhi						
+46752132156	village	19.22365	84.86747		Dhubapalli						
+27054112368	village	19.42516	84.95661		Dibyasingapur						
+46711839176	village	19.60857	84.93328		Digapada						
+46491998196	village	19.48700	84.82641		Digaparha						
+21940661868	village	19.04318	84.55988		Dolagovindapuram			Q15702370	te:డోలగోవిందపురం		
+46953196948	village	19.14357	84.66886		Dolamadili						
+21635627448	village	19.05782	84.74510		Donkuru						
+46764642120	village	19.22636	84.79555		Dumudumi						
+46764475464	village	19.30213	84.84971		Dura						
+21635627336	village	19.06673	84.70267		Edupuram			Q15690921	te:ఈదుపురం		
+46931046336	village	19.16141	84.79947		Ekasingi						
+46965972724	village	19.18796	84.70551		Erendra						
+46963081712	village	19.21110	84.51950		G Birasingipur						
+46955604856	village	19.21236	84.55149		Gada Govindapur						
+53438031988	village	19.69410	84.04039		Gadapur						
+47181926948	village	19.40184	84.78377		Gadarapalli						
+25653353196	village	19.38558	84.98729		GadhelePalli						
+46491998180	village	19.47722	84.83591		Gangadeuri						
+21940661792	village	19.06566	84.57162		Gangadharapuram						
+26905472908	village	19.43135	84.98918		Gangapur						
+35306274640	village	19.78200	84.60876		Gangapur			Q28169722	en:Gangapur, Odisha		
+54012550952	village	19.20497	84.84356		Garampeta						
+27036640840	village	19.01511	84.43640		Gauduni						
+25662211868	village	19.35091	84.94189		Ghadaghadapalli						
+21940661804	village	19.05085	84.54346		Ghati Mukundapuram			Q15699731	te:ఘటిముకుందపురం		
+45881620028	village	19.05428	84.54303		Ghati Mukundhapuram Colony		Ghati colony				
+6743561004	village	19.16296	84.71145		Girisola						
+46492189936	village	19.48893	84.78493		Giriya Narayanapur						
+27054283624	village	19.45173	84.96399		Goba						
+46509139880	village	19.48415	84.94860		Goba						
+46953196804	village	19.18542	84.62655		Gobindachandrapur						
+27054328252	village	19.49069	84.90867		Gobindapur						
+46492189488	village	19.49676	84.81697		Gobindapur						
+46509140600	village	19.48703	84.90609		Gobindapur						
+46931046016	village	19.15368	84.75572		Gobindapur						
+9910644932	village	19.37026	84.61657		Gokarnapur						
+27054349156	village	19.46935	84.89920		Gola Shasan						
+46752132104	village	19.25708	84.87123		Golabandha						
+6743560988	village	19.21986	84.74992		Golantara						
+9835190536	village	19.77585	84.82206		Golia						
+21940662196	village	19.01721	84.62194		Golla Belagam						
+54635039384	village	19.03596	84.65197		Golla Karapadu						
+47628960052	village	19.01644	84.61821		Gollaputtuga						
+21635624420	village	19.01685	84.68913		Gondyalaputtugu						
+46509140464	village	19.45571	84.90362		Gopiapalli						
+27054362904	village	19.45345	84.89485		Gopinathapur						
+46965973036	village	19.16706	84.68476		Gopinathpur						
+21940661876	village	19.04535	84.61987		Gorlapadu						
+10595869324	village	19.47878	84.70042		Gothagam						
+27584253124	village	19.58378	84.83836		Goudabagada						
+30338765140	village	19.22149	84.48010		Goudagam						
+46764641372	village	19.27329	84.83742		Gounju						
+10580241316	village	19.40675	84.64477		Goutami						
+46965971924	village	19.20846	84.73935		Govindanagar						
+11842372612	village	19.34511	84.90004		Govindpur						
+27584218388	village	19.56610	84.78013		Gudiali						
+21635624476	village	19.06765	84.64083		Gudipadar						
+21940661856	village	19.01130	84.56379		Gundam			Q12995571	te:గుండం (కంచిలి)		
+11850388116	village	19.33833	84.75097		Gunthabandha						
+46764642108	village	19.21288	84.80245		Gunupur						
+11850388120	village	19.36780	84.83481		Gurunthi						
+27036641052	village	19.11705	84.55267		Haladiapadar						
+46764641624	village	19.27711	84.77766		Haldiapadar						
+27054315164	village	19.49686	84.90863		Handighara						
+26905472904	village	19.42736	84.99755		Hansapur						
+46509140456	village	19.45647	84.84981		Hantosha						
+46752131912	village	19.20426	84.81290		Hantulu						
+46752131448	village	19.17248	84.77723		Haradanga						
+45562979064	village	19.26562	84.91163		Haripur						
+46931046540	village	19.17578	84.73355		Haripur						
+21635627420	village	19.11536	84.63117		Haripuram			Q16341654	te:హరిపురం (ఇచ్ఛాపురం)		
+10574257064	village	19.68397	84.77553		Hatiota						
+46752132152	village	19.24131	84.86073		Hatipada						
+27054178800	village	19.48308	84.93075		Hindula						
+46764642092	village	19.23663	84.78406		Hinjalapalli						
+46965973032	village	19.17207	84.67541		Hinjiligam						
+52526039228	village	19.30127	84.01489		Hitapanga						
+11850388124	village	19.38212	84.84716		Hugulapata						
+25662211864	village	19.32543	84.94267		I.R.E.L Housing Colony						
+46752131916	village	19.19815	84.81217		Indrakhi						
+21635627324	village	19.05111	84.67406		Injigiri			Q13009471	te:వింజగిరి		
+21635627292	village	19.07070	84.66623		Innispeta						
+46965974412	village	19.22943	84.59466		Jadupur						
+11850388128	village	19.34287	84.78706		Jagadalpur						
+46953196816	village	19.18514	84.64725		Jagamohanpur						
+46965972720	village	19.18736	84.71449		Jaganathapur						
+9516211692	village	19.96765	84.77553		Jagannath Prasad						
+54631156644	village	19.09354	84.65879		Jagannatha Puram						
+30338765152	village	19.23895	84.50074		Jagannathapur						
+46965973500	village	19.18039	84.65659		Jagannathapur						
+9634626984	village	19.32207	84.87122		Jagannathpur						
+53343062896	village	19.55282	84.83554		Jagannathpur Sasan (badakharida)						
+46931046024	village	19.16510	84.72797		Jagapur						
+55837230608	village	19.63961	84.89140		Jagilipadar						
+21940661872	village	19.04503	84.62552		Jamedaruputtugu						
+46491998192	village	19.49149	84.83216		Jamuni						
+21940661052	village	19.03404	84.52868		Janagam						
+46953007820	village	19.16753	84.60166		Janaki Manipur						
+10573966600	village	19.66520	84.56323		Janibilli						
+27016658340	village	19.54912	84.80312		Jarada						
+27036641028	village	19.07695	84.50096		Jaradagada						
+21940662152	village	19.02695	84.61391		Jarhapuri Rs						
+21635627372	village	19.08549	84.63526		Jayapur						
+41109292996	village	19.27171	84.26173		Jeerango (Phuntsokling Tibetan settlement)	jeerango					
+11850395332	village	19.34582	84.83489		Jhadankuli						
+6746613896	village	19.01573	84.61422		Jhadupudi			Q6190747	en:Jhadupudi		
+46965971928	village	19.21007	84.71005		Jharapalli						
+26982761168	village	19.38771	84.96418		Jharapokhari						
+10599859580	village	19.31524	84.59838		Jharipadar						
+46931046020	village	19.15760	84.74107		Jhatipadar						
+21940661828	village	19.01777	84.55483		Jillunda			Q12997955			
+47182022872	village	19.33166	84.71059		Jiniguda						
+46965972416	village	19.21758	84.73875		Jinikipadar						
+11850395336	village	19.35017	84.82042		Jogiapalli						
+46764642140	village	19.23555	84.72195		Jugudi						
+46963029340	village	19.24959	84.50430		K Badua						
+46953196800	village	19.18795	84.61520		K Gopinathapur						
+46963029336	village	19.23130	84.57082		K Kuhudi						
+29669916100	village	19.22414	84.55704		K Nuagam						
+54660867564	village	19.60295	84.70972		K. Lechhama palli						
+9523650396	village	19.58713	84.75068		Kabisuryanagar						
+53444101716	village	19.93512	84.00423		Kadipanga New						
+46509138660	village	19.49371	84.99589		Kainchapur						
+46931046000	village	19.12661	84.75483		Kaitha						
+27584254288	village	19.54396	84.88177		Kaithada						
+46764642116	village	19.21944	84.79209		Kaithapalli						
+46953007824	village	19.16031	84.60264		Kalabada						
+10558391312	village	19.60073	84.66756		Kalasandhapur						
+27095307424	village	19.34400	84.94314		Kalia Bali						
+27099026544	village	19.29570	84.92126		Kaliipalli						
+55837230612	village	19.64443	84.89076		Kalimeghi						
+29669916096	village	19.22751	84.55173		Kalingadola						
+53437871460	village	19.72402	84.02861		Kalingi						
+46509138672	village	19.49921	84.97412		Kaluabarhi						
+29669916164	village	19.15062	84.62824		Kamakulamanipur						
+46752132108	village	19.25169	84.86218		Kamalapur						
+46735979492	village	19.38965	84.95358		Kamapalli						
+46475603340	village	19.29318	84.74237		Kamuda						
+25662194708	village	19.32322	84.95999		Kanamana						
+27099026552	village	19.31372	84.93080		Kanamana						
+16576201684	village	19.42143	84.77199		Kanchuru						
+27036641024	village	19.07103	84.48537		Kandhagobindapur						
+52526040768	village	19.32935	84.00457		Kandhalugurumundi						
+25182836432	village	19.26615	84.71678		Kanheputia						
+6743561032	village	19.24349	84.76686		Kanisi						
+25182853296	village	19.23609	84.69993		Kankia						
+21940662192	village	19.02510	84.65261		Kannaputuugu						
+46509138676	village	19.48975	84.98111		Kantiapalli						
+21635624452	village	19.02273	84.71845		Kapasukudi			Q12992809	te:కపాసకుద్ది		
+54635039292	village	19.02705	84.71232		Kapukapaskuddi						
+54492381852	village	19.55533	84.90049		Karanda Palli						
+27571684308	village	19.58277	84.86047		Karangabelabania						
+9910644936	village	19.28171	84.56440		Karapada						
+21635627300	village	19.05436	84.63148		Karapadu			Q12993309	te:కారపాడు		
+10129476628	village	19.28373	84.87968		Karapalli						
+26982546336	village	19.36133	84.91485		Karapalli						
+9523650424	village	19.94069	84.91107		Karasingi						
+27054150372	village	19.40482	84.95944		Karatali						
+21940662040	village	19.00114	84.57816		Kartapalli			Q12992940	te:కర్తలి		
+53712838348	village	19.85517	84.09284		Karumaha Daringbadi						
+46509140980	village	19.48818	84.85877		Kasapalli						
+29669916148	village	19.17194	84.61373		Kasmiri Sasan						
+46736156716	village	19.40931	84.96359		Katuru						
+46931046008	village	19.13144	84.78457		Katuru						
+15948235108	village	19.01163	84.69040		Kaviti			Q3430419	en:Kaviti		
+21635627428	village	19.15510	84.68884		Kedaripuram			Q15693025	te:కేదారిపురం (ఇచ్ఛాపురం)		
+46752131928	village	19.21296	84.81667		Keluapalli						
+21635627348	village	19.06172	84.71239		Kesapuram			Q12994018	te:కేసపురం		
+21940661864	village	19.02480	84.54326		Kesapuram						
+21940661852	village	19.01555	84.58496		Kesaripadu			Q15693068	te:కేసరిపడ		
+27054336792	village	19.49824	84.88234		Keshapur						
+10558391316	village	19.56786	84.67871		Khadabhaga						
+27571779404	village	19.60572	84.88056		Khairapalli						
+30338765176	village	19.25850	84.52998		Khairapanka						
+6746613888	village	19.28282	84.80757		Khajuria						
+46955760180	village	19.18550	84.60301		Khajuria						
+54635039288	village	19.03785	84.61859		Khajuru						
+9904958928	village	19.44569	84.65041		Khallingi						
+47182024412	village	19.22685	84.65504		Khandalbandha						
+29669916160	village	19.16146	84.62327		Khardar						
+10597288116	village	19.17912	84.46280		Khariaguda						
+46492189944	village	19.49853	84.76273		Kharirha						
+53873414348	village	19.46613	84.98108		Khatiya Ramchandrapur						
+46931046536	village	19.17132	84.75420		Khuntapalli						
+27054270772	village	19.45065	84.93674		Khurigam						
+46752131932	village	19.22003	84.83574		Kirtipur						
+46965972156	village	19.21680	84.71714		Kishore Ch Pur						
+982740372	village	19.62448	84.93849		Kodala						
+46752132052	village	19.26634	84.86117		Kodarapalli						
+47182025024	village	19.23626	84.68602		Koilikote						
+27036640864	village	19.04633	84.47840		Koinphulia						
+21940661880	village	19.06413	84.64111		Kojjiria		Patha Kojjiria	Q12994242			
+27016640716	village	19.52149	84.86320		Kolasingi						
+29669916112	village	19.20994	84.58240		Kolathia						
+46764641604	village	19.24368	84.80787		Kolathigam						
+21635627452	village	19.12323	84.61490		Koligam			Q12994641	te:కొలిగాం		
+46955604860	village	19.21401	84.55338		Kolihala						
+21940662008	village	19.00855	84.57207		Kolluru			Q15694752	te:కొల్లూరు (కంచిలి మండలం)		
+21635627284	village	19.05962	84.66252		Komalalayaputtugu						
+21635624428	village	19.03735	84.71983		Kommuputtuga						
+21940661024	village	19.01817	84.50859		Konaka						
+21940662156	village	19.02339	84.64404		Kondiputtugu						
+10595869328	village	19.46404	84.66302		Konkarada						
+46965974812	village	19.23707	84.61161		Korakhali						
+54635039420	village	19.03339	84.64068		Korraiputtuga						
+21635627332	village	19.06839	84.69540		Kotari			Q15693331	te:కొటారి		
+54631003480	village	19.09393	84.62309		Kotha Sasanam						
+47182021804	village	19.38893	84.66837		Kotinada						
+21635627296	village	19.06045	84.64672		Kotta Khojiria						
+54635039300	village	19.02264	84.64872		Kottaputtuga						
+21940662100	village	19.00861	84.68469		Kotturu						
+11850395340	village	19.35994	84.77884		Krupasindhupur						
+26973985920	village	19.36938	84.88137		Krushna Chandra Nagaradiha						
+46965973020	village	19.17827	84.69317		Krushna Nagar						
+29669916104	village	19.21892	84.57245		Krushnapur						
+54635039504	village	19.03512	84.63536		Kujjuputtuga						
+10558391320	village	19.39240	84.75365		Kukudakhandi						
+47182025916	village	19.27825	84.75720		Kumar Pur						
+25613727528	village	19.36438	84.99668		Kumarbegpalli						
+45880364500	village	19.03732	84.53398		Kumbarinowgam			Q15692627	te:కుంబరినౌగాం		
+9939040232	village	19.35344	84.70190		Kumbhajhari						
+46509140284	village	19.45795	84.92819		Kushapur						
+47668360396	village	19.01023	84.43430		Kusumala						
+47182025912	village	19.26590	84.73768		Kusumi						
+27112747596	village	19.14006	84.62990		Kutlingi						
+21635627460	village	19.12949	84.66993		Lakshmipuram						
+29669903920	village	19.22078	84.51424		Lalmenta LN Pur						
+26982761160	village	19.39140	84.94076		Landabaunsa						
+27175318956	village	19.01790	84.64568		Landariputtuga						
+21940662180	village	19.00617	84.63354		Landariputtugu						
+47182023256	village	19.31798	84.74201		Langaladei						
+11850395344	village	19.35410	84.74213		Lanjia						
+11850395348	village	19.30200	84.75809		Lathi						
+46965973708	village	19.19203	84.66358		Laubadi						
+26973985928	village	19.35327	84.88601		Laxmipur						
+29669916108	village	19.21560	84.57969		Liakhai						
+46965973024	village	19.17397	84.68689		Limikudia						
+41118481176	village	19.25845	84.27016		Lobersing (Phuntsokling Tibetan settlement)						
+47182023276	village	19.31993	84.70566		Lochapada						
+21635627356	village	19.08611	84.66691		Loddaputti			Q16317899	te:లొద్దపుట్టి		
+46764475456	village	19.35009	84.86766		Lohajhara						
+27054150368	village	19.40721	84.95735		Lokanathapur						
+47182025260	village	19.26630	84.76891		Madan Mohan Pur						
+46953197136	village	19.15948	84.65137		Madhabandha						
+27054317720	village	19.43381	84.94180		Mahanadapur						
+41118481216	village	19.23937	84.27109		Mahendragada						
+47182021792	village	19.37561	84.73442		Mahughara						
+47181926756	village	19.38671	84.80871		Mahulapalli						
+29669916136	village	19.17318	84.58962		Maisanapur						
+27054418080	village	19.40312	84.88061		Majhidiha						
+46764642096	village	19.23282	84.79318		Majhigam						
+21635627416	village	19.12667	84.67172		Mandapalli			Q16342775	te:మండపల్లి (ఇచ్ఛాపురం)		
+10580190952	village	19.14219	84.43599		Mandarada						
+46752131900	village	19.18314	84.79595		Mandarajpur						
+10129476640	village	19.31371	84.87488		Mandiapalli						
+30335238720	village	19.18242	84.47593		Manjatidiha						
+46638585200	village	19.29405	84.90475		Mansorkote						
+47181926744	village	19.38913	84.83400		Manthapalli						
+46752131452	village	19.19065	84.76893		Mantridi						
+27036641044	village	19.10418	84.53124		Mardarajpur						
+46752131920	village	19.18750	84.82894		Markandi						
+54012550948	village	19.21332	84.85015		Markandi						
+47182025928	village	19.38722	84.84216		Marthapalli						
+21635627352	village	19.09535	84.65353		Masakhapuram			Q13005875	te:మసకపురం		
+11850395356	village	19.36948	84.78295		Masiakhala						
+21940661996	village	19.00107	84.56808		Matham Saripalli			Q13005326	te:మటంసరియపల్లి		
+54595653004	village	19.66046	84.82951		Mathura						
+27099026504	village	19.31431	84.94819		Matikhala						
+46965974292	village	19.21728	84.59467		Maundapur						
+11842372628	village	19.33736	84.94765		Mayapatana						
+47182025040	village	19.25821	84.71315		Medinipur						
+46764641368	village	19.26995	84.83823		Mishrapalli						
+9618923936	village	19.44209	84.26276		Mohana						
+27584218452	village	19.55878	84.78999		Mohanapalli						
+25182850980	village	19.29731	84.74104		Mohuda						
+47182025056	village	19.27079	84.76165		Monohara						
+21635627480	village	19.15898	84.67728		Muchchindra			Q16317508	te:ముచ్చింద్ర		
+27571779036	village	19.61419	84.86202		Muktamalachampatipur						
+46953196812	village	19.18121	84.62050		Muktapur						
+10558391324	village	19.60873	84.67497		Mukundapur						
+30335238716	village	19.17869	84.45563		Mukundapur						
+21940661860	village	19.03615	84.54398		Mundala			Q16343498	te:ముందాల		
+30338765172	village	19.25712	84.52636		Mundapotta						
+54631157436	village	19.13101	84.67172		Munibhadra						
+27054239248	village	19.43097	84.99684		Munisipentha						
+21635624464	village	19.02694	84.70501		Mutyalapeta						
+27571778416	village	19.59032	84.88448		Naghariadandi Malatentuliagada						
+21635627316	village	19.05461	84.70917		Nailaputtugu						
+28588483232	village	19.20402	84.65311		Nakamudia						
+10558391328	village	19.57963	84.66826		Nalabanta						
+47182021816	village	19.40034	84.67863		Nalihada						
+46508916944	village	19.46360	84.99157		Nandanapalli						
+26905472912	village	19.42213	84.96971		Nandapandapalli						
+9831504116	village	19.47680	84.81436		Nandika						
+26982761140	village	19.36331	84.92271		Narasingapur						
+27054351700	village	19.48675	84.89456		Narasinghapur						
+21940661816	village	19.01884	84.56029		Narayanabatti						
+27036641008	village	19.05576	84.48895		Narayanpur						
+45562979020	village	19.27254	84.89599		Narayanpur						
+46638168108	village	19.33435	84.86866		Narendrapur						
+25182859940	village	19.28343	84.72408		Narsinghapur						
+26982546332	village	19.35571	84.90635		Nauli						
+21635624456	village	19.03947	84.72253		Nelavanka						
+25653544708	village	19.32089	84.96948		New Aryapalli						
+26973985924	village	19.36506	84.87750		New Nagaradiha						
+46752131944	village	19.27428	84.84475		Niladripur						
+11850395360	village	19.34099	84.79588		Nimakhandi						
+10558391332	village	19.61693	84.68661		Nuagam						
+7111641672	village	19.52047	84.82370		Nuagaon						
+47182025028	village	19.23801	84.69123		Nuagaon						
+47182022184	village	19.35819	84.68547		Nuapada						
+26876297356	village	19.37244	84.94438		Nuapalli						
+27054363472	village	19.46259	84.88524		Nuapalli						
+46509138656	village	19.49906	84.99340		Nuapalli						
+53867981788	village	19.44898	84.96476		Nuapalli						
+27584253084	village	19.58227	84.83073		Nutanaramasabagada						
+46953196824	village	19.17630	84.64041		Olapur						
+25653544788	village	19.31882	84.97845		Old Aryapalli						
+27099026548	village	19.30640	84.92557		P Laxmipur						
+53360402164	village	19.56767	84.88763		Paatena						
+27054363532	village	19.41641	84.92521		Padmabati						
+46764642124	village	19.22546	84.78883		Padmapur						
+11850395364	village	19.37127	84.72660		Padripalli						
+10595869332	village	19.47764	84.59992		Paikajaganathpur						
+46638585196	village	19.31741	84.92064		Paikapada						
+26982546328	village	19.39948	84.90964		Paitari						
+54631157204	village	19.12346	84.61846		Paithari Keerthipuram						
+27499598732	village	19.54412	84.71384		Pakidi						
+47181926732	village	19.40953	84.81780		Palasi						
+9836519472	village	19.44098	84.57704		Palaspur						
+27054294068	village	19.44778	84.92755		Paliama						
+46965972676	village	19.20121	84.72151		Palli						
+46764475444	village	19.32763	84.84705		Palligumula						
+46752093376	village	19.18420	84.75090		Palur						
+46752093460	village	19.19834	84.74592		Palur Hill						
+46965971932	village	19.20754	84.70817		Panada						
+46953195776	village	19.14286	84.62923		Panapana						
+27036640860	village	19.05293	84.47901		Panchamba						
+46764642136	village	19.23243	84.74527		Panchma						
+27016658984	village	19.50904	84.84111		Pandarakholli						
+27016658344	village	19.51346	84.83266		Pandia						
+47182021808	village	19.41018	84.69506		Pandiajholi						
+29669916124	village	19.18748	84.59405		Pandiri						
+52526043424	village	19.32654	84.02186		Pangedikua						
+46931046340	village	19.16443	84.80006		Parapentho						
+29669916172	village	19.14914	84.60713		Parasamba						
+53444013716	village	19.91077	84.03927		Partamaha						
+10558391336	village	19.58951	84.66941		Pataliguda						
+10597451868	village	19.44903	84.59392		Patapur						
+46735979644	village	19.40195	84.93675		Patapur						
+54635039424	village	19.03838	84.64029		Patasilagam						
+54631003548	village	19.09485	84.62990		Patha Sasanam						
+46764475468	village	19.30613	84.84809		Pathara						
+55041250052	village	19.59798	84.73047		Pathara						
+46963081716	village	19.21636	84.52203		Pati Gobindapur						
+46963080336	village	19.23954	84.50068		Patrachudi						
+21940662088	village	19.00061	84.59030		Pedda Ampuram			Q15687706	te:అంపురం (కంచిలి)		
+21940662188	village	19.00972	84.62114		Pedda Khojiria			Q13002736	te:పెద్దఖోజిరియ		
+21635627476	village	19.07763	84.75708		Pedda Lakshmipuram						
+54492382232	village	19.56657	84.94745		Phasipada						
+46764641384	village	19.27141	84.80917		Phulta						
+27054336796	village	19.48513	84.86786		Pinchuli						
+27499598736	village	19.53347	84.72722		Pitala						
+46953197152	village	19.16515	84.65996		Pitatali						
+27571780540	village	19.60455	84.79959		Pithapur						
+21940661808	village	19.05630	84.57097		Poleru			Q16340904	te:పోలేరు		
+46735979616	village	19.40818	84.97573		Polosara						
+46953197148	village	19.15439	84.66238		Polosara						
+46509138664	village	19.49091	84.99168		Polrasi						
+45880364504	village	19.03690	84.52632		Ponkalo						
+27054202732	village	19.43718	84.98862		Potlampur						
+21635624424	village	19.02000	84.69517		Pragadaputtugu						
+11850395368	village	19.36760	84.79298		Pratap Krushna Chandrapur						
+46509140280	village	19.49079	84.93305		Pratapur						
+52526039288	village	19.36518	84.01766		Puipadar						
+21635624416	village	19.00864	84.69221		Pukkalapalem						
+27036640820	village	19.03454	84.40193		Puriasahi						
+27036640828	village	19.02975	84.40930		Puriasahi						
+21635627344	village	19.06987	84.69083		Purnatakam			Q16339341			
+26905465604	village	19.37507	84.97881		Puruna Patna						
+21635627468	village	19.15033	84.70437		Purushottampuram						
+46491998200	village	19.47841	84.81869		Putiapadara						
+54635039316	village	19.03110	84.65658		R Balliputtuga						
+46965973492	village	19.17302	84.70598		R Ch Palli						
+27584254292	village	19.54802	84.88710		Raanigaon						
+46965972228	village	19.21547	84.72823		Radhamohanpur						
+52526043568	village	19.33429	84.02483		Radiguda						
+21940662036	village	19.00047	84.55796		Raghavapuram						
+27571780108	village	19.59224	84.79034		Raghunathpalli						
+27571684080	village	19.55777	84.85962		Raghunathpalli (kaakara paani)						
+10129476644	village	19.33089	84.88096		Raghunathpur						
+47182021788	village	19.37779	84.75562		Raghunathpur						
+11850395372	village	19.36741	84.75036		Raijhola						
+47182025032	village	19.23877	84.69576		Raipada						
+27054190656	village	19.49150	84.90797		Raipur						
+26905465608	village	19.39040	84.99357		RajanaPalli						
+15948235112	village	19.04327	84.66870		Rajapuram			Q16344313	te:రాజపురం (కవిటి)		
+29669903924	village	19.22137	84.50428		Rajkishorepur						
+25653352352	village	19.39633	84.99984		Rajpur						
+27584253088	village	19.57687	84.82341		Rajpur						
+27584253792	village	19.53757	84.84665		Rajpur						
+46764641620	village	19.26110	84.78463		Ralaba						
+10583087724	village	19.47293	84.80131		Ralabha						
+47182025036	village	19.24086	84.70365		Ram Palli						
+10558391340	village	19.52202	84.71309		Ramachandrapur						
+11850395376	village	19.39102	84.77257		Ramachandrapur						
+27036640848	village	19.02339	84.45570		Ramachandrapur						
+29669916144	village	19.17836	84.61023		Ramachandrapur						
+46491998176	village	19.46710	84.75665		Ramachandrapur						
+47182023740	village	19.30385	84.68673		Ramagada						
+15101694188	village	19.08672	84.29006		Ramagiri						
+982708628	village	19.16060	84.14253		Ramagiri Udayagiri						
+26751567552	village	19.20046	84.63053		Ramaguda						
+27541065712	village	19.59027	84.86289		RamasaNarayanPur						
+47182024404	village	19.22424	84.64215		Ramdiha						
+46931045760	village	19.13671	84.79668		Rameyapatna						
+46953196940	village	19.14387	84.65253		Rampa						
+46953196820	village	19.18613	84.63854		Rampur						
+9831504160	village	19.49906	84.86919		Ranajhali						
+46764642148	village	19.23299	84.75793		Randha						
+27054278052	village	19.46114	84.94662		Rangamatia Nalinakhyapur						
+10129476648	village	19.29307	84.88179		Rangeilunda						
+46764641616	village	19.26082	84.79053		Rangipur						
+47181926972	village	19.42853	84.72362		Rangunipalli						
+47628961048	village	19.02504	84.63084		Rapakaputtuga						
+11850395380	village	19.35259	84.76906		Ratnapur						
+21635627472	village	19.11048	84.66852		Rattakanna						
+46492189492	village	19.49666	84.81537		Raulapalli						
+27036641004	village	19.05290	84.49345		Raya						
+52526034212	village	19.09922	84.00860		Regadasingi						
+21940661820	village	19.03370	84.56508		Rekhadevipuram			Q13008367	te:రేఖాదేవిపురం		
+46711839172	village	19.59503	84.92558		Rengitipalli						
+21635627408	village	19.14204	84.70864		Rerhi Summandi						
+27571777828	village	19.58971	84.86927		Risipur						
+47182021812	village	19.40415	84.67000		Rohigam						
+27036641020	village	19.07347	84.48232		Rougan						
+27054197276	village	19.42364	84.96566		Rukunigam						
+46963080344	village	19.23766	84.50971		SB Chaitanyapur						
+21940661036	village	19.02399	84.51294		Sabar Baligam						
+21940661020	village	19.02555	84.52710		Sabar Govindapuram						
+46509138648	village	19.46459	84.98937		Sadashibapur						
+21940661832	village	19.03355	84.55518		Sagar Naugam						
+21940662184	village	19.00914	84.63555		Sahalalaputtugu						
+46509140460	village	19.45985	84.85884		Sahapur						
+26982761148	village	19.37355	84.92716		Samantarapur						
+27036641012	village	19.06494	84.48464		Samantarapur						
+10558391344	village	19.42206	84.75358		Samarjhola						
+26876297360	village	19.37606	84.95283		Samiapalli						
+46931046332	village	19.15511	84.79194		Sana Ekasingi						
+30338765144	village	19.21741	84.48625		Sana Kelajhari						
+46764641392	village	19.28607	84.80400		Sana Khajuria						
+21635627412	village	19.06298	84.74739		Sana Lakshmipuram						
+27036640812	village	19.02158	84.37465		Sanaanchaba						
+55041250064	village	19.59172	84.74128		Sanachadhiapada						
+27584218528	village	19.56438	84.80006		Sanamuktamalajemadeipur						
+27068598072	village	19.04098	84.67343		Sandigam						
+30335238724	village	19.19006	84.48175		Santarapur						
+27016640736	village	19.56144	84.81904		Santararatnapalli						
+21635627340	village	19.05806	84.71565		Sanyasiputtugu						
+10583087736	village	19.43745	84.78566		Sapuapalli						
+26905472464	village	19.41976	84.98502		Sarabhimapur						
+21635627380	village	19.09090	84.66084		Saradapur						
+47182024624	village	19.26925	84.67238		Sarakatia						
+10583087748	village	19.45643	84.78946		Sasan Ambagam						
+46752093164	village	19.21472	84.78137		Sasanapadara						
+46764475448	village	19.34652	84.81804		Satakutuni						
+47181926976	village	19.42221	84.70820		Satapandia						
+47182025020	village	19.22796	84.69465		Saurabadi						
+52526042936	village	19.31842	84.00272		Sauralugrumundi						
+28588155408	village	19.00997	84.04692		Serango						
+21635627392	village	19.08998	84.64562		Sharadapur						
+21940662160	village	19.02588	84.63250		Shasanputtugu						
+53438032596	village	19.71376	84.00135		Shikabadi						
+46492189940	village	19.47766	84.77456		Shikiri						
+10580241320	village	19.38489	84.64519		Sidheswar						
+47182025044	village	19.25152	84.72798		Sihala						
+46711839184	village	19.57190	84.90576		Sikula						
+47181926736	village	19.40206	84.82207		Sikulapali						
+21940662172	village	19.02964	84.64173		Silagam			Q25565082	te:సిలగాం (కవిటి)		
+47668388912	village	19.00473	84.43560		Sileisinga						
+52526041892	village	19.29366	84.00829		Simiri						
+46638168104	village	19.33058	84.91140		Sindhigam						
+27036640816	village	19.03430	84.38800		Sindhilingi						
+52526041364	village	19.12924	84.01216		Sindhuba						
+27036640832	village	19.02608	84.41907		Sindurabada						
+25662210192	village	19.35781	84.94601		Sindurapalli						
+55041250060	village	19.59355	84.73829		Sinduripada						
+47182025048	village	19.25239	84.71867		Singabadi						
+21940661028	village	19.01422	84.50641		Singapur						
+27054317724	village	19.43691	84.94945		Singipur						
+27054304908	village	19.48685	84.88565		Singulipalli						
+21635627320	village	19.05344	84.72405		Singuru						
+21940661044	village	19.01214	84.50788		Sinkuli						
+47182023260	village	19.31606	84.72506		Siriapur						
+46963080360	village	19.23344	84.49921		Siripur						
+25725183188	village	19.36525	84.86731		Sitalapalli						
+30335238712	village	19.18463	84.46381		Sitapur						
+46764642100	village	19.22364	84.80308		Solabindha						
+27054325368	village	19.48327	84.92124		Solaghara						
+46711839164	village	19.56976	84.92593		Somma						
+982692196	village	19.11369	84.77605		Sonapur						
+9096235464	village	19.76018	84.43176		Sorada						
+15948340872	village	19.13051	84.75079		Sorala						
+25662211388	village	19.33395	84.93993		Sri RamChandrapur						
+27099026556	village	19.32471	84.93479		Sriramachandrapur						
+25662211872	village	19.37442	84.94214		Sriramapur						
+46691691172	village	19.31943	84.93234		Sriramchandrapur						
+10574631012	village	19.66279	84.74016		Subalaya						
+27036641036	village	19.08143	84.51445		Subarnapur						
+46953197140	village	19.16986	84.65577		Subarnapur						
+11850395384	village	19.31150	84.75138		Sukunda						
+53437871744	village	19.71978	84.03010		Suluma						
+46764642132	village	19.23986	84.74488		Sunadei						
+22407216768	village	19.43386	84.91628		Sunadhara						
+27054363528	village	19.42159	84.90913		Sunadhara						
+27571780544	village	19.60645	84.78827		Sunapalli						
+27571780548	village	19.60826	84.78571		Sunapalli						
+26982546324	village	19.39841	84.91509		Sundarapur						
+52526037056	village	19.36832	84.01682		Sundarpur						
+10580190956	village	19.16042	84.52662		Surangi						
+46764642104	village	19.21954	84.80545		T Pentha						
+27502149904	village	19.53056	84.73973		Tahanra						
+25662194712	village	19.33598	84.96653		Takiaya Berhampur						
+21635627376	village	19.08787	84.63468		Takkala Berhampuram			Q15702667	te:తాకట్లబరంపురం		
+27036640856	village	19.04966	84.46642		Talapadar						
+46475603336	village	19.25656	84.71374		Tamana						
+9831504148	village	19.37250	84.87830		Tanganapalli						
+18153523188	village	19.48496	84.39327		Taptapani						
+25695372476	village	19.48987	84.90424		Tara Tarini						
+52526039392	village	19.12420	84.02319		Taramangada						
+52526037196	village	19.27886	84.00971		Tarapaguda						
+52526036744	village	19.08918	84.01215		Taribili						
+46509138652	village	19.50004	84.98754		Tarinipalli						
+52526039324	village	19.36375	84.01981		Tatalapanga						
+27094914768	village	19.39987	84.96037		Tella Palli						
+21635627400	village	19.11671	84.65101		Telukunchi			Q15703525	te:తేలుకుంచి		
+21940661040	village	19.01899	84.51498		Temburu						
+46953196808	village	19.18536	84.62084		Tentuliya Kulmanipur						
+54635039388	village	19.03382	84.65202		Thotavooru						
+21635627388	village	19.09744	84.63702		Thoturu		Birlangi Thoturu				
+10595869336	village	19.47471	84.69089		Thuruburai						
+47182022192	village	19.38322	84.69562		Tikarapada						
+21940661848	village	19.02457	84.54547		Timalanji			Q12998774	te:తిమ్మలంగి		
+21635627328	village	19.05546	84.70084		Tippanaputtugu						
+54635039352	village	19.03357	84.65609		Totturu						
+21635627444	village	19.11655	84.67995		Toturu						
+54631157520	village	19.07060	84.68067		Tulasigam						
+46752131908	village	19.20315	84.80993		Tulu						
+27036640852	village	19.02642	84.46468		Tumbagada						
+21635627288	village	19.06969	84.66610		Turhukopenta						
+10599859584	village	19.33097	84.60875		Turubudi						
+25653420644	village	19.46074	84.97642		Umuridharmasharanapur						
+27099026564	village	19.28101	84.91080		Upalaputi						
+54635039296	village	19.03039	84.70069		Vaddiputtuga						
+27054047024	village	19.47078	84.88324		Venkataraipur						
+46752131940	village	19.25968	84.88773		Venkataraipur						
+21940661840	village	19.02310	84.57398		Yekkala			Q12992025	te:ఎక్కల		
+21940662176	village	19.01764	84.65928		Yerragovindaputtugu						

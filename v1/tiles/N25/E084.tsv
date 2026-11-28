@@ -1,0 +1,98 @@
+osm_id	kind	lat	lon	ele_m	name	name_en	alt_names	wikidata	wikipedia	prominence_m	range
+1334204165	lake	25.54822	84.66264		Bihari Mill Pond						
+3329351153	lake	25.56116	84.66245		Collectorate Pond						
+3030744697	lake	25.49876	84.65751		Gadahi						
+3030700765	lake	25.49454	84.65265		Pokharaa						
+5141980417	lake	25.59558	84.43833		Pokhra						
+4984997913	lake	25.86114	84.82528		Pond of Bangra						
+3030744669	lake	25.49216	84.66251		Sheetalpur Ahri						
+5565186573	lake	25.78339	84.74745		Shilpi Cinema Pokhra						
+27809448000	village	25.37774	84.60964		Agiaon						
+35078496912	village	25.97490	84.11745		Ajaur						
+35078496908	village	25.96569	84.11137		Ajnera						
+35078496880	village	25.94200	84.08613		Akhaini						
+35078496884	village	25.94216	84.09052		Akhaini Yadav Tola						
+982963988	village	25.97394	84.92690		Amnour						
+982924144	village	25.24324	84.66290		Arwal						
+28451425584	village	25.76890	84.47104		Bairia						
+28308585532	village	25.49910	84.63759		Bajaruha						
+28433960376	village	25.66789	84.68633		Bakhorapur (West)						
+28308628748	village	25.51473	84.66964		Bakri						
+16010074152	village	25.55996	84.39154		Banahi						
+982963944	village	25.99855	84.68978		Baniapur						
+982958560	village	25.88327	84.21864		Bansdih			Q637106			
+982944688	village	25.59965	84.30337		Barhampur						
+27808634808	village	25.68240	84.72692		Barhara						
+982943048	village	25.56423	84.06859		Baruna						
+49110721024	village	25.83391	84.13523		Basantpur						
+28308585508	village	25.44755	84.63817		Belaur						
+50583612328	village	25.58403	84.12591		Bhojpur						
+982942840	village	25.55938	84.87057		Bihta						
+982936496	village	25.44701	84.86290		Bikram			Q4907439			
+28477035100	village	25.63584	84.21368		Chakki						
+982932416	village	25.36261	84.48497		Charpokhari						
+19824963908	village	25.47946	84.23261		Chaugain						
+25062972100	village	25.73601	84.82461		Chirand			Q19672252	en:Chirand		
+982914332	village	25.03350	84.40440		Daudnagar						
+982925884	village	25.29663	84.22503		Dawath						
+28308148416	village	25.50727	84.64279		Deoria						
+982924528	village	25.24795	84.05943		Dinara						
+27804775608	village	25.38389	84.85818		Dulhin Bazar						
+28308585528	village	25.52069	84.64463		Ekauna						
+5831642848	village	25.96436	84.53670		Ekma				en:Ekma		
+982956200	village	25.83380	84.86580		Garkha						
+24529726752	village	25.58778	84.74712		Giddha						
+35078496904	village	25.95877	84.10323		Godawara						
+35078496900	village	25.95605	84.09902		Godawara Badigardh						
+15624917484	village	25.75107	84.83011		Goldinganj						
+27823459072	village	25.05975	84.54738		Haspura						
+35078496916	village	25.97241	84.09700		Hathaunj						
+5831642864	village	25.99967	84.50354		Hussepur						
+982936956	village	25.48258	84.01303		Itarhi						
+28307984400	village	25.48877	84.65083		Jainagar						
+28477035096	village	25.90399	84.69663		Jalalpur						
+16010074416	village	25.55384	84.70663		Jamira						
+28308628744	village	25.48918	84.70384		Jogta						
+27827199540	village	25.11727	84.49589		Kaler						
+982920204	village	25.16972	84.29742		Karakat						
+28478471088	village	25.16150	84.72991		Karpi						
+982925152	village	25.26647	84.35368		Katar						
+28308585520	village	25.51093	84.65166		Khajuata						
+28307984396	village	25.49665	84.68020		Khalisa						
+28308585500	village	25.48018	84.65192		Kharauni						
+982916112	village	25.07237	84.97302		Makhdunpur	Makhdumpur		Q2453320	en:Makhdumpur		
+982965100	village	25.98435	84.17133		Maniar						
+982955820	village	25.83770	84.57544		Manjhi						
+16010074240	village	25.55739	84.57611		Masarh						
+982959656	village	25.90103	84.75491		Nagra						
+34173085268	village	25.79204	84.03392		Narayanpur						
+982915252	village	25.05077	84.32755		Nasriganj						
+35078496888	village	25.94247	84.10048		Natwa						
+982938128	village	25.49906	84.96091		Naubatpur			Q6981069			
+982932108	village	25.38688	84.20769		Nawanagar						
+33531876916	village	25.57610	84.98756		Neora						
+16057110464	village	25.10477	84.11840		Nokha						
+982953048	village	25.77241	84.04776		Phephna			Q25662542			
+28307984392	village	25.49965	84.65487		Piania						
+982929668	village	25.33190	84.40320		Piro						
+16010074076	village	25.56079	84.30508		Raghunathpur						
+982915608	village	25.07608	84.20542		Rajpur						
+27845186752	village	25.15138	84.85651		Ratni Faridpur						
+982924412	village	25.24985	84.62503		Sahar						
+35078496896	village	25.95063	84.09611		Sakarpura						
+28309298788	village	25.47634	84.64336		Sakhua						
+27809217760	village	25.40422	84.74030		Sandesh						
+27818215952	village	25.14460	84.18431		Sanjhauli						
+28308585504	village	25.47726	84.66870		Sarathua						
+28308585536	village	25.48993	84.63856		Sevgaar						
+982944544	village	25.60167	84.40337		Shahpur						
+4498588328	village	25.56288	84.89465		Shahwajpur						
+5830539248	village	25.93992	84.39636		Siswan						
+982961292	village	25.93125	84.97428		Sonaha						
+27827199144	village	25.12493	84.72300		Sonbhadra						
+49110721020	village	25.84751	84.09732		Sukhpura						
+28308628740	village	25.48425	84.68176		Sundara						
+11507452052	village	25.80655	84.47596		Suraimanpur						
+27809435944	village	25.20750	84.41259		Tarari						
+6772345784	village	25.50689	84.62303		Udwantnagar						
+982931284	village	25.35740	84.84390		Ular						

@@ -1,0 +1,1422 @@
+osm_id	kind	lat	lon	ele_m	name	name_en	alt_names	wikidata	wikipedia	prominence_m	range
+8350710884	peak	14.15886	77.08285	1148	Nidagallu						
+5958603308	peak	14.10545	77.27505	918	Pavagada						
+44736130080	peak	14.67600	77.64800	560	Devera Konda						
+12460673452	peak	14.08261	77.18949		Davadabetta						
+9808650740	peak	14.25129	77.27560		Kamanadurga						
+52259502636	peak	14.04464	77.22361		Krushnagiri						
+52449736724	peak	14.11211	77.17524		Mugadalebetta						
+52253558664	fort	14.29841	77.03472		Kundurpi Kote						
+49932281068	fort	14.07045	77.58345		Penukonda Fort						
+706078461	lake	14.67642	77.63447		Ananta Sagar						
+467181453	lake	14.19177	77.81005		Bhukkapatnam Cheruvu						
+1993157057	lake	14.50146	77.92201		Chitravati Balancing Reservoir						
+3183523445	lake	14.21097	77.59043		Gollapalli Resevoir						
+1592021009	lake	14.67949	77.25270		Jidipalli Reservoir						
+4264103001	lake	14.29784	77.94538		Marala Reservoir						
+467172025	lake	14.82752	77.86684		Mutchukota Balancing Reservoir						
+5154611457	lake	14.61036	77.33381		NUSI KOTTALA POND						
+1662428653	lake	14.14928	77.27222		Palavalli Kere						
+3316311673	lake	14.97590	77.88316		Pendekallu Reservoir						
+1592020733	lake	14.73750	77.29138		Penna Ahobilam Balancing Reservoir						
+467171905	lake	14.80488	77.88625		Subbaraya Balancing Reservoir						
+5686119325	lake	14.29544	77.35458		Upper Pennar Reservoir						
+5974328325	lake	14.69019	77.61238		pond						
+18986353284	viewpoint	14.19890	77.79797		BUKKAPATNAM						
+21651687480	village	14.86498	77.90628		A. Kondapuram						
+21909567700	village	14.03275	77.93713		Achachamiyapalli						
+14864081256	village	14.13312	77.24828		Achchammanahalli						
+12431142552	village	14.25452	77.46678		Achchammanahalli,						
+21874581440	village	14.34924	77.29936		Achchampalli						
+21874580720	village	14.48763	77.02764		Adavigollapalli						
+21828868760	village	14.72830	77.02391		Adiganipalli						
+21636616176	village	14.75086	77.04384		Adigenapalle						
+21766883492	village	14.25491	77.95305		Agraharam			Q15643406			
+18019544076	village	14.07211	77.30809		Ainorahalli						
+21956930636	village	14.28817	77.54693		Akkampalle						
+21638615460	village	14.68923	77.54431		Akkampalli						
+21783930524	village	14.79789	77.63899		Akuledu			Q12414794			
+21645799544	village	14.42380	77.77314		Akutotapalli						
+21645542600	village	14.61762	77.63652		Akutotapally						
+21956903956	village	14.04765	77.04549		Aladahalli						
+27929333692	village	14.04512	77.21408		Aladamarada Hatti						
+21636947460	village	14.64712	77.53675		Alamuru			Q12415245			
+22198908140	village	14.84682	77.79846		Alangarpeta						
+21874581288	village	14.33714	77.00666		Allapuram						
+21672122628	village	14.42172	77.26021		Alparsipalli						
+21658800836	village	14.10678	77.86712		Amagondapalem			Q12415077			
+21651687476	village	14.88624	77.89702		Amalladinne			Q12413926			
+21680766824	village	14.84967	77.25269		Amidala			Q12413950			
+21956930596	village	14.27025	77.74858		Amidalakunta						
+56267218180	village	14.70199	77.65705		Ammavaripeta						
+21956930860	village	14.18647	77.62369		Ammavarupalli						
+21662367244	village	14.02222	77.48105		Anandapuram						
+21654963436	village	14.87610	77.73339		Anandaraopeta			Q12415012			
+21645799636	village	14.55657	77.75683		Ananthasagaram						
+21874581404	village	14.36535	77.22178		Andepalli						
+21636616112	village	14.70288	77.23779		Ankampalle			Q12412910			
+21678110796	village	14.87827	77.56604		Ankampeta			Q12913065			
+11953140932	village	14.22507	77.45299		Annadanapura						
+21636947540	village	14.76226	77.42498		Antaraganga						
+46936750024	village	14.99504	77.51292		Anumpalle			Q12990290			
+21658801320	village	14.13947	77.70345		Apalavandlapalli						
+11953140936	village	14.18846	77.43484		Appajihalli						
+21874580840	village	14.24678	77.07702		Appajipalyam						
+21678110692	village	14.90812	77.48685		Appajipeta			Q12413692			
+21645801136	village	14.47546	77.79794		Apparacheruvu			Q12413691			
+21674686748	village	14.14411	77.97246		Appayyagaripalli						
+21874581356	village	14.32574	77.04842		Appilepalle			Q12413696			
+21649451004	village	14.85284	77.90725		Arakativemula			Q12414104			
+14864081260	village	14.11684	77.38665		Aralikunte						
+54012926072	village	14.61095	77.22011		Aralikunte						
+12442729732	village	14.08436	77.04228		Arasikere						
+21636947548	village	14.74172	77.46207		Aravakuru						
+18019541020	village	14.09586	77.20813		Arlahalli						
+52259502748	village	14.02805	77.26980		Asvattarayanaroppam						
+21645800980	village	14.52846	77.84068		Atmakuru						
+982513548	village	14.64663	77.35770		Atmakuru ( ATP )			Q10960135			
+21654963700	village	14.98782	77.85816		Attiraladinne						
+21636616168	village	14.68058	77.14274		Avulenna			Q15644910			
+21874581424	village	14.32433	77.30953		Ayyampalli						
+21645542748	village	14.60394	77.57666		Ayyavaripalle						
+21783930512	village	14.78495	77.59845		B . Kottapalle						
+21645800916	village	14.44551	77.96633		B.Kottala						
+21648961632	village	14.63770	77.78940		B.Pappuru			Q12442042			
+21874580760	village	14.45637	77.04740		Bachchupalle			Q12440128			
+21658801496	village	14.13172	77.77257		Bade Nayak Thanda						
+21645542660	village	14.45930	77.70246		Badhanapalle						
+52260198068	village	14.08464	77.24060		Balammanahalli						
+21909567764	village	14.00949	77.93880		Balappagaripalli						
+21649451044	village	14.78803	77.97584		Balapuram						
+21874583032	village	14.55161	77.32919		Balavenkatapuram						
+21645542832	village	14.40683	77.51378		Balepalyam						
+11953140940	village	14.26377	77.43295		Ballasamudra						
+14875934212	village	14.23801	77.15644		Ballenahalli						
+21645801076	village	14.56451	77.88827		Banagarammapeta						
+21672122676	village	14.55092	77.23062		Banda Thanda						
+46932581388	village	14.49571	77.56003		Bandameedapalle			Q12439915			
+21645558112	village	14.44686	77.52626		Bandamidapalle						
+21783930564	village	14.77694	77.74183		Bandamidapalle						
+21658801308	village	14.24674	77.79532		Bandamidapalli						
+21874581284	village	14.28269	77.00497		Bandamidapalli						
+21654963440	village	14.85086	77.74782		Bandarlapalle						
+21654963512	village	14.98985	77.93706		Bandarlapalle						
+21648961592	village	14.61567	77.77317		Bandlapalle			Q16315144			
+21658801328	village	14.12593	77.70148		Bandlapalle			Q12933932			
+21645799552	village	14.45422	77.97487		Bandlapalli						
+21662367180	village	14.02125	77.50666		Bandlapalli						
+21680766708	village	14.94561	77.00702		Bandur			Q12439921			
+21658801344	village	14.22708	77.69171		Bangaruchinnayyapalli						
+21662411308	village	14.12533	77.00870		Bangarupalyam						
+21680766692	village	14.88540	77.03268		Bapuram						
+21956930608	village	14.31539	77.73786		Basampalle						
+21674686728	village	14.13955	77.97323		Basamvaripalli						
+21956903996	village	14.02498	77.06156		Basavanahalli			Q12934575			
+21956930508	village	14.35776	77.70792		Basinapalle						
+21674686824	village	14.19870	77.98958		Basireddipalli						
+21645800932	village	14.51546	77.76565		Bathalapalle			Q3426062	en:Bathalapalle		
+21645800956	village	14.39547	77.77330		Battalapalli						
+21658800864	village	14.08318	77.77000		Battalapalli						
+21674686568	village	14.07420	77.97694		Battanipalli						
+21672122672	village	14.50806	77.19880		Battuvanipalli						
+21672122644	village	14.45673	77.15605		Bedrahalli			Q12935283			
+21658801316	village	14.12981	77.78299		Beedupalle			Q13004049			
+12442729736	village	14.15089	77.13042		Bellibatlu						
+982514384	village	14.71781	77.13412		Beluguppa			Q3422472	en:Beluguppa		
+21636616148	village	14.70582	77.12274		Beluguppa Tanda						
+2983164184	village	14.89955	77.06144		Bennikal			Q12442393			
+21645801012	village	14.40828	77.99336		Bestapapannapalli						
+12442729740	village	14.29038	77.10242		Bestharapalle			Q12442398			
+11949102312	village	14.26782	77.32146		Bettadakelaginahalli						
+21638615452	village	14.72515	77.62801		Bhadrampalle						
+21645542736	village	14.44985	77.45789		Bhadrapuram						
+21645542860	village	14.45403	77.45972		Bhadrapuram						
+21874583008	village	14.47874	77.37380		Bhanukota						
+12431142556	village	14.30329	77.21249		Bhimanakunte						
+21645801176	village	14.57690	77.83018		Bhimaraopeta						
+21899776148	village	14.01398	77.30923		Bhimaryanapalli						
+21956930704	village	14.14403	77.48651		Bidanapalli						
+21680766756	village	14.88562	77.08947		Bidurukontham			Q12441772			
+21874580620	village	14.40107	77.09468		Bodapalli						
+21783930500	village	14.73820	77.68117		Bodganadoddi						
+21654963656	village	14.99659	77.81211		Bogalakotta						
+21645542780	village	14.49701	77.48668		Boginayanipalli						
+21956930800	village	14.11341	77.53350		Bokkasampalle			Q12442827			
+21766883576	village	14.29160	77.92228		Bolenayakuni Thanda						
+21828868668	village	14.99366	77.04993		Bollanaguddam			Q12442843			
+21635968780	village	14.59610	77.03381		Bommadanapalli						
+12431142560	village	14.22144	77.29299		Bommaganahalli						
+21648961624	village	14.65700	77.79093		Bommaguntapalle						
+21783930488	village	14.70410	77.75868		Bommalattapalle						
+21783930492	village	14.72226	77.75549		Bommalattapalle						
+21645542856	village	14.58082	77.57794		Bommaparthy			Q12442836			
+11949102316	village	14.11563	77.25577		Bommatanahalli						
+21654963452	village	14.93651	77.84264		Bondaladinne						
+21648961512	village	14.67538	77.78770		Bondalawada			Q12442823			
+21658800824	village	14.10917	77.91847		Bontalapalli						
+21649451096	village	14.68924	77.97034		Boppepalle			Q12442833			
+21636616088	village	14.58445	77.16350		Borampalli						
+21638615480	village	14.74083	77.62090		Boyakotala						
+21956930796	village	14.08755	77.60187		Boyapalem						
+21645799668	village	14.45353	77.95119		Brahmadevamarri						
+21636947456	village	14.62926	77.50724		Brahmana Yaleru			Q12443110			
+21635968792	village	14.66033	77.06091		Brahmananpalli						
+21636947488	village	14.72337	77.50639		Brahmanapalle			Q13004668			
+21654963508	village	14.99544	77.95507		Brahmanapalle			Q13004669			
+21658801520	village	14.14461	77.79596		Brahmanapalle			Q13004666			
+21766883452	village	14.26606	77.83308		Brahmanapalli						
+21636616204	village	14.67050	77.08700		Brahmanapalli Tanda						
+21658801536	village	14.14535	77.78912		Brahmanapalli Thanda						
+21662367216	village	14.00186	77.49034		Brahmasamudram			Q12443089			
+21636616152	village	14.70087	77.15970		Brragudikottala						
+21956930736	village	14.13126	77.43829		Bucharla			Q15666806			
+21658801348	village	14.21154	77.80637		Buchayyagaripalli						
+21828868624	village	14.96413	77.23514		Budagavi			Q12442224			
+21645801032	village	14.49544	77.96349		Budanampalle			Q13004118			
+14864081264	village	14.20397	77.25852		Buddareddihalli						
+21678110716	village	14.84926	77.55996		Budedu			Q12935161			
+14864081268	village	14.18900	77.19045		Budibetta						
+21899780128	village	14.01802	77.81721		Budidagaddapalli						
+21636947520	village	14.72683	77.27661		Budigumma			Q12442237			
+21636616136	village	14.75587	77.08470		Budivarti						
+12425740096	village	14.18802	77.39696		Bugaduru						
+21645542596	village	14.58794	77.54874		Bukkacherla			Q12442194			
+21658801372	village	14.19886	77.80061		Bukkapatnam			Q3428913	en:Bukkapatnam		
+21648961492	village	14.65447	77.99449		Bukkapuram			Q12442198			
+11487615796	village	14.69373	77.63322		Bukkaraya Samudram			Q3428946	en:Bukkarayasamudram		
+21956904012	village	14.02567	77.08273		Bullayanahalli						
+14887238484	village	14.22158	77.31340		Bupuru						
+21956930664	village	14.23436	77.52137		Burujuguttapalli						
+11953140944	village	14.07815	77.21396		Byadanuru						
+21658801396	village	14.13547	77.71072		Byrapuram			Q12935525			
+21645801060	village	14.49550	77.97949		CHITRAVARI PALLI						
+21651687412	village	14.92343	77.83496		Chagallu			Q15647548			
+21783930536	village	14.77536	77.75739		Chakrayapeta						
+22198908132	village	14.77536	77.75739		Chakrayapeta			Q12425789			
+21899776144	village	14.00648	77.31976		Chakucherla						
+19502992204	village	14.74853	77.96431		Chalavemula			Q12426094			
+21662368928	village	14.00491	77.55624		Challapalle			Q12426107			
+21649451068	village	14.75986	77.77192		Chamaluru			Q12426260			
+21956930856	village	14.19238	77.60036		Chandragiri						
+21645542792	village	14.39286	77.62058		Chandrascherla						
+21766883464	village	14.25992	77.87239		Chandrayanapalli						
+21899780096	village	14.01462	77.78664		Chanduruvandlapalli						
+21645542732	village	14.49125	77.65791		Chapatla						
+982513160	village	14.60714	77.11649		Chapiri			Q12426252			
+21674686688	village	14.11346	77.98079		Chautakuntapalli						
+56270182232	village	14.51530	77.31937		Chavilavan Kathanda						
+21783930540	village	14.77151	77.67656		Chedulla			Q12426817			
+13589809712	village	14.97589	77.19907		Cheekalaguriki			Q12426718			
+21956930500	village	14.39059	77.70837		Chennakesavapuram						
+12442729748	village	14.05414	77.16605		Chennakeshavapura						
+21645558092	village	14.55687	77.45952		Chennamanayanikota						
+20641072668	village	14.72614	77.75209		Chennampalle			Q12426818			
+21874581432	village	14.35662	77.31893		Chennampalle			Q15701000			
+21658801296	village	14.17556	77.63972		Chennappreddipalli						
+21662367144	village	14.02120	77.56195		Chennapuram			Q12426830			
+21658801284	village	14.10075	77.70599		Chennarajapalli						
+21645799664	village	14.46026	77.80760		Chennarayapatnam			Q12426826			
+7099611160	village	14.27161	77.62717		Chennekothapalle			Q3428135	en:Chennekothapalle		
+21645799608	village	14.52941	77.99372		Cheriopalle						
+21645558096	village	14.48029	77.61044		Cherlapalle						
+21654963568	village	14.94858	77.80897		Cherlapalle						
+21956930624	village	14.31947	77.54786		Cherlapalle						
+21645800944	village	14.44108	77.87371		Cherlapalli						
+21658800848	village	14.14586	77.87755		Cherlapalli						
+21672122664	village	14.43582	77.20162		Cherlapalli						
+21874580752	village	14.41671	77.05722		Cherlapalli						
+21645799592	village	14.57541	77.76319		Cherlopalle						
+19502992216	village	14.78845	77.93212		Cherlopalli			Q12426845			
+21648961620	village	14.64249	77.76587		Cherukutotapalle						
+21658800832	village	14.07743	77.91877		Cheruvumuniyappagaripalli						
+21674686736	village	14.15510	77.98278		Cheruvuvandlapalli						
+21909557640	village	14.08232	77.93805		Cheruvuvaripalli						
+21645558148	village	14.51845	77.68075		Chigicherla			Q13011391			
+9808650676	village	14.28345	77.25365		Chikkahalli						
+11949102320	village	14.05097	77.25784		Chikkanayakanahalli						
+19502992240	village	14.88992	77.86788		Chikkepalle						
+21674686832	village	14.23138	77.98102		Chilakagaddapalli						
+21783924072	village	14.83242	77.78532		Chilipalle						
+21648961528	village	14.57972	77.89122		Chillakondayyapalle						
+20641072640	village	14.62877	77.89607		Chillavaripalle			Q12426707			
+21648961584	village	14.58996	77.75848		Chimalanagaiahpalle						
+21645799556	village	14.49661	77.91861		Chinna Chigiri Cheruvu						
+19045300032	village	14.30529	77.36361		Chinna Kondapuram						
+21680766828	village	14.89685	77.27481		Chinna Musturu			Q12426574			
+21658801436	village	14.23224	77.79889		Chinnaboyanipalli						
+21766883560	village	14.29837	77.92043		Chinnacheruvu Thanda						
+21662367104	village	14.07166	77.39744		Chinnaguwapalli						
+21783930544	village	14.81735	77.68273		Chinnajalalpuram						
+21680766796	village	14.79415	77.25786		Chinnakavukuntla						
+21956930756	village	14.07564	77.44706		Chinnakodipalli						
+21662367268	village	14.02760	77.41747		Chinnakunta						
+21648961552	village	14.62976	77.65163		Chinnakuntapalle						
+21654963444	village	14.84217	77.74946		Chinnamatlagondi						
+27929332736	village	14.09034	77.13505		Chinnammanahalli						
+21956930580	village	14.31059	77.70738		Chinnamogalayyapalle						
+21636947480	village	14.68664	77.49707		Chinnampalli						
+21874580764	village	14.47971	77.06300		Chinnampalli						
+21651687440	village	14.90556	77.93867		Chinnapalle						
+21956930644	village	14.29604	77.60407		Chinnapalle						
+21654963456	village	14.93919	77.86749		Chinnapappuru						
+21956930660	village	14.27849	77.58678		Chinnapeta						
+21654963480	village	14.93060	77.96344		Chinnapolamada			Q12426594			
+21956930604	village	14.31218	77.76153		Chinnappareddipalli						
+21678110616	village	14.95955	77.32426		Chinnapypalli						
+21783923976	village	14.99814	77.67563		Chinnavaduguru						
+21651687388	village	14.92029	77.80145		Chinnayakkaluru			Q12426600			
+21645800924	village	14.45562	77.84824		Chinnekuntapalli						
+21645800988	village	14.44892	77.84276		Chinnekuntapalli Rs						
+21645801088	village	14.40513	77.74187		Chinnuru						
+19502992232	village	14.84261	77.94240		Chinta Kunta						
+21654963632	village	14.98969	77.76438		Chintacheruvu			Q12426350			
+21649451048	village	14.80698	77.97999		Chintalapalle			Q12426366			
+21645542788	village	14.50442	77.70387		Chintalapalli						
+46846292448	village	14.23307	77.39065		Chintalapalli						
+21678110816	village	14.90085	77.66890		Chintamakulapalle						
+21674686500	village	14.05425	77.93547		Chintamanipalli						
+21654963448	village	14.95405	77.88663		Chipatalapalle						
+22198908320	village	14.95371	77.88636		Chipatalapalle						
+21956930540	village	14.33417	77.75027		Chippalacheruvukottakota						
+21654963600	village	14.92216	77.73226		Chitrachedu			Q12426500			
+14864081272	village	14.04529	77.19743		Chittaganahalli						
+27929332732	village	14.10131	77.15682		Chittaganahalli						
+21662411304	village	14.08513	77.02503		Chittanaduku						
+21783923940	village	14.93525	77.70075		Chitturu						
+21645542652	village	14.60423	77.70641		Chiyyedu			Q12426633			
+21636947528	village	14.73973	77.35238		Cholasamudram			Q12427104			
+21956930696	village	14.05073	77.45930		Cholemarri			Q12427106			
+21672122724	village	14.55001	77.23569		Chowda Thanda						
+21654963460	village	14.93319	77.99302		Chukkalur			Q12426760			
+21909557680	village	14.05316	77.96418		Daburuvaripalle			Q12998289			
+21645542880	village	14.38622	77.63989		Dadalur			Q12433236			
+21648961440	village	14.59406	77.96286		Dadithota			Q12927831			
+14864081276	village	14.29274	77.19184		Dalavayihalli						
+21645801052	village	14.46371	77.88891		Dampetla			Q12999535			
+20394308624	village	14.11156	77.21312		Dandapalya						
+21662367132	village	14.02726	77.43307		Dandepalli						
+21648961564	village	14.65780	77.69890		Danduvaripalle			Q15703891			
+21645801064	village	14.56140	77.90031		Dasaganipalle						
+21672122640	village	14.44836	77.16058		Dasampalli						
+21956904028	village	14.02861	77.11468		Dasarahalli						
+18019546276	village	14.19560	77.31601		Dasarammanahalli						
+21899780084	village	14.04140	77.82358		Dasireddipalli Thanda						
+12460673448	village	14.07264	77.19151		Davadabetta						
+21783930484	village	14.69682	77.71732		Dayyalakuntapalle						
+21636600080	village	14.57398	77.13580		Devadela Betta						
+21636600076	village	14.56135	77.14363		Devadulakonda						
+21828868684	village	14.96510	77.01044		Devagiri						
+12442729752	village	14.11744	77.14436		Devalakere						
+21874583056	village	14.56197	77.37101		Devanakunta						
+21651687416	village	14.90696	77.77758		Devanuppalapadu			Q12999990			
+14864081280	village	14.09799	77.18524		Devarabetta						
+21783923996	village	14.99383	77.56017		Devarapalle			Q15704454			
+21651687448	village	14.92131	77.88316		Dharmapuram			Q15704819			
+21645801092	village	14.41264	77.76122		Dharmapuri						
+21678110660	village	14.98600	77.46113		Dibbsanipalli						
+21645542724	village	14.57293	77.45689		Diguva Thanda						
+21678110712	village	14.96162	77.48742		Diguva Thanda						
+21651687504	village	14.85824	77.96577		Diguvapalle			Q12928053			
+21674686520	village	14.05507	77.86616		Diguvareddipalli						
+21783923948	village	14.97580	77.69237		Dimmagudi			Q12928065			
+21874581956	village	14.44965	77.30540		Dinnamidi Chennampalli						
+21662367116	village	14.03032	77.37198		Dodagatta			Q15704602			
+54012831428	village	14.57636	77.11386		Dodagatta						
+21662367108	village	14.03073	77.38199		Dodagatta Kottala						
+14875934216	village	14.26571	77.24361		Doddahalli						
+12442729756	village	14.17766	77.07977		Doddenahalli						
+21658801376	village	14.23905	77.72856		Dontlapalli						
+21649451060	village	14.77975	77.90595		Dosaledu			Q12434248			
+21956904052	village	14.34241	77.37898		Dubbarapalli						
+21956930848	village	14.18183	77.60305		Duddebanda			Q12433836			
+21636616120	village	14.67375	77.21920		Duddekunta			Q12928157			
+20641072656	village	14.67801	77.80775		Duggumarri			Q12433829			
+21766883472	village	14.27157	77.85091		Dupampalli						
+21672122720	village	14.48319	77.19692		Duradakunta			Q12928192			
+21648961568	village	14.63241	77.72105		Durgam			Q12928194			
+21678110688	village	14.94428	77.49492		Eddulapalle			Q12416669			
+21674686684	village	14.12024	77.98592		Eddulavandlapalli						
+21909557644	village	14.08746	77.93677		Eddulavandlapalli						
+21674686692	village	14.12436	77.98977		Eddulavandlapalli Thanda						
+21446675956	village	14.32892	77.33737		Edugurallapalli						
+21899776168	village	14.00910	77.26487		Eguva Ramagiri						
+21645542712	village	14.57820	77.44072		Eguva Tanda						
+21899780116	village	14.03763	77.81073		Eguvagangampalli						
+21651687512	village	14.85683	77.96108		Eguvapalle						
+21678110644	village	14.97194	77.47046		Eguvu Thanda						
+21648961608	village	14.60023	77.79836		Ekapadampalle						
+21678110780	village	14.89919	77.63928		Ekulanagavapalle						
+21645542588	village	14.43356	77.48331		Elakkuntla			Q12416684			
+21635968844	village	14.60505	77.01183		Ellappadoddi						
+20641072632	village	14.67008	77.90633		Ellutla			Q12417248			
+21766883552	village	14.31326	77.88789		Elukuntla			Q12416689			
+21874582988	village	14.49275	77.26958		Enumulachennampalli ( Y.C Palli )						
+21658801480	village	14.14537	77.81461		Enumulapalli						
+21658801560	village	14.11377	77.70488		Eraballi						
+21874581312	village	14.37309	77.06547		Erraborepalli						
+21874581292	village	14.35588	77.00553		Erragunta						
+21645800912	village	14.56383	77.71897		Erraiyapalle						
+21645799644	village	14.41911	77.80736		Errakuntapalli						
+21672122632	village	14.46569	77.24385		Erramallapalli						
+21766883444	village	14.28364	77.82128		Erravanipalli						
+21899778064	village	14.00938	77.77875		Errayyagaripalli						
+14864081284	village	14.19913	77.20396		Ettinahalli						
+21649451020	village	14.85304	77.99775		G . Vengannagaripalle						
+20641072616	village	14.76262	77.83097		Gaddamnagepalle						
+45365444596	village	14.99981	77.61691		Gajarampalli			Q12423006			
+21672122736	village	14.49802	77.15112		Gajulapalli						
+21956930832	village	14.16493	77.59242		Gandipalli						
+21645558108	village	14.54388	77.54322		Gandlaparthi			Q12422957			
+21645799480	village	14.42221	77.97990		Gandlavandlapalle			Q12422960			
+21654963528	village	14.97441	77.97022		Gangadevipalle			Q12422813			
+21645558120	village	14.61138	77.62132		Gangalakunta						
+21636600040	village	14.76931	77.06927		Gangalapurati						
+21956904048	village	14.35994	77.44991		Gangampalli						
+21648961644	village	14.64594	77.83723		Ganganapalle						
+21674686544	village	14.08787	77.98647		Gangapuram						
+21654963608	village	14.94071	77.77385		Gangaram						
+16647747956	village	14.17608	77.25701		Gangasagara						
+21636616196	village	14.64346	77.19870		Gangavaram			Q12422828			
+21766883432	village	14.28370	77.80220		Ganginepalle			Q12422905			
+21766883448	village	14.27390	77.78876		Gangipalli Thanda						
+21645801016	village	14.46401	77.95146		Gangireddipalli						
+21674686512	village	14.06019	77.88207		Gangireddipalli						
+21674686552	village	14.07062	77.96619		Gangireddipalli						
+21658801428	village	14.22955	77.69980		Gangitavaripalli						
+21783923944	village	14.95442	77.68957		Ganjikuntapalle						
+21956904080	village	14.36604	77.60161		Ganthimarri			Q12422944			
+21645542720	village	14.48131	77.67370		Garadampalle						
+46846292444	village	14.22076	77.40128		Garimekala Palli						
+21645799616	village	14.48345	77.90931		Gariselapalle			Q12423347			
+19525178096	village	14.82227	77.59800		Garladinne			Q3422577	en:Garladinne		
+22198908324	village	14.95061	77.85881		Garladinne						
+21828877288	village	14.85458	77.10589		Garudachedu			Q12423367			
+21766883496	village	14.28317	77.96505		Garugu Thanda						
+21766883520	village	14.29068	77.98931		Gasigavaripalli						
+12431142564	village	14.31504	77.16877		Gaudatimmanahalli						
+20394308632	village	14.12064	77.23507		Gaudatimmanahalli						
+21658801460	village	14.12640	77.73072		Gaunakuntapalli						
+21680766696	village	14.93414	77.01555		Gavunuru						
+21645799628	village	14.50003	77.77837		Ghantapuram						
+21956930688	village	14.05272	77.47180		Gobbarampalli						
+21662367112	village	14.06096	77.38889		Gohimyakalapalli						
+21636616096	village	14.59929	77.21121		Golla			Q12424303			
+21956903992	village	14.00309	77.07169		Gollahalli						
+21636947504	village	14.67106	77.50049		Gollapalle						
+21645542584	village	14.51203	77.63235		Gollapalle						
+21645542868	village	14.44397	77.70175		Gollapalle						
+21648961628	village	14.64261	77.77278		Gollapalle						
+21956930520	village	14.37543	77.71086		Gollapalle						
+21672122636	village	14.43184	77.22651		Gollapalli						
+21956903960	village	14.03776	77.02304		Gollapalli						
+21956930836	village	14.20099	77.59506		Gollapalli						
+18327004544	village	14.08564	77.22224		Gollarahatti						
+21680766732	village	14.88274	77.01514		Gonahalu						
+21874580676	village	14.54912	77.01981		Gonchireddipalli						
+21645542776	village	14.55342	77.58634		Gondireddipalle			Q12424289			
+21766883548	village	14.34816	77.93700		Gopalapuram						
+21654963588	village	14.91411	77.75090		Goparajupalle						
+21874583044	village	14.57337	77.37740		Goridindla			Q12424301			
+21658801504	village	14.20439	77.79029		Gorntlapalli						
+21645800892	village	14.45271	77.73674		Gotlur			Q12424290			
+21636947496	village	14.73404	77.52083		Gotukur			Q12424398			
+21638615448	village	14.75272	77.63251		Govindapalle			Q12424777			
+21783930548	village	14.79350	77.74235		Govindaraopeta						
+21680766684	village	14.93470	77.05751		Govindawada			Q12424311			
+21956930712	village	14.12714	77.41421		Gowrajupalli						
+52237116184	village	14.58777	77.09397		Gubanapalli						
+21678110800	village	14.86585	77.57411		Guddalapalli						
+21766883556	village	14.35677	77.96191		Guddampalli Thanda						
+21874581372	village	14.42385	77.15541		Guddella						
+21956904044	village	14.40116	77.42487		Gudivandlapalli						
+20641072644	village	14.66690	77.86187		Gugudu			Q12423753			
+16664907172	village	14.09048	77.15867		Gujjanadu						
+14864081288	village	14.11162	77.05386		Gujjarahalli						
+21783923980	village	14.99627	77.57790		Gulimikondla @ G.Kottala			Q12922025			
+21672122624	village	14.44565	77.27884		Gulyam			Q12424092			
+21645799540	village	14.50125	77.81156		Gummallakunta						
+21678110776	village	14.88692	77.65643		Gummepalle						
+18327004540	village	14.07262	77.23780		Gundarlahalli						
+14864081292	village	14.11907	77.21308		Gundlahalli						
+21662411288	village	14.00270	77.02115		Gunihalli						
+21766883476	village	14.27734	77.90119		Gunipalle			Q12423871			
+21648961616	village	14.60440	77.81725		Gunjapalle						
+21645799532	village	14.38518	77.94948		Gunjepalle			Q12423705			
+21645558104	village	14.50509	77.42955		Guntapalli						
+21658801552	village	14.15792	77.74839		Guntapalli						
+21899780144	village	14.00856	77.85454		Guntipalli						
+21899780156	village	14.01615	77.85817		Guntipalli Thanda						
+21909567688	village	14.05079	77.94557		Gurappagaripalli						
+21874581388	village	14.40147	77.11667		Guravapalli						
+21678110708	village	14.90633	77.42438		Gurram Anjanayyakotla						
+21783930584	village	14.80567	77.67052		Guruguntla						
+21645558160	village	14.43242	77.70567		Guttakindapalli						
+7099611180	village	14.19030	77.63316		Gutturu			Q12423791			
+21956930672	village	14.23989	77.51532		Guvvalagondipalli						
+21658800868	village	14.07485	77.78096		Guvvalaguttapalli						
+16647747960	village	14.15554	77.37272		Gyadigunte						
+21662411300	village	14.09613	77.00131		Halukuru			Q12460004			
+21645542704	village	14.55730	77.63907		Hampapuram			Q12459462			
+21636616184	village	14.75508	77.13923		Hanakanahal			Q12459583			
+14864081296	village	14.25129	77.24408		Hanumanabetta						
+27929333520	village	14.03233	77.18363		Hanumanayyana Palya						
+12442729760	village	14.20906	77.16926		Hanumantanahalli						
+21956903988	village	14.01852	77.08603		Hanumantanahalli						
+21636600064	village	14.61000	77.26232		Hanumareddipalli						
+21956904004	village	14.03046	77.06458		Harahalli						
+21956904000	village	14.01307	77.05950		Harahalli Thanda						
+21956904020	village	14.03275	77.06893		Harahalli Thanda						
+21956930632	village	14.29813	77.58230		Harenucheruvu						
+21828868660	village	14.97956	77.03060		Haresamudram			Q16341673			
+12442729764	village	14.04627	77.15235		Hariharapura						
+21648961612	village	14.63121	77.81910		Haveli Sodanapalle			Q12460066			
+21956904008	village	14.00938	77.11527		Hirethurpi						
+21956903976	village	14.02017	77.12297		Hireturpi Gollahatti						
+21680766748	village	14.91922	77.10926		Honnahalli						
+21658801360	village	14.12608	77.69293		Honnurappapalli						
+21680766752	village	14.90774	77.08714		Honnuru						
+11949102324	village	14.26089	77.20953		Hosadurga						
+14864082500	village	14.19833	77.30471		Hosahalli						
+14887238488	village	14.22384	77.13153		Hosahalli						
+21680766740	village	14.92846	77.13052		Hosahalli						
+21828868764	village	14.77290	77.03574		Hosahalli						
+52310264304	village	14.10005	77.07265		Hosahalli						
+12442729768	village	14.16185	77.05432		Hottebommanahalli						
+21636600056	village	14.61899	77.07427		Hulikal			Q12460714			
+11953140948	village	14.16879	77.48194		Husenpura						
+21645801160	village	14.43900	77.93299		Hussainpuram						
+21874580672	village	14.53383	77.06611		Idukallu						
+21645800900	village	14.46880	77.98907		Idulapalli						
+21654963484	village	14.96392	77.94287		Igudur			Q12415519			
+21678110812	village	14.92600	77.62119		Illuru			Q12991584			
+21658801380	village	14.23301	77.72858		Indla Venkatampalli						
+21680766816	village	14.88842	77.25186		Indravathi			Q12915292			
+12431142568	village	14.29216	77.42917		Inturayanahalli						
+21636947448	village	14.77707	77.42486		Ipperu			Q12415708			
+21658801492	village	14.20575	77.74463		Iragampalle						
+21658800880	village	14.08814	77.70818		Iragurajupalli						
+21658800828	village	14.09517	77.92501		Irappagaripalli						
+21651687404	village	14.87346	77.76915		Iruvendala						
+21956930792	village	14.10330	77.58839		Islapuram						
+21645542668	village	14.60105	77.65713		Itikalapalle			Q12415548			
+21636616108	village	14.60142	77.07092		Itlamaplli						
+14864082508	village	14.19724	77.03270		Jadenahalli						
+21645800948	village	14.54663	77.89908		Jagannathapuram						
+21658801472	village	14.12926	77.73769		Jagarajupalle			Q12427825			
+11949102328	village	14.05085	77.32413		Jajurayanahalli						
+14864082512	village	14.05410	77.32815		Jajurayanahalli Tanda						
+21874581408	village	14.35846	77.20275		Jakkireddipalli						
+21645801124	village	14.49091	77.88705		Jalalapuram						
+21783924076	village	14.81606	77.79295		Jalalpuram						
+21783924004	village	14.80477	77.34781		Jallipalli						
+46932544028	village	14.37127	77.26863		Jallipalli						
+14864082516	village	14.33128	77.14905		Jalodu						
+21874580856	village	14.25665	77.06423		Jambugumpala			Q12427688			
+21678110752	village	14.82049	77.61198		Jambuladinne			Q12427689			
+21674686528	village	14.06129	77.96291		Jampulavandlapalli						
+21874581348	village	14.33165	77.03652		Janampalli						
+21645542812	village	14.58402	77.63035		Jangalapalle			Q12427669	te:జంగాలపల్లి (అనంతపురం మండలం)		
+12442729772	village	14.10199	77.08302		Jangamarahalli						
+20641072628	village	14.68859	77.90641		Jangamreddipalle						
+21648961508	village	14.67493	77.83930		Jangamreddipalle						
+21638615456	village	14.75565	77.65186		Janthulur			Q12427683			
+21783924008	village	14.89176	77.36649		Jarutla Rampuram			Q12428767			
+21636947532	village	14.73699	77.31443		Jayapuram			Q12428266			
+21909567744	village	14.02071	77.98595		Jerikuntapalli						
+21636947516	village	14.70183	77.27155		Jidipalli						
+14887238492	village	14.27002	77.17962		Jodi Achchammanahalli						
+21654963488	village	14.96349	77.92070		Jodidharmapuram						
+21654963520	village	14.98511	77.95917		Joganogayyapalle						
+21645801048	village	14.40291	77.93930		Jonnalakothapalle			Q12429390			
+21783924068	village	14.83242	77.80158		Joolakalva			Q12429131			
+20486933704	village	14.64432	77.00232		Junjurampalle			Q12429045			
+21651687432	village	14.94320	77.91243		Juturu						
+22198908308	village	14.91364	77.89755		Juturu						
+21645801148	village	14.46576	77.82766		Jwalapuram						
+21874580684	village	14.50974	77.11055		K Garudapuram			Q12423369			
+21658801516	village	14.16761	77.73253		K.Locharla			Q12420496			
+21636947560	village	14.73469	77.39402		Kadadarakunta						
+21874583036	village	14.52708	77.32523		Kadadarakunta						
+21678110628	village	14.96597	77.33928		Kadamalakunta						
+11953140952	village	14.11224	77.32922		Kadamalakunte						
+14864082520	village	14.14054	77.23497		Kadapalakere						
+21658801424	village	14.21652	77.80955		Kadapanagipalli						
+21635970244	village	14.70105	77.01504		Kadarampalli						
+21874583040	village	14.55639	77.30614		Kadarampalli						
+19502992228	village	14.81293	77.92233		Kadavakallu			Q12417826			
+27929284200	village	14.13154	77.03738		Kadirehalli						
+21658801312	village	14.24284	77.79593		Kadiridevarapalli						
+21766883436	village	14.26444	77.78588		Kadiridevarapalli						
+21874581392	village	14.40962	77.20351		Kadiridevarapalli						
+21899778072	village	14.01602	77.75099		Kajapuram						
+21783924052	village	14.81438	77.41797		Kalagalla			Q12418587			
+21874580860	village	14.24516	77.08413		Kalagolimi						
+21783923984	village	14.98166	77.58208		Kalapuram			Q12418639			
+14875934220	village	14.07175	77.03862		Kalarajanahalli						
+21636600048	village	14.77978	77.08995		Kalekurthi			Q12419436			
+21956930484	village	14.36549	77.61585		Kalikivandalapalle						
+21874580852	village	14.24995	77.06791		Kalinipalyam						
+21680766676	village	14.94631	77.04314		Kalludevanahalli			Q12418752			
+21828868656	village	14.97222	77.05584		Kalluhola						
+21678110784	village	14.92489	77.65509		Kallumadi			Q12418753			
+21899776172	village	14.00135	77.18574		Kalluroppam						
+21678110764	village	14.92283	77.58389		Kalluru			Q15692112			
+21636600068	village	14.63301	77.28014		Kalvapalle			Q12419446			
+21672122648	village	14.47647	77.13782		Kamakkapalli						
+21783924020	village	14.87248	77.52639		Kamalapuram						
+21636947508	village	14.66408	77.50323		Kamarupalle			Q12418202			
+21956930740	village	14.13568	77.50105		Kambalapalli						
+21658800844	village	14.13691	77.90862		Kambalaparti						
+21874581324	village	14.36755	77.04443		Kambhalapalli						
+21645542752	village	14.44684	77.64578		Kamireddipalle						
+21645801080	village	14.42057	77.94653		Kammaavaripalli						
+21674686652	village	14.17586	77.99884		Kammavandlapalli						
+21899780092	village	14.00573	77.79710		Kammavaripalle			Q12418298			
+21658801388	village	14.13072	77.70394		Kammavaripalli						
+21658801484	village	14.17460	77.79471		Kammavaripalli						
+21674686508	village	14.04498	77.94661		Kammavaripalli						
+21874581428	village	14.31222	77.30843		Kammulla Shedlu						
+21636947492	village	14.74444	77.48415		Kamuru			Q12419244			
+21645542864	village	14.44668	77.53134		Kanaganapalle			Q3428326	en:Kanaganapalle		
+21678110808	village	14.86749	77.61825		Kanampalle			Q6360593			
+21956930752	village	14.12717	77.48035		Kanchisamudram						
+21645542680	village	14.58578	77.64545		Kandakur			Q12917276			
+21649451000	village	14.84461	77.94976		Kandikapula			Q12417579			
+21654963592	village	14.97125	77.72140		Kandlaguduru			Q12417568			
+16768964684	village	14.90794	77.52044		Kandlapalle			Q12417567			
+52237085044	village	14.79420	77.00960		Kanekal Cross						
+982516172	village	14.80578	77.07799		Kanekallu			Q3426110	en:Kanekal		
+21828868876	village	14.87142	77.07453		Kanekallu Brahmasamudram						
+21828868852	village	14.81246	77.06177		Kanekallupeta						
+16647747964	village	14.15524	77.26399		Kanikalabande						
+21658801568	village	14.22628	77.77758		Kanisettipalli						
+11949102332	village	14.06443	77.29735		Kanivenahalli						
+21956930516	village	14.33191	77.76140		Kaniyampalli						
+14864082528	village	14.02040	77.20340		Kannamedi						
+21956930584	village	14.30296	77.75127		Kanumukkala			Q12417981			
+21672122712	village	14.54214	77.24241		Kaparlapalli						
+21658801500	village	14.14779	77.75413		Kappala Banda			Q12418102			
+21899780108	village	14.03395	77.76712		Karavulapalli						
+21899778060	village	14.02656	77.76006		Karavulapalli Thanda						
+21956903964	village	14.04287	77.02318		Karekalhatti						
+12425740108	village	14.14253	77.20652		Karekyatanahalli						
+12442729776	village	14.06061	77.10250		Karekyatanahalli						
+21874581328	village	14.34346	77.09231		Kariganipalle			Q12418451			
+21956904016	village	14.02886	77.09820		Karikera			Q12418450			
+52449736720	village	14.11527	77.17099		Kariyammanapalya						
+21649451080	village	14.76053	77.85638		Karnapudi						
+21658801512	village	14.16897	77.82128		Karnatanagepalli						
+21874582992	village	14.47267	77.30855		Karthanaparthi			Q12418513			
+21636947568	village	14.71769	77.37906		Karutlapalli						
+21635970108	village	14.69146	77.04205		Kashipuram						
+21674686504	village	14.03868	77.94639		Katamreddivaripalli						
+21783924044	village	14.89149	77.45857		Katrimala			Q12417883			
+54012830580	village	14.66315	77.55313		Kattakindapalle						
+21645801084	village	14.44569	77.89025		Kattakindapalli						
+46932644028	village	14.64391	77.56981		Kattakindapalli						
+46932644032	village	14.66156	77.56655		Kattakindapalli						
+21645799660	village	14.40996	77.89822		Kattamkunta						
+11949102336	village	14.18860	77.27834		Kenchaganahalli						
+11949102340	village	14.21783	77.01584		Kenchammanahalli						
+21635970192	village	14.67066	77.04936		Kenchanapalli						
+21874580844	village	14.25927	77.08174		Kenchempalli						
+21828877316	village	14.84479	77.01578		Kengunta						
+21766883440	village	14.26116	77.76917		Kesapuram			Q12420700			
+16768964680	village	14.89609	77.54151		Kesavapuram			Q12420696			
+21649451072	village	14.74604	77.79611		Kesepalle						
+21783923992	village	14.98711	77.53477		Khadarpeta			Q12422229			
+21874580748	village	14.42519	77.03314		Khairevu			Q12422695			
+14864082532	village	14.05773	77.19316		Kilarlahalli						
+11949102344	village	14.09376	77.35955		Kodamadagu						
+21658801368	village	14.23858	77.75411		Kodapaganipalle			Q12420945			
+21956904032	village	14.01400	77.06649		Kodatadahalli						
+21648961468	village	14.63352	77.99937		Kodavandaipalle						
+21645799472	village	14.47001	77.96264		Kodavandlapalle			Q12920183			
+21645800964	village	14.47177	77.85613		Kodekandla						
+12442729780	village	14.13996	77.04168		Kodigehalli						
+21638615500	village	14.70982	77.54957		Kodimi			Q12919923			
+21672122728	village	14.53044	77.20726		Kodipalli						
+21956930780	village	14.07990	77.43584		Kodukurupalli						
+21956930744	village	14.11742	77.50244		Kogira			Q12421035			
+21956930700	village	14.04697	77.43364		Kollukunta						
+21654963464	village	14.93915	77.93702		Komali			Q12421319			
+12442729784	village	14.16344	77.21377		Komarlahalli						
+19502992200	village	14.76824	77.99460		Komatikuntla			Q12421311			
+21654963664	village	14.96752	77.83979		Kommavaripalle						
+21649451024	village	14.84811	77.98058		Konaguntapalle						
+21956903980	village	14.03566	77.04987		Konakanahalli						
+21636616140	village	14.65940	77.25292		Konampalli						
+52449736728	village	14.09330	77.17739		Konanakunte						
+21636616164	village	14.64108	77.13376		Konapuram						
+21645558128	village	14.41211	77.52820		Konapuram						
+21874580724	village	14.51191	77.02697		Konapuram						
+21956930808	village	14.11493	77.58532		Konapuram						
+982504236	village	14.06860	77.95584		Kondakamarla			Q12420898			
+21648961516	village	14.67926	77.73980		Kondakinda Agraharam			Q12420899			
+21658801288	village	14.12457	77.64649		Kondampalli						
+21874583028	village	14.53991	77.39048		Kondapalli						
+21648961560	village	14.67681	77.68754		Kondapuram						
+21654963572	village	14.94249	77.81977		Kondapuram						
+21680766836	village	14.88153	77.29844		Kondapuram			Q12420906			
+21874583048	village	14.56986	77.30159		Kondapuram						
+21956930816	village	14.10147	77.57944		Kondapuram						
+21874580836	village	14.28421	77.06780		Kondarampalli						
+21645542640	village	14.41823	77.61978		Kondareddibavl						
+21658800820	village	14.07613	77.91673		Kondatimmayyapalli						
+12442729788	village	14.11447	77.12580		Kondethimmanahalli						
+21674686696	village	14.12782	77.96872		Kondravaripalli						
+21899778080	village	14.03643	77.80060		Kondreddipalli						
+21649451112	village	14.70380	77.95278		Kondugarikunta						
+21783923972	village	14.94716	77.64646		Konduru			Q12420911			
+21783924032	village	14.88860	77.43191		Konepalli						
+21874581464	village	14.38747	77.32882		Konetinayanipalyam			Q12421287			
+16768964632	village	14.89463	77.51728		Koppalakonda			Q12420947			
+21651687424	village	14.86661	77.79003		Korivipalli			Q12420960	en:Korivipalli		
+21636947584	village	14.77170	77.33053		Korrakodu			Q12420963			
+21783930552	village	14.75347	77.71090		Korrapadu			Q12420964			
+52259502640	village	14.05967	77.23900		Kotabande						
+11949102348	village	14.14465	77.18756		Kotagudda						
+21874581416	village	14.34465	77.26045		Kotagudem						
+21651687516	village	14.86620	77.98342		Kotalapalle						
+21956930620	village	14.26892	77.68197		Kotampalle						
+21783924056	village	14.77190	77.52772		Kotanka			Q12920032			
+56263507720	village	14.78605	77.50595		Kotanka Devasthanam						
+21956930724	village	14.15632	77.39467		Kotapalli						
+982506596	village	14.18709	77.76714		Kothacheruvu			Q3416977	en:Kothacheruvu		
+46932544912	village	14.44139	77.23247		Kothamiddela						
+21645800888	village	14.56094	77.79982		Kothapalle						
+21658800872	village	14.07175	77.72169		Kotlapalle			Q12421176			
+21658801324	village	14.21191	77.70223		Kotta Devarapalli						
+21956903948	village	14.04248	77.03471		Kotta Gollahatti						
+21956904064	village	14.36715	77.42033		Kotta Gyadigakunta						
+46932544388	village	14.41537	77.26204		Kotta Iparsapalli						
+21874581340	village	14.32605	77.12104		Kotta Krishnapuram						
+21783930576	village	14.76416	77.68273		Kottacheddula						
+21636616116	village	14.64237	77.17237		Kottagangavaram						
+21678110608	village	14.97055	77.33420		Kottakadamalakunta						
+21645799648	village	14.43181	77.83301		Kottakatta		Vishvanadhapuram				
+21645558152	village	14.44169	77.65242		Kottakindapalle						
+21678110624	village	14.96092	77.32087		Kottakota						
+21658801352	village	14.15282	77.78151		Kottala						
+56269477464	village	14.82337	77.63956		Kottala						
+21654963716	village	14.96529	77.85004		Kottalapalle						
+21783923960	village	14.97501	77.67351		Kottalapalle						
+21783924028	village	14.87249	77.53111		Kottalapalle						
+21766883468	village	14.25990	77.86971		Kottalapalli						
+16768965128	village	14.96500	77.55908		Kottapalle						
+19502992236	village	14.88872	77.90036		Kottapalle						
+21645542604	village	14.55008	77.54295		Kottapalle						
+21648961576	village	14.66168	77.65434		Kottapalle						
+21636947624	village	14.64611	77.30887		Kottapalli						
+21662367248	village	14.01490	77.43775		Kottapalli						
+21783924040	village	14.88284	77.46393		Kottapalli						
+21874581412	village	14.34357	77.20620		Kottapalli						
+21874581448	village	14.35579	77.35552		Kottapalli						
+21899780100	village	14.00563	77.73017		Kottapalli						
+21956904076	village	14.34066	77.49244		Kottapalli						
+46912314388	village	14.15323	77.98286		Kottapalli						
+21678110704	village	14.95961	77.47717		Kottaramagiri						
+12442729792	village	14.02817	77.15346		Kotturu						
+21645542620	village	14.47765	77.46436		Kotturu						
+21645542876	village	14.46409	77.43257		Kotturu						
+21678110792	village	14.90578	77.56884		Kotturu						
+21874580692	village	14.45743	77.09877		Kotturu						
+21874582996	village	14.47289	77.29982		Kotturu						
+21956930784	village	14.13047	77.45871		Kotturu						
+21658801452	village	14.15319	77.82317		Koyalaguttapalli						
+21645558144	village	14.59821	77.68183		Krishnamareddipalle						
+52742293284	village	14.02591	77.33487		Krishnapura						
+21645542644	village	14.50207	77.61018		Krishnapuram						
+21678110728	village	14.85477	77.55102		Krishnapuram			Q12420470			
+21766883572	village	14.34478	77.91105		Krishnapuram			Q15692934			
+14864082536	village	14.04208	77.21961		Krushnagiri						
+21648961472	village	14.67559	77.96933		Kuchlvaripalle						
+11738077768	village	14.73072	77.42662		Kudair		Kuderu	Q6441626	en:Kudair		
+21956904024	village	14.01598	77.09647		Kumbaranagehalli			Q12419834			
+21649451116	village	14.72145	77.94631		Kummanamala			Q12420132			
+21654963704	village	14.97105	77.88372		Kummetha			Q12420135			
+982508020	village	14.29264	77.03318		Kundurpi			Q3426029	en:Kundurpi		
+14864082540	village	14.28983	77.22800		Kunihalli						
+21956930652	village	14.32995	77.59627		Kuntimaddi			Q12419811			
+21648961524	village	14.61210	77.87063		Kunukuntla			Q15646278			
+21645542608	village	14.43577	77.66971		Kunuthuru (R)			Q15691670			
+20641072612	village	14.74409	77.81934		Kuraganipalle						
+21446675952	village	14.29660	77.33424		Kurakulapalle			Q12420150			
+21636616104	village	14.57610	77.13266		Kurakulatota						
+21636600052	village	14.63858	77.04451		Kurlagunda						
+21645542840	village	14.41080	77.62015		Kurlapalle						
+21645542616	village	14.41145	77.60740		Kurlapalle Thanda						
+14875934224	village	14.09136	77.24042		Kurubarahalli						
+21636947608	village	14.63956	77.37800		Kurubarapalli						
+21672122708	village	14.48860	77.12198		Kurubarapalli						
+21956930828	village	14.14887	77.62142		Kurubavandlapalli						
+21636947476	village	14.67776	77.51749		Kurugunta			Q12420188			
+21874581444	village	14.36162	77.35028		Kuruguntla						
+21874581456	village	14.38291	77.35651		Kuruguntla						
+21674686584	village	14.08015	77.99227		Kurumala			Q12919452			
+21674686564	village	14.06621	77.98797		Kusumavaripalli						
+21674686680	village	14.11995	77.95233		Kutalacheruvupalli						
+11953140956	village	14.31082	77.40622		Kyataganacherlu						
+12442729796	village	14.15643	77.04086		Kyataganahalli						
+11949102352	village	14.20956	77.33393		Kyataganakere						
+14887238496	village	14.20565	77.32726		Kyataganakere Tanda						
+21874581320	village	14.38748	77.04129		Lakshmanpalle			Q12450849			
+21648961460	village	14.59643	77.99636		Lakshmumpalle						
+21645542656	village	14.41153	77.53477		Lalasapalle						
+21680766820	village	14.92410	77.27967		Lathavaram			Q12451035			
+21680766764	village	14.92676	77.30158		Lattavaram Thanda						
+12442729800	village	14.18820	77.04528		Lingadahalli						
+21874580744	village	14.44718	77.01983		Lingadavirlapalli						
+21645542828	village	14.59006	77.59835		Linganapalle						
+21766883460	village	14.27502	77.86787		Lingappagaripalli						
+21645799624	village	14.54997	77.75020		Lingareddipalle						
+21658801524	village	14.21697	77.77937		Lingareddipalle			Q12451374			
+21783930496	village	14.74160	77.71119		Lingareddipalle						
+21783930520	village	14.79838	77.61577		Lolur			Q12451804			
+21874581400	village	14.38522	77.24103		M Kurlapalli						
+21645558140	village	14.38417	77.44632		Madapuram						
+21874581452	village	14.42866	77.35891		Maddalacheruvu			Q12445132			
+20641072676	village	14.80115	77.82103		Maddalapalle						
+12442729804	village	14.05304	77.08518		Madde						
+19502992208	village	14.75517	77.93487		Maddipalle						
+21636616192	village	14.66178	77.09614		Maddireddipalli						
+21648961532	village	14.57661	77.85716		Maddulacheruvu						
+52259502644	village	14.06761	77.23290		Madibande						
+21636947596	village	14.63606	77.47041		Madigubba			Q12445115			
+21636947620	village	14.63617	77.45754		Madigubba Thanda						
+21783930580	village	14.79485	77.65472		Madirepalle						
+21674686828	village	14.23477	77.97140		Madlarabailu						
+21674688484	village	14.22916	77.96583		Madlarabailu						
+21649451108	village	14.71164	77.89365		Madugupalle			Q12937111			
+21662368960	village	14.00371	77.57313		Magecheruvu			Q12446277			
+21956930812	village	14.09474	77.57335		Mahadevapalli						
+21874581352	village	14.29692	77.05974		Mahantapuram						
+21636947512	village	14.76988	77.28008		Mailaruhalli						
+21874581316	village	14.38631	77.01616		Makadiki Tanda						
+21956930840	village	14.18025	77.62969		Makkajipalli						
+21956930852	village	14.19567	77.63232		Makkajipalli						
+21874580780	village	14.39483	77.01766		Makodiki						
+21645801004	village	14.39824	77.84625		Malagundlapalli						
+21635970196	village	14.64754	77.03247		Malakapuram						
+21654963604	village	14.92377	77.74219		Malakatalla						
+21648961640	village	14.65703	77.77047		Malampalle						
+21874580624	village	14.41790	77.07439		Malanayakachalli						
+21645800928	village	14.48242	77.72851		Malkapuram						
+21956930544	village	14.37651	77.75464		Mallakalva			Q12445652			
+14875934228	village	14.20783	77.04006		Mallammanahalli						
+21658801464	village	14.16818	77.71792		Mallampalli						
+21658801488	village	14.22613	77.76109		Mallapalli						
+21672122684	village	14.52969	77.13419		Mallapuram						
+21680766744	village	14.94081	77.12990		Mallapuram						
+21909557672	village	14.05406	77.95861		Mallavandlapalli						
+21645799604	village	14.43415	77.76035		Mallenipalli						
+52244858644	village	14.59657	77.08869		Mallikarjunapalli						
+21672122704	village	14.53076	77.18250		Mallipalli						
+21828868860	village	14.80338	77.10118		Malyam			Q6745165	en:Malyam		
+21645801036	village	14.56377	77.77852		Malyavantham			Q12445647			
+21658801572	village	14.15858	77.75886		Mamillakunta						
+21909567716	village	14.03159	77.98940		Mamillakuntapalli						
+21645542664	village	14.43693	77.62901		Mamillapalle						
+21899780088	village	14.02128	77.75227		Mandalapalle			Q12444692			
+21874581332	village	14.31973	77.06444		Mandalapalli						
+21909567684	village	14.05018	77.95416		Mandlipallivandlapalli						
+21766883536	village	14.30342	77.95929		Mangalamadaka			Q13005119			
+14864082548	village	14.07138	77.07893		Mangalavada						
+21874580716	village	14.50061	77.05210		Mangampalli						
+21648961604	village	14.63352	77.82565		Mangapattanam						
+19045300268	village	14.25091	77.39782		Mangapuram						
+21874583072	village	14.59486	77.30486		Manirevu			Q12937142			
+21645542676	village	14.56018	77.68860		Mannila			Q13005544			
+21899776184	village	14.00601	77.19180		Manuganapalli						
+21658801404	village	14.18149	77.71809		Marakuntapalli						
+21766883580	village	14.30793	77.92841		Marala			Q12446507			
+21899780124	village	14.01913	77.83089		Marammagudi Thanda						
+12442729808	village	14.29458	77.12878		Marammanahalli						
+21645799512	village	14.53237	77.86494		Maravapalle						
+21645799468	village	14.51785	77.86700		Maravapalle Agraharam			Q12445452			
+21828868872	village	14.82907	77.08748		Marempalle						
+14864082552	village	14.19980	77.14618		Maridasanahalli						
+21645542716	village	14.49317	77.62591		Maroor			Q12445496			
+21874581368	village	14.42265	77.14042		Marrimakulapalli						
+21649450980	village	14.44518	77.99874		Marthadu			Q12446534			
+21783930504	village	14.79378	77.56441		Marthadu			Q16969222			
+14864082556	village	14.09271	77.07261		Maruru						
+21680766776	village	14.82307	77.38471		Marutlacheruvu						
+21680766780	village	14.85472	77.37364		Marutlapadamaturu						
+21956930804	village	14.11229	77.62475		Maruvapalli						
+21956930532	village	14.37471	77.70591		Matamarla						
+21783924064	village	14.82588	77.74365		Matlagondi			Q15673267			
+21658801304	village	14.16126	77.64716		Mattivaripalli						
+21672122700	village	14.52995	77.25602		Mauktikapuram						
+21662368904	village	14.03575	77.50403		Mavaturu			Q12938402			
+21636947556	village	14.69750	77.30358		Mavinamardhanahalli			Q12446630			
+21956930560	village	14.33731	77.71273		Medapuram			Q12447510			
+21899778044	village	14.02142	77.77441		Medireddipalli						
+12431142548	village	14.26171	77.15887		Megalapalya						
+19187931016	village	14.25460	77.15946		Megalapalya Tanda						
+46932544288	village	14.39120	77.26619		Melkunta						
+21828868880	village	14.86768	77.10081		Minahalli						
+14864082560	village	14.21119	77.27105		Minakuntihalli						
+21658801384	village	14.22623	77.70695		Mirjapuram						
+45365444672	village	14.51729	77.93598		Mogilichetlapalli						
+45984301460	village	14.00518	77.98034		Mohammadabad Cross						
+21956930720	village	14.13507	77.39133		Moparlaapalli						
+21680766808	village	14.88107	77.26487		Mopidi			Q12447926			
+21662367088	village	14.09321	77.41536		Moravapalli						
+21874580688	village	14.47731	77.09624		Morepalli						
+21649451092	village	14.64399	77.85883		Muchchguttopslle						
+982517808	village	14.84936	77.87487		Muchukota			Q12447075			
+12442729812	village	14.14993	77.03035		Muddaganahalli						
+21636947572	village	14.76165	77.38940		Muddalapuram						
+21645800992	village	14.41100	77.88694		Muddanapalli						
+21645801104	village	14.41610	77.88952		Muddanapalli						
+21874583020	village	14.55506	77.26247		Muddinayanapalle			Q12447165			
+21672122732	village	14.54891	77.15812		Mudigal			Q12447152			
+9906391980	village	14.35073	77.99579		Mudigubba			Q74038330	en:Mudigubba		
+14864082564	village	14.10749	77.17409		Mugadalebetta						
+21648961504	village	14.69406	77.85842		Mugethimmanapalli						
+21645542708	village	14.44992	77.62620		Mukthapuram			Q12447026			
+21645801120	village	14.38762	77.90700		Mukthapuram			Q16317414			
+21672122656	village	14.43617	77.18202		Mulakanur			Q12447298			
+21680766772	village	14.84742	77.30870		Muligiripalle						
+21645542628	village	14.41211	77.64644		Munchurami						
+21645542648	village	14.60744	77.53094		Mundabandepalle						
+21658801300	village	14.18304	77.65864		Munimadugu			Q12447193			
+21678110788	village	14.90777	77.56358		Muntimadugu			Q12446949			
+21678110804	village	14.89894	77.57294		Muntimadugukottapalle						
+21874580668	village	14.56070	77.04170		Muppalakunta						
+21783924060	village	14.82612	77.50179		Murukinillapalle						
+21874581396	village	14.37961	77.23614		Mushtivarlamanda						
+21645801100	village	14.52980	77.72327		Mushturu						
+21956930668	village	14.22119	77.53350		Mustikovila			Q12447317			
+21956904036	village	14.37848	77.48420		Muthavakuntla			Q12938736			
+21874583064	village	14.59557	77.37730		Muttala						
+21899780132	village	14.02163	77.82573		Muttarayini Thanda						
+21766883456	village	14.25863	77.78128		Mylasamudram			Q12447772			
+21828868868	village	14.83967	77.15133		N.Hanumapuram			Q12416676			
+57247392680	village	14.36873	77.84488		Nadimigaddapalli						
+57247392676	village	14.36850	77.84927		Nadimigaddi Palli Thanda						
+20641072636	village	14.65833	77.88817		Nadimipalle						
+9808650752	village	14.18676	77.36803		Nagalamadike						
+12431142572	village	14.31673	77.26807		Nagalapura						
+21783923952	village	14.94527	77.67771		Nagalapuram			Q16315271			
+21662368972	village	14.01030	77.52002		Nagalur			Q12435377			
+21645799536	village	14.46562	77.74667		Nagaluru						
+21638615472	village	14.73011	77.58010		Nagareddipalle						
+21654963748	village	14.99661	77.82746		Nagarur			Q12434820			
+47724362112	village	14.30714	77.65780		Nagasamudram			Q15705356			
+21828868856	village	14.82954	77.10408		Nagayinahalli						
+11953140960	village	14.19188	77.46930		Nagenahalli						
+14864082568	village	14.18431	77.47177		Nagenahalli Thanda						
+21956930600	village	14.27098	77.75831		Nagichettipalli						
+22112862504	village	14.01712	77.64353		Naginayani Cheruvu Thanda						
+22112862508	village	14.02153	77.65265		Naginayanicheruvu			Q12929556			
+21645799496	village	14.41265	77.77577		Nagireddikunta Kottala						
+21649451028	village	14.83125	77.99101		Nagireddipalle						
+21828868756	village	14.73216	77.02224		Nagireddipalle			Q12435392			
+21636947452	village	14.79276	77.44001		Nagireddipalli						
+21658801468	village	14.19964	77.75559		Nagireddipalli						
+21956930716	village	14.12682	77.42678		Nagireddipalli						
+21956930504	village	14.35369	77.67974		Nagsamudram						
+21678110732	village	14.82052	77.64782		Nagulaguddam						
+21678110652	village	14.96552	77.39030		Nakkalamitta Thanda						
+21636616172	village	14.72537	77.10049		Nakkalapalli						
+21678110636	village	14.97688	77.41322		Nakkanutipalli Thanda						
+11949102356	village	14.09779	77.23242		Naliganahalli						
+21645799484	village	14.42663	77.89559		Nallaboyanapalli						
+21645799588	village	14.44133	77.89280		Nallaboyanapalli						
+57247392664	village	14.36973	77.92488		Nallacherlapalli						
+21658801364	village	14.20027	77.80662		Nallaguttapalli						
+982506192	village	14.14199	77.98239		Nallamada			Q3414994	en:Nallamada		
+21648961636	village	14.61689	77.85016		Nallappareddipalle						
+21674686724	village	14.16540	77.99997		Nallasingayyagaripalle						
+57247392672	village	14.37486	77.91420		Nallayakuntapalli						
+21956930692	village	14.04890	77.44118		Nallur			Q6960994			
+21651687468	village	14.89317	77.87428		Namanankapalle						
+21909567740	village	14.00420	77.98669		Nanduvaripalli						
+21956930728	village	14.16372	77.40528		Naranagepalle			Q12435090			
+21645542784	village	14.42145	77.43181		Narasampalle			Q12929228			
+21645801056	village	14.53260	77.79752		Narasampalle						
+20641072652	village	14.68590	77.83414		Narasapuram						
+21635968800	village	14.65239	77.06444		Narasapuram			Q16315211			
+21651687472	village	14.89876	77.88727		Narasapuram						
+21654963736	village	14.96708	77.89009		Narasapuram			Q13000571			
+21678110756	village	14.81886	77.66585		Narasapuram						
+21783930568	village	14.81704	77.76019		Narasapuram						
+21638615492	village	14.73363	77.55541		Narashinayanikunta						
+21658800856	village	14.17946	77.89367		Narasimhapalli						
+45055241004	village	14.17802	77.88660		Narasimhapalli Thanda						
+21899776180	village	14.00409	77.19883		Narasingarayanaroppam						
+21636947600	village	14.70882	77.35431		Narayanapuram						
+21658801444	village	14.13082	77.69897		Narayanapuram						
+21672122716	village	14.50099	77.14126		Narayanapuram						
+19502992212	village	14.77389	77.94611		Narayanareddipalle						
+21658801432	village	14.22265	77.72463		Narayanareddipalli						
+21658801528	village	14.23917	77.78589		Narepalle			Q12435611			
+21636616144	village	14.70695	77.05429		Narinjagundlapalle			Q12435603			
+21649451084	village	14.71046	77.80827		Narpala			Q6966141	en:Narpala		
+21956930592	village	14.29426	77.73338		Narsingarayanipalle						
+56180861156	village	14.28853	77.73241		Narsingarayuni Palli						
+21956904056	village	14.35282	77.44399		Nasanakota			Q12435260			
+21674686524	village	14.07029	77.92312		Nawabkota						
+21658800816	village	14.09666	77.92843		Nayanikota						
+20641072672	village	14.80121	77.81254		Nayanipalle						
+21648961444	village	14.60369	77.98393		Nayanipalle						
+21654963420	village	14.86142	77.74527		Nayanivaripalle						
+21909567696	village	14.03602	77.94962		Nayanivaripalli						
+21674686816	village	14.22829	77.98060		Nayunivaripalli						
+21783923968	village	14.97388	77.62603		Neelur			Q12435962			
+21648961588	village	14.68777	77.83107		Nellutia						
+16768965124	village	14.95777	77.54953		Nemallapalle			Q12436023			
+21645542612	village	14.41740	77.48671		Nemilivaram						
+14864082572	village	14.00684	77.36768		Neralekunte						
+5872086224	village	14.92789	77.16796		Nerimetla			Q12436089			
+21645799632	village	14.49697	77.86942		Netivarampalli						
+12442729816	village	14.14819	77.08456		Nidagal Palya						
+21654963432	village	14.90183	77.73329		Nidhanawada			Q13001141			
+21645799524	village	14.54455	77.81999		Nidigallu			Q12435735			
+21874580864	village	14.25492	77.01883		Nijavalli			Q12929865			
+12431142576	village	14.22917	77.26750		Nilammanahalli						
+21783930532	village	14.76921	77.65659		Nilampalle						
+21649451064	village	14.74670	77.78585		Niluvuray						
+21680766844	village	14.88769	77.20814		Nimbagal			Q12929822			
+21956930512	village	14.34130	77.74323		Nimmalakunta						
+21662367260	village	14.00787	77.59853		Nottupalli						
+21874583068	village	14.61157	77.33370		Nusikottala						
+982510796	village	14.49276	77.32511		Nuthimadugu			Q12435989			
+21956930656	village	14.26051	77.58500		Nyamaddala			Q12436454			
+12442729820	village	14.13957	77.05700		Nyayadagunte						
+21874581376	village	14.36237	77.15153		Obaganapalli						
+21658801332	village	14.15448	77.71180		Obaladevarapalli						
+14864082576	village	14.17900	77.10850		Obalapura						
+21874583076	village	14.61493	77.29848		Obalapuram						
+21956930524	village	14.37683	77.78356		Obulanayanipalli						
+19502992220	village	14.78621	77.90689		Obulapuram						
+21645799488	village	14.46770	77.84736		Obulapuram			Q12417380			
+21648961572	village	14.67724	77.69335		Obulapuram						
+21783923988	village	14.98531	77.54742		Obulapuram						
+49932281140	village	14.08606	77.56829		Obulapuram						
+52259502648	village	14.07452	77.22385		Oddarahatti						
+21956930572	village	14.30086	77.71520		Ontikonda						
+21956930588	village	14.28079	77.72210		Ontikonda						
+21636947604	village	14.67380	77.35927		Padamatiyaleru			Q7123210			
+21658800860	village	14.07777	77.75443		Paipalli						
+21645558156	village	14.51286	77.50034		Palacherla			Q12437762			
+14864082580	village	14.07917	77.22922		Palakunte						
+11949102360	village	14.15977	77.29460		Palavalli						
+19187929448	village	14.17265	77.29392		Palavalli Thanda						
+21645542696	village	14.46985	77.57920		Palavavi						
+21672122696	village	14.51392	77.16295		Palavoy			Q12437777			
+21956930564	village	14.32822	77.67479		Pallennagaripalle						
+21672122660	village	14.44601	77.22831		Pallur			Q12437368			
+982519380	village	14.97340	77.14769		Palthur			Q12437825			
+21678110684	village	14.91698	77.47274		Palyam			Q12437828			
+21678110696	village	14.92331	77.45473		Palyam Thanda						
+21636947552	village	14.66169	77.41683		Pampanuru						
+21636947612	village	14.65082	77.40851		Pampanuru Tanda						
+21766883484	village	14.27025	77.97317		Pamudurthi			Q13002017			
+21638615476	village	14.73754	77.60450		Pamurayi						
+21678110672	village	14.97055	77.39294		Pandikunta			Q12436596			
+21638615464	village	14.68829	77.55364		Papampalle						
+21874580696	village	14.48562	77.08760		Papampalli						
+21874583060	village	14.60876	77.37838		Papampalli						
+21678110740	village	14.83986	77.63089		Papinenipalem						
+21956930640	village	14.32926	77.56594		Papireddipalle						
+21645799464	village	14.56835	77.97152		Parnapalle			Q12437732			
+21645542820	village	14.46765	77.63113		Parvatidevarapalle						
+21648961580	village	14.64697	77.67126		Pasalur						
+21654963672	village	14.95954	77.86397		Pasalur			Q12437426			
+21658801408	village	14.20621	77.70331		Pata Devarapalli						
+21636616092	village	14.59358	77.19308		Patacheruva						
+21645542768	village	14.47085	77.43352		Patapalem						
+21783930572	village	14.78514	77.76281		Patarajukalava						
+21645799672	village	14.42385	77.85958		Pathyapuram						
+21645801008	village	14.41760	77.85752		Pathyapuram Kotha Thanda						
+21899780148	village	14.00058	77.81004		Patlakuntapalle						
+21956930760	village	14.08951	77.47868		Pattarlapalli						
+52781124400	village	14.06051	77.77584		Peda Palli						
+21766883540	village	14.32553	77.96891		Pedarallapalli						
+21678110620	village	14.95391	77.32183		Pedda Chinnapyapili			Q15656497			
+49933951648	village	14.17135	77.80841		Pedda Kammavaripalli						
+19045300048	village	14.29013	77.36221		Pedda Kondapuram			Q15693238			
+21680766792	village	14.79380	77.25232		Pedda Kowkuntla						
+21645800904	village	14.48768	77.93035		Peddachigullarevu			Q12438559			
+21662367092	village	14.06949	77.39363		Peddaguwalapalli						
+21678110736	village	14.83805	77.64390		Peddajalapuram ( Thanda )						
+21956930772	village	14.09457	77.45448		Peddakodipalli						
+21674686716	village	14.13519	77.98626		Peddakotapalli						
+21645799652	village	14.56340	77.89854		Peddakotla			Q12438557			
+21662367136	village	14.00231	77.43157		Peddamanthur			Q12438569			
+21956930548	village	14.33329	77.71385		Peddamogalayyapalle						
+21651687460	village	14.92853	77.86211		Peddapappuru			Q3422562	en:Peddapappur		
+21654963468	village	14.92765	77.95725		Peddapolamada			Q12438568			
+21654963564	village	14.92860	77.81922		Peddayakkaluru			Q12438570			
+21956930776	village	14.07757	77.48857		Peddipalli						
+52236602860	village	14.04650	77.00938		Pelubande						
+21674686744	village	14.14806	77.96909		Pemanakuntapalli						
+21674686712	village	14.14245	77.96398		Pemanakuntapalli Thanda						
+52310264672	village	14.06664	77.14516		Pemmanahalli						
+21783924048	village	14.87070	77.45843		Penakacherla			Q12438580			
+21783924036	village	14.88084	77.43260		Penakacherla Camp						
+12425789316	village	14.16719	77.39276		Pendlijivi						
+15572729940	village	14.86060	77.30683		Penna Ahobilam			Q7163363	en:Penna Ahobilam		
+21956930492	village	14.35625	77.62113		Penugolu						
+21956930576	village	14.26550	77.74941		Perasannayapalle						
+21783924080	village	14.79541	77.78431		Peravali			Q12438593			
+12431142580	village	14.35071	77.34983		Peruru			Q12438661	en:Peruru, Ramagiri		
+21645542688	village	14.52591	77.65015		Pesaragunta						
+21635970164	village	14.57170	77.01282		Pillalapalle			Q12438022			
+21648961536	village	14.57991	77.81751		Pinnadari			Q12437941			
+21638615440	village	14.76213	77.62103		Podaralla			Q12932757			
+21648961544	village	14.62473	77.70196		Polakunta						
+12442729824	village	14.23052	77.01876		Polenahalli						
+21956930648	village	14.30403	77.55768		Polepalle			Q12438940			
+21956930616	village	14.28399	77.67139		Poletipalle			Q13003292			
+21674686540	village	14.08715	77.94983		Polevandlakottapalli						
+12431142584	village	14.18717	77.23048		Ponnasamudra						
+14864082584	village	14.27914	77.21352		Potaganahalli						
+21658801548	village	14.15997	77.70405		Pothulakunta			Q12438874			
+21956930528	village	14.34898	77.74927		Pothulanagepalle			Q12932925			
+21645799656	village	14.49384	77.75946		Potlamarri						
+21636947500	village	14.73461	77.50945		Potticheruvu						
+21645542764	village	14.42247	77.69539		Potukunta						
+56243470904	village	14.63921	77.61532		Prasannaya Palli						
+21899778056	village	14.00403	77.75023		Pudagandlapalli						
+21899780120	village	14.00646	77.73278		Pudagandlapalli Thanda						
+21874583004	village	14.45264	77.36631		Pujarinagepalli						
+21649451076	village	14.73371	77.84289		Pulasalanutale						
+21654963472	village	14.94720	77.98514		Puliproddaturu						
+21645558164	village	14.55765	77.56711		Pullalarevu						
+21828868768	village	14.76188	77.01025		Pullampalli						
+21648961540	village	14.57740	77.81264		Pullaobayyepalle						
+21672122680	village	14.54098	77.22844		Pultimmareddipalli						
+21654963580	village	14.96389	77.76986		Puppala			Q12438236			
+21658801564	village	14.18923	77.81509		Putikireddipalli						
+21649451052	village	14.81100	77.96564		Putlur			Q3426036	en:Putlur, Anantapur district		
+21678110612	village	14.94776	77.31926		Pyapilli Tanda						
+21658800812	village	14.25689	77.67874		Pyayaboyalapalle						
+21956930496	village	14.40080	77.71034		Pyayadindl						
+21645801172	village	14.41095	77.80412		R Yerraguntapalli Thanda						
+21956930732	village	14.11448	77.45442		R.Locharla			Q12415208			
+14864082588	village	14.19243	77.18313		Rachamaranahalli						
+21638615468	village	14.70210	77.55356		Rachanapalle			Q12449113			
+21636947524	village	14.76136	77.26313		Rachapalli						
+46936042728	village	14.88619	77.31991		Racharla Thanda						
+21654963424	village	14.88759	77.76190		Rachepalle			Q12449115			
+21680766832	village	14.87647	77.32035		Racherlla						
+21956930708	village	14.16145	77.46471		Rachuru						
+44287421012	village	14.04796	77.73379		Rachuvari Palle						
+21658800840	village	14.10389	77.85986		Ragepalli						
+21645799460	village	14.52717	77.74035		Raghavampalle			Q12449106			
+21645801112	village	14.50096	77.93814		Raghavampalle						
+21783930516	village	14.80222	77.61806		Raghunadhapuram						
+21956930768	village	14.14371	77.47448		Ragimakulapalli						
+21678110668	village	14.98245	77.36013		Ragulapadu			Q12449105			
+9808650768	village	14.03474	77.28343		Rajavanti						
+14864082504	village	14.03378	77.29739		Rajavanti Hosakote						
+21680766788	village	14.81397	77.26374		Rakatla Thanda						
+21680766800	village	14.82287	77.25533		Raketla			Q12449078			
+21645800920	village	14.42084	77.91579		Ralla Anantapuram						
+21874581460	village	14.40334	77.30255		Ralla Anantapuram			Q12449904			
+21874581436	village	14.38855	77.28073		Rallapalli						
+46933035788	village	14.73133	77.51674		Ramachandrapuram						
+21678110768	village	14.88279	77.58284		Ramadasupeta						
+982508036	village	14.30558	77.49707		Ramagiri			Q3426150	en:Ramagiri, Sri Sathya Sai district		
+21678110700	village	14.95809	77.47152		Ramagiri			Q16344471			
+21645801040	village	14.44828	77.88202		Ramanjulapalli						
+21636616188	village	14.75365	77.24414		Ramapauram						
+21645542672	village	14.47875	77.52387		Ramapuram			Q25112389			
+21645542756	village	14.47966	77.65227		Ramapuram						
+21649451088	village	14.63979	77.86140		Ramapuram						
+21654963596	village	14.95253	77.73082		Ramapuram						
+21874583000	village	14.48034	77.29426		Ramapuram			Q12449810			
+21654963584	village	14.95912	77.71635		Ramarajupalle						
+21636616160	village	14.72178	77.25175		Ramasagaram						
+21766883568	village	14.33344	77.93066		Ramasagaram						
+21766883544	village	14.32884	77.97913		Ramaswami Thanda						
+20395096028	village	14.10841	77.13852		Ramayyanapalya						
+21645542624	village	14.58159	77.61854		Raminepalle						
+21909557676	village	14.05130	77.94956		Rammareddicheruvupalli						
+21956930788	village	14.11621	77.63274		Rampuram			Q12449036			
+21783924012	village	14.90495	77.36826		Rampuram Thanda						
+21645542728	village	14.59131	77.48794		Rangampeta						
+20641072648	village	14.68478	77.84852		Rangapuram						
+21645800908	village	14.47263	77.97877		Rangapuram						
+21956903952	village	14.04242	77.02120		Rangapuram						
+20641072624	village	14.70997	77.94072		Rangarajukunta						
+20641072620	village	14.69862	77.94656		Rangarajukuntapalle						
+12442729832	village	14.17602	77.08938		Rangasamudra						
+21662367176	village	14.01582	77.58012		Rangepalli						
+11487615832	village	14.61821	77.60391		Rapthadu		Raptadu	Q3428906	en:Raptadu		
+21766883508	village	14.27876	77.93441		Rasimpalli						
+21636600044	village	14.75812	77.06501		Ratchumarri			Q12940402			
+21658801456	village	14.13885	77.82249		Ravalavandlapalli						
+21636600060	village	14.68051	77.06344		Ravanahalli						
+21651687488	village	14.89419	77.95089		Ravivenkatampalle						
+21645801140	village	14.41929	77.78687		Ravulacheruvu			Q12449940			
+11953140964	village	14.25736	77.44594		Rayacharlu						
+21680766760	village	14.92278	77.17729		Rayampalle			Q12940777			
+21638615444	village	14.71902	77.67752		Reddipalle			Q12941081			
+21651687420	village	14.92560	77.77957		Reddipalle						
+21662367100	village	14.05081	77.37597		Reddipalle			Q16315544			
+20394308636	village	14.21409	77.46284		Reddivarehalli						
+21674686868	village	14.22280	77.96583		Reddivaripalli						
+19045298876	village	14.28136	77.37748		Reddyvaripalli						
+21783930508	village	14.77572	77.62848		Regadikotturu						
+21645542592	village	14.40176	77.67860		Regatipalle			Q12450481			
+56267218172	village	14.69560	77.66877		Rekulakunta						
+13589736060	village	14.92196	77.22921		Renimakulapalle			Q12450522			
+982504876	village	14.09381	77.42810		Roddam			Q3428951			
+21662367120	village	14.09492	77.39945		Roddam Kottala						
+21662367128	village	14.00959	77.43956		Roppala						
+21635970216	village	14.63229	77.01703		Rudramaplli						
+21874581360	village	14.39367	77.13229		Rudrampalli						
+18019544072	village	14.28282	77.19870		Rudrayyanaroppa						
+9808650796	village	14.18344	77.45307		Ryapte						
+21874581364	village	14.36214	77.13404		S Mallapuram						
+21636947484	village	14.69326	77.51080		Sajjalakalavapalle						
+21654963428	village	14.85167	77.76589		Salakamcheruvu			Q12456082			
+21909567692	village	14.02685	77.94242		Sallavandlapalli						
+21645542772	village	14.60820	77.46983		Sanapa			Q12455414			
+21674686876	village	14.21356	77.99154		Sanevaripalli						
+21674688492	village	14.20387	77.99238		Sanevaripalli						
+21645800960	village	14.44828	77.81841		Sangala			Q12454835			
+21680766720	village	14.93683	77.02751		Sangameswaram						
+21956930684	village	14.05629	77.50827		Sanipalle			Q12456562			
+19502992224	village	14.81217	77.90544		Sanjivapuram						
+21645801044	village	14.55109	77.73079		Sanjivapuram						
+21648961520	village	14.67934	77.75341		Sanjivapuram						
+21678110724	village	14.84271	77.54684		Sanjivapuram						
+21645801116	village	14.41470	77.96424		Sankepalle			Q13010818			
+21645801020	village	14.40375	77.99230		Sankepalli Brahmanapalli						
+21874580700	village	14.52447	77.00518		Santhekondapuram			Q12454939			
+11949102364	village	14.23357	77.04464		Sasalakunte						
+21674686516	village	14.06938	77.90767		Satarlapalli						
+21636616200	village	14.66539	77.15272		Seerpi			Q12457422			
+21956930628	village	14.33843	77.58108		Seshadribhatra Halli			Q12454469			
+21674686532	village	14.07922	77.95994		Seshaiahgaripalli						
+21674686580	village	14.08421	77.95804		Seshayyagaripalli						
+21657163572	village	14.00406	77.98981		Settigaripalli						
+21658801292	village	14.09127	77.68510		Settipalle			Q12454379			
+21956930680	village	14.15818	77.52247		Shahpuram						
+46936042724	village	14.88993	77.31960		Shaik Sanipalli Tanda						
+21651687452	village	14.91464	77.87410		Shaikpalle						
+21680766812	village	14.90210	77.30680		Shaiksanipalle			Q12454786			
+11949102368	village	14.15092	77.14427		Shailapura						
+14864082592	village	14.17452	77.20905		Shingareddihalli						
+21874581468	village	14.39058	77.35549		Shivapuram						
+16031207240	village	14.03182	77.02450		Shivaram Kotha						
+12442729836	village	14.00863	77.35296		Shrinivasapura						
+12425789320	village	14.15366	77.35573		Shrirangapura						
+21636616084	village	14.60602	77.22238		Sibhavi						
+21645799564	village	14.44792	77.91420		Siddanagaripalli						
+12431142588	village	14.29834	77.14944		Siddapura						
+21648961596	village	14.63574	77.75703		Siddaracherla			Q12457024			
+21636947544	village	14.66755	77.32622		Siddarampuram						
+21648961548	village	14.67534	77.66574		Siddarampuram			Q13011433			
+21766883480	village	14.27454	77.88314		Siddarampuram			Q12457023			
+21766883564	village	14.32619	77.92482		Sikayakuntapalli						
+21636947564	village	14.69531	77.40010		Singampalli						
+21636947588	village	14.69238	77.40876		Singampalli Thanda						
+21651687392	village	14.89601	77.81058		Singanaguttapalle						
+21680766680	village	14.91909	77.04136		Singanahalli			Q12456781			
+21783930556	village	14.80048	77.71758		Singanamala			Q3422530	en:Singanamala		
+21678110720	village	14.87199	77.55769		Sirivaram			Q12457382			
+21645542684	village	14.40551	77.62762		Sitarampalle						
+52310264300	village	14.12134	77.05920		Sitarampura						
+21645801164	village	14.54372	77.84539		Sivampalle						
+21783930528	village	14.78168	77.72530		Sivapuram						
+56267406192	village	14.78067	77.71950		Sivapuram Colony						
+21662411284	village	14.01903	77.02884		Sivaram		Pata Sivaram	Q12454287	te:శివారం		
+21680766784	village	14.83611	77.33553		Sivarampeta						
+21783930560	village	14.79949	77.76011		Sodanapalle			Q12458826			
+13589640416	village	14.81707	77.15866		Sollapuram			Q12458771			
+21674686700	village	14.12873	77.97294		Somagattuvandlapalli						
+21651687444	village	14.91343	77.89169		Somana palli						
+21638615484	village	14.72616	77.60208		Somanadoddi			Q12458925			
+21651687464	village	14.90524	77.88947		Somanapalle						
+21662367172	village	14.00977	77.60685		Somandepalli			Q3412916	en:Somandepalle		
+21956904040	village	14.40493	77.42318		Somaravandlapalli						
+21678110680	village	14.94204	77.52410		Sorakayalapeta			Q12458770			
+46932541252	village	14.31972	77.61067		Sree Haripuram						
+21680766712	village	14.90562	77.01045		Sreedharaghattu			Q12454671			
+21636616124	village	14.74064	77.07374		Sreerangapuram			Q12454714			
+46932541248	village	14.33016	77.59109		Sriharipuram Kottala						
+21899776140	village	14.01175	77.32091		Srinivasapura						
+21674686556	village	14.07797	77.96531		Sriramalakottapalli						
+21899778052	village	14.00364	77.77963		Srirangamvandlapalli						
+19185824068	village	14.13757	77.35202		Srirangapura Thanda						
+21645800884	village	14.46347	77.78132		Subbaraopeta			Q12458004			
+21956930676	village	14.23335	77.54348		Subbarayunipalli						
+21956930488	village	14.35494	77.58198		Sudhakantapalle						
+21874580728	village	14.52594	77.02155		Sugepalli						
+14887239300	village	14.21725	77.23736		Sulanayakana Halli						
+12425789324	village	14.07407	77.34856		Sunkarlakunte						
+21654963684	village	14.96784	77.86879		Sunkesulapalle						
+21658800876	village	14.07408	77.72363		Suraganipalli						
+21649451008	village	14.84051	77.90690		Surepalli			Q12458318			
+22112862516	village	14.01083	77.66974		Surlkonda						
+21651687396	village	14.90505	77.82047		Tabjula			Q12431568			
+11953140972	village	14.12230	77.36954		Tadangipalli						
+21645801096	village	14.56283	77.85946		Tadimarri			Q3423954	en:Tadimarri		
+21678110744	village	14.83479	77.60296		Talagachipalle						
+21658801440	village	14.21331	77.72449		Talamarla			Q7678859	en:Talamarla		
+14864082596	village	14.17641	77.24103		Talemaradahalli						
+21645542740	village	14.38780	77.50109		Tallimadugula						
+21636947580	village	14.69536	77.46625		Talupuru			Q12431733			
+21783923956	village	14.97757	77.63741		Tamballapalle						
+21766883532	village	14.33129	77.89298		Tanakantivaripalli						
+11949102372	village	14.17110	77.35260		Tapaganadoddi						
+21651687436	village	14.91374	77.92662		Tatagaripalle						
+21899780152	village	14.02261	77.81899		Tatimakulapalli						
+21654963624	village	14.99999	77.72992		Teliki			Q12432439			
+21874581344	village	14.35130	77.11254		Tenagallu						
+21651687508	village	14.87247	77.96819		Terannapalle						
+21636616156	village	14.72438	77.19782		Thagguparthy			Q12431473			
+21645801024	village	14.49952	77.82246		Thambapuram						
+21783924024	village	14.86725	77.52939		Thanda						
+21638615488	village	14.75535	77.57696		Thaticherla			Q12431876			
+21678110640	village	14.99770	77.37948		Thatrakal			Q12431484			
+21635968816	village	14.63985	77.02093		Theetakal			Q12432228			
+11949102400	village	14.25604	77.37461		Thimmapuram						
+21874581384	village	14.37411	77.17821		Thimmapuram			Q15702893			
+21874583052	village	14.52816	77.30489		Thimmasamudram			Q12432069			
+21909567728	village	14.01942	77.97028		Thippepalle			Q12432048			
+21645801128	village	14.56498	77.90757		Thirumalapuram						
+21645558100	village	14.48901	77.46020		Thogarakunta		Togarakunta	Q12432618			
+21645542844	village	14.54853	77.48926		Thopudurthi			Q12432641			
+21828868864	village	14.84312	77.11077		Thumbiganur			Q12432279			
+21645799576	village	14.44289	77.77676		Thummala			Q15703200			
+21645542808	village	14.53405	77.45043		Thumucherla			Q12432427			
+21956930764	village	14.08554	77.50384		Thurakalapatnam			Q12432341			
+21672122668	village	14.52302	77.16501		Timmaganipalli						
+11949102376	village	14.21123	77.36156		Timmammanahalli						
+14864082600	village	14.29846	77.22631		Timmammanahalli						
+21678110748	village	14.84148	77.60409		Timmampeta						
+14864082604	village	14.01009	77.15400		Timmanayakanakote						
+16647747968	village	14.11015	77.30671		Timmanayakanapete						
+21651687428	village	14.93947	77.89229		Timmancheruvu						
+14864082608	village	14.13302	77.29133		Timmapura						
+21636947576	village	14.70242	77.37735		Timmapuram						
+21651687520	village	14.87144	77.95928		Timmapuram						
+21662368896	village	14.01199	77.41973		Timmapuram						
+21783924000	village	14.79521	77.33116		Timmapuram						
+21956930820	village	14.10645	77.59518		Timmapuram						
+12431142592	village	14.24508	77.17039		Tippaganahalli						
+21658801412	village	14.18253	77.74734		Tippahatlapalli						
+12442729840	village	14.22620	77.15440		Tippayyanadurga						
+21645799568	village	14.44405	77.79063		Tippepalli						
+21874583012	village	14.47825	77.35391		Tippepalli						
+21909567748	village	14.02011	77.96772		Tippepalli Thanda						
+21658801532	village	14.23394	77.77038		Tirumaladevarapalle			Q12432129			
+9808650812	village	14.23950	77.44019		Tirumani						
+14864082612	village	14.07160	77.05468		Tumakunte						
+21956930536	village	14.37558	77.73781		Tumparti						
+20641072660	village	14.66252	77.82633		Tumpera						
+21874581336	village	14.30759	77.11109		Tumukunta						
+21654963576	village	14.94337	77.80346		Turakapalle						
+21648961436	village	14.57645	77.97093		Turakavaripalle						
+21649451104	village	14.71420	77.96236		Turakavaripalle						
+14864082616	village	14.08856	77.10161		Uddagatti						
+21828877284	village	14.85207	77.07774		Udegolam			Q12991775			
+21680766768	village	14.82748	77.34429		Udiripikonda			Q12416300			
+28762621932	village	14.00023	77.92624		Uggireddy Palle						
+21899780140	village	14.00778	77.81913		Ugrarampalli						
+21651687400	village	14.90384	77.80391		Ulikantapalle						
+21651687408	village	14.89841	77.79636		Ullikallu			Q12416518			
+21828868616	village	14.95846	77.19156		Undabanda			Q12415999			
+21909567732	village	14.01620	77.96781		Untlavaripalli						
+21645799676	village	14.46770	77.91474		Uppalapadu			Q12416405			
+21645542804	village	14.52030	77.66033		Uppaneshinapalle						
+14864082620	village	14.16585	77.33321		Upparahalli						
+21645542824	village	14.39198	77.69965		Upparavandlakottalu						
+21874580680	village	14.51784	77.08883		Uppavanka						
+10868388104	village	14.47409	77.87307		Upperlapalli						
+982518860	village	14.94678	77.25779		Uravakonda			Q736330	en:Uravakonda		
+12442729844	village	14.17599	77.05514		Vadanakallu						
+14887239304	village	14.26523	77.34728		Vaddarevu						
+21636947592	village	14.67284	77.45731		Vaddupalli						
+21638615496	village	14.75155	77.60255		Vadiyampeta						
+11953140976	village	14.28697	77.42020		Valluru		Vollur				
+21899780160	village	14.00729	77.83197		Vanavolu			Q12452088			
+21658801356	village	14.20391	77.74819		Vangampalli						
+16768964724	village	14.91734	77.54844		Vankarajukalva			Q12451922			
+21674686820	village	14.19562	77.99572		Vankarakunta			Q12451921			
+21636600072	village	14.56757	77.14312		Vantimiddi						
+19502992244	village	14.86931	77.87629		Varadayapalle						
+21654963552	village	14.97979	77.99374		Varadayapalle						
+22198908304	village	14.86560	77.87775		Varadayapalle						
+21645542800	village	14.51009	77.53800		Varimadugu						
+21672122692	village	14.53615	77.21813		Varli			Q12452190			
+21645542700	village	14.49715	77.69390		Vasanthapuram						
+21648961496	village	14.67667	77.99337		Vasapuram			Q7916384	en:Vasapuram		
+22112862512	village	14.01319	77.65175		Velagamakulapalli						
+22112862520	village	14.01111	77.65723		Velagamakulapalli Thanda						
+21645799680	village	14.47439	77.77021		Velapumadugu						
+21766883428	village	14.28349	77.77005		Veldurthi			Q12453343			
+21828868620	village	14.98407	77.24731		Veligonda			Q12453336			
+21645801108	village	14.39702	77.97552		Vellelacheruvupalli						
+21909567736	village	14.01079	77.98748		Vemareddipalli						
+21658801508	village	14.22776	77.73626		Vemulatipelli						
+21658801556	village	14.15247	77.86263		Vengalammacheruvu			Q12453314			
+21654963744	village	14.96730	77.80192		Vengannapalle						
+21636616180	village	14.67604	77.16155		Venkatadripalli						
+21645799476	village	14.54162	77.76390		Venkatagaripalle						
+21956930844	village	14.19502	77.61075		Venkatagiripalem						
+21658801340	village	14.11565	77.74460		Venkatagiripalli						
+14887239308	village	14.33286	77.39695		Venkatammanahalli						
+20641072680	village	14.79044	77.82994		Venkatampalle			Q16346528			
+21783924016	village	14.93435	77.37106		Venkatampalle			Q7920072			
+21672122652	village	14.46898	77.21957		Venkatampalli						
+21874580848	village	14.25252	77.04071		Venkatampalli						
+21874583024	village	14.57715	77.27647		Venkatampalli						
+21678110664	village	14.94059	77.37378		Venkatampalli Chinna Thanda						
+21678110632	village	14.94351	77.38183		Venkatampalli Pedda Thanda						
+21956930612	village	14.26447	77.68976		Venkatapalle						
+22198908136	village	14.79694	77.80051		Venkatapalle						
+12442729848	village	14.01418	77.36831		Venkatapura						
+20641072664	village	14.70593	77.72724		Venkatapuram						
+21662367096	village	14.02392	77.37149		Venkatapuram						
+21662367252	village	14.01552	77.59441		Venkatapuram						
+21766883512	village	14.26283	77.99330		Venkatapuram						
+21956904068	village	14.35859	77.43287		Venkatapuram						
+21956930748	village	14.08821	77.52037		Venkatapuram						
+21956930824	village	14.11084	77.60181		Venkatareddipalli						
+21645799492	village	14.39160	77.81888		Venkatatimmapuram						
+56243422724	village	14.61363	77.64112		Venkateswarapuam						
+21645542744	village	14.57286	77.42829		Vepacherla						
+21874583016	village	14.45461	77.38613		Vepakunta						
+21636616132	village	14.72424	77.04279		Veparalla			Q12453431			
+21645799560	village	14.44186	77.83086		Veradapuram						
+21635970212	village	14.62933	77.00872		Vidyayannakallu						
+52310264668	village	14.06658	77.08284		Virahanumakkana Palya						
+21658801476	village	14.14781	77.85503		Virajinayyapalli						
+14864082624	village	14.14088	77.26718		Virammanahalli						
+52272787248	village	14.01080	77.19192		Viranamakanapalya						
+21783923964	village	14.95687	77.66294		Virannapalle						
+14864082628	village	14.03136	77.23546		Virlagondi						
+21636616128	village	14.65128	77.10118		Virupapalli						
+21874581420	village	14.35068	77.25519		Vontareddipalli						
+21680766840	village	14.90432	77.16601		Vyasapuram			Q15696240			
+21636947616	village	14.66699	77.39189		Y.Kothpalli						
+21766883528	village	14.31602	77.91993		Yadalankapalli						
+21678110772	village	14.90763	77.58725		Yagavapalle						
+57247392668	village	14.36691	77.90748		Yakarlakuntapalli						
+21635968796	village	14.65357	77.07434		Yalagalavanka						
+982507880	village	14.28084	77.17397		Yallappa Nayakana Hosakote						
+14875934232	village	14.27952	77.13138		Yallappa Nayakanahalli						
+21654963728	village	14.96465	77.90640		Yangampeta						
+14887239312	village	14.21517	77.21933		Yarrammanahalli						
+20394308628	village	14.12305	77.22762		Yarrapalya						
+21648961556	village	14.66194	77.71161		Yedavalaparti						
+21874581380	village	14.38282	77.11115		Yenumaladoddi			Q12448434			
+21956930552	village	14.33744	77.67778		Yerrachinnannagaripalle						
+21636616208	village	14.70279	77.15669		Yerragudi			Q13007328			
+21645558124	village	14.52798	77.55462		Yerragunta			Q16314193			
+21828877304	village	14.83623	77.01060		Yerragunta			Q16314173			
+21651687484	village	14.88683	77.93237		Yerraguntapalli						
+16768916740	village	14.84207	77.53071		Yerraguntla			Q12448437			
+21956930568	village	14.34067	77.67366		Yerrampalle						
+21672122688	village	14.50849	77.11853		Yerrampalli						
+24643799356	village	14.29127	77.62545		Yerrampalli						
+27929332740	village	14.05662	77.13999		ಗೊಳ್ಳರಹಟ್ಟಿ						

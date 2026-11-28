@@ -1,0 +1,51 @@
+osm_id	kind	lat	lon	ele_m	name	name_en	alt_names	wikidata	wikipedia	prominence_m	range
+40150098148	peak	32.64080	79.29569	6245	伊里里亚山 Irira						
+21451747328	peak	32.54263	79.38745	5975	岗叉索						
+40151474256	peak	32.99211	79.04771	5900	Chanalung						
+27613757844	peak	32.69658	79.43570	4865	典角拉日 Demchok Lhari	Demchok Lhari	小神山，Lhari peak				
+53067441904	peak	32.39765	79.17369		光亚门						Himalayas
+53067441792	peak	32.38101	79.12231		北尔冬松拉						Himalayas
+35551186356	peak	32.74426	79.42144		卡尔东	Kardong					
+52807109656	peak	32.75497	79.41275		卡尔果-Kargo						
+52807109668	peak	32.57390	79.37343		如布顶						
+56690390036	peak	32.60283	79.30598		尼隆拉日	Nyilung Lingmar Ngo Ri					
+52694569348	peak	32.85111	79.32580		岗加纳尔						
+52694539044	peak	32.65086	79.45239		岗姆隆						
+52694594200	peak	32.78858	79.43230		扎拉群宗						
+52742072844	peak	32.97131	79.21894		昂藏						
+53352269052	peak	32.63046	79.40697		格布尼都						
+52694594196	peak	32.76314	79.45372		索波热						
+53067441820	peak	32.44868	79.18376		索线						Himalayas
+53067441816	peak	32.44074	79.15022		芒冬拉						Himalayas
+52807109660	peak	32.91780	79.29407		象山						
+53067441900	peak	32.39543	79.20310		速现						Himalayas
+52694774132	peak	32.97935	79.21080		那贡						
+53067441796	peak	32.37350	79.13452		邦超						Himalayas
+8479349328	peak	32.37717	79.10427		邦超嘎						Himalayas
+53310094028	peak	32.73476	79.43328		黄山头						
+53310094032	peak	32.73089	79.43583		黑山头						
+52807109664	peak	32.89894	79.29796		龟山						
+30282155620	pass	32.62209	79.29530	6100	佐木隆拉	Jamlung La					
+27488800672	pass	32.69896	79.28450	5640	Umling La		Unling La	Q86664879			
+22910346920	pass	32.51457	79.42331	5635	Bongru La						
+27739340400	pass	32.76034	79.10052	5478	Photi La						
+53067441724	pass	32.38190	79.02561	5271	伊米斯山口	Imis La	I-mi-ssu Shan-k’ou				
+31392871660	pass	32.62289	79.08085		Boizardin La						
+52812229888	saddle	32.90944	79.06665	5800	Mig La			Q136480899			
+36496665832	saddle	32.69061	79.27003	5798	Umling La Road highest point				en:Umling La		
+21806262700	saddle	32.54613	79.26990	5730	苏朗拉						
+40608478552	saddle	32.82716	79.33654		La Gankhial						
+39067308388	saddle	32.62127	79.14479		Nurbu La		Nurbula				
+56690390300	saddle	32.56555	79.27202		曲米嘎尔玛山口						
+8479358400	saddle	32.80390	79.22587		穷琼拉	Chang Chang La					
+30669673248	saddle	32.66277	79.36036		隆噶拉	Lungkar La	Lungar La				
+35966146476	spring	32.77146	79.18902		Koa Chumik						
+35847725508	spring	32.67834	79.08327		Mepdo Chumik						
+996114513	lake	32.40954	79.06415		Lokphuk Gongru Tso						Himalayas
+996114521	lake	32.41279	79.06071		Lokphuk Gongru Tso						Himalayas
+3966567924	village	32.70408	79.44674	4485	Demchok			Q1057797	en:Demchok, Ladakh		
+3966568192	village	32.69490	79.45928	4195	典角村	Demchok	典角	Q1270766	zh:典角村		
+27505128168	village	32.67300	79.16865		Chisumle Post		Chumik Gomale				
+35965892040	village	32.82709	79.17448		Kale						
+10229146312	village	32.87988	79.19594		Koyul		Kuyul	Q24912579	en:Koyul		
+36779705952	village	32.69476	79.45935		典角村一组（八一村）	Demchik Group 1 (Bayi village)					

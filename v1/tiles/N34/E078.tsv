@@ -1,0 +1,103 @@
+osm_id	kind	lat	lon	ele_m	name	name_en	alt_names	wikidata	wikipedia	prominence_m	range
+21279600472	peak	34.94110	78.18265	6897	Kataklik Kangri I				en:Kataklik_Kangri	1537	
+21279579772	peak	34.90219	78.20768	6820	Kataklik Kangri II						
+21207812716	peak	34.61906	78.07781	6751	Kunchang Kangri						
+21279611744	peak	34.52631	78.28647	6685	Charbagh Kangri						
+31049817192	peak	34.22297	78.65751	6536	Chang Chenmo Kangri						
+23681900600	peak	34.10940	78.29819	6419	Angtung						
+34420658444	peak	34.53666	78.02929	6305	Sagtogpa Kangri						
+40092390668	peak	34.36941	78.77163	6285	Dada						
+44845115456	peak	34.47539	78.06337	6245	Lingthran Kangri						
+34421334980	peak	34.53112	78.00803	6235	Phokto Scheyok		Pt 6215				
+34421893388	peak	34.55688	78.07029	6195	Pt 6195						
+8478484308	peak	34.12468	78.82610	6185	羌臣摩山	Changchenmo Shan					
+8478483216	peak	34.03201	78.66900	6155	塔玛山	Tamah					
+8478484500	peak	34.13785	78.79469	6080	Tondo						
+40092390672	peak	34.35582	78.66616	6075	Subdian						
+44845250860	peak	34.46089	78.05945	6040	Rangwang Kangri						
+8475304032	peak	34.38920	78.95231	5000	拉达山 Rada	Rada					
+30749575276	peak	34.17644	78.87474		Changchenmo						
+23681887376	peak	34.07302	78.20262		Chigar						
+30749655576	peak	34.17404	78.08163		Parta						
+30865340808	peak	34.17309	78.63720		Pumdu						
+30749655572	peak	34.19230	78.03699		Shulung						
+30749655568	peak	34.06876	78.05296		Tangtse						
+8475312916	peak	34.97308	78.20148		三角山						
+8478484284	peak	34.12019	78.78517		久琼日						
+53321413476	peak	34.49427	78.78277		二龙山						
+53334591708	peak	34.86980	78.26920		双峰顶						
+52778977148	peak	34.61842	78.46300		双平顶						
+8478483988	peak	34.09194	78.69513		唐多山						
+8478484512	peak	34.14093	78.90581		塔马特山	Tamat					
+37085417876	peak	34.03864	78.79957		宁日	Ningri					
+53321413472	peak	34.54970	78.65449		平顶光山						
+8478484844	peak	34.16556	78.87174		昌格钦莫山						
+53334591712	peak	34.88128	78.27776		花石岩						
+37085417884	peak	34.11667	78.82455		荣那贡马恰荣	Rongna Gongma					
+37085417888	peak	34.15345	78.92887		西隆岗日	Silungkang					
+8478485140	peak	34.22500	78.94378		西隆沃玛日	Silung Womai Peak					
+8478485396	peak	34.28165	78.97317		西隆贡玛日	Silung Kongma Peak					
+8475310856	peak	34.70818	78.25748		连云山						
+8475304516	peak	34.41797	78.84571		马德山 Madh	Madh					
+3927315501	fort	34.66002	78.20333		Yargulak						
+25666135488	pass	34.40362	78.99449	5875	基耶普桑拉	Chenpushan					
+11724420672	pass	34.04678	78.65581	5680	Kiu La - 基乌拉山口	Kiu La		Q108614828			
+3643742700	pass	34.09344	78.61795	5582	Marsimik La		Marsemik La	Q866573			
+30280927600	pass	34.57543	78.68307	5580	加温达坂		长朗拉				
+39905458560	pass	34.15936	78.44402	5536	Chota La						
+11724420688	pass	34.23607	78.41485	5513	Ororotze La						
+23681165616	pass	34.15981	78.40696	5340	Skyang La						
+11724423516	pass	34.08700	78.22155	5110	Horlam La						
+30865121096	pass	34.06117	78.34295		Angtung La						
+31438261640	pass	34.04891	78.48253		Lamzo La						
+26551109488	pass	34.01749	78.52268		Shilung La						
+30694519304	pass	34.02687	78.67304		Thratsang La						
+33681107396	saddle	34.58328	78.65593	5575	Jiawen pass						
+34048353552	saddle	34.54250	78.63439	5350	加南达坂 Jianan pass	Jianan pass	Patrol Point 15				
+34506383236	saddle	34.32577	78.87289	5165	Mankogh La						
+33046751060	saddle	34.02227	78.52043	4890	Porandu Pass						
+8478483344	saddle	34.05904	78.65992		塔拉昌山口	Kiu La (north)	绝拉山口				
+38959772332	saddle	34.38285	78.89746		温泉河口垭口	Mobdi La					
+30106584440	saddle	34.50311	78.71527		班西达坂						
+2201451729	glacier	34.54256	78.01442		South East Shukpa Kunchang Glacier						
+1548301081	glacier	34.50951	78.04578		South Sagtogpo Glacier						
+1827463397	glacier	34.15308	78.93289		加荣冰川	Garonne Glacier					
+28396775720	spring	34.29936	78.95009		Kyam Hot Springs						
+52083579832	spring	34.14159	78.42964		Spring						
+52083656428	spring	34.13943	78.43461		Spring						
+52083715600	spring	34.14267	78.42733		Spring						
+52225056356	spring	34.15898	78.51206		Spring						
+52225190540	spring	34.16977	78.51411		Spring						
+20863252068	spring	34.41297	78.92085		温泉	Wenquan					
+1827115477	lake	34.16944	78.44452		Chota Tso		Chote Tso				
+1827115469	lake	34.14182	78.45672		Dhoam Tso		Bumzhi Tso;Togum Tso				
+1827115473	lake	34.15870	78.43912		Djushub Tso		Zushuk Tso;Jushup Tso				
+4126017217	lake	34.13277	78.38246		Kotsamay Tso						
+1827115417	lake	34.18799	78.40089		Mukpo Gurgur Tso		Toghmar Yogma				
+4126017213	lake	34.15415	78.43757		Nam Tso						
+1827255189	lake	34.15135	78.37480		Namdha Tso						
+1827255133	lake	34.16160	78.54678		Numa Chenmo Tso						
+1158235009	lake	34.22601	78.42484		Ororotse Tso						
+1827115409	lake	34.20054	78.51890		Togusiru Phu Tso						
+1827115413	lake	34.18941	78.50796		Togusiru Tso						
+2508447157	lake	34.07921	78.70791		巴尔错						
+10494735244	viewpoint	34.09316	78.61807	5682	Marsimik La viewpoint						
+52083626864	viewpoint	34.21861	78.40462		Ororotse Viewpoint						
+1368459404	village	34.09428	78.12275		Durbuk		Darbuk;Durbok	Q4170993			
+30857413412	village	34.01631	78.14700		Jotak						
+11724420676	village	34.08890	78.12782		Laga						
+38115448564	village	34.06005	78.44353		Lungba Nakpo						
+1368459352	village	34.03596	78.26814		Muglib		Muglep;Mugleb;Muglik				
+39163123548	village	34.12067	78.10297		Nemgo		Nimgo				
+3643740088	village	34.05722	78.44197		Phobrang						
+30857418720	village	34.06973	78.14048		Punpun		Pumpun				
+8350467992	village	34.15509	78.02358		Rele		Raley Itching;Relay Itching, Rale;Raley;Rale Itching				
+15603429356	village	34.17808	78.13991		Shyok		Shayok				
+31449352460	village	34.03542	78.42773		Tablang						
+39160208744	village	34.02388	78.15023		Tagar						
+1368459376	village	34.03015	78.16773		Tangtse			Q24909881			
+30857434088	village	34.01463	78.13669		Taruk						
+39285438744	village	34.11814	78.10724		Yol						
+9147241816	village	34.04752	78.42463		Yurgo		Yourgo;Urango;Urung				
+54917711528	village	34.40796	78.91938		温泉村						
+28391229376	village	34.50366	78.84169		科塔村	Kota Jilga post					

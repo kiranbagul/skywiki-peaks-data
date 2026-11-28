@@ -1,0 +1,91 @@
+osm_id	kind	lat	lon	ele_m	name	name_en	alt_names	wikidata	wikipedia	prominence_m	range
+2803524812	peak	21.52819	70.52673	1117	Ambaji Peak (Girnar)						
+3457130532	peak	21.52754	70.53326	1117	Girnar Hills			Q1747217	en:Girnar		
+39067323692	fort	21.67067	70.18265		Ganod Darbargadh						
+750987557	fort	21.52671	70.47197		Uparkot Fort			Q39046354			
+5948577221	lake	21.52619	70.53436		Kamandalu Kund						
+5905726665	lake	21.52731	70.50176		Mrugi Kund						
+451071829	lake	21.47644	70.89722		Munjiyasar Lake						
+4329300273	lake	21.51787	70.45352		Narsi Mehta Lake						
+5935979001	lake	21.52763	70.50405		Sudarshan Talav						
+54977425604	viewpoint	21.12016	70.12071		Gijarati						
+20147939252	village	21.41756	70.22864		Akha						
+2587657700	village	21.40270	70.51731		Anandpur						
+2587137760	village	21.37516	70.51346		Bagadu						
+20326703988	village	21.58351	70.90962		Balapur						
+27322956484	village	21.48854	70.07653		Bantwa		Bantva	Q625718	en:Bantva		
+2587316928	village	21.17738	70.63521		Bavalwala Chowk						
+20147945284	village	21.48970	70.16483		Bhalechda						
+14890509564	village	21.44321	70.85858		Bhalgam MOta						
+10232679732	village	21.39269	70.99224		Bhayavadar						
+982783048	village	21.55272	70.70699		Bhesan						
+23256462804	village	21.43984	70.60001		Bilkha			Q11909377	en:Bilkha		
+20147815804	village	21.34950	70.19917		Chandigadh						
+2573891268	village	21.23142	70.58747		Dadhala Ness						
+20147939280	village	21.50248	70.17583		Dagad						
+2574031652	village	21.27421	70.58314		Dedakadi Parks base						
+982796456	village	21.75021	70.99486		Derdi						
+39681365528	village	21.57173	70.00600		Desinga						
+982798228	village	21.77476	70.13152		Dhank						
+34009829444	village	21.43951	70.24207		Dixadham Piplana	Piplana					
+3124305612	village	21.45645	70.00549		Farer						
+20147939276	village	21.49167	70.19882		Galvav						
+39075123616	village	21.67090	70.18370		Ganod						
+20326703972	village	21.55656	70.95072		Hadala						
+20147815808	village	21.35384	70.20930		Handala						
+20147815796	village	21.32400	70.16125		Isra						
+9301080856	village	21.90238	70.03164		Jam Jodhpur						
+20295039056	village	21.44315	70.94311		Janjariya Juna						
+20295039060	village	21.44895	70.94293		Janjariya Nava						
+4261085660	village	21.70928	70.57620		Jetalsar						
+20147815820	village	21.38706	70.21483		Jonpur						
+3124304952	village	21.46162	70.02277		Junej						
+20295039052	village	21.40256	70.95953		Kagadadi						
+2587316896	village	21.20334	70.65719		Kamleshwar Nes						
+20147939272	village	21.47054	70.20435		Katakpara						
+2574109320	village	21.26646	70.55422		Kerambha						
+2574180912	village	21.23365	70.55234		Khada ness						
+46114132620	village	21.55732	70.42962		Khalipur						
+20326703964	village	21.54371	70.99047		Khari						
+20326703968	village	21.54945	70.99740		Khijadiya						
+49199985324	village	21.39652	70.45887		Khimpadar						
+55945474724	village	21.06151	70.48395		Khiradhar						
+43546498744	village	21.51425	70.01605		Kodvav						
+20147939260	village	21.44009	70.18979		Kothadi						
+982786576	village	21.63420	70.98040		Kunkavav						
+7936126032	village	21.18574	70.29309		Lathodra						
+24864332140	village	21.16688	70.06644		Lohej						
+20294825180	village	21.40824	70.92594		Lunghia						
+20147815812	village	21.37310	70.19040		Madhda						
+2587086648	village	21.24914	70.50565		Malanaka						
+20147815828	village	21.39338	70.23681		Mangalapur						
+9392486448	village	21.08252	70.13330		Mangrol Bara						
+2587089712	village	21.30276	70.45780		Manpur						
+39681365532	village	21.58186	70.02179		Marmath						
+20147754248	village	21.32366	70.22670		Movana						
+20147815816	village	21.38234	70.19025		Muliyasa						
+20147939264	village	21.45938	70.18285		Nandarkha						
+2587086644	village	21.28757	70.47278		Nani Khodiyar						
+32947186084	village	21.29661	70.16863		Nanighansari						
+20326703980	village	21.59492	70.97713		Navavaghaniya						
+20147815800	village	21.33712	70.16888		Padodar Ghed						
+20147815824	village	21.37723	70.22318		Pasvaliya						
+20147815792	village	21.31614	70.18947		Pipli						
+2587823672	village	21.79218	70.65026		Pithadia						
+20326703984	village	21.58559	70.94111		Pithadiya						
+20294817016	village	21.45677	70.88727		Rafala						
+34274823048	village	21.93596	70.55793		Sajdiyali						
+20295039064	village	21.43476	70.97192		Samadhiyala						
+43546498740	village	21.52283	70.01167		Samega						
+20294817020	village	21.44844	70.91031		Sapar						
+39681365536	village	21.58208	70.04087		Saradiya						
+20147939268	village	21.46031	70.19910		Sarangpipli						
+2511333796	village	21.16856	70.59719		Sasan Gir						
+20147939248	village	21.40096	70.24204		Sendarda						
+982775172	village	21.23606	70.33703		Shergadh						
+24874320968	village	21.18889	70.04642		Shil						
+20294817024	village	21.42527	70.90505		Sudavad						
+20147939256	village	21.42611	70.20773		Tikar						
+20326703976	village	21.58306	70.96786		Vaghaniya Juna						
+57620082524	village	21.84753	70.69796		Virpur						
+9530721196	village	21.68979	70.81354		Wadia						

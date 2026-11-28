@@ -1,0 +1,442 @@
+osm_id	kind	lat	lon	ele_m	name	name_en	alt_names	wikidata	wikipedia	prominence_m	range
+20960630984	peak	34.86650	77.75227	7672	Saser Kangri I					2261	
+21001661464	peak	34.80448	77.80540	7513	Saser Kangri II			Q19308481	de:Saser Kangri II	1433	
+21001661512	peak	34.84480	77.78457	7495	Saser Kangri III			Q19308483	de:Saser Kangri III	865	
+21001669724	peak	34.87386	77.73534	7415	Saser Kangri IV						
+21001666472	peak	34.84304	77.74078	7287	Plateau Peak (Saser Kangri V)						
+21001681816	peak	34.81228	77.78399	7040	Sakang Peak						
+21001681876	peak	34.88475	77.80204	6950	Chamshen Kangri			Q61790186			
+21001698664	peak	34.86201	77.87988	6925	Chhushku Kangri						
+21207795364	peak	34.60581	77.89981	6789	Arganglas Kangri						
+21001604112	peak	34.99037	77.22528	6659	Thusa Kangri						
+21001597256	peak	34.90976	77.14415	6523	Rirap		K25;Pastan Kangri				
+48710010360	peak	34.93428	77.63818	6496	Laknak Kangri						
+56428616808	peak	34.62762	77.75694	6496	Nya Kangri						
+47415313956	peak	34.65603	77.84526	6350	Dagarpheth Kangri						
+47415342280	peak	34.50923	77.31406	6200	Unclimbed Peak 6200						
+34387616884	peak	34.56026	77.34531	6183	Spanpuk		Skanpuk				
+34387771632	peak	34.39390	77.43172	6100	Sahib Chera	Shabib Chhera					
+34387654776	peak	34.43774	77.49669	6070	Lungmochey Kangri						
+44845088336	peak	34.52274	77.32335	6037	Oma Kangri						
+23690767288	peak	34.88741	77.55549	5965	Wusak						
+52257475568	peak	34.44178	77.37679	5800	Dawa Peak						
+11892044408	peak	34.77234	77.26083	5765	Tholambai						
+30905250536	peak	34.34740	77.29195	5680	Hanu						
+54782043752	peak	34.22664	77.69407	5607	Kang Kunze						
+30749833476	peak	34.01393	77.35581	5520	Manikeo						
+11892044372	peak	34.63260	77.19165	5490	Khormulung						
+34386912336	peak	34.03383	77.36563	5200	Ganda Ri						
+15093293876	peak	34.18539	77.56723	4100	Chham Kangri / Bakula Peak						
+30905250540	peak	34.45243	77.29139		Ajangliung						
+30749833484	peak	34.03843	77.08490		Alam						Himalayas
+30854217692	peak	34.15839	77.25653		Alchi						
+39291168360	peak	34.13348	77.00309		Changlung						Himalayas
+39645545208	peak	34.63190	77.52666		Charasa						
+30905382144	peak	34.74503	77.37997		Chimamur						
+39645174388	peak	34.27991	77.72102		Digar						
+31451314080	peak	34.47553	77.84785		Fatha						
+23715748552	peak	34.25135	77.03002		Gira						
+39645173168	peak	34.40397	77.60443		Kardung						
+31451314100	peak	34.26847	77.49404		Lasirmou						
+39289992304	peak	34.01304	77.33439		Manjkeo						
+39645174392	peak	34.30661	77.69179		Nangtase						
+39160470936	peak	34.16824	77.38131		Nimu						
+30749833464	peak	34.06281	77.32478		Palam						
+30749833472	peak	34.00992	77.45335		Parcha Kangri						
+30854217688	peak	34.09339	77.32347		Phe						
+39160470932	peak	34.04849	77.10249		Photaksar						Himalayas
+39645173760	peak	34.33125	77.61064		Pulu Kardung						
+30749833468	peak	34.05085	77.47395		Rumbag kangri						
+30905250532	peak	34.39027	77.12656		Shaili Kangri						
+23714899252	peak	34.17050	77.07295		Spangting						
+27784196344	fort	34.15169	77.57494		14 Corps						
+670290973	fort	34.16589	77.58653		Leh Palace			Q3043543			
+672007621	fort	34.16731	77.59035		Namgyal Tsemo	Tsemo Castle		Q59657882			
+671430897	fort	34.07166	77.63289		Shey Palace						
+1936861284	fort	34.07162	77.63276		Shey Palace			Q4521832	en:Shey Monastery		
+55849581280	fort	34.07158	77.63292		Shey Palace						
+1376355737	fort	34.07287	77.54852		Stok Palace			Q1582929			
+4178001769	fort	34.56792	77.61978		Tebley Khar						
+1957775264	pass	34.30629	77.48674	5466	Lasimiru La						
+3652464500	pass	34.21341	77.70190	5441	Digar La		Digger La				
+6786931384	pass	34.04717	77.93044	5383	Chang La			Q866534	de:Chang La		
+10370289272	pass	34.27866	77.60469	5359	Khardung La		Kardung La;Khardong Pass;Khardong La;Khardzong La	Q866388	en:Khardung La		
+1766790292	pass	34.10753	77.83400	5308	Wari La						
+7645719388	pass	34.16854	77.16635	5175	Stakspi La						
+6791886768	pass	34.20497	77.95434	5139	Nebuk La						
+1554324120	pass	34.04171	77.36277	4980	Ganda La		Kunda La;Kanda La	Q5520561	en:Ganda La		
+7645719428	pass	34.15098	77.00986	4904	Konke La		Choke La				Himalayas
+6809284260	pass	34.03475	77.47430	4900	Stok La	Stok Pass	Rumbak La				
+9698317852	pass	34.08865	77.15931	4590	Dungduchen La		Dungdungchan La				Himalayas
+9672992144	pass	34.21807	77.48287	4530	Murabak La						
+11892498572	pass	34.84727	77.12145	4400	Chumik La		Bacha La				
+1973937376	pass	34.02593	77.50192	4132	Mountain pass						
+11892044376	pass	34.41735	77.20170	3750	Lago La						
+30856960056	pass	34.08489	77.71397		Arzu La						
+36694556668	pass	34.73878	77.12983		Changmar Lao						
+39645647400	pass	34.66421	77.52005		Chapeja La						
+30699192612	pass	34.29728	77.14174		Charatse La						
+36644791640	pass	34.33353	77.04734		Chhaga Che La						
+36694441284	pass	34.80961	77.12966		Churuk La						
+36646856716	pass	34.04189	77.79004		Kildarmo La						
+30857045956	pass	34.03263	77.78367		Kilirma La						
+31451314096	pass	34.23459	77.83717		Kyema La						
+36694556672	pass	34.83696	77.06516		Ladang La						
+30904014320	pass	34.85795	77.08386		Lagopo La						
+30854217672	pass	34.02163	77.47012		Lamlung La						
+31392871664	pass	34.26589	77.64221		Laowichi						
+30698695072	pass	34.37860	77.28400		Likir La						
+30852323152	pass	34.22351	77.37740		Mandoling La						
+17321867148	pass	34.24787	77.02371		Mangyu La						
+7469510376	pass	34.15732	77.61421		Mountain pass						
+20651312660	pass	34.16032	77.60308		Mountain pass						
+36645146304	pass	34.36945	77.32361		Nia La (Nimusumdo La)						
+36646724624	pass	34.37885	77.30755		Nia La (Palzampiu La)						
+30854217684	pass	34.09637	77.13399		Pangal La						Himalayas
+30852323148	pass	34.22832	77.34224		Pass						
+30852059824	pass	34.21535	77.53709		Phyang La						
+30762175292	pass	34.27882	77.18192		Pobe La						
+36644791636	pass	34.32668	77.06294		Rongthil La						
+44458606276	pass	34.11263	77.66069		Saboo La						
+30852956996	pass	34.17206	77.13486		Sakspi La						
+30865650132	pass	34.20838	77.96903		Sakye La						
+30699192600	pass	34.31283	77.10283		Sarmanchan La						
+36646856712	pass	34.09707	77.72715		Sasar La						
+30852323144	pass	34.07614	77.32392		Skyangs La East						
+30852323140	pass	34.07501	77.30793		Skyangs La West						
+30698856464	pass	34.16871	77.08090		Spanting La						
+30852956992	pass	34.14686	77.10216		Sumda La						
+36695424248	pass	34.90451	77.49961		Tulum Puti La						
+36646724620	pass	34.42720	77.17330		Wuleh La						
+30852059828	pass	34.19751	77.53045		pass						
+30865340788	pass	34.21359	77.71572		pass						
+23968316744	saddle	34.23332	77.54440	4800	Gyamtsa La						
+39160470940	saddle	34.18796	77.39542		Ladakh Konka la						
+2195356285	glacier	34.83475	77.64173		Central Phukpoche Glacier						
+119529749	glacier	34.95778	77.77214		Chamshen Glacier						
+2206300269	glacier	34.97501	77.64241		Changmalung Glacier		Lashi Glacier				
+2245682725	glacier	34.85079	77.30237		East Pastan Glacier						
+1891639905	glacier	34.86388	77.31381		Kubed Glacier		Kubet Glacier				
+2206284633	glacier	34.97286	77.63309		North Manlung Glacier						
+2245659461	glacier	34.97366	77.25192		North Nyungstet Glacier						
+2242746093	glacier	34.52123	77.99220		North Sagtogpo Glacier						
+1891639933	glacier	34.77834	77.68227		Panamik Glacier						
+2206261377	glacier	34.95163	77.60901		South Manlung Glacier						
+2245666765	glacier	34.92998	77.28017		South Nyungstet Glacier						
+2191559089	glacier	34.81054	77.66580		South Phukpoche Glacier						
+2200795417	glacier	34.65271	77.85624		South Shukpa Kunchhang Glacier II						
+119528733	glacier	34.60675	77.91418		South Shukpa Kunchhang Glacier III						
+2238955309	glacier	34.90532	77.94313		Sultan Chhushku Glacier						
+2203272641	glacier	34.91350	77.65667		Taghman Glacier						
+2241726197	glacier	34.90312	77.56492		Thagman Glacier						
+2226858501	glacier	34.97892	77.18358		Thasa Glacier						
+2203210853	glacier	34.91261	77.84369		Tukhto Zarpo Glacier						
+119529849	glacier	34.99041	77.69825		West Chamshen Glacier						
+17502567652	cave	34.56865	77.45632		Cave						
+44678566684	cave	34.55809	77.44973		Cave						
+55208269604	cave	34.25046	77.15951		Saspol Caves						
+787802613	spring	34.23867	77.45173		Churgartse Spring						
+52439875204	spring	34.56464	77.24536		Mushroom place						
+48378518912	spring	34.43810	77.20432		Spring						
+48393078180	spring	34.36104	77.26384		Spring						
+48422091032	spring	34.31328	77.33769		Spring						
+48422979412	spring	34.43582	77.40216		Spring						
+52304441212	spring	34.02772	77.50139		Spring						
+48378379692	spring	34.04066	77.46589		Spring (In July)						
+23631271948	spring	34.03833	77.34752		Stream						
+23631275940	spring	34.04196	77.37578		Stream						
+1860087617	lake	34.38499	77.41290		Chhochan Tso						
+683481853	lake	34.13698	77.50429		Ice Hockey Lake						
+1095740545	lake	34.16758	77.58402		Karzu Pond						
+2945429493	lake	34.27823	77.62930		Khardung Tso						
+2403592249	lake	34.74685	77.55165		Luvan Tso		Lofan Tso;Tso Chun;Lohane Tso				
+4772499501	lake	34.36266	77.14282		Man made pond						
+3857327681	lake	34.34164	77.49085		Shatichhose Tso						
+1225325273	lake	34.09288	77.98355		Tso Ltak		Tsoltak;Tso Stak				
+4792269041	lake	34.36989	77.15354		Tso Ralpo						
+3857325841	lake	34.38206	77.35655		Yanak lake						
+769578601	lake	34.24694	77.40217		Zing						
+37163157144	viewpoint	34.18800	77.59362	3962	Stupa Viewpoint						
+20054912900	viewpoint	34.19073	77.37592		Chardi Kala						
+17072387560	viewpoint	34.04173	77.36272		Gandala Pass 4900m						
+21427814488	viewpoint	34.13632	77.50445		Ice Hockey Lake						
+21347865684	viewpoint	34.22297	77.17697		Indus River Viewpoint						
+44751709844	viewpoint	34.14095	77.48310		Indus Valley						
+14798733272	viewpoint	34.14746	77.47083		Indus valley viewpoint						
+22592073684	viewpoint	34.23719	77.61425		KHAR	KHARDUNGLA TOP					
+52304419316	viewpoint	34.02615	77.50383		Network Point						
+21463968484	viewpoint	34.45486	77.72286		Nubra Valley Viewpoint						
+21463927296	viewpoint	34.22532	77.61621		Snow Mountain View Point						
+11728560560	viewpoint	34.10703	77.54203		Spituk Parka lookout						
+51957179604	viewpoint	34.47460	77.71440		Turn need to take						
+14798736108	viewpoint	34.16675	77.33508		Zanskar-Indus joint viewpoint						
+8118317240	shelter	34.23972	77.40333		1. Zambala (Mutup)						
+8118317236	shelter	34.23233	77.39402		11. Zurji Phuntsog						
+8166131180	shelter	34.23973	77.40171		12. Apipa Sonam						
+8210063008	shelter	34.23421	77.39693		12. Sonam Apipa						
+8118317172	shelter	34.23507	77.39770		13. Namgso Tashi						
+8118317224	shelter	34.23681	77.39869		15. Zingzos (Konchok)						
+8118317192	shelter	34.23719	77.39887		16. Zambala Angchok						
+8118316560	shelter	34.23790	77.39899		17. Yokmapa Chimba						
+8143632300	shelter	34.24106	77.40322		19. Zurjee (Kunzom)						
+8117918660	shelter	34.23814	77.40270		2. Zurjee (Landol)						
+8143632316	shelter	34.24119	77.40328		20. Zurjee (Tsering)						
+8118317244	shelter	34.24134	77.40330		21. Zurjee (Mutup)						
+8118316832	shelter	34.23621	77.39807		23. Jingzos (Sonam)						
+8118317148	shelter	34.23256	77.39468		24. Apipa Stanzin						
+8118316720	shelter	34.23132	77.39331		25. Apipa Stanzin						
+8210028808	shelter	34.23592	77.39795		26. Pharkapa (Ishay)						
+8118317400	shelter	34.23481	77.39754		27. Zingzos (Dorjay)						
+8117918688	shelter	34.23783	77.40238		3. Yokma (Yangzom)						
+8117918696	shelter	34.23752	77.40205		4. Yokma (Konchok)						
+8118317500	shelter	34.23621	77.40021		5. Yokma (Tashi Namgail)						
+8118316900	shelter	34.23566	77.39923		6. Nangso (Tsering Angchok)						
+8118316948	shelter	34.23314	77.39636		7. Nango (Mutup)						
+8118317076	shelter	34.23179	77.39462		8. Apipa Mingur						
+8118317088	shelter	34.22998	77.39202		9. Yokma Dorjay						
+8290015684	shelter	34.21699	77.44780		A.1 Onpo						
+8290334504	shelter	34.21076	77.43607		A.10.						
+8290334536	shelter	34.21056	77.43598		A.11.						
+8290334516	shelter	34.21066	77.43584		A.12. Sarapa						
+8290334540	shelter	34.21055	77.43564		A.13. Garchung Stak						
+8290334524	shelter	34.21039	77.43546		A.14.						
+8290334444	shelter	34.21043	77.43573		A.15.						
+8290405392	shelter	34.20800	77.43667		A.16. Pharkhapa						
+8290405380	shelter	34.20896	77.43852		A.17.						
+8290405544	shelter	34.20771	77.43702		A.18. Gyapopa						
+8290405804	shelter	34.20749	77.43624		A.19.						
+8290025936	shelter	34.21449	77.44289		A.2. Katpa Tseru						
+8290405368	shelter	34.20688	77.43602		A.20. Gyapopa						
+8290025944	shelter	34.21410	77.44213		A.3. Puluchan Khangbu						
+8290025912	shelter	34.21383	77.44112		A.4. Puluchan Khangpa						
+8290274764	shelter	34.21288	77.43925		A.5. Pamalungpa						
+8290318116	shelter	34.21182	77.44084		A.6. Yokmapa						
+8290334460	shelter	34.21110	77.43676		A.7. Chokhangtak						
+8290334548	shelter	34.21091	77.43649		A.8. Lonpo						
+8290334528	shelter	34.21073	77.43631		A.9. Yokmapa						
+8296712196	shelter	34.20616	77.43479		B.1. Chuntse pa						
+8296750436	shelter	34.20529	77.43147		B.10. Doktapa						
+8296712104	shelter	34.20410	77.43330		B.11 Togochay						
+8296712128	shelter	34.20529	77.43189		B.12.						
+8296878616	shelter	34.20512	77.43149		B.13.						
+8296818028	shelter	34.20400	77.42914		B.14.						
+8296861276	shelter	34.20344	77.42931		B.15. Titapa						
+8296861196	shelter	34.20320	77.42911		B.16. Mon khangpa						
+8296861152	shelter	34.20311	77.42873		B.17.						
+8296861308	shelter	34.20264	77.42837		B.18.						
+8296861268	shelter	34.20238	77.42848		B.19.						
+8290463132	shelter	34.20763	77.43292		B.2. Tongspon						
+8296861288	shelter	34.20227	77.42788		B.20.						
+8296896052	shelter	34.20333	77.42969		B.21						
+8296861304	shelter	34.20390	77.42808		B.22						
+8296861180	shelter	34.20277	77.42603		B.23. Doktapa						
+8296861140	shelter	34.20247	77.42658		B.24. Mon						
+8296861248	shelter	34.20230	77.42562		B.25.						
+8296861208	shelter	34.20194	77.42764		B.26.						
+8290463136	shelter	34.20739	77.43294		B.3. Tongspon						
+8290463128	shelter	34.20770	77.43256		B.4.						
+8296712172	shelter	34.20577	77.43183		B.5.						
+8296712208	shelter	34.20562	77.43176		B.6.						
+8296712096	shelter	34.20569	77.43213		B.7.Namkhar						
+8296712212	shelter	34.20549	77.43171		B.8.  Zimkhang						
+8296712080	shelter	34.20546	77.43204		B.9. Labrangpa						
+8158988116	shelter	34.18666	77.42026		C. 20.						
+8296886756	shelter	34.19982	77.42552		C.1. Titapa						
+8297123604	shelter	34.19340	77.42084		C.10. Malik						
+8297123696	shelter	34.19309	77.42089		C.11. Malik Khangbu						
+8297123600	shelter	34.19250	77.42056		C.12.						
+8297123648	shelter	34.19202	77.41919		C.13. Onpo I						
+8159011076	shelter	34.19076	77.41661		C.14.Garchung						
+8159011092	shelter	34.19016	77.41647		C.15. Serger						
+8159011072	shelter	34.18962	77.41869		C.16. Pharkhapa						
+8159011064	shelter	34.18789	77.41838		C.17. Thangpa						
+8158988136	shelter	34.18935	77.42021		C.18.Gyapopa						
+8158988112	shelter	34.18830	77.42003		C.19. Gyapopa						
+8296886700	shelter	34.19928	77.42474		C.2.						
+8158988120	shelter	34.18651	77.42056		C.21.						
+8158988104	shelter	34.18625	77.42054		C.22						
+8296886732	shelter	34.19909	77.42307		C.3. Zopa/ Gara						
+8297023940	shelter	34.19756	77.42337		C.4.						
+8296886736	shelter	34.19819	77.42346		C.5. Olthangpa						
+8297023952	shelter	34.19731	77.42304		C.6.						
+8297123584	shelter	34.19466	77.42099		C.7.						
+8297123660	shelter	34.19416	77.42155		C.8.						
+8297123636	shelter	34.19359	77.42122		C.9. Lonpo						
+8166131200	shelter	34.23988	77.40190		Old House (Apipa)						
+8143572196	shelter	34.24148	77.40333		Old House (Namgso)						
+8143683908	shelter	34.23897	77.40131		Old House (Nangso)						
+8157971668	shelter	34.23580	77.39932		Old House (Nangso)						
+8143683372	shelter	34.23909	77.40133		Old House (Zurjee)						
+8143683664	shelter	34.23925	77.40144		Old House (Zurjee)						
+8289920108	shelter	34.21793	77.44878		Old House Onpo						
+44300754256	shelter	34.35423	77.13168		Shepherd's Stone Hut						
+44678562956	shelter	34.19746	77.67229		Shepherd's camp						
+17661302052	village	34.04319	77.40168	4100	Yurutse		Rumbak				
+1957793692	village	34.49302	77.43285	4057	Hunder Dok		Hundar Dok;Hundar Drok;Hunder Drok;Brok Gama				
+11893494040	village	34.13402	77.19058		Achirik						
+9184548044	village	34.32839	77.83128		Agham		Agam;Agyam;Akyam				
+31448758688	village	34.11502	77.55491		Akling						
+15457385028	village	34.22363	77.17406		Alchi			Q2402390			
+14793558724	village	34.33224	77.02042		Ang						
+39275213760	village	34.88167	77.46394		Aranu Gongma		Aranu Goma;Aranuk Gongma;Aranuk Goma				
+11857694948	village	34.86900	77.46869		Aranu Yogma		Aranu Yokma;Aranuk Yogma;Aranuk Yokma				
+30857418736	village	34.08479	77.73023		Arzu		Arzoo				
+11857694952	village	34.84027	77.48311		Ayi		Ayee				
+31448758660	village	34.12472	77.61309		Ayu						
+11857694956	village	34.63352	77.57141		Barma		Burma				
+1368465076	village	34.22363	77.27543		Basgo		Bazgo				
+30905070564	village	34.80521	77.03968		Bogdang		Biagdangdo	Q24909804	ur:بقدانگ		
+983100244	village	34.67401	77.58197		Chamshen		Chamshan;Chamsen				
+39306957516	village	34.37566	77.65022		Changdot						
+23690767176	village	34.93071	77.47121		Changlung		Lchanglung				
+31450883592	village	34.76716	77.12455		Changmar		Yaglung				
+11857694960	village	34.68228	77.54822		Charasa						
+9698312496	village	34.03852	77.20285		Chilling		Chiling	Q19457707			Himalayas
+9669421192	village	34.20235	77.50829		Choma						
+11698019948	village	34.07534	77.60252		Chuchot Yokma		Chushot Yokma;Chushot Yogma;Chuchot Yogma;Chuchat Yakma	Q24909733			
+39153245036	village	34.27013	77.10493		Chulichan						
+39137136328	village	34.18782	77.34028		Chumkar						
+31439105272	village	34.06326	77.64336		Churam						
+31448758672	village	34.03951	77.65190		Chushot Gongma		Chushot Goma;Chuchot Gongma;Chuchot Goma;Chuchat Gongma				
+31448758668	village	34.05153	77.63267		Chushot Shamma		Chushot Shama;Chuchot Shamma;Chuchot Shama;Chuchat Shamma				
+18175979616	village	34.29400	77.80646		Digar		Digger	Q24909767			
+11892044356	village	34.49722	77.42683		Dok Yokma		Shamose				
+31448758704	village	34.16391	77.47524		Doklo						
+30699054500	village	34.29767	77.31538		Drok						
+31451314084	village	34.43606	77.86814		Fatha						
+26742801448	village	34.18784	77.42115		Gaab Ward						
+10148234796	village	34.25199	77.08120		Gira		Gera;Giara;Gyera				
+11892044364	village	34.61791	77.12297		Gongma Tharu		Goma Tharu				
+39307073680	village	34.80480	77.03220		Gunesthang		Gaunesthang				
+30905070552	village	34.80721	77.50979		Hargam						
+25667386916	village	34.31591	77.07741		Hemis Shukpachan						
+11857694964	village	34.97159	77.40478		Henache		Henachi				
+23715751480	village	34.26173	77.00838		Hipti						
+39306957552	village	34.68251	77.35578		Hora Sosten						
+1368467728	village	34.58409	77.47183		Hundar		Hunder	Q24911885			
+11892044380	village	34.67064	77.39394		Hunderi		Hundri;Mondari				
+1368468120	village	34.49187	77.70262		Khalsar						
+1368468072	village	34.39859	77.65685		Khardung		Khardong				
+39306957504	village	34.38901	77.67890		Kharik						
+11857694972	village	34.94434	77.42338		Khimi		Kimi;Khemi				
+11857694968	village	34.28311	77.82636		Khyungru		Kheemru				
+31439105276	village	34.06124	77.66004		Killibur						
+39306957544	village	34.82685	77.48701		Kinchu						
+31218443852	village	34.23016	77.05687		Kliamche						
+39275102448	village	34.81833	77.49653		Kobet		Kubet;Kubed				
+11857694976	village	34.71930	77.54042		Kuri						
+39274788928	village	34.63899	77.61364		Kyagar		Tiger;Tigger;Tiggur;Tegar				
+31451314092	village	34.24693	77.81209		Kyema		Khema;Kheema				
+11857694980	village	34.29216	77.83818		Labāps						
+1368466312	village	34.58677	77.61716		Lagzhung		Lughzhun;Lagjung;Lakjung				
+31451314104	village	34.23732	77.11570		Lardo						
+1936868556	village	34.29265	77.21706		Likir						
+39137136336	village	34.30070	77.21496		Lunggoma Phu Thang						
+31448758724	village	34.20411	77.27874		Machanka						
+39161368984	village	34.12930	77.62723		Mangnoz		Mangnos				
+39153279364	village	34.23402	77.05231		Mangyu		Mangue				
+31448758708	village	34.17508	77.48054		Mankang						
+11857694984	village	34.64251	77.61053		Markala						
+23715819604	village	34.23705	77.06982		Morgu		Machudo				
+9669441680	village	34.22765	77.51527		Murabak						
+11857694988	village	34.75959	77.52794		Murgi		Murg				
+39567887972	village	34.14394	77.15168		Murmeik						
+12637247952	village	34.04354	77.73300		Nang						
+30699054488	village	34.05720	77.76426		Nang						
+31448758716	village	34.22936	77.27170		Nasho						
+1368465100	village	34.19632	77.33551		Nimo		Nimmo;Nimmoo;Nimmu;Nimu;Snyemo				
+10370298912	village	34.33121	77.64517		North Pullu						
+31439105280	village	34.04012	77.67770		Nyarma						
+39137136320	village	34.27484	77.29795		Nye		Ney				
+11857694992	village	34.98302	77.38101		Nyungstet		Nungtath				
+39318515260	village	34.10205	77.68811		Olchung						
+11892044400	village	34.70007	77.15028		Pachathang		Pachatang				
+39306957572	village	34.88278	77.19671		Pachhathang		Pachathang				
+31448758684	village	34.10656	77.54742		Palam		Bolam				
+1368467836	village	34.78799	77.53374		Panamik			Q24912834			
+11892498580	village	34.86698	77.19199		Pastan Yogma		Fostan Yogma;Fostan Yokma;Pastan Yokma;Fastan				
+39306957520	village	34.49160	77.67556		Peochan						
+39137136324	village	34.27378	77.29851		Phakyul						
+31448758696	village	34.12226	77.50970		Pharka						
+39306957508	village	34.37736	77.67610		Pharka						
+13978989212	village	34.13153	77.46744		Phey		Phe	Q5643371			
+11857694996	village	34.80439	77.52543		Phukpoche		Phukpotse				
+1962966440	village	34.18508	77.49022		Phyang						
+36776078776	village	34.60924	77.45411		Pratap Pur		Pratap Pore;Partap Pore;Partapur;Pratappur				
+9680740504	village	34.15429	77.66243		Pulu Digar						
+8297314716	village	34.18642	77.42037		Puluchan						
+39906393768	village	34.24980	77.36458		Rabsta		Rapsta;Rafta Nimoo;Rafta Nyemo;Rafta Snyemo;RaftaNimmoo;RaftaNimoo				
+36778540292	village	34.63113	77.41863		Rakhura						
+11892044360	village	34.58467	77.25358		Rakuru		Changpo				
+1368466560	village	34.03061	77.68206		Ranbirpura		Ranbirpur				
+39306957512	village	34.37961	77.64508		Rasaumo						
+11857695000	village	34.40869	77.78524		Rongdo		Rongdu				
+39879716724	village	34.41028	77.78902		Rongdo						
+3652470956	village	34.44660	77.72771		Rongjuk						
+17661302048	village	34.05452	77.43160		Rumbak			Q24909879			
+11892498584	village	34.11043	77.39175		Rumchu						
+31449040812	village	34.14729	77.65475		S Phu						
+3652471244	village	34.13512	77.64060		Saboo						
+31448758664	village	34.12658	77.62474		Saboo Yoknos		Saboo Yognos				
+26939502516	village	34.23783	77.03440		Sapta						
+39306957500	village	34.40121	77.66106		Sarar						
+31448758728	village	34.21008	77.28982		Sasa						
+983100300	village	34.88990	77.47995		Sasoma						
+18326561504	village	34.31152	77.15919		Saspotse		Saspoche				
+42275773840	village	34.24661	77.16397		Saspul		Saspol	Q24912779	en:Suspol, Leh		
+39318515256	village	34.01053	77.67528		Shashaina						
+1368466508	village	34.07134	77.63972		Shey			Q427918			
+30679754464	village	34.02837	77.30552		Shingo						
+39307073692	village	34.87995	77.04829		Shokpa		Shukpa;Shupa				
+11892044404	village	34.68554	77.31245		Shukur		Sheshkhari				
+31450883588	village	34.30210	77.07764		Shushut						
+11892044368	village	34.67198	77.29375		Skuru						
+5162083336	village	34.62374	77.43498		Spanpuk		Spanduk;Skampuk;Skanpuk	Q24909705	en:Skanpuk		
+1554323248	village	34.12515	77.52257		Spituk						
+13683818776	village	34.10893	77.69412		Stakmo						
+1368466588	village	34.00144	77.67944		Stakna						
+1368467516	village	34.06493	77.54796		Stok			Q2802035			
+11857695008	village	34.98452	77.39374		Stongstet		Tongtet;Tongstath;Tongstet				
+15496826860	village	34.11571	77.08828		Sumda Chenmo		Sumdachenmo;Sumdahchenmo;Sumdah Chenmo				Himalayas
+31218504492	village	34.13353	77.15064		Sumda Chun		Sumda Choon;Sumda Chungun				
+9698312512	village	34.10444	77.21370		Sumdahdo		Sumda do;Sumda Dho				
+1368466364	village	34.61856	77.61325		Sumur		Sumor;Sumoor	Q24912778			
+11892498588	village	34.82473	77.16163		Sunido		Simido				
+31448758692	village	34.12690	77.50552		Surchungchan						
+44790889780	village	34.52758	77.68694		T-mord						
+39163123544	village	34.00431	77.86018		Tagar Sakti						
+1368468048	village	34.37752	77.65498		Takmar						
+39163123540	village	34.02064	77.82042		Taknak		Tagnag				
+11857695012	village	34.82296	77.50841		Taksha		Takshai				
+31439105284	village	34.02335	77.68361		Tanglakpurna						
+8349107728	village	34.25363	77.87409		Tangyar						
+31448758720	village	34.21174	77.28159		Tantok						
+31448758712	village	34.19877	77.42479		Taru						
+25616774808	village	34.27206	77.20395		Taruche						
+36785524720	village	34.66153	77.32839		Terche		Tirchy				
+1368467804	village	34.73366	77.57005		Terisha		Tiricha;Tirisha;Trisha;Tericha				
+1368466536	village	34.05047	77.66864		Thiksey			Q25247409	en:Thiksey		
+1368466252	village	34.54059	77.64283		Tirit		Tirith				
+39153245032	village	34.30681	77.11992		Tokpo						
+11857695004	village	34.47647	77.73076		Tsati		Satti				
+11892498568	village	34.12880	77.27539		Tsogsti		Tsoksti;Choksti				
+39318515252	village	34.02165	77.57278		Tuchik						
+11892044412	village	34.70518	77.27085		Udmaru		Udmaroo;Unmaru				
+18511271992	village	34.33373	77.13178		Uley		Ulley;Wuleh;Ule				
+1368465884	village	34.25349	77.09262		Uleytokpo		Ulleytokpo;Uley Tokpo;Wuleh Tokpo				
+9487225400	village	34.23740	77.39923		Umla						
+11892498592	village	34.19039	77.24783		Umlung Gongma						
+11892498596	village	34.19671	77.23811		Umlung Yogma						
+30857418732	village	34.02598	77.81837		Ungla						
+30905070572	village	34.86031	77.13371		Waris		Warish				
+20411006084	village	34.30174	77.12586		Yangthang						
+8303066596	village	34.21272	77.43591		Yarchon ward						
+39306957524	village	34.49147	77.67017		Yarnam						
+11892044420	village	34.65156	77.13737		Yogma Tharu						
+1368467780	village	34.70581	77.57721		Youlkam		Yulkham;Youlkham;Yulkam				
+26742756212	village	34.20379	77.42888		Yul ward						
+31439105288	village	34.02205	77.66957		Yuluk						
+31448758700	village	34.17581	77.49075		Zhogong						
+11857695020	village	34.99072	77.37443		Zongsa		Rdongsa;Dongso;Urdongsa;Dongsa				
+39153279456	village	34.23127	77.02138		Zum						
+31448758680	village	34.09852	77.57943		Zumchung		Zamchang				

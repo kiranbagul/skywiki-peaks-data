@@ -1,0 +1,1045 @@
+osm_id	kind	lat	lon	ele_m	name	name_en	alt_names	wikidata	wikipedia	prominence_m	range
+5614339656	peak	32.86364	75.68213	4341	Kablas						Himalayas
+33293148720	peak	32.86553	75.62971	4074	Kuloru						Himalayas
+46305182548	peak	32.78698	75.71955	3820	Nuknali						Himalayas
+38622103324	peak	32.88947	75.77480	3784	Sonbain Ashpati						Himalayas
+51113596500	peak	32.97138	75.28413	2600	Jug Peak						
+37992856088	peak	32.75353	75.72972		Anor						Himalayas
+33293154668	peak	32.73776	75.67786		Banjili peak						Himalayas
+38621780884	peak	32.91320	75.90444		Batile						
+38674287328	peak	32.71050	75.92743		Bhangot						
+38621780928	peak	32.89186	75.97942		Bhuja Topi						
+38621780936	peak	32.96607	75.98725		Bhujoth						
+37992856104	peak	32.77100	75.73719		Bikindra						Himalayas
+38622103316	peak	32.76452	75.75385		Bikindra						Himalayas
+38622103304	peak	32.67364	75.93134		Chhatarjar						
+38621780888	peak	32.92399	75.87320		Dalmor						
+37992856096	peak	32.76001	75.58599		Daraho						
+38622487168	peak	32.92073	75.59999		Divshetar						Himalayas
+38622547232	peak	32.76060	75.55842		Gaganpun						
+38621780940	peak	32.98777	75.97723		Guglala						
+33293148712	peak	32.84433	75.56079		Jualta						
+38623375536	peak	32.95444	75.49129		Kalasant						
+38621780896	peak	32.84518	75.82998		Kalethu						
+38621780904	peak	32.81313	75.86443		Kharah						
+38621780932	peak	32.90331	75.92107		Kharu da Tibba						
+37992635344	peak	32.94667	75.58206		Kirmir						Himalayas
+38622547236	peak	32.88076	75.58217		Kugughat						Himalayas
+38263237348	peak	32.64981	75.96549		Larhgalu Tibba						
+37992635348	peak	32.95016	75.53604		Licha						Himalayas
+38622103328	peak	32.96925	75.79096		Machaura ra Tibba						
+38666415064	peak	32.90585	75.84728		Maund Tibba						
+38621780924	peak	32.87300	75.94957		Pateran						
+38674287452	peak	32.74784	75.92074		Pirthijor						
+33293152008	peak	32.65499	75.76618		Ramrachan						Himalayas
+38670159520	peak	32.98058	75.63108		Ridaru						Himalayas
+37992635340	peak	32.94007	75.61444		Sundrikot						Himalayas
+38622103308	peak	32.71377	75.85066		Tringilot						Himalayas
+38621780892	peak	32.86071	75.81035		Udak						
+39112127788	fort	32.97613	75.71101		Bhaderwah Fort						Himalayas
+3051738049	fort	32.46251	75.25938		Jasmergarh Fort						
+55839900036	fort	32.30314	75.88071		Nurpur Fort						
+1285618241	fort	32.56350	75.11998		Samba Fort						
+5166776829	fort	32.97622	75.71168		bhaderwah fort						Himalayas
+31551562172	pass	32.89983	75.99668		Aikho-gali pass						
+31551510852	pass	32.93600	75.62818		Badal-ghati pass						Himalayas
+31551456672	pass	32.88154	75.79975		Baju Bag Gali						
+31768847272	pass	32.98333	75.39218		Banengali pass						
+37839445168	pass	32.64734	75.81712		Banjai Gali						Himalayas
+31438261656	pass	32.80001	75.88435		Bhakolu da Galu						
+31551508652	pass	32.84721	75.56215		Birli gali pass						
+31551562168	pass	32.85482	75.96442		Chalipur-gali pass						
+31391519380	pass	32.72569	75.27703		Chaontra Pass						
+31219081660	pass	32.87688	75.73099		Chattergala						Himalayas
+31551456664	pass	32.91476	75.88865		Chimlo-da-gali pass						
+56207681920	pass	32.76778	75.59885		Chochru gala						
+38177002560	pass	32.85100	75.32862		Choki Gali						
+36645418624	pass	32.90678	75.91465		Dagan da Gala						
+31551562176	pass	32.89620	75.92422		Dagan-da-gali pass						
+31391519392	pass	32.72178	75.43641		Dang pass						
+31391519364	pass	32.18177	75.98134		Darman Gali						
+31551508640	pass	32.70108	75.71638		Deri gali pass						Himalayas
+55489179668	pass	32.84832	75.47685		Dhar Guli gala						
+37999235376	pass	32.95924	75.47389		Dhunagalak						
+38669112068	pass	32.84139	75.75014		Dinbial Gali						Himalayas
+37861594592	pass	32.94960	75.44211		Dwari Khek						
+31391519352	pass	32.63918	75.72225		Galhen Gali						Himalayas
+38622103320	pass	32.81612	75.79614		Gau Gali						Himalayas
+37999314908	pass	32.86612	75.44839		Gyan Kund						
+37999136824	pass	32.90315	75.37115		Kair di Galu						
+37999378740	pass	32.95660	75.30575		Kalasar ka Sya Gali						
+31391519360	pass	32.22822	75.93708		Kalge-ka-Ghati						
+31768847264	pass	32.87566	75.40797		Kalungalu pass						
+37999235368	pass	32.85443	75.49273		Kaluni Gala						
+38453549268	pass	32.85292	75.49226		Kaluni Gala						
+31551508644	pass	32.75822	75.65756		Kamlog gala						Himalayas
+31438261644	pass	32.94917	75.80716		Katari-di-gali						
+38621780908	pass	32.77528	75.84500		Kauhani Gali						Himalayas
+37999235372	pass	32.91956	75.48754		Khabi Gali						
+31391519388	pass	32.72330	75.37401		Khari Jan Pass						
+31551510856	pass	32.96018	75.57716		Kirmiri Gali						Himalayas
+31438261664	pass	32.93887	75.82638		Mahsan Ghatti Gali						
+31768847268	pass	32.90802	75.46456		Napakhgali pass						
+31392542380	pass	32.71816	75.70021		Nolan Gali						Himalayas
+31219081664	pass	32.91704	75.79720		Padri-gali pass						
+31391519368	pass	32.59165	75.32417		Pathilwalidabri Pass						
+31391519376	pass	32.73594	75.25002		Pathri Pass						
+31391519356	pass	32.57556	75.74434		Piado da Ghat						Himalayas
+38263405936	pass	32.72611	75.92978		Road pass						
+31391519384	pass	32.71348	75.30576		Samat Pass						
+31551508656	pass	32.85563	75.60062		Sankhni gali pass						Himalayas
+31551508660	pass	32.91631	75.66578		Seozh or Nakka-gali pass						Himalayas
+38671035764	pass	32.75734	75.57222		Sero ka Gali						
+31551510860	pass	32.96797	75.55962		Shirkud-gali pass						Himalayas
+31551508648	pass	32.85129	75.51727		Sio gali pass						
+31391519372	pass	32.61038	75.34753		Sochayan Gali						
+36290813188	pass	32.97954	75.99040		Suin ki Gali						
+38621780900	pass	32.83006	75.85649		Talab Gali						
+38621780912	pass	32.77109	75.89646		Talai Gali						
+31551562164	pass	32.95756	75.51344		Triogalghat Gali						Himalayas
+37992635336	pass	32.95478	75.67716		Zanora Dal						Himalayas
+46429965648	spring	32.60202	75.53163		Neyaru						
+38453367308	spring	32.71797	75.83205		Water						Himalayas
+48328713580	waterfall	32.52624	75.98945		Panchpula						Himalayas
+4826243725	lake	32.86578	75.67043		Kaali Kund						Himalayas
+4208003221	lake	32.87068	75.65680		Kali Kund						Himalayas
+5664253137	lake	32.87267	75.67806		Mahadev Kund						Himalayas
+1285622453	lake	32.69632	75.15000		Mansar Lake			Q15245380			
+4227151381	lake	32.95935	75.47530		Ramrachana						
+4207949709	lake	32.81432	75.71551		Sawankund						Himalayas
+55820848004	viewpoint	32.68187	75.70110		Bada Khumba						Himalayas
+55831734404	viewpoint	32.68304	75.69571		Khubsoorat						Himalayas
+37360964072	viewpoint	32.51568	75.97192		Kunna Village Viewpoint						Himalayas
+55857620004	viewpoint	32.68036	75.70927		Maya Mythological Gold Point						Himalayas
+55857619604	viewpoint	32.68063	75.70950		Pall						Himalayas
+55838534804	viewpoint	32.68243	75.69935		Paranorma						Himalayas
+27903997556	viewpoint	32.44816	75.75959		Ranjit Sagar Viewpoint						
+48328713592	viewpoint	32.52773	75.98974		Sardar Ajit Singh						Himalayas
+37360964472	viewpoint	32.51046	75.97204		View point, Kudan Village Road, Chaltuni						Himalayas
+25857470088	shelter	32.47029	75.92409		Bakloh Cantonment Rain Shelter						Himalayas
+38926869592	shelter	32.82631	75.97645		Cave						
+55858257204	shelter	32.68262	75.70298		Dag bangla						Himalayas
+26025466508	shelter	32.29775	75.88051		Nyajpur						
+38926774048	shelter	32.88500	75.91492		Rest house						
+55838386804	shelter	32.68254	75.70082		Thakurs Den						Himalayas
+15266476708	village	32.38321	75.44722	340	Muthi Jagir						
+55598781916	village	32.06654	75.42112		Abul Khair						
+38671036276	village	32.89066	75.53703		Agar						
+55513240808	village	32.59007	75.47192		Agndhar						
+18120625204	village	32.04869	75.14590		Agwan						
+38669212200	village	32.75140	75.80964		Akel						Himalayas
+38666442724	village	32.75928	75.98208		Akonja						
+38666442692	village	32.76787	75.96855		Alas						
+19704952108	village	32.07232	75.38033		Ale Chak						
+55598824160	village	32.06899	75.28495		Ali Nangal						
+38660780604	village	32.95458	75.94388		Aline						
+55598967456	village	32.02352	75.27984		Alisher						
+55599000760	village	32.06541	75.25768		Aluna						
+18120622328	village	32.01749	75.28336		Amipur						
+48939907120	village	32.68613	75.58122		Anetar						
+24019251144	village	32.29974	75.42561		Antur						
+38660936272	village	32.79096	75.96231		Aramp						
+38674287428	village	32.72009	75.99825		Aro						
+38674287400	village	32.71297	75.96666		Asinala						
+38669212284	village	32.76015	75.79406		Atalu						Himalayas
+38674287284	village	32.70566	75.96380		Ather						
+54121394820	village	32.00468	75.41703		Babehali						
+55598967500	village	32.05137	75.40552		Babowal						
+55598967488	village	32.01230	75.37316		Babri						
+55489179796	village	32.75926	75.42941		Badarhu						
+44990767220	village	32.73297	75.63268		Badnotta						
+38669207948	village	32.94955	75.72952		Badrot						Himalayas
+38669212244	village	32.77577	75.79895		Bag						Himalayas
+38453519408	village	32.72018	75.82891		Baggan						Himalayas
+38669212240	village	32.77155	75.78567		Baggan						Himalayas
+46240380544	village	32.66458	75.67323		Baggan						
+24019252540	village	32.27950	75.43802		Bahadurpur						
+24019243020	village	32.13125	75.39415		Bahrampur						
+45859174320	village	32.44083	75.07308		Bairi Kalan						
+45859174324	village	32.43379	75.07338		Bairi Khurd						
+49024752848	village	32.68632	75.62807		Bajoi						
+24019240448	village	32.20447	75.43827		Baknor						
+18120622348	village	32.01332	75.24173		Bakshiwal						
+38669212388	village	32.79479	75.80974		Balanch						Himalayas
+55489179692	village	32.79779	75.46226		Baleran						
+38674188060	village	32.69956	75.97418		Baloga						
+55489179788	village	32.74627	75.43493		Balu Bandh						
+23995800588	village	32.28627	75.37534		Bamiyal						
+55513207036	village	32.72621	75.40660		Band						
+38674287412	village	32.71088	75.98076		Bandokhi						
+55513207072	village	32.72491	75.46688		Bangli						
+38650899600	village	32.99892	75.36089		Banhat						
+28663358536	village	32.70773	75.81453		Bani						Himalayas
+38669207932	village	32.98042	75.69807		Bani						Himalayas
+48706890032	village	32.64809	75.80744		Banjai						Himalayas
+38674287360	village	32.71940	75.95889		Banjaru						
+38674287280	village	32.70618	75.96895		Banjeru						
+38666442704	village	32.75595	75.96170		Banjili						
+43747314108	village	32.46754	75.95599		Banoi						Himalayas
+38666442684	village	32.77267	75.97530		Banor						
+38674287296	village	32.70511	75.95347		Baraula						
+38669919348	village	32.80291	75.59640		Bargian Sahariah						Himalayas
+38666442600	village	32.77853	75.94061		Bari						
+38669212276	village	32.75779	75.79962		Bari						Himalayas
+55513207020	village	32.81135	75.39990		Bari						
+55599000744	village	32.05199	75.13812		Barila Kalan						
+54365895900	village	32.05809	75.14482		Barila Khurd						
+38669212256	village	32.77413	75.81085		Barmota						Himalayas
+38674287508	village	32.72390	75.98879		Barnal						
+55598781932	village	32.06574	75.39911		Barnala						
+48991837260	village	32.74519	75.61849		Barnood						
+49024752912	village	32.65344	75.62894		Barol						
+55513240804	village	32.60201	75.48007		Barota						
+38669919560	village	32.75244	75.67743		Barrota						Himalayas
+38453498052	village	32.81055	75.55146		Basantgarh						
+28495425796	village	32.31535	75.54390		Basroop		Basrup				
+38669610884	village	32.93213	75.71898		Basti						Himalayas
+38666442676	village	32.77545	75.95914		Basua						
+55489179656	village	32.83442	75.48470		Bata						
+46429936600	village	32.63093	75.56435		Bathri						
+55747656652	village	32.57126	75.98006		Bathri						Himalayas
+36257459068	village	32.72893	75.15396		Battal						
+39922531524	village	32.51031	75.54343		Baura						
+38674639556	village	32.69029	75.98735		Bauthi						
+38669207920	village	32.95959	75.68991		Benzilu						Himalayas
+55513207108	village	32.68114	75.43616		Ber						
+20180068220	village	32.43242	75.95224		Berian						Himalayas
+46305694508	village	32.56971	75.56337		Beril						
+48984250384	village	32.73794	75.48413		Beriyan						
+46240135408	village	32.57971	75.52671		Bhaddu						
+49075681588	village	32.63519	75.59238		Bhagatpur						
+38674287356	village	32.71174	75.95789		Bhagaut						
+45859174340	village	32.45469	75.04208		Bhagor Kalan						
+45859174600	village	32.44246	75.04155		Bhagpr Khu						
+38674188048	village	32.69857	75.97845		Bhagroga						
+38674287344	village	32.71281	75.93841		Bhajotra						
+38666415120	village	32.81387	75.91259		Bhalka						
+23981304868	village	32.01004	75.61699		Bhangala						
+38453369256	village	32.69783	75.83582		Bhangia						Himalayas
+38669207940	village	32.95209	75.74307		Bharai						Himalayas
+38671036052	village	32.81367	75.50239		Bharal						
+38669212204	village	32.75032	75.80324		Bharala						Himalayas
+38674287492	village	32.73746	75.93900		Bharbon						
+52436983760	village	32.20356	75.33430		Bhariāl						
+38660780668	village	32.99833	75.93927		Bharthi						
+38666442756	village	32.76792	75.99255		Bharunja						
+48991837472	village	32.68588	75.67296		Bhati						Himalayas
+38669212280	village	32.75811	75.79530		Bhatka						Himalayas
+38660780644	village	32.98043	75.94999		Bhatmas						
+38671035816	village	32.75206	75.51452		Bhatwal						
+55513207064	village	32.72094	75.45971		Bhed						
+55513207200	village	32.61193	75.46599		Bhed						
+38669112188	village	32.94060	75.75674		Bheja						
+38666442532	village	32.78611	75.83560		Bhelun						Himalayas
+38666415188	village	32.83522	75.88871		Bhent						
+38674287304	village	32.70516	75.94777		Bhero						
+48706890048	village	32.62030	75.80949		Bhikar						Himalayas
+18120622340	village	32.00276	75.24628		Bhikhariwal						
+38674639544	village	32.68729	75.98454		Bhilkundu						
+48939907124	village	32.67946	75.58232		Bhir						
+45859174624	village	32.45530	75.02502		Bhola Kalan						
+52411492596	village	32.45271	75.02268		Bhola Khurd						
+48706890028	village	32.60937	75.81805		Bhoond						Himalayas
+18120624816	village	32.04090	75.27051		Bhopar Saidan						
+55598781944	village	32.07121	75.38683		Bhukra						
+38660780616	village	32.95099	75.92156		Bhunecha						
+46430638160	village	32.59267	75.63233		Bhungaha						
+38674639516	village	32.68080	75.98016		Bhurya						
+38674287308	village	32.70297	75.94195		Bhutta						
+48991837344	village	32.69681	75.61840		Binjar						
+38669919412	village	32.75536	75.60664		Binjeta						
+31621950196	village	32.65030	75.99851		Birangi						
+38666442508	village	32.76691	75.85829		Biron						
+55598718248	village	32.01752	75.18768		Bishan Kot						
+38669112360	village	32.98509	75.90076		Bisran						
+18120624812	village	32.04802	75.25991		Blagan						
+55599000756	village	32.05730	75.18082		Bohar Wadala						
+55489179704	village	32.81468	75.46054		Bonth						
+18120622332	village	32.00650	75.27096		Boparai						
+48984387212	village	32.73772	75.53570		Budh						
+55513207128	village	32.65957	75.49170		Budhrath						
+38674287504	village	32.72966	75.95971		Butila						
+38669207944	village	32.94778	75.73628		Butilu						Himalayas
+55598910116	village	32.05324	75.32973		Chack Araian						
+38671035908	village	32.79189	75.51615		Chagahl						
+18120625324	village	32.05949	75.28731		Chaguwal						
+55598781940	village	32.07445	75.40232		Chaguwal						
+55227683632	village	32.64382	75.83608		Challa Dhar						Himalayas
+45859174344	village	32.46500	75.07247		Chamana Kalan						
+38669112356	village	32.97946	75.89238		Champa						
+48991837444	village	32.73275	75.63890		Chanalu						Himalayas
+38666442732	village	32.76406	75.99736		Chandal						
+38669212264	village	32.75455	75.80465		Chandal						Himalayas
+5614339640	village	32.78941	75.93748		Chandeol						
+38666442528	village	32.78976	75.83982		Chandru						Himalayas
+38660780660	village	32.99202	75.92208		Changa						
+38660780636	village	32.97305	75.95305		Chanti						
+48699214476	village	32.62810	75.72814		Charel						Himalayas
+38674287340	village	32.70986	75.94443		Charer						
+55489179684	village	32.80527	75.46729		Chatriari						
+38674639552	village	32.68305	75.99880		Chauga						
+38666442668	village	32.77919	75.96934		Chaulnendi						
+18120625304	village	32.04558	75.31774		Chaur						
+18120625236	village	32.07128	75.23615		Chaura						
+38669112348	village	32.98055	75.86863		Chensar						
+38671035832	village	32.76027	75.52505		Chhapar						
+49075889208	village	32.67018	75.60737		Chho						
+45859174444	village	32.46072	75.08469		Chhohal						
+55599000752	village	32.05170	75.18871		Chhohan						
+48991837356	village	32.71065	75.63567		Chhu						
+55489179740	village	32.79739	75.44725		Chijayan						
+55598718252	village	32.02085	75.19498		Chikri						
+38671036224	village	32.88865	75.55317		Chil						Himalayas
+38669112164	village	32.91129	75.80231		Chimial Padri						
+48984250312	village	32.72638	75.55177		Chinaa						
+38669207964	village	32.97082	75.71785		Chinar Mohalla						Himalayas
+49075681576	village	32.65013	75.60644		Chindrao						
+49024752856	village	32.69622	75.62762		Chirel						
+48991837464	village	32.69579	75.67116		Chiroga						Himalayas
+48939907112	village	32.70477	75.55904		Chitwar						
+38674287368	village	32.70867	75.96325		Chiund						
+31610338700	village	32.70889	75.99909		Chiura						
+38669112352	village	32.98190	75.88140		Chochilu						
+55513206988	village	32.78544	75.48989		Chodu						
+38669919416	village	32.75222	75.60007		Chorh						
+38671036020	village	32.80306	75.49994		Chori						
+55513207096	village	32.68120	75.44296		Chour Panjiyan						
+38671036032	village	32.82303	75.53358		Chowla						
+38671036232	village	32.87170	75.51050		Chumara						
+38669212408	village	32.78837	75.79469		Chunchili						Himalayas
+38669919420	village	32.75113	75.61287		Churerh						
+38671036288	village	32.88420	75.53709		Churmug						
+38660936276	village	32.79342	75.96424		Chuted						
+38666442720	village	32.75433	75.98964		Dadder						
+18120625328	village	32.05387	75.30074		Dakhla						
+49024753104	village	32.63704	75.64022		Dalara						
+38669207988	village	32.98826	75.72403		Dalein						
+48939907088	village	32.64946	75.55097		Dalliyan						
+38670159516	village	32.98516	75.65081		Dallu						Himalayas
+38669212372	village	32.78986	75.81919		Daluk						Himalayas
+55513207040	village	32.72749	75.39441		Damaun						
+9523246736	village	32.25391	75.67223		Damtal						
+38666442640	village	32.76688	75.95066		Dandera						
+38453519404	village	32.72993	75.84248		Dandi						Himalayas
+38669207980	village	32.98484	75.74416		Dandi						
+38669208024	village	32.99290	75.70274		Dandi						Himalayas
+38669212348	village	32.81439	75.81721		Dandi						Himalayas
+38669212352	village	32.81040	75.82517		Dandi						Himalayas
+38674188056	village	32.69930	75.97080		Dandi						
+48939907136	village	32.69669	75.58097		Dandi						
+38671036024	village	32.80615	75.51378		Danhdi						
+46198601376	village	32.72271	75.63053		Danokhar						
+48975416284	village	32.69434	75.52829		Danuparol						
+55513207136	village	32.63297	75.48358		Daramni						
+46430244368	village	32.62498	75.69238		Darorh		upper dhar dugnoo				
+18120625220	village	32.04051	75.20753		Dehriwal						
+38674287404	village	32.71664	75.97043		Deht						
+55598781952	village	32.07462	75.36415		Dewal						
+45543088576	village	32.73061	75.71098		Dhaggar						Himalayas
+46305023268	village	32.71409	75.72598		Dhaman						Himalayas
+32166071676	village	32.99943	75.73048		Dhamandu						
+9445555076	village	32.04278	75.96314		Dhameta						
+38666415152	village	32.83854	75.91104		Dhamogi						
+38674287416	village	32.70709	75.98437		Dhanel						
+48991837448	village	32.69734	75.65181		Dhanini						
+38660780596	village	32.94475	75.96009		Dhanori						
+55513207196	village	32.61569	75.47414		Dhanthu						
+983092708	village	32.40290	75.81670		Dhar						
+38669208000	village	32.99610	75.68015		Dhar						Himalayas
+38671035808	village	32.76253	75.50195		Dhar						
+48939907104	village	32.67161	75.55075		Dhar						
+48991837380	village	32.72212	75.65139		Dhar						Himalayas
+46429965652	village	32.61761	75.66681		Dhar Dugnoo						
+3886555844	village	32.41176	75.79228		Dhar Kalan						
+48699097508	village	32.57567	75.70425		Dhar Mahanpur						
+38671036044	village	32.81235	75.52843		Dharaho						
+38669207968	village	32.96896	75.71183		Dharamkot						Himalayas
+46429965884	village	32.59719	75.53936		Dharamkot						
+55598967508	village	32.07208	75.42646		Dharo Chak						
+46430579992	village	32.65234	75.71383		Dheutta						Himalayas
+55599000736	village	32.05886	75.13189		Dhidowal						
+38669112280	village	32.99587	75.89087		Dhirwari Chab						
+55513207012	village	32.80792	75.42784		Dholanu						
+38660780672	village	32.99442	75.92919		Dhonsa						
+38660780676	village	32.99600	75.94898		Dhonsa						
+31669786632	village	32.60795	75.99674		Dhungred						
+38669112176	village	32.91788	75.77332		Diabot						
+38666442700	village	32.76248	75.97130		Dighi						
+38660936352	village	32.80355	75.92830		Digori						
+38669212260	village	32.76848	75.81082		Digun						Himalayas
+55489179744	village	32.78907	75.43942		Doga dabr						
+18120622320	village	32.07129	75.21139		Dostpur						
+46305440772	village	32.69764	75.75309		Doulah						Himalayas
+38669919364	village	32.79524	75.60168		Drabal						Himalayas
+38666442776	village	32.78898	75.92278		Drabheran						
+46198522188	village	32.71219	75.62671		Dragal						
+38674639560	village	32.69124	75.99294		Drakiri						
+38669212384	village	32.78966	75.80942		Dramman						Himalayas
+38669919368	village	32.79631	75.60874		Drirh						Himalayas
+38666442744	village	32.76563	75.97902		Drobari						
+38671036272	village	32.87658	75.51702		Dudu						
+38660780648	village	32.98333	75.93023		Dudwar						
+48939907116	village	32.70741	75.55226		Duggaini						
+38714834648	village	32.72582	75.75581		Duggan						Himalayas
+48699161108	village	32.60873	75.71745		Dugunu						Himalayas
+48939907100	village	32.66396	75.55543		Dul						
+38669212292	village	32.76412	75.79881		Dulan						Himalayas
+45543133092	village	32.71118	75.74030		Dullangal						Himalayas
+38666442468	village	32.75705	75.83771		Dumia						Himalayas
+38660936268	village	32.78683	75.95715		Dundar						
+24022614284	village	32.44192	75.89099		Dunera						Himalayas
+48984250304	village	32.71706	75.54472		Ench						
+55489179808	village	32.79656	75.41263		Ench						
+9523167276	village	32.11231	75.94443		Fatehpur						
+38453542920	village	32.68591	75.86897		Fatehpur						Himalayas
+38674287300	village	32.69907	75.94992		Gadan						
+38674639524	village	32.67735	75.98947		Gagilu						
+38666442612	village	32.77526	75.94343		Galli						
+38674188024	village	32.70127	75.98597		Gamhir						
+55489179648	village	32.80774	75.49850		Gandh						
+38660780628	village	32.96714	75.92791		Gangal						
+38666442740	village	32.76646	75.97473		Ganhetira						
+55489179784	village	32.75277	75.43151		Ganjedateda						
+55513207024	village	32.78238	75.44800		Ganun						
+38666442680	village	32.77561	75.96363		Gareli						
+49075889224	village	32.62671	75.55432		Garh						
+55513207056	village	32.68916	75.40983		Garh Samnabanj						
+38660936312	village	32.79066	75.92283		Garhetira						
+38669208004	village	32.99706	75.69794		Gari						Himalayas
+49154586408	village	32.60866	75.74929		Garlu						Himalayas
+38671035804	village	32.75236	75.53176		Garzal						
+38669212300	village	32.77956	75.80197		Gat						Himalayas
+48991837440	village	32.71881	75.64539		Gataru						Himalayas
+38674287536	village	32.74308	75.99345		Gaulani						
+18120625284	village	32.02751	75.31750		Gaznipur						
+5612499968	village	32.51319	75.21348		Ghagwal			Q96379428			
+55489179712	village	32.81277	75.44484		Ghaletar						
+38671036228	village	32.87361	75.50524		Ghangri						
+24005719552	village	32.14787	75.57699		Gharota						
+46225278552	village	32.64872	75.61696		Ghatt						
+38666520156	village	32.94841	75.91212		Ghatti						
+38669208028	village	32.99777	75.70255		Ghatu						Himalayas
+38666442768	village	32.77242	75.99765		Ghoral						
+48699214484	village	32.63504	75.73363		Ghoral						Himalayas
+52411492600	village	32.43197	75.03396		Ghurgal						
+38660780632	village	32.97211	75.93393		Ginshuhan						
+38671036268	village	32.88240	75.51383		Girser						
+38666442604	village	32.77776	75.94419		Gitwal						
+38660780612	village	32.95616	75.92863		Goelwad						
+48991837348	village	32.70056	75.62178		Gogal						
+38660780552	village	32.93455	75.95697		Goha						
+46225122180	village	32.63423	75.60331		Gortha						
+38669212332	village	32.82743	75.82356		Gotu						
+38669212336	village	32.81917	75.82529		Gotu						
+38660780600	village	32.95073	75.96493		Gowalgoth						
+38674287348	village	32.71969	75.93955		Grijindu						
+30711793140	village	32.87929	75.55298		Guar						Himalayas
+24005722576	village	32.12911	75.63681		Gurah						
+55513207140	village	32.63235	75.46690		Gurah Kalyal						
+19695468940	village	32.00160	75.34604		Gurdas Nangal						
+38669112276	village	32.99040	75.89263		Gureki						
+46336799904	village	32.89546	75.49031		Gursala						
+48939907092	village	32.66740	75.55986		Gutetar						
+38453367304	village	32.73072	75.90236		Gwadi						
+38674287336	village	32.70943	75.95130		Gwalu						
+38669112200	village	32.95040	75.75283		Hadal						
+38669212400	village	32.79357	75.79374		Hala						Himalayas
+55598781928	village	32.06032	75.39166		Hala						
+38660780664	village	32.99719	75.92950		Halaur						
+38674287292	village	32.70561	75.96033		Halela						
+38650793316	village	32.99169	75.47562		Hamlet						
+38669445104	village	32.75748	75.70257		Hamlet						Himalayas
+38671001624	village	32.80950	75.59482		Hamlet						Himalayas
+38671001632	village	32.79473	75.58142		Hamlet						
+38671001636	village	32.80154	75.56811		Hamlet						
+38671001644	village	32.80544	75.55724		Hamlet						
+38671001648	village	32.80571	75.56319		Hamlet						
+38671001652	village	32.79646	75.54500		Hamlet						
+38671001656	village	32.79940	75.54620		Hamlet						
+38671001660	village	32.80304	75.55019		Hamlet						
+38671001664	village	32.80557	75.54593		Hamlet						
+38671035692	village	32.80468	75.57180		Hamlet						
+38671035696	village	32.80504	75.58652		Hamlet						
+38671035704	village	32.77486	75.50616		Hamlet						
+38671035720	village	32.78201	75.58555		Hamlet						
+38671035868	village	32.78133	75.51808		Hamlet						
+38671035912	village	32.80902	75.54198		Hamlet						
+38671035916	village	32.81354	75.53933		Hamlet						
+38671035924	village	32.81932	75.54585		Hamlet						
+38671035928	village	32.82175	75.54325		Hamlet						
+38671035932	village	32.81869	75.53869		Hamlet						
+38671035936	village	32.81698	75.54380		Hamlet						
+38671035944	village	32.82708	75.53616		Hamlet						
+38671035948	village	32.83068	75.53845		Hamlet						
+38671035976	village	32.81931	75.55116		Hamlet						
+38671036012	village	32.80843	75.52945		Hamlet						
+38671036016	village	32.80403	75.53551		Hamlet						
+38671036152	village	32.87804	75.50135		Hamlet						
+38671036184	village	32.86678	75.51651		Hamlet						
+38671036324	village	32.89721	75.52901		Hamlet						
+38671036328	village	32.89940	75.53500		Hamlet						Himalayas
+38671036336	village	32.89868	75.51455		Hamlet						
+38671036340	village	32.89716	75.52075		Hamlet						
+31634122748	village	32.28780	75.99945		Hangera						
+38669207996	village	32.99591	75.66478		Hangu						Himalayas
+18120625240	village	32.06495	75.25036		Hard Chhani						
+23981305060	village	32.05875	75.61362		Harsemansar						
+38671035676	village	32.78675	75.56450		Harthal						
+18120624788	village	32.05074	75.29222		Hassanpur						
+55598781948	village	32.06443	75.37040		Hemrajpur						
+19695468908	village	32.00120	75.28917		Hir						
+38674639548	village	32.68715	75.98966		Hot						
+46097739748	village	32.60540	75.63442		Huttar						
+38660780652	village	32.98612	75.93115		Ichher						
+38666442716	village	32.75609	75.98168		Ichhola						
+48991837484	village	32.70643	75.68873		Ichu						Himalayas
+24005721604	village	32.13790	75.69005		Indora						
+38669112260	village	32.98612	75.89321		Inharde						
+49154451196	village	32.60370	75.74068		Jagna						Himalayas
+23981306260	village	32.03507	75.58362		Jahanpur						
+46336734912	village	32.89076	75.48592		Jakhed						
+46430687692	village	32.65448	75.72686		Jakhnoo						Himalayas
+38666442696	village	32.76211	75.96593		Jakhral						
+27596755528	village	32.10593	75.50117		Jakria						
+38660936332	village	32.81748	75.91310		Jalari						
+38674287316	village	32.69882	75.94368		Jaleli						
+38674188020	village	32.69902	75.98838		Jalo						
+38674287496	village	32.74049	75.93287		Jamoth						
+48699214480	village	32.63242	75.72439		Jandhar						Himalayas
+48706890064	village	32.54928	75.77203		Jankhar						Himalayas
+48984250352	village	32.73486	75.51437		Janona						
+48706890052	village	32.60370	75.83760		Janu						Himalayas
+49075681572	village	32.64211	75.61209		Janunu						
+38669212396	village	32.80707	75.80148		Jaru						Himalayas
+38660780584	village	32.94311	75.93439		Jasoh						
+38660936336	village	32.81275	75.91627		Jasoh						
+18120622324	village	32.01560	75.29437		Jaur Chhattran						
+55669298112	village	32.00187	75.38018		Jhawar						
+55489179752	village	32.77481	75.45398		Jhigli Kiah						
+38674287436	village	32.72131	75.99186		Jhirota						
+38669112252	village	32.99413	75.90699		Jigsuh						
+38674287432	village	32.71818	75.99438		Jilah						
+48706890060	village	32.55757	75.81778		Jindrota						Himalayas
+49075681580	village	32.64090	75.60268		Jinota						
+55599000748	village	32.04370	75.18488		Jiojulahi						
+55598967492	village	32.01277	75.37896		Jiwanwal						
+55489179800	village	32.74003	75.44247		Joffer						
+55598967468	village	32.01110	75.29776		Joian						
+38660780556	village	32.93570	75.98064		Jugasar						
+48939907084	village	32.64742	75.52233		Kahug						
+48991837296	village	32.72141	75.60152		Kaintha						
+55489179756	village	32.77916	75.43919		Kaitha						
+38660780624	village	32.96517	75.92181		Kakoti						
+48706890072	village	32.63006	75.74470		Kalah						Himalayas
+18120624808	village	32.04658	75.24899		Kalampur Afganan						
+24013949520	village	32.01273	75.14957		Kalanaur						
+38453445056	village	32.72920	75.90476		Kalanoo						
+38674287384	village	32.72348	75.97588		Kalanu						
+55489179764	village	32.77507	75.41293		Kalaunta						
+48975416328	village	32.66021	75.50710		Kalna						
+38669112256	village	32.99783	75.90953		Kalotran						
+48706890036	village	32.64353	75.79365		Kalta						Himalayas
+55598620808	village	32.00806	75.20388		Kamalpur						
+48984250320	village	32.72015	75.53746		Kamandan						
+3886554092	village	32.46857	75.91878		Kamladi						Himalayas
+56880431748	village	32.37481	75.63717		Kamwal						
+49024752864	village	32.67621	75.65067		Kanau						
+38674287352	village	32.71611	75.94871		Kanaut						
+9523246740	village	32.27892	75.77977		Kandwal						
+55513207112	village	32.67609	75.43341		Kanetar						
+38669207976	village	32.96915	75.74313		Kansaru						
+55513207028	village	32.77951	75.42253		Karal						
+48975416276	village	32.69964	75.54158		Karandiya						
+38669214076	village	32.84043	75.77754		Karawan						Himalayas
+55489179748	village	32.79478	75.44090		Karenan						
+55750245128	village	32.02812	75.98309		Karu						
+38674287372	village	32.71810	75.96352		Kashan						
+38666442748	village	32.76481	75.98379		Kashiri						
+46225166352	village	32.64107	75.57880		Katal						
+24005721792	village	32.11695	75.63838		Kathgarh						
+38671036060	village	32.82684	75.50588		Kathial						
+38666442608	village	32.77865	75.94912		Kathili						
+24019240712	village	32.24364	75.44056		Kathlaur						
+55489179768	village	32.75741	75.39650		Kathyala						
+38671036284	village	32.88761	75.54509		Katias						Himalayas
+48991837340	village	32.70217	75.61794		Katili						
+44990676764	village	32.67925	75.67255		Katli						Himalayas
+55489179772	village	32.76338	75.41279		Katora						
+55489179792	village	32.75804	75.44002		Kaund						
+38674287272	village	32.70486	75.97175		Kauthi						
+38671035796	village	32.76284	75.53804		Ked						
+38671035800	village	32.75509	75.54088		Ked						
+49024753120	village	32.66184	75.67825		Kenta						
+55598781936	village	32.07987	75.40119		Keshopur						
+55489179776	village	32.75262	75.40184		Khabru						
+38669212196	village	32.75753	75.81745		Khadar						Himalayas
+55599000740	village	32.04773	75.12850		Khadar						
+24006231860	village	32.32425	75.58772		Khadawar						
+5614725836	village	32.60779	75.91130		Khairi						Himalayas
+48984250364	village	32.73737	75.50677		Khalnu						
+38660936368	village	32.80564	75.92870		Khanal						
+55513207048	village	32.71192	75.40682		Khandar						
+38669919380	village	32.78490	75.59962		Khaned						
+38674188040	village	32.70196	75.99064		Khankur						
+49154586420	village	32.61639	75.73089		Khaori						Himalayas
+38666415156	village	32.84215	75.91246		Kharkali						
+48984250380	village	32.73296	75.48484		Khatal						
+38671035812	village	32.75242	75.50142		Khatiala						
+48975416352	village	32.71009	75.49287		Khatriyala						
+38669212344	village	32.81514	75.82933		Khelran						
+18120622336	village	32.00669	75.26514		Khera Kotli						
+49024752900	village	32.67394	75.66626		Khitrenu						
+19695468872	village	32.02212	75.35007		Khokhar						
+55598910120	village	32.07825	75.31366		Khokhar						
+5613011840	village	32.93617	75.71877		Kholiru						Himalayas
+55513207104	village	32.68365	75.47047		Khuban						
+48991837364	village	32.70086	75.64379		Khukhwai						
+49075681564	village	32.63101	75.61124		Khuloti						
+38669212212	village	32.75319	75.78876		Khundota						Himalayas
+49075681524	village	32.62882	75.68282		Khunnu						
+45859174604	village	32.43313	75.02566		Khuthi						
+48975416336	village	32.68239	75.50640		Khutwal						
+3054623812	village	32.76548	75.96648		Kihar						
+38674287532	village	32.74448	75.97743		Kiler						
+38666442512	village	32.76576	75.85048		Kilor						Himalayas
+38674287396	village	32.70888	75.96848		Kinaura						
+46430162072	village	32.75913	75.60842		Kindli						
+49075681528	village	32.62878	75.69138		Kirthu						
+45148785868	village	32.60861	75.62205		Kishanpur						
+38671036264	village	32.87854	75.51077		Kochhu						
+55513207124	village	32.66082	75.47847		Komla						
+48699013960	village	32.59515	75.70626		Kor						
+48975416296	village	32.69779	75.51964		Koriyan						
+38660780620	village	32.95653	75.92093		Kota						
+38674639532	village	32.67990	75.98624		Kota						
+48991837264	village	32.74029	75.62866		Kota						
+46034173824	village	32.62316	75.61243		Koti						
+38660936348	village	32.79628	75.93139		Kotila						
+38669207856	village	32.98596	75.73540		Kotiru						
+55598718244	village	32.02258	75.18077		Kotla Mughlan						
+53834679984	village	32.04842	75.63482		Kotli Khas						
+55598967472	village	32.04216	75.31231		Kotli Mohian						
+55598967496	village	32.04915	75.41938		Kotli Nangal						
+38453290288	village	32.73278	75.85926		Kotri						Himalayas
+43747314064	village	32.46980	75.94961		Kudera						Himalayas
+38453519416	village	32.79490	75.61736		Kudvah						Himalayas
+31610338712	village	32.72342	75.99598		Kuloru						
+55513206984	village	32.78910	75.49507		Kumarian						
+48991837376	village	32.70734	75.64667		Kumrui						
+38674188052	village	32.69878	75.97634		Kund						
+38674639564	village	32.68784	75.99752		Kund						
+46430163044	village	32.62204	75.70599		Kund						Himalayas
+48752242020	village	32.63217	75.75230		Kund						Himalayas
+38666442688	village	32.77033	75.96577		Kuned						
+48983950268	village	32.70272	75.59346		Kunetiyan						
+38669212304	village	32.78500	75.79511		Kurdwa						Himalayas
+48984250376	village	32.73419	75.49660		Kuriyar						
+38660780544	village	32.94354	75.96609		Kuthyare						
+38671036092	village	32.83228	75.53266		Kuti						
+55513207000	village	32.82807	75.42586		Ladana						
+55513207132	village	32.64715	75.49814		Ladhera						
+23981291420	village	32.02852	75.58522		Ladpur						
+49024753092	village	32.64717	75.62517		Ladriyan						
+18120625276	village	32.06482	75.34327		Lahonwal						
+48983950260	village	32.69836	75.57270		Lahri						
+2865819912	village	32.40648	75.98124		Lahru						Himalayas
+38660780608	village	32.95181	75.93776		Lajoh						
+55598620812	village	32.00074	75.20470		Lakhan Khurd						
+38671035904	village	32.78862	75.52588		Lamti						
+19695468916	village	32.00211	75.30338		Langah						
+38671036040	village	32.82378	75.51992		Langer						
+38666415100	village	32.86998	75.86165		Langera						
+38666442736	village	32.76015	75.99900		Lango						
+38669212224	village	32.78764	75.77944		Lankho						Himalayas
+38671036300	village	32.88501	75.51812		Lap						
+48991837460	village	32.69399	75.66609		Laul						Himalayas
+38669207888	village	32.96487	75.70885		Lerot						Himalayas
+46197911356	village	32.70341	75.62695		Leru						
+38669919456	village	32.75721	75.61127		Libela						
+38669207860	village	32.98687	75.72895		Lingu						
+38669919352	village	32.80456	75.60124		Lodhra						Himalayas
+48991837384	village	32.71766	75.65283		Lohai						Himalayas
+18120625316	village	32.07474	75.28875		Lole Nangal						
+33293154652	village	32.77385	75.79620		Lovang						Himalayas
+38669212368	village	32.81324	75.79777		Lua						Himalayas
+49024752860	village	32.68794	75.64540		Ludotu						
+33293114464	village	32.70089	75.59965		Macchedi						
+38669212208	village	32.75113	75.79870		Machoa						Himalayas
+12266380480	village	32.36036	75.59349		Madhopur						
+18120625160	village	32.02087	75.23332		Mahal						
+55489179780	village	32.75488	75.41977		Mahali						
+46305668884	village	32.53636	75.64959		Mahanpur						
+38666442644	village	32.77008	75.94836		Mahlon						
+23981307232	village	32.03017	75.57052		Mahtabpur						
+28663358544	village	32.73646	75.19155		Majalta						
+55489179660	village	32.81108	75.48524		Majori						
+38669919424	village	32.75676	75.59895		Majra						
+46430030952	village	32.61694	75.68202		Majrah						
+38671035688	village	32.79656	75.55419		Makrar						
+38671036036	village	32.83066	75.52688		Mal						
+38669207984	village	32.99567	75.74320		Malan						
+45813917776	village	32.71058	75.67080		Malhar						Himalayas
+55489179708	village	32.82215	75.45884		Malot						
+49075889220	village	32.60991	75.55252		Malti						
+38674188044	village	32.69653	75.97918		Mandile						
+46429957736	village	32.62287	75.51011		Mandli						
+38674287528	village	32.73755	75.96622		Mandrala						
+38674287468	village	32.72477	75.95356		Mandrani						
+49075889216	village	32.67672	75.60573		Mandrar						
+18120625172	village	32.03988	75.22733		Manepur						
+38669919392	village	32.77743	75.58830		Mang						
+38671035684	village	32.79667	75.56783		Mang						
+19695468880	village	32.01696	75.32990		Mangal Sain						
+48991837252	village	32.74733	75.60713		Mangiyan						
+49024752888	village	32.68457	75.65009		Mangonda						
+48699214488	village	32.62516	75.73587		Mangroli						Himalayas
+18120625164	village	32.02516	75.21952		Manj						
+23981306160	village	32.02288	75.59973		Manjpur						
+38674287484	village	32.72819	75.94265		Marali						
+55489179688	village	32.80200	75.46019		Mardhalu						
+38453445072	village	32.68231	75.70118		Marhoon						Himalayas
+49075681556	village	32.60382	75.61217		Marhuien						
+38669212412	village	32.79138	75.79158		Maroli						Himalayas
+48975416340	village	32.69218	75.50873		Maror						
+55513207076	village	32.71993	75.47410		Martha						
+18120625264	village	32.06302	75.32038		Maseet						
+38674287312	village	32.69950	75.93674		Matwar						
+23981306116	village	32.01624	75.59619		Maujowal						
+38669207972	village	32.95689	75.72973		Maundu						Himalayas
+18120622344	village	32.00469	75.23364		Maur						
+38674287388	village	32.71437	75.96052		Maura						
+55513207052	village	32.70853	75.41073		Mehriyala						
+23981307288	village	32.01215	75.56389		Miani						
+38674287512	village	32.72672	75.97612		Mighaut						
+38669212188	village	32.76822	75.82340		Minda						Himalayas
+38666520180	village	32.95904	75.87134		Miraun						
+55598967504	village	32.05957	75.41638		Mirpur Chotta						
+3886557884	village	32.11835	75.61571		Mirthal						
+38669208012	village	32.97771	75.68684		Mothilu						Himalayas
+44335349180	village	32.53556	75.96806		Moti Tibba						Himalayas
+24005720840	village	32.21683	75.66829		Motli						
+55513207084	village	32.70008	75.45395		Motu						
+48984387220	village	32.71274	75.51424		Muar						
+38453488568	village	32.68273	75.86231		Muklera						Himalayas
+46305957308	village	32.59028	75.60299		Muni						
+38669919432	village	32.76254	75.60101		Muran						
+18120625272	village	32.06849	75.35230		Mustfabad Saidan						
+24019251140	village	32.31210	75.41745		Mustpur						
+38669112248	village	32.99687	75.75891		Nagni						
+48706890068	village	32.54208	75.74189		Nagrota						
+3054586920	village	32.64541	75.39195		Nagrotu						
+18120625300	village	32.04296	75.32701		Naharpur						
+55599000732	village	32.04749	75.13036		Naharpur						
+46225244128	village	32.66777	75.57727		Najot						
+55513207152	village	32.62591	75.46942		Nakhnal						
+38669207872	village	32.94561	75.71408		Nalthi						Himalayas
+48975416360	village	32.72202	75.51905		Nand						
+46098359492	village	32.68500	75.61764		Nangla						
+3886556828	village	32.48909	75.92966		Nanikhad						Himalayas
+54348791360	village	32.01474	75.20631		Naranwali						
+48706890020	village	32.62144	75.75876		Narigali						Himalayas
+24019252380	village	32.29542	75.45766		Narot						
+24006235744	village	32.26719	75.56465		Narot Mehra						
+55513207148	village	32.61815	75.48548		Narota						
+55489179724	village	32.80472	75.45273		Narthana lair						
+46305366984	village	32.73492	75.59888		Nathi						
+38669112172	village	32.91801	75.76519		Natun						
+38669207900	village	32.98948	75.64986		Nauri						Himalayas
+19695468920	village	32.00262	75.33514		Nawa Pind						
+55513207116	village	32.67293	75.46235		Nekhain						
+55513207044	village	32.71843	75.40354		Neri						
+38674188036	village	32.70070	75.99633		Nilani						
+48991837456	village	32.69941	75.66111		Nilau						Himalayas
+48975416344	village	32.70004	75.49615		Okhla						
+55489179816	village	32.86231	75.47431		Pachaund						
+38671036260	village	32.87205	75.52786		Padar						
+38674188032	village	32.70571	75.99632		Padar						
+48984250340	village	32.71613	75.52541		Padodi						
+52436983748	village	32.23159	75.38071		Pahāripur						
+27836985508	village	32.01766	75.01231		Pakhoke Mehmaran			Q55628385			
+23981304864	village	32.01327	75.58536		Palaki						
+31561794956	village	32.79021	75.99934		Palangotu Adwar						
+38669212184	village	32.77507	75.81764		Palei						Himalayas
+49154586404	village	32.60047	75.75625		Pallara						Himalayas
+48991837480	village	32.70216	75.67495		Palor						Himalayas
+38666442588	village	32.78233	75.94160		Panaga						
+49024752876	village	32.66918	75.65392		Panana						
+3886555892	village	32.52766	75.98963		Panchpulla						Himalayas
+55513207100	village	32.68431	75.45572		Pandhar						
+38674639536	village	32.68483	75.97971		Pandta						
+38666442712	village	32.76197	75.97996		Panihar						
+38453037548	village	32.71937	75.82078		Paniyaru						Himalayas
+48991837352	village	32.70661	75.62767		Panjera						
+55513240812	village	32.57537	75.49541		Panjtirthi						
+49075681600	village	32.65918	75.61293		Parbat						
+48984250368	village	32.72574	75.49553		Parhetar						
+38666442540	village	32.79834	75.83931		Pari						
+38666415168	village	32.84418	75.87963		Pariyungal						
+46305763344	village	32.56065	75.59078		Parnala						
+48975416300	village	32.70520	75.51289		Parol						
+18120624792	village	32.04257	75.30297		Parson Ka Pind						
+46225033376	village	32.64725	75.57764		Patalarr						
+48991837492	village	32.71214	75.68319		Patiali						Himalayas
+55513207016	village	32.80616	75.40737		Pehta						
+48939907108	village	32.68428	75.55472		Peya						
+38674287456	village	32.72435	75.96465		Phalai						
+52436983752	village	32.24145	75.38968		Pharwāl						
+3054505688	village	32.58300	75.54309		Phinter						
+38669212272	village	32.76326	75.81143		Phoja						Himalayas
+49154586416	village	32.61466	75.72387		Phukari						Himalayas
+38453515304	village	32.67349	75.85217		Phukolth						Himalayas
+38671036236	village	32.86737	75.51146		Phulungu						
+38669212296	village	32.76844	75.79425		Pigara						Himalayas
+38669112264	village	32.97779	75.90076		Pilwas						
+45859174612	village	32.43115	75.01695		Pindori						
+38671035920	village	32.81725	75.52695		Pini						
+38671036028	village	32.81350	75.53319		Pini						
+38671035900	village	32.78570	75.53382		Plai						
+38660936388	village	32.82903	75.91395		Prair						
+55598967480	village	32.00677	75.32441		Prowal Rajputtan						
+48991837488	village	32.70891	75.68960		Pukhar						Himalayas
+38669919376	village	32.79166	75.59385		Punara						
+38660936308	village	32.79168	75.93210		Puran						
+13126113448	village	32.69580	75.05864		Purmandal			Q22908013			
+18120624796	village	32.04112	75.29235		Purowal Araian						
+38674287332	village	32.70702	75.94168		Putha						
+18120624804	village	32.02974	75.28795		Qadianwali						
+18120625216	village	32.04069	75.23384		Quila nathu singh						
+18120625312	village	32.07184	75.29999		Radhan						
+38666442584	village	32.78451	75.94193		Radhola						
+55599000728	village	32.00373	75.12051		Rahimabad						
+38669919356	village	32.79976	75.61867		Rai Chak						Himalayas
+9445555096	village	32.21306	75.91492		Raja Ka Talab						
+26025466520	village	32.27681	75.82326		Raja ka Bagh						
+55598967476	village	32.01670	75.30836		Rajpura						
+56880431788	village	32.37907	75.65887		Rajpura						
+38660936320	village	32.79504	75.92605		Ranjini						
+38674639528	village	32.67735	75.98638		Raoheta						
+55489179700	village	32.79531	75.48033		Rasau						
+55489179652	village	32.82581	75.49035		Rasli Gaderan						
+55513206980	village	32.82030	75.49596		Rasli Thakrai						
+54061776100	village	32.10026	75.53917		Rasulpur						
+55489179696	village	32.79150	75.46615		Ratahl						
+51967520920	village	32.89496	75.13093		Rathian						
+38669212392	village	32.79607	75.80641		Raulka						Himalayas
+38671036180	village	32.86227	75.51233		Raun						
+46225229592	village	32.62942	75.57710		Rea						
+48939907144	village	32.71564	75.56078		Rea						
+55513207068	village	32.72805	75.46059		Rejal						
+49075889212	village	32.67767	75.61627		Rikhand						
+48991837284	village	32.71700	75.63368		Risal						
+49154586424	village	32.58846	75.73267		Ritanun						Himalayas
+49075681536	village	32.62067	75.65917		Roun						
+48975416348	village	32.70287	75.50067		Rukhila						
+18120625208	village	32.05429	75.16685		Ruliana						
+48984250344	village	32.72442	75.52745		Rulyar						
+38674188028	village	32.70465	75.99401		Runiar						
+49154586428	village	32.58612	75.75266		Sachara						Himalayas
+19704952112	village	32.07112	75.39411		Sadhu Chak						
+48939907148	village	32.73755	75.54472		Sadrota						
+45859174336	village	32.45168	75.07867		Sahswan						
+18120625212	village	32.04720	75.18320		Sale Chak						
+19695468876	village	32.01666	75.33952		Salimpur Afgan						
+49075681496	village	32.65137	75.69957		Sallan						Himalayas
+38674287276	village	32.70692	75.97711		Saluan						
+55513207032	village	32.72591	75.41839		Samnabanj						
+55513207120	village	32.66741	75.47049		Sananachora						
+18120625156	village	32.01537	75.22764		Sandatpur						
+48706890056	village	32.54933	75.85221		Sandhar						Himalayas
+38669919384	village	32.77597	75.59370		Sang						
+38660936408	village	32.82865	75.92041		Sanghani						
+23981304916	village	32.05406	75.60054		Sanial						
+38671036292	village	32.88868	75.53309		Santh						
+31621963524	village	32.44557	75.99996		Santhai						Himalayas
+55598027352	village	32.00547	75.22253		Saprai						
+45859174440	village	32.45707	75.04926		Sapwal Kalan						
+45859174328	village	32.45530	75.05562		Sapwal Khurd						
+18120625308	village	32.05621	75.31336		Sarai						
+38674287420	village	32.70947	75.99170		Sarar						
+31610338708	village	32.71262	75.99990		Sari						
+31658749064	village	32.61512	75.99656		Sariar						
+48984250388	village	32.74193	75.49904		Sarla						
+38669919564	village	32.75125	75.68530		Sarota						Himalayas
+38669214072	village	32.83121	75.77863		Sarthal						Himalayas
+2987651416	village	32.44403	75.78412		Sarti						
+49024753136	village	32.64165	75.65133		Satal						
+38671035940	village	32.84429	75.52188		Seogali						
+38671036112	village	32.83796	75.52849		Seogali						
+38674639520	village	32.68045	75.98494		Ser						
+46306009672	village	32.58482	75.60435		Seri						
+49075889204	village	32.66451	75.61747		Seri						
+38453199856	village	32.71206	75.83032		Seru						Himalayas
+38674287424	village	32.71798	75.98689		Seru						
+38669212268	village	32.75823	75.80852		Shad						Himalayas
+18120625224	village	32.06604	75.19787		Shahur						
+38669212288	village	32.76483	75.79502		Shaili						Himalayas
+38669212356	village	32.80621	75.82783		Shala						Himalayas
+38660780640	village	32.97456	75.94425		Shalkhi						
+38674287440	village	32.72094	75.98561		Shallan						
+38669207960	village	32.96920	75.69057		Shankhoju						Himalayas
+38669112220	village	32.94771	75.77095		Sharekhi						
+24005722720	village	32.18428	75.66497		Sheikhupur						
+52436983756	village	32.24352	75.39860		Sheikhupur						
+55598781920	village	32.06590	75.41348		Sherpur						
+38674188064	village	32.70218	75.97167		Shian						
+19695468868	village	32.01899	75.31171		Shiekhupur						
+38669207928	village	32.97571	75.67730		Shipotu						Himalayas
+48706890024	village	32.61287	75.78380		Sialag						Himalayas
+55513240820	village	32.61687	75.45194		Sialna						
+49024752908	village	32.65161	75.63629		Siaru						
+55598967484	village	32.01404	75.36136		Sidhwan Jamita						
+38674287288	village	32.70811	75.95925		Sidoga						
+38669610892	village	32.94505	75.74390		Sieri						Himalayas
+38660936392	village	32.83138	75.91418		Sigori						
+48939907128	village	32.67601	75.59682		Sijina						
+23981306264	village	32.03919	75.57973		Simli						
+55598824164	village	32.06420	75.28841		Singowal						
+38674287524	village	32.73213	75.97620		Siragalu						
+38669208020	village	32.99693	75.71457		Sirolbagh						Himalayas
+38669207952	village	32.95385	75.72745		Sitengal						Himalayas
+38453447120	village	32.70064	75.85931		Sith						Himalayas
+49075681540	village	32.60676	75.66745		Siyali						
+38669112368	village	32.98003	75.91113		Smai						
+55513207080	village	32.70838	75.47061		Sohan						
+24019241216	village	32.24065	75.47886		Sohaora Kalan						
+24019241220	village	32.24422	75.47856		Sohaora Khurd						
+46198021864	village	32.70856	75.62033		Somal						
+38660780656	village	32.98073	75.92170		Sote						
+38674287324	village	32.71635	75.92118		Sugauti						
+38666442752	village	32.76390	75.98881		Suil						
+17528096040	village	32.56540	75.96158		Sukrai Bai						Himalayas
+39921253272	village	32.65353	75.58798		Sukrala						
+24022614288	village	32.37436	75.88351		Sulial						
+38453244860	village	32.73570	75.87034		Sunal (Sundroon Panchayat)						Himalayas
+38669212228	village	32.78017	75.78762		Sundhar						Himalayas
+38669207956	village	32.96282	75.72054		Sungal						Himalayas
+48991837496	village	32.71156	75.67875		Surag						Himalayas
+38666442664	village	32.77068	75.95527		Suri Khand						
+49024753132	village	32.65264	75.67336		Swari						
+38674287268	village	32.70328	75.97244		Tabari						
+38666442728	village	32.75899	75.99243		Taintha						
+49075681584	village	32.63790	75.60603		Tali						
+18120625168	village	32.02587	75.23006		Talwandi Raja Dina						
+46225185308	village	32.63233	75.58645		Tandi						
+24019227672	village	32.19656	75.45314		Taragarh						
+18120624800	village	32.03197	75.30832		Tatley						
+38671035680	village	32.79789	75.56016		Tawala						
+38674287392	village	32.71008	75.96468		Telka						
+38671035984	village	32.81664	75.55580		Tepri						
+31739362764	village	32.99947	75.20142		Terri						
+48991837360	village	32.71200	75.64618		Thal						
+31611203696	village	32.67492	75.99934		Thala						
+38453537068	village	32.70353	75.82771		Thalangal						Himalayas
+48939907140	village	32.70384	75.56790		Thallu						
+38674287376	village	32.71815	75.97718		Thaloga						
+38669112364	village	32.99015	75.91190		Thaloran						
+38660936344	village	32.79440	75.94868		Thamiru						
+49024753112	village	32.64988	75.65991		Thamnal						
+38669112180	village	32.92537	75.77184		Thanala						
+38660936324	village	32.79786	75.92031		Thanothi						
+55513240872	village	32.63543	75.44996		Thara Kalyal						
+48939907132	village	32.69331	75.59831		Tharu						
+38671035876	village	32.78129	75.50905		Thathor						
+48699354164	village	32.66960	75.73484		Thigan						Himalayas
+38671036256	village	32.87775	75.52872		Thirdu						
+38674287540	village	32.74820	75.98335		Thisila						
+38669919344	village	32.80592	75.61507		Thond						Himalayas
+48975416280	village	32.69685	75.55432		Thudbai						
+46224961580	village	32.61600	75.59144		Tilla						
+38669112272	village	32.98817	75.89788		Tinili						
+38660780548	village	32.94505	75.95144		Tipre						
+48699354168	village	32.67033	75.69730		Toa						Himalayas
+55513207092	village	32.69168	75.45788		Tolor						
+31658749068	village	32.62082	75.99681		Toru						
+38674639540	village	32.68358	75.97764		Trer						
+38660936316	village	32.79317	75.92184		Trerang						
+38666442708	village	32.75759	75.97447		Tribhol						
+31621963532	village	32.42911	75.99893		Trimath						Himalayas
+49075681544	village	32.60064	75.63803		Trimbli						
+38674287520	village	32.72878	75.99099		Triund						
+38669208008	village	32.98304	75.70460		Tsakku						Himalayas
+38669207908	village	32.98826	75.69220		Tsakla						Himalayas
+38669208016	village	32.98112	75.70940		Tsinut						Himalayas
+38666442672	village	32.77985	75.96264		Tund						
+48991837372	village	32.71228	75.64048		Tungili						
+3886554960	village	32.48212	75.90959		Tunnu Hati						Himalayas
+38669207992	village	32.99478	75.70748		Udlanu						Himalayas
+55598718240	village	32.00539	75.18443		Uppal						
+38669919448	village	32.76029	75.61137		Uroda						
+45859174332	village	32.45819	75.06409		Wadala Gujran						
+18120625296	village	32.04732	75.32851		Warsola						
+55598781924	village	32.05599	75.39943		Zafarpur						
+35565145220	village	32.33945	75.30638		ابھیال	Abheyal					
+35597896260	village	32.24872	75.35505		اتو چک جینڈر	Ato Chak Jaindar					
+35671109932	village	32.43924	75.10200		ادھوال	Odhwal					
+35682821800	village	32.15717	75.23780		الیاس پور	Ilyaspur					
+35597897740	village	32.14045	75.26156		اولکھ	Olakh					
+35670773620	village	32.34607	75.26970		باگڑیاں	Bagrian					
+35597895860	village	32.25616	75.34569		باہروال	Baharwal					
+35683073092	village	32.31317	75.31117		بدھن	Budhan					
+35671059172	village	32.42598	75.02939		برڑی	Birari					
+35681932508	village	32.40647	75.20776		بوبیاں						
+35670728132	village	32.36377	75.23873		بگولڑہ	Bagolra					
+35683073124	village	32.29910	75.30767		بھائی پور	Bhai Pur					
+35671109744	village	32.45779	75.01311		بھوئی براہمناں	Bhoi Brahmanan					
+35670773432	village	32.35242	75.25617		بھوج پور	Bhojpur					
+35671180408	village	32.43389	75.01051		بھولیاں	Bholian					
+35671109924	village	32.44258	75.09792		بھٹلی	Bhatli					
+35671109740	village	32.47050	75.03690		بھیرہ خورد	Bera Khurd					
+35671109736	village	32.46473	75.03013		بھیرہ کلاں	Bera Kalan					
+35670773628	village	32.36700	75.27720		بیکا چک	Beeka Chak					
+35671059168	village	32.44413	75.01459		ترا پور	Tara Pur					
+35671109944	village	32.40551	75.12397		تغل پور	Tughalpur					
+35671109756	village	32.47276	75.06451		تمانہ	Tamana					
+35670773820	village	32.33777	75.25217		جگت پور	Jagat Pur					
+35683040352	village	32.36823	75.25801		جگوال	Jagwal					
+35597897120	village	32.19790	75.30038		جھن مان سنگھ	Jhan Man Singh					
+35671109928	village	32.43563	75.08993		جھنگ	Jhang					
+35671109732	village	32.47573	75.03147		جھنگو	Jhangu					
+35683073088	village	32.31355	75.31403		ذکریا	Zakaria					
+35597897216	village	32.25838	75.33858		رموال	Ramwal					
+35597897164	village	32.24477	75.35241		سالو بھنس	Salu Bhains					
+35671109936	village	32.42304	75.11665		سامبلی	Sambli					
+35671109916	village	32.44481	75.10779		سرگالہ	Sargala					
+35680762836	village	32.41082	75.18910		سکمال	Sakmal					
+35670485132	village	32.38223	75.20527		سکھوچک	Sukhochak					
+35683073084	village	32.30873	75.31510		سہونٹی	Sahonti					
+35597737980	village	32.29154	75.33538		عنایت پور	Inayat Pur					
+35683073128	village	32.29475	75.31105		لالیاں	Lallian					
+35681932516	village	32.42410	75.21241		لونڈی						
+35565145216	village	32.32570	75.29791		مسرور	Masroor					
+35670773752	village	32.34743	75.27806		مقام	Muqam					
+35670773756	village	32.33488	75.26757		مکھن پور	Makhanpur					
+35671109760	village	32.45100	75.09245		مکھوال	Makhwal					
+35597897040	village	32.20490	75.30699		نروڑ	Naroor					
+35670773436	village	32.34623	75.25332		نورنگ آباد	Naurang Abad					
+35671109768	village	32.41775	75.06960		نگوال	Nagwal					
+35671109920	village	32.43981	75.11508		نہالہ	Nihala					
+35670485144	village	32.38817	75.20061		ٹمبر چک	Timber Chak					
+52436691788	village	32.13164	75.22458		ٹکیا	Takia					
+52436691792	village	32.13143	75.24521		ٹکیارور	Takiarur					
+35671109908	village	32.42901	75.05047		ٹھاکر دوارہ	Thakur Dawara					
+35683073072	village	32.35192	75.29302		ٹھاکر پور	Thakur Pur					
+35565145224	village	32.35519	75.32648		پنسر						
+35683073080	village	32.35452	75.27426		پنڈی بخشا	Pindi Bakhsha					
+35683073076	village	32.35438	75.27779		پنڈی بھومیاں	Pindi Bhumian					
+35671109940	village	32.42351	75.11025		چتر	Chattar					
+35683072692	village	32.34986	75.27186		چک بھرائیاں	Chak Bharaian					
+35671109912	village	32.45044	75.11367		چک بھورا	Chak Bhora					
+35670774796	village	32.31205	75.31428		چک قاضیاں	Chak Qazian					
+35683040356	village	32.38434	75.24972		چک پوپو	Chak Popo					
+35683072684	village	32.36012	75.24778		چھنی	Channi					
+35671109764	village	32.46379	75.09741		چھوہال	Chohal					
+35671109752	village	32.47366	75.03955		ڈنڈوت	Dandot					
+35597897356	village	32.17904	75.27627		ڈھڈوال	Dhadwal					
+52436691784	village	32.12306	75.23742		ڈیرہ نور محمد	Dera Nur Muhammad					
+35682821804	village	32.12836	75.23585		ڈیرہ نور ملک	Dera Nur Malik					
+35670485664	village	32.38533	75.22648		کرول رنگا	Karol Ranga					
+35597897564	village	32.13116	75.25651		کوٹ دوآبہ	Kot Doaba					
+35682821788	village	32.20067	75.29582		کوٹلی سائیاں	Kotli Sainian					
+35671109748	village	32.44947	75.07244		کوہلیاں	Kohlian					
+35683072688	village	32.36810	75.24933		کھرل	Kharal					
+35597895840	village	32.27632	75.32857		گھروٹہ	Gharota					
+35597896264	village	32.25247	75.34685		گھسیت پور	Ghasit Pur					
+35597897352	village	32.17918	75.26647		ہیر	Heer					
+35681932504	village	32.29824	75.32935		ਸਕੋਲ	Sakol					

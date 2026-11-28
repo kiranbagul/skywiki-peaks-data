@@ -1,0 +1,93 @@
+osm_id	kind	lat	lon	ele_m	name	name_en	alt_names	wikidata	wikipedia	prominence_m	range
+5995352152	peak	27.66081	96.69935	4578	Dapha Bum					1618	
+18609846332	peak	27.18395	96.02897	2067	Maium (Patkai) Bum						
+35641711840	peak	27.98500	96.52886		Langthap						
+53682139864	peak	27.62436	96.91526		ဖန်ဂရန်ရာဇီ / Phangram Razi	Phangran Razi					
+31040222160	peak	27.50799	96.93512		ဖုန်ကန်ရာဇီ / Phonkan Razi	Phonkan Razi					
+53682139868	peak	27.66684	96.97082		ဖုန်ရင်ရာဇီ / Phonyin Razi	Phonyin Razi					
+52611768864	peak	27.95555	96.87236		达瓦岗峰						
+40135827792	pass	27.49185	96.91448	3072	Hpungan Pass						
+40134285260	pass	27.15866	96.96533	2010	Hukawng Pass		Hukowng Pass;Hukaung Pass;Hukong Pass				
+40134663532	pass	27.25341	96.88493	1580	Siddi Pass						
+3943551896	pass	27.24769	96.15443	1136	Pangsau Pass			Q2654826	en:Pangsau Pass		
+35559788132	saddle	27.46909	96.92892		Hpungan Pass						
+46013887584	spring	27.72525	96.41721		Stream Point						
+46013887592	spring	27.72364	96.43762		Stream Point						
+46013887596	spring	27.72276	96.43533		Water Point						
+4624933013	lake	27.76201	96.87588		Jimai						
+4624933017	lake	27.77367	96.87315		Kushok						
+5305292681	lake	27.76966	96.90311		Nasiyul						
+5092603321	lake	27.23994	96.97073		Preet		Pritinagar Lake				
+4624292541	lake	27.75734	96.87855		Pumlung						
+46013887600	shelter	27.72293	96.43459		Forest Rest House						
+46012616576	shelter	27.52422	96.39913		Haldi Bari Hut						
+46012616744	shelter	27.53814	96.44177		Hornbill Point						
+27974788976	village	27.83440	96.01093		Alubari						
+48202812352	village	27.91842	96.20579		Changliang						
+52629398784	village	27.88590	96.85203		Chenguinty						
+35643550136	village	27.99177	96.57523		Chutong						
+50034451820	village	27.73882	96.32976		Cibi-Karhe						
+5617190608	village	27.50359	96.37646		Deban						
+18560447368	village	27.88780	96.04946		Digaru						
+35694863760	village	27.99113	96.41680		Dingliang						
+28649777204	village	27.53952	96.10076		Diyun						
+35646189900	village	27.99924	96.61261		Ekailing						
+36410069580	village	27.91679	96.94687		Gai						
+6960007996	village	27.80993	96.05671		Guna Nagar						
+36410068492	village	27.96554	96.96271		Halla						
+18634259476	village	27.88541	96.81979		Hawai			Q968485	en:Hawai, Arunachal Pradesh		
+18633506452	village	27.87413	96.94510		Hunung						
+16771256460	village	27.43396	96.00610		Jorong						
+16778192952	village	27.45723	96.06092		Jotin Kaikhe						
+16772901628	village	27.44849	96.06522		Kaikhepother						
+36410068360	village	27.98392	96.97376		Kaladun						
+36410068528	village	27.96548	96.97099		Kalin						
+35649028424	village	27.99036	96.63306		Kambing						
+5186326684	village	27.29419	96.03073		Kathang						
+18634282332	village	27.92829	96.95733		Khampti Pani						
+16772900968	village	27.44275	96.02950		Khasan Joglei						
+36410069636	village	27.90447	96.94374		Khrawit						
+35698470240	village	27.98073	96.42394		Kibom						
+16772900972	village	27.44421	96.02672		Kuttom						
+35698470328	village	27.99755	96.42592		Lamaliang						
+6960241552	village	27.90832	96.28076		Laxmi Nagar						
+35694863716	village	27.99990	96.40582		Machinla 266715						
+52629522864	village	27.85590	96.98241		Matkrong						
+52631577100	village	27.94470	96.95318		Minjong						
+35698470156	village	27.99609	96.38439		Mologam						
+36900231216	village	27.34007	96.03397		Namchik						
+16772904512	village	27.44354	96.10060		Namphai 1						
+16772904516	village	27.44635	96.09034		Namphainong						
+21897919812	village	27.45295	96.08506		Namphainong Kaisan						
+5186321904	village	27.29247	96.11749		Nampong						
+16772903216	village	27.45803	96.09493		Neirong						
+16772901716	village	27.45930	96.08899		Neotan		Nongtan				
+16772942216	village	27.43520	96.03172		New Chingsa						
+42599132056	village	27.35140	96.00995		New Khamdu						
+42762830316	village	27.32659	96.40504		New Kunyem						
+39816297716	village	27.42779	96.04257		New Lisan						
+16772879532	village	27.43623	96.02640		New Longkey						
+18566082116	village	27.43934	96.09238		New Plone						
+42598914736	village	27.31659	96.20910		New Putok						
+16772900976	village	27.44875	96.02903		Nongtham						
+16778189508	village	27.43254	96.10849		Old Plone						
+983050456	village	27.87866	96.35784		Parasuram Kund		Brahmakund	Q2763748			
+2987727048	village	27.88775	96.02662		Paya						
+35698470288	village	27.98732	96.44036		Rahagam						
+36410069736	village	27.88589	96.92240		Samdul		沙木推尔				
+16778192956	village	27.45284	96.07287		Samkhidong						
+52629398792	village	27.90359	96.94091		Shirong						
+53212208916	village	27.28940	96.07010		Taipi Duidam						
+6960037860	village	27.79059	96.17880		Taushik						
+56647241076	village	27.96884	96.71888		Tepang						
+37244090184	village	27.97849	96.39454		Tiding						
+35649090900	village	27.99037	96.64144		Towa						
+3325796960	village	27.78095	96.34953		Wakro			Q60175318	en:Wakro		
+56647241080	village	27.88251	96.85506		Walang						
+36410068424	village	27.97526	96.96867		Yashong Camp						
+50034451816	village	27.75713	96.34707		Ziro-Kamja						
+51542138764	village	27.26388	96.28981		ကျဲသရောက် (၁)	Jethrok (1)					
+51542138756	village	27.20650	96.81355		ဂီဆာဒီ	Kisati					
+36782981544	village	27.25671	96.81753		ဂီတော	Kito					
+36530313008	village	27.25067	96.23866		တကိုင်း	Takai					
+23248876572	village	27.22556	96.12981		ထဟော (၁)	Thaho (1)					

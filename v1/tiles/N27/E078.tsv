@@ -1,0 +1,132 @@
+osm_id	kind	lat	lon	ele_m	name	name_en	alt_names	wikidata	wikipedia	prominence_m	range
+1241274269	fort	27.18214	78.01912		Agra Fort			Q171857	en:Agra Fort		
+49693261328	fort	27.25314	78.35269		Avran Singh Chak Neta Ji Niwas Bhavan						
+1821646993	fort	27.45105	78.48680		Awagarh						
+1387225193	fort	27.17304	78.04070		Jal Mahal		Water Palace				
+1743324869	fort	27.17305	78.04367		Jal Mahal		Water Palace				
+49693186700	fort	27.25535	78.37376		Shri Ram Colony						
+1230123241	lake	27.13605	78.00161		FIROZ KHAN TAAL						
+1230126833	lake	27.13743	78.00319		TAALFIROZ KHAN POND						
+1983338745	lake	27.11131	78.58802		Talab						
+374789777	lake	27.59821	78.05025		Talab Chauraha						
+5033581157	lake	27.33484	78.61749		Village Pond						
+5182466257	lake	27.51996	78.68216		mishri village pond						
+4694452105	lake	27.86458	78.08855		tal						
+56726472840	viewpoint	27.17165	78.04607		Taj View Point						
+18098212848	village	27.94348	78.15752	177	Harduaganj						
+1346247728	village	27.00143	78.93158		Ahladpura						
+5081243192	village	27.80531	78.27053		Akrabad						
+18698290072	village	27.71156	78.74175		Amapur						
+32837679868	village	27.99525	78.05636		Amrauli						
+18096848672	village	27.33363	78.13650		Anwalkhera						
+36065984124	village	27.17677	78.22399		Anwara						
+49129565720	village	27.15074	78.70695		Araon						
+8766089156	village	27.44404	78.48576		Awagarh						
+35572247112	village	27.76395	78.12770		BASI KAZI						
+35570671088	village	27.70791	78.13310		Bandhanu						
+25503701320	village	27.54899	78.80502		Barhwala						
+49129565724	village	27.16364	78.74958		Bharaul						
+25498515088	village	27.98318	78.40007		Bijauli						
+12377179732	village	27.32700	78.70265		CHANARI						
+32837679904	village	27.97659	78.02070		Chandraula						
+25498538320	village	27.92488	78.40157		Chharra			Q885492			
+32838530304	village	27.89105	78.39378		Chharra						
+35570729676	village	27.83432	78.10030		Chirauliya						
+6441834328	village	27.12611	78.45367		Dabrai						
+983052928	village	27.95108	78.46665		Dadon						
+12368690684	village	27.17313	78.54465		Dahiyra						
+49129565816	village	27.62752	78.13792		Devinagar						
+983039880	village	27.52770	78.94190		Dhumri						
+36019653572	village	27.07521	78.09016		Digner						
+12368752860	village	27.12716	78.57059		Diktauli						
+35571870660	village	27.74954	78.10995		Dwarikapur						
+49129565732	village	27.32119	78.47226		Fariha						
+12377304348	village	27.31623	78.72718		GOGADEV						
+983027116	village	27.18930	78.79988		Giror			Q1708635			
+54120212720	village	27.72915	78.11872		Gohana						
+34942700716	village	27.58923	78.01277		Hathras						
+18094877476	village	27.23079	78.50375		Hathwant						
+6586372164	village	27.21304	78.29711		Hazratpur						
+50067832580	village	27.17746	78.30966		Hirangoan						
+25498397932	village	27.86670	78.25231		Jalali						
+32830238076	village	27.04198	78.46006		Jalalpur						
+5082869168	village	27.47270	78.30224		Jalesar			Q2007607			
+32837679912	village	27.98027	78.04267		Jamalpur Siya						
+983028708	village	27.23510	78.65190		Jasrana						
+25498201164	village	27.74236	78.04736		Jasrana						
+35568334200	village	27.73397	78.02145		Jirauli						
+12458273976	village	27.33364	78.68990		KADIPUR						
+12377306380	village	27.31355	78.72931		KHADAIRIYA						
+12368580188	village	27.17272	78.54651		Kakrara						
+12387362312	village	27.33728	78.57393		Kanchangarhi						
+24698500984	village	27.04498	78.02476		Karaundhana						
+12374644612	village	27.35980	78.69053		Khadit Ka Pul						
+12850570444	village	27.14620	78.07594		Kheria						
+18094880092	village	27.27428	78.45912		Kotla						
+32837679856	village	27.99345	78.01765		Kulwa						
+36019653472	village	27.10747	78.15808		Kundol						
+12368573404	village	27.16266	78.54291		Kurhi						
+49129565824	village	27.39650	78.01404		Kursanda						
+12368690680	village	27.15366	78.55826		LABHAUAA						
+12377339716	village	27.31752	78.73455		MADAILA VELLAGE						
+12458297884	village	27.33587	78.69339		MAKARAU FIRST						
+12458301280	village	27.33941	78.69430		MAKARAU SECOND						
+12377412340	village	27.32924	78.73094		MOHAKAMPUR						
+32837679864	village	27.99478	78.04260		Madanpur Chhabila						
+34663767280	village	27.79494	78.08960		Madrak						
+30666952272	village	27.12326	78.48506		Makkhanpur						
+983046272	village	27.73584	78.56961		Marehra						
+18698285308	village	27.63272	78.71836		Marthara						
+49129565740	village	27.61443	78.11179		Mendu						
+50067832604	village	27.71409	78.85766		Mohanpur						
+18096766172	village	27.29922	78.10648		Mohanshay Vas						
+18096847168	village	27.28255	78.08268		Mudi Crossing						
+35570729744	village	27.80979	78.10516		Musepur Jalal						
+12458080520	village	27.35883	78.66357		NAGALA GAVE						
+12458266420	village	27.33815	78.68107		NAGALA HANSI						
+12377457164	village	27.33691	78.74187		NAGALA KHANGAR						
+12377372124	village	27.31680	78.75402		NAGALA KUNJAL						
+12377323428	village	27.31239	78.73641		NAGALA MOTI						
+12377337340	village	27.32010	78.73847		NAGala KALIYAN						
+47011855528	village	27.78027	78.62007		Nadrai						
+18096847172	village	27.27438	78.07003		Nadu						
+12374621608	village	27.35658	78.69429		Nagala Bhat						
+12458097580	village	27.35892	78.68103		Nagala Jaai						
+18096848444	village	27.33800	78.12939		Nagla lodha						
+49129565728	village	27.29477	78.40540		Narkhi						
+12377116032	village	27.32574	78.67820		PAHARAPUR						
+12377294312	village	27.31980	78.72673		PARANPUR						
+12377091100	village	27.31827	78.66608		Padham						
+12377105772	village	27.31461	78.67185		Pahdam						
+35570729692	village	27.77838	78.11372		Pali Razapur						
+983033344	village	27.35070	78.68660		Parham						
+25498404156	village	27.83925	78.27089		Pilkhana						
+50067832572	village	27.65702	78.36898		Purdilnagar						
+12374699784	village	27.33311	78.74282		RURIYA						
+32837679920	village	27.97128	78.05449		Rafipur Siya						
+32837679908	village	27.98570	78.02557		Rajmau						
+32837679924	village	27.96927	78.05097		Ramgarh Panjupur						
+36065984112	village	27.16937	78.23656		Rasulabad						
+32837679896	village	27.97343	78.01192		Rustampur Daula						
+12368638440	village	27.18340	78.55606		SHWETA YADAV						
+12374659240	village	27.33470	78.72190		SURAJ PUR						
+25092701096	village	27.79539	78.83416		Sahawar			Q2717629			
+50067832584	village	27.43825	78.13669		Sahpau						
+49129565836	village	27.43444	78.77897		Sakit						
+49129565744	village	27.65030	78.21023		Salempur						
+32837679892	village	27.98288	78.00123		Sangor						
+5082871048	village	27.70345	78.08294		Sasni						
+983043160	village	27.63050	78.86940		Sidhpura						
+983023000	village	27.05700	78.68605		Sirsaganj						
+983051360	village	27.88979	78.74638		Soron						
+44245508272	village	27.22316	78.43787		Syawari						
+12377470928	village	27.34351	78.74854		TIKAMPUR						
+12387362316	village	27.31911	78.56156		Tawn Marehra						
+12377397372	village	27.33359	78.73411		UMMEDPUR						
+12377065552	village	27.32432	78.68651		USAMANPUR						
+12374708800	village	27.32840	78.75588		USNIDHA						
+12850809616	village	27.00324	78.76602		Ukhrend						
+6586372168	village	27.20346	78.31994		Ussaini						
+18698290060	village	27.83331	78.79631		Yakutganj						
+18698292344	village	27.98040	78.95299		butla daulat						
+15059541076	village	27.20138	78.06259		prakash nagar						

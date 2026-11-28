@@ -1,0 +1,329 @@
+osm_id	kind	lat	lon	ele_m	name	name_en	alt_names	wikidata	wikipedia	prominence_m	range
+24976146776	peak	25.14544	92.72819	1737	Sherpai						
+25022485604	peak	25.54247	92.06632	1434	Mawryngkneng						Khasi Hills
+25007323164	peak	25.35004	92.20310	1289	Sellm						
+25007323168	peak	25.30244	92.26730	1159	Thampianai						
+25007323160	peak	25.27739	92.18203	1040	Skumletap						
+25015387448	peak	25.41957	92.80979	986	Thangnansip Tila						
+25007323172	peak	25.26935	92.36979	976	Tharauyang						
+24977785008	peak	25.04931	92.66340	898	Arang						
+25007330040	peak	25.52316	92.65234	837	Khandong						
+24996886468	peak	25.87270	92.56409	687	Tirklm						
+39377602208	cave	25.18661	92.34974		Krem Umsngat						
+28015025716	waterfall	25.22975	92.03167		Amlamar waterfall						
+21525210712	waterfall	25.28736	92.12570		Krang Shuri						
+21525208292	waterfall	25.34452	92.11263		Pdem Falls						
+21525208296	waterfall	25.34539	92.11279		Pdem Falls						
+21525208300	waterfall	25.34594	92.11274		Pdem Falls						
+21525208304	waterfall	25.34647	92.11219		Pdem Falls						
+26030351540	waterfall	25.35039	92.16145		Phe Phe Falls						
+25531728348	waterfall	25.34994	92.16016		Phe Phe Waterfall						
+28015017556	waterfall	25.23154	92.03072		Rbangpohpamlong waterfall						
+21525211280	waterfall	25.35327	92.06136		Wahrashi Falls						
+21525211288	waterfall	25.35397	92.06139		Wahrashi Falls						
+21525211296	waterfall	25.35454	92.06131		Wahrashi Falls						
+4894807797	lake	25.72331	92.03870		Mawtneng Lake						
+2233309605	lake	25.26984	92.19976		Myntdu Leshka Reservoir						
+2233309609	lake	25.23130	92.24811		Umhang Lake						
+5156133361	lake	25.00454	92.41707		বাকুড়ি বিল						
+48755314680	viewpoint	25.44210	92.73317		9 kilo						
+44191346024	viewpoint	25.14470	92.96927		Duiring View point						
+42280992900	viewpoint	25.42720	92.11597		Nongirong viewpoint						
+28029659940	viewpoint	25.18637	92.01647		River relaxing spot						
+28015082748	viewpoint	25.23239	92.03006		Tree house & viewpoint						
+28052127940	viewpoint	25.23366	92.02676		Viewpoint over Bangladesh						
+28015025708	viewpoint	25.23137	92.03081		Waterfall viewpoint	Bamboo lader & waterfall viewpoint					
+34871139252	village	25.48070	92.72768		4 Kilo						
+48739367680	village	25.70013	92.90715		Adālāngso	Adalangso					
+23159345600	village	25.95525	92.35320		Ale Kunjil						
+48747313792	village	25.44184	92.92575		Amardisa						
+5048059928	village	25.28576	92.10669		Amlarem						
+24976147876	village	25.74372	92.81480		Amreng						
+48739367684	village	25.70747	92.90875		Ardha						
+24995943828	village	25.97027	92.59466		Baitha-Langso						
+48747313820	village	25.44039	92.79943		Bangphiri		Khelma				
+48747313824	village	25.43006	92.80799		Bangphiri		Khelma				
+5048060904	village	25.40474	92.30927		Bapung						
+50586407120	village	25.75785	92.90320		Bara Lāngphār	Bara Langphar					
+51088607148	village	25.10835	92.89536		Bara Mulkai						
+982939952	village	25.60525	92.45247		Barato						
+21535957860	village	25.23511	92.22402		Bataw						
+25013635080	village	25.23042	92.24389		Bataw						
+53466506056	village	25.94421	92.95502		Bhalukmari						
+50504948576	village	25.41742	92.87751		Bigaon						
+51503153016	village	25.98117	92.00846		Bleshāh	Bleshah					
+51503153020	village	25.98037	92.00681		Bleshāh	Bleshah					
+50066647604	village	25.29482	92.93062		Bongong						
+25013630760	village	25.16098	92.22814		Borghat						
+23159345624	village	25.95172	92.20742		Bormarlong						
+48739395584	village	25.47251	92.73339		Boro Langlai						
+50066421460	village	25.30962	92.96519		Borodisa						
+48747313804	village	25.40830	92.86259		Bāgha	Bagha					
+48867839420	village	25.05576	92.79915		Bāndarkhāl	Bandarkhal					
+48790088760	village	25.20338	92.98324		Chaikambao						
+50464294220	village	25.28037	92.89266		Chanam						
+50066421500	village	25.31176	92.93546		Chaptuk						
+51088575876	village	25.13631	92.99948		Chhota Hāflong	Chhota Haflong					
+51088607168	village	25.10433	92.92200		Chhota Kāpurchhara	Chhota Kapurchhara					
+50586403204	village	25.59505	92.89232		Chhota Lāngklam	Chhota Langklam					
+51088607164	village	25.09830	92.88263		Chhota Mulkai						
+50586412484	village	25.76296	92.92733		Chhota Wāshling	Chhota Washling					
+50586412476	village	25.75354	92.93313		Chhota Wāshling No. 1	Chhota Washling No. 1					
+48739367712	village	25.75312	92.91587		Chhota Wāshling No. 2	Chhota Washling No. 2					
+50586412480	village	25.75249	92.92738		Chhota Wāshling No. 2	Chhota Washling No. 2					
+23159345620	village	25.94282	92.22166		Chikdamakha						
+48755314684	village	25.43806	92.67017		Chota Lobāng	Chota Lobang					
+48747313812	village	25.43378	92.82904		Choto Lānglut	Choto Langlut	Khelma				
+50067084360	village	25.15356	92.99081		Christian Hokāi	Christian Hokai					
+50055910920	village	25.24286	92.93193		Christian Kampāi	Christian Kampai					
+48747313808	village	25.42644	92.84100		Christian Lānglut	Christian Langlut					
+51088575884	village	25.20068	92.98381		Chāikam	Chaikambao					
+49118771424	village	25.00000	92.53334		Craigpark						
+3320415460	village	25.18563	92.02157		Dawki				en:Dawki		
+50067147672	village	25.15410	92.97049		Dayuring						
+52698214388	village	25.95607	92.90629		Dhal Pukhuri						
+48739406468	village	25.60672	92.87496		Diamāi	Dismai					
+48739406512	village	25.42010	92.99041		Dihāngi	Dihangi					
+48747313796	village	25.39880	92.94438		Dikongmābra	Dikongmabra					
+48739367628	village	25.50734	92.96644		Dikārbi	Dikarbi					
+48739406420	village	25.54647	92.83550		Dikārbi	Dikarbi					
+50708166940	village	25.54875	92.87642		Dikārbi	Dikarbi					
+48747313784	village	25.48338	92.92884		Dimādao	Dimadao					
+50504948588	village	25.34955	92.92247		Dimāino	Dimaino					
+50708098792	village	25.56675	92.84222		Dismai Basti						
+48867833460	village	25.07004	92.74858		Disāma	Disama					
+48867833464	village	25.07334	92.74620		Disāma	Disama					
+48739406408	village	25.49657	92.80138		Dithur						
+48739406504	village	25.52016	92.94577		Dithur						
+48867833452	village	25.09403	92.80325		Ditokchhara						
+51088607160	village	25.10411	92.86516		Doloichunga						
+48599422556	village	25.93351	92.70008		Donka Molām	Donka Mokam					
+48739406404	village	25.49277	92.80035		Dorbin						
+48829546876	village	25.08573	92.97096		Duiheng						
+48867839432	village	25.02978	92.77770		Durbintola						
+48867839436	village	25.02463	92.77065		Durgāchhara	Durgachhara					
+48867839428	village	25.04431	92.78127		Dālung Basti	Dalung Basti					
+48755543796	village	25.53206	92.63429		Garampāni	Garampani					
+34871019584	village	25.48993	92.72282		Gobindanagar						
+50504948584	village	25.37201	92.95725		Goīdisa	Goidisa					
+48739367716	village	25.75818	92.91536		Haflong Tiniali						
+24977220984	village	25.11670	92.85715		Harangajao						
+48747313816	village	25.45248	92.82465		Hindu Lānglut	Hindu Langlut					
+50068191156	village	25.20349	92.92440		Hirāklio	Hiraklio					
+50504948608	village	25.35805	92.94910		Hojaīdobolin	Hojaidobolin					
+50066944712	village	25.16418	92.98545		Hokāi	Hokai					
+51088575900	village	25.16847	92.98196		Hokāi	Hokai					
+48740186748	village	25.11131	92.85547		Hārāngajao	Harangajao					
+50586407112	village	25.71635	92.93370		Hāzāwāri	Hazawari					
+48749000480	village	25.20374	92.87723		Indanglo						
+25000096116	village	25.82421	92.13927		Ingsaw						
+48749000492	village	25.21300	92.83005		Jahāi	Jahai					
+21524954780	village	25.40894	92.04583		Jatah						
+42281016916	village	25.40913	92.04965		Jatah						
+51503153012	village	25.97258	92.02422		Jemānāi	Jemanai					
+50066421492	village	25.26689	92.97063		Jiri						
+48739367656	village	25.59209	92.93673		Jārāmdisa	Jaramdisa					
+48739367676	village	25.67375	92.90735		Kaila Disa						
+50066648812	village	25.26721	92.99862		Kajion						
+48749003136	village	25.36586	92.86717		Kanan						
+48749000504	village	25.19560	92.82310		Kanipiui	Kanipui					
+48867833484	village	25.09102	92.79603		Kayāng	Kayang					
+48867839408	village	25.08436	92.79640		Kayāng	Kayang					
+48867833476	village	25.08880	92.81315		Kayāng Deshwālibasti	Kayang Deshwalibasti					
+48867833480	village	25.08988	92.80279		Kayāng Deshwālibasti	Kayang Deshwalibasti					
+982919376	village	25.15556	92.44707		Khaddum						
+48755543808	village	25.51417	92.66850		Khandong						
+5048061168	village	25.72532	92.44206		Khanduli						
+25013630756	village	25.15896	92.20988		Kharkhana						
+982955216	village	25.84941	92.87639		Kheroni						
+25022493244	village	25.37585	92.03396		Khliehasem						
+48755162792	village	25.43128	92.74553		Khorungma						
+48749000512	village	25.24574	92.82250		Khotlir						
+48755162796	village	25.43396	92.73871		Khrongma						
+50055908804	village	25.18665	92.96290		Khubing						
+48749007480	village	25.33010	92.90629		Khudirāng	Khudirang					
+48739395600	village	25.49570	92.78600		Khunti						
+48749015644	village	25.41256	92.77714		Khunti						
+48749015664	village	25.36039	92.81885		Khunti						
+48749000516	village	25.25215	92.81098		Khārtongsip	Khartongsip					
+48739395568	village	25.72226	92.89151		Klempu						
+48739395572	village	25.71874	92.89011		Klempu						
+48739395576	village	25.71519	92.88814		Klempu						
+42280999204	village	25.48329	92.18679		Kliehtryshi						Khasi Hills
+48740186752	village	25.28580	92.80543		Kobak		Khobak				
+982957004	village	25.83348	92.27601		Kseh Kyntang						
+48739395592	village	25.47582	92.76662		Kurungthar						
+51088607172	village	25.10997	92.91574		Kāpurchhara	Kapurchhara					
+48739367704	village	25.74851	92.89805		Kārbithepa	Karbithepa					
+50504948620	village	25.33201	92.98779		Laiya						
+25013630744	village	25.18685	92.26687		Lakadong						
+25013630764	village	25.16882	92.24033		Lama						
+21518318036	village	25.21472	92.02869		Lamin						
+48739406436	village	25.50354	92.76328		Langchiru						
+50066421480	village	25.25634	92.94391		Laskar						
+5048059756	village	25.51959	92.43446		Laskein						
+48782164836	village	25.34201	92.45920		Latyrke						
+25000101820	village	25.97364	92.38947		Lektheh						
+54273578576	village	25.31001	92.49557		Lelad						
+48755314688	village	25.44477	92.69457		Lobāng	Lobang					
+50066421468	village	25.29325	92.96315		Longren		KACHĀRI				
+50068191152	village	25.19857	92.93069		Lower Hirāklio	Lower Hiraklio					
+25015365936	village	25.53408	92.20608		Lummarjai						Khasi Hills
+21535874084	village	25.20706	92.20732		Lynnongsynn						
+51088571980	village	25.11780	92.90008		Lālābasti	Lalabasti					
+48782164852	village	25.36014	92.48671		Lāmarsiāng	Lamarsiang					
+48782164856	village	25.35737	92.48485		Lāmarsiāng	Lamarsiang					
+51088607180	village	25.11623	92.96210		Lāmpu	Lampu					
+50504948616	village	25.34654	92.98360		Lāmādisa	Lamadisa					
+48739367648	village	25.57688	92.96049		Lāngdisa	Langdisa					
+48739406480	village	25.56527	92.93801		Lāngdisa	Langdisa					
+48739367652	village	25.58767	92.94251		Lāngkol	Langkol					
+48739395560	village	25.73805	92.88061		Lāngkri	Langkri					
+48739395564	village	25.73363	92.88348		Lāngkri	Langkri					
+48739406472	village	25.60171	92.90691		Lāngkula	Langkula					
+50451646200	village	25.44426	92.96358		Lānglāi	Langlai					
+48739406524	village	25.44560	92.98472		Lānglāi No 1	Langlai No. 1					
+48739406516	village	25.42895	92.99171		Lāngmāīsādikhrang	Langmaisadikhrang					
+50586407124	village	25.75290	92.89204		Lāngphār	Langphar					
+48739367620	village	25.48499	92.97502		Lāngtarāng	Langtarang					
+48739367636	village	25.54333	92.96852		Lāngyendisa	Langyendisa					
+48739367668	village	25.64349	92.92552		Lārbo	Larbo					
+51088571984	village	25.12034	92.87124		Mahaārājpur	Maharajpur					
+51088571988	village	25.12338	92.87488		Mahaārājpur	Maharajpur					
+24977787612	village	25.21290	92.81906		Malangpa						
+48739406460	village	25.55061	92.80915		Mangle						
+48749000488	village	25.21063	92.81984		Mauldam						
+25022720860	village	25.51642	92.00547		Mawber						Khasi Hills
+42280992908	village	25.35835	92.08469		Mawdatap						
+5048060808	village	25.45748	92.05873		Mawkynrew						Khasi Hills
+23159345588	village	25.73067	92.14118		Mawlasnai						
+23159345608	village	25.92655	92.23477		Mawlen						
+5048058312	village	25.55085	92.07384		Mawryngkneng						Khasi Hills
+25022488592	village	25.44794	92.08200		Mawsna						Khasi Hills
+25022493512	village	25.36175	92.02037		Mawsna						
+48739367632	village	25.54238	92.98401		Mazuari	mazuari					
+48755162800	village	25.43633	92.74140		Merpung						
+50055908812	village	25.21811	92.95764		Michidui						
+48867833444	village	25.10565	92.80182		Michikūr	Michikur					
+49118771400	village	25.04551	92.42712		Miklipārā	Miklipara					
+51088607176	village	25.11107	92.94374		Miyungkro						
+48782164844	village	25.36636	92.53550		Molasngi						
+54203933636	village	25.19833	92.49184		Muallian						
+5048058540	village	25.16513	92.12595		Muktapur						
+25015366840	village	25.54566	92.20517		Mupliang						
+982958420	village	25.91633	92.40908		Mynser						
+5048057376	village	25.55268	92.32768		Mynso						
+51088571976	village	25.12210	92.91813		Māilongdisa	Mailingdisa					
+48749000496	village	25.21750	92.82630		Mālangpa	Malangpa					
+50711118284	village	25.57576	92.97689		Māngādi	Mangadi					
+51503153032	village	25.95245	92.03738		Māwlong	Mawlong					
+982942668	village	25.57366	92.21701		Nartiang						
+50055910924	village	25.23447	92.92153		Nchubung						
+48755543800	village	25.52922	92.63849		Neepco Colony						
+51503153028	village	25.94745	92.03468		Nepāli Khunti	Nepali Khunti					
+48739395580	village	25.65820	92.89574		New Gera						
+48867839444	village	25.00283	92.74106		New Jātinga	New Jatinga					
+48867833468	village	25.08186	92.75463		New Nachangjāl	NewNachangjal					
+48747313828	village	25.41350	92.79254		New Sangbar		Sangbār Camp				
+34871153216	village	25.49655	92.71446		New Tumbung						
+48867833472	village	25.08115	92.75959		New Zoār	New Zoar					
+50066421484	village	25.24772	92.96584		Nimkai						
+50066421488	village	25.24778	92.97167		Ningal						
+48739367688	village	25.71620	92.90790		Ningthe						
+50067147756	village	25.13281	92.97824		No. 5 village						
+25022494684	village	25.33976	92.02505		Nohron						
+25015369316	village	25.52139	92.24919		Nongbah						
+25022485744	village	25.47891	92.09029		Nongjrong						Khasi Hills
+25022494688	village	25.32303	92.01229		Nongryngkoh						
+21518318032	village	25.20885	92.06653		Nongtalang						
+51088571972	village	25.11644	92.91963		Nutan Kāpurchhara	Nutan Kapurchhara					
+50504948604	village	25.34561	92.95369		Nāīdingpur	Naidingpur					
+50067147676	village	25.14620	92.96077		Old Dayuring						
+48739367664	village	25.63950	92.90910		Old Gera						
+50320603088	village	25.17273	92.92736		Old Kalimābung	Old Kalimabung	KŪKI				
+50055908200	village	25.17423	92.96280		Old Khubing						
+48867839416	village	25.05960	92.79791		Paschim Bāndarkhāl	Paschim Bandarkhal					
+48755543804	village	25.50592	92.65140		Phonglangso						
+50586407116	village	25.72324	92.92300		Phonglodisa						
+50586412472	village	25.75991	92.93622		Phānglāngsu	Phanglangsu					
+25013630752	village	25.14837	92.20995		Posadwar						
+48739367696	village	25.73155	92.91029		Probdisa						
+48739367700	village	25.74086	92.91555		Probdisa						
+36939109792	village	25.94857	92.23214		Pundurimakhâ						
+50464354144	village	25.26050	92.92334		Purāna Kampāi	Purana Kampai					
+42280992240	village	25.41760	92.15549		Pynthorlangtein						
+50066421496	village	25.27538	92.95409		Pāija	Paija					
+48739406476	village	25.56645	92.91520		Pāklāngso	Paklangso					
+48739367672	village	25.66079	92.92081		Railing						
+48749000476	village	25.17483	92.84915		Raising						
+25015381840	village	25.49890	92.39354		Raliang						
+23159345604	village	25.92690	92.21508		Rapdang						
+5048057948	village	25.03189	92.46144		Ratacherra						
+51088607152	village	25.11017	92.88351		Rekha						
+51088607156	village	25.11042	92.87820		Rekha						
+40907536868	village	25.10835	92.99223		Retzol						
+51088607184	village	25.10737	92.97932		Retzol						
+5048055500	village	25.33653	92.23395		Rngat						
+23159345596	village	25.94276	92.33326		Rombai						
+52698181112	village	25.93579	92.95398		Rongmala						
+48749000484	village	25.23912	92.88376		Rānchirām	Ranchiram					
+50067084352	village	25.14831	92.99463		Rāwtilla	Rawtilla					
+48867833448	village	25.09697	92.79930		Saidingbasti						
+5048060132	village	25.33461	92.62706		Saipung						
+54203346652	village	25.20301	92.45902		Sakwa						
+48749015668	village	25.36596	92.82218		Sangbār	Sangbar Camp	Biate				
+48749015648	village	25.40318	92.79557		Sangbār block	Sangbar block					
+48739367624	village	25.49231	92.96225		Sarungdisa						
+42280984636	village	25.42196	92.09195		Shanghang						
+33301547272	village	25.47985	92.35672		Shangpung						
+24764259076	village	25.20759	92.00884		Shnongpdeng						
+48782164840	village	25.35043	92.51870		Shnongrim						
+21518318040	village	25.21186	92.03528		Sohkha Myshon	Sohkha Mission					
+21518318044	village	25.21505	92.03519		Sohkha Shnong						
+21518318048	village	25.20734	92.04145		Sohkha South						
+51503153040	village	25.96078	92.00990		Sohkhār	Sokhar					
+42280997736	village	25.44255	92.13999		Sohmynting						
+982926548	village	25.37021	92.43680		Sutnga						
+25022497148	village	25.35892	92.08577		Syangkhnai						
+21525210832	village	25.35294	92.05351		Syntung						
+48867833492	village	25.08616	92.78205		Sāisi	Saisi					
+54273578572	village	25.30303	92.49984		Tangnub						
+5048060080	village	25.50330	92.17310		Thadlaskein						Khasi Hills
+50066421472	village	25.29675	92.89213		Thangpui						
+54291891932	village	25.23652	92.48810		Thlang Moi						
+48749000508	village	25.17980	92.81529		Thuruk						
+48749000500	village	25.18776	92.80424		Thāijal	Thaijal					
+48739367640	village	25.56900	92.97086		Thāijuwāri	Thaijuwari					
+48739367644	village	25.55736	92.96992		Thāijuwāri	Thaijuwari					
+50504948612	village	25.35904	92.98122		Thānālambra	Thanalambra					
+48739395596	village	25.47509	92.78733		Thāosenpur	Thaosenpur					
+50504948564	village	25.39800	92.98840		Thāīzupang	Thaizupang					
+48867839440	village	25.00948	92.75378		Tibong						
+49503338792	village	25.00591	92.74428		Tibong Cherra						
+48755554952	village	25.40624	92.74039		Tlanghoi						
+54273578552	village	25.23762	92.48886		Tlangmoi						
+54273578612	village	25.32598	92.50143		Tongseng						
+50586407108	village	25.68869	92.95159		Trilāngso	Trilangso					
+51503153036	village	25.96148	92.01934		Umkon						
+25013630692	village	25.19733	92.27709		Umlatodh						
+54273578648	village	25.34635	92.44888		Umlawang						
+25013630748	village	25.20758	92.26486		Umlynsha						
+23159345592	village	25.95314	92.32666		Umparoi						
+982950220	village	25.71389	92.03965		Umroi						
+48739406452	village	25.54519	92.76920		Umrāngshu	Umrangshu					
+48739406456	village	25.53822	92.76894		Umrāngshu	Umrangshu					
+48739406440	village	25.50375	92.75225		Umrāngso	Umrangso					
+48739406448	village	25.54002	92.78149		Umrāngso	Umrangso					
+48739406444	village	25.51367	92.76330		Umrāngso (16km)	Umrangso (16km)					
+23159345616	village	25.94722	92.23398		Umswah						
+23159345612	village	25.94064	92.23853		Umswai						
+48749006020	village	25.32731	92.81354		Vaitongsip						
+48739367708	village	25.74768	92.91309		Washobil	Wahobil					
+48747313788	village	25.47807	92.90159		Wāri Lāmpu	Wari Lampu					
+48739406412	village	25.50540	92.81480		Wāridiplāi	Waridiplai					
+48739406416	village	25.51340	92.82134		Wāridiplāi	Waridiplai					
+48867833488	village	25.08363	92.77484		Zoār	Zoar					
+48831063036	village	25.07378	92.93796		Ārda	Arda					
+56565439344	village	25.46302	92.25372		ĩalong						
+21518315104	village	25.17297	92.02029		জাফলং	Jaflong		Q3350390	bn:জাফলং		
+21518315108	village	25.18055	92.03271		তামাবিল	Tamabil					

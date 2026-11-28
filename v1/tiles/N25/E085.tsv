@@ -1,0 +1,183 @@
+osm_id	kind	lat	lon	ele_m	name	name_en	alt_names	wikidata	wikipedia	prominence_m	range
+8996201872	peak	25.00169	85.44664		Griddhakuta		Vulture Peak				
+26013554240	peak	25.00760	85.41549		Vaibhara						
+27974788964	peak	25.01778	85.43615		Vipula						
+49431543988	fort	25.69262	85.25031		Prashant Kumar's Home						
+46794300708	fort	25.59552	85.17571		shubham palace						
+8996202784	cave	25.00697	85.41065		Sattapanniguha (Saptparni) Caves						
+8996202800	cave	25.00211	85.44687		Sukarakhatalena	Sukarakhata Cave	Boar Cave				
+8996201916	spring	25.01297	85.41838		Satdhara						
+5442748545	lake	25.85126	85.77466		B R B College Pond						
+1534526185	lake	25.20331	85.51498		Boating pond						
+4720047345	lake	25.20588	85.53881		Common Pond						
+4720207993	lake	25.20065	85.52207		Dhaneshwar ghat pond						
+1280085457	lake	25.74276	85.20541		Gabhra						
+1319415613	lake	25.74379	85.20502		Gabhra						
+1319415621	lake	25.74329	85.20471		Gabhra						
+1319416685	lake	25.74388	85.20621		Gabhra						
+1354454617	lake	25.01935	85.50054		Ghora katora lake						
+3820521193	lake	25.59162	85.11983		Kachchi Talab						
+1188378877	lake	25.59338	85.22610		Mangal Talab						
+1296651205	lake	25.69371	85.22179		Marai Pond						
+2300672893	lake	25.61301	85.12687		PokePond						
+1278137513	lake	25.74694	85.20457		Pokhar						
+1280085477	lake	25.75250	85.22041		Pokhar						
+1319418657	lake	25.75624	85.21768		Pokhar						
+3842906821	lake	25.58562	85.22115		Ranipur Talab						
+3842906817	lake	25.59618	85.20499		Talab						
+2651393817	lake	25.62760	85.95208		Turki pokhar						
+1169052289	lake	25.59419	85.04343		chhat puja talab						
+1169131997	lake	25.58445	85.05164		gandhi maidan panitanki						
+1169047945	lake	25.58237	85.05219		jora talab						
+1169047941	lake	25.58189	85.04986		jora talab,khagaul						
+1171388785	lake	25.58414	85.03207		pani tanki						
+1287898549	lake	25.74617	85.21054		pokhar						
+1170573953	lake	25.58156	85.05282		pond near jora talab						
+2651567733	lake	25.60408	85.97745		puyari pokhar						
+1267733753	lake	25.38884	85.50462		talye						
+1171634285	lake	25.58126	85.04068		water tank						
+2268534396	village	25.86988	85.17544	42	Lalganj			Q720183			
+57296197444	village	25.05533	85.31319		Andhwas		Andwas				
+27856845540	village	25.04486	85.85700		Ariari						
+982922644	village	25.22072	85.62581		Asthanwan						
+982936664	village	25.46049	85.60662		Athmalgola						
+27863344344	village	25.57760	85.89785		Bachhwara						
+7754476148	village	25.35732	85.50107		Bahadurpur						
+50384247476	village	25.36718	85.32973		Baldha						
+7809682036	village	25.41036	85.43523		Bangacha						
+36268840788	village	25.97868	85.92511		Bans Dih						
+16994211496	village	25.14208	85.44475		Baragaon						
+7754475464	village	25.38844	85.49052		Barah						
+27805458412	village	25.35748	85.65795		Belchhi						
+28478471084	village	25.15053	85.36107		Ben						
+36268840780	village	25.98290	85.93296		Benta						
+52570776476	village	25.38647	85.38843		Bhadru			Q15650006	hi:नगरनौसा प्रखण्ड (नालंदा)		
+52570660816	village	25.37616	85.38836		Bhadru Bigha			Q15650006	hi:नगरनौसा प्रखण्ड (नालंदा)		
+16994211500	village	25.14453	85.43126		Bhagwanpur						
+51965095820	village	25.37651	85.39274		Bhatna Bigha			Q135621392	hi:भटना बिगहा		
+5412061028	village	25.74337	85.96291		Bibhutpur						
+2268534372	village	25.68803	85.31339		Biddupur						
+37258643756	village	25.48288	85.45820		Bidhipur						
+27794389200	village	25.65080	85.32368		Bidupur						
+27845327952	village	25.30366	85.68654		Bind						
+7754476176	village	25.40331	85.51805		Birju Milki						
+7754476160	village	25.36492	85.51197		Chainpur						
+47280601616	village	25.42467	85.18220		Chak Hujra		Hujra				
+36268840784	village	25.97289	85.92910		Chakwa						
+47280598828	village	25.43633	85.15782		Chattu Chak		Chhattu Chak				
+27792790804	village	25.88666	85.38102		Chehra Kalan						
+7809561104	village	25.36129	85.54183		Cheran						
+7754475144	village	25.40082	85.54043		Chero						
+27856844740	village	25.07639	85.92768		Chewara						
+50384345736	village	25.36761	85.32347		Damodarpur						
+27805458000	village	25.43729	85.29225		Daniawan						
+27784093568	village	25.82172	85.03261		Dariapur						
+15483407440	village	25.15501	85.51047		Deodha						
+47280598824	village	25.42649	85.16480		Deokali		Devkali				
+5213484516	village	25.11015	85.42330		Dhana						
+27805458704	village	25.35972	85.12983		Dhanarua						
+19498321792	village	25.21259	85.01536		Dhangawan						
+51895236064	village	25.94184	85.85475		Dhanhar Gaon						
+52570560604	village	25.35358	85.38252		Dharampur			Q5071039	en:Chandi, Bihar		
+27782352384	village	25.99711	85.60522		Dholi						
+7754476064	village	25.37954	85.53755		Dihri Garh						
+7754475108	village	25.39120	85.53797		Dwarka Bigha						
+47280598820	village	25.43207	85.16473		Fazal Chak						
+52570576180	village	25.36231	85.39348		Gauri			Q5071039	en:Chandi, Bihar		
+47280601644	village	25.42808	85.19291		Gauspur						
+27856846796	village	25.18597	85.92326		Ghat Kusumbha						
+27845186744	village	25.17269	85.10184		Ghoshi						
+27805453140	village	25.35885	85.89200		Ghoswari						
+5213470904	village	25.11054	85.42713		Gobindpur						
+47280601624	village	25.43647	85.18494		Gopālganj	Gopalganj	Gopāl Chak				
+982963228	village	25.93763	85.33095		Goraul						
+50384399292	village	25.36400	85.30614		Hajipur						
+982932788	village	25.37207	85.53438		Harnaut						
+52570385884	village	25.35536	85.39486		Hasanchak			Q5071039	en:Chandi, Bihar		
+27845186740	village	25.08350	85.14785		Hulasganj						
+47280601628	village	25.42889	85.18411		Jaitiya						
+982949824	village	25.71091	85.53351		Jandaha						
+982940840	village	25.53782	85.62323		Jaunapur						
+982923440	village	25.22774	85.06434		Kako						
+7754474756	village	25.38887	85.50355		Kalyan Bigha						
+982942140	village	25.55996	85.60614		Kalyanpur						
+982962868	village	25.94870	85.12050		Kalyanpur						
+27865607164	village	25.95685	85.77848		Kalyanpur						
+16994211508	village	25.13242	85.44615		Kapatia						
+27846791144	village	25.07006	85.71657		Kashi Chak						
+15483407444	village	25.14965	85.51332		Kasimchak						
+28478553544	village	25.09312	85.63122		Katrisarai						
+4487300904	village	25.29518	85.75869		Kenar						
+982949664	village	25.74985	85.87674		Kerai						
+982946144	village	25.57968	85.04244		Khagaul						
+27865607940	village	25.86197	85.93476		Khanpur						
+7754476108	village	25.40593	85.54158		Kharuara						
+5213467544	village	25.11384	85.42467		Madhopur						
+4376383508	village	25.81408	85.39790		Mahua						
+982959472	village	25.89890	85.50560		Mahuwa						
+7754474948	village	25.36393	85.48689		Milkipar						
+27845186748	village	25.24235	85.14218		Modanganj						
+27865607152	village	25.56815	85.57560		Mohanpur						
+27865607148	village	25.57318	85.67306		Mohiuddinagar						
+27865607540	village	25.80333	85.68109		Morwa						
+47280601620	village	25.43344	85.18151		Muhammada		Mahmada				
+47280601640	village	25.43190	85.17372		Musnāpar	Musnapar					
+47280601636	village	25.43624	85.17981		Mīr Hāji Chak	Mir Haji Chak	Mirhāji Chak				
+982933116	village	25.39821	85.06879		Nadwan						
+7754474836	village	25.38918	85.50923		Nanda Bigha						
+7809486668	village	25.35974	85.45199		Narsanda						
+16994211512	village	25.12295	85.44686		Nona						
+5213460848	village	25.10362	85.42401		Paki						
+27805453184	village	25.49293	85.80449		Pandarak						
+27846564832	village	25.20840	85.36619		Parbalpur						
+27784094408	village	25.88653	85.02638		Parsa						
+2266490568	village	25.94213	85.67897		Patepur						
+27794393940	village	25.87410	85.54463		Patepur						
+27792788428	village	25.98420	85.22683		Paterhi Belsar						
+43126766148	village	25.07176	85.85368		Pharpar						
+7754474536	village	25.36620	85.52133		Porai						
+982939996	village	25.49578	85.10438		Punpun			Q7260484			
+27865591160	village	25.98577	85.67433		Pusa						
+27349980916	village	25.53892	85.37596		Raghopur						
+27845389944	village	25.27307	85.55508		Rahui						
+52570520840	village	25.36942	85.39785		Raisa			Q5071039	en:Chandi, Bihar		
+27794351540	village	25.74581	85.35202		Raja Pakar						
+36268840776	village	25.99297	85.95750		Ramauli						
+36246602016	village	25.99479	85.89210		Rasulpur						
+27793934392	village	25.66162	85.45969		Sahdai Buzurg						
+52570825220	village	25.38740	85.39454		Sairapar			Q15650006	hi:नगरनौसा प्रखण्ड (नालंदा)		
+2266490580	village	25.97718	85.56694		Sakra						
+25991014100	village	25.75466	85.21673		Salimabaad Phulhara						
+26128259020	village	25.62307	85.93201		Samsa						
+36268840752	village	25.99609	85.99581		Sankherha						
+27865607144	village	25.76890	85.71739		Sarairanjan						
+16994211516	village	25.13460	85.45267		Saril Chak						
+982926292	village	25.25789	85.79867		Sarmera						
+47280601632	village	25.42688	85.18204		Saādatnagar	Saadatnagar	Sahādatnagar				
+7754476140	village	25.39328	85.52314		Sewdah						
+982945648	village	25.62080	85.40237		Shahpur Paton						
+27856847612	village	25.12434	85.68370		Shekhopur Sarai						
+37617410148	village	25.09601	85.31267		Shivaganj						
+50487683384	village	25.02017	85.98339		Silhauri						
+7754475192	village	25.40200	85.48420		Sirsi						
+3073323220	village	25.76396	85.02965		Sitalpur						
+982957024	village	25.85536	85.67285		Tajpur						
+27846564884	village	25.28533	85.39377		Tharthari						
+50383958420	village	25.36847	85.36185		Tina						
+27865591148	village	25.78061	85.80121		Ujiarpur						
+10646052640	village	25.97924	85.12629		Vaishali						
+27865607140	village	25.60598	85.79783		Vidyapati Nagar						
+27865607160	village	25.94218	85.87378		Warisnagar						
+50383866912	village	25.37551	85.37825		balwa						
+50383900400	village	25.35964	85.36794		bodhi bigha						
+50384345764	village	25.36098	85.28948		chandkura						
+50384382692	village	25.36336	85.29934		daldalichak						
+50383659812	village	25.36161	85.38336		gauri bigha						
+50384381376	village	25.36316	85.31251		khadasariya						
+50384385480	village	25.36525	85.31876		khajura						
+50383888156	village	25.38073	85.37874		kharjama						
+50384209272	village	25.37081	85.34657		lachhubigha						
+50383516164	village	25.35428	85.36536		mahua bazar lodipur						
+50383552876	village	25.36347	85.37103		ramghat						
+50384391356	village	25.35536	85.32098		sakarpura						
+50383898580	village	25.36973	85.37517		shahpur						

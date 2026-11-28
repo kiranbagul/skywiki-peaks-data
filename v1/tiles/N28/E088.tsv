@@ -1,0 +1,53 @@
+osm_id	kind	lat	lon	ele_m	name	name_en	alt_names	wikidata	wikipedia	prominence_m	range
+12855175288	peak	28.03411	88.54586	6829	确母约母清/卓木玉莫峰 Chomo Yummo	Chomo Yummo		Q20190816	en:Chomo Yummo	1559	
+38316518564	peak	28.01962	88.06478	6634	康郎阿	Kanglangnga					Himalayas
+39461014928	peak	28.02150	88.04006	6466	岗拉庆 / 康郎节	Ganglachen / Kanglangja					Himalayas
+39460443364	peak	28.01534	88.12809	6334	康团次玛	Kangtengcarma					Himalayas
+39461014924	peak	28.02969	88.09390	6244	郎阿	Langnga					Himalayas
+39460443368	peak	28.01048	88.16196	6242	克隆岗	Kelung Kang					Himalayas
+38316562208	peak	28.00999	88.38109	6140	龙琼脑	Lungqungnau					
+18836146456	peak	28.05347	88.06382	6068	康通恰 / 康通次玛	Kangtungqa / Kangtungcima					Himalayas
+39460644612	peak	28.01694	88.39026	6010	龙琼吓	Lungchungshar					
+39460644596	peak	28.00974	88.43055	5712	拉穷岗日 Lachung Kangri	Lachung Kangri					
+39460644600	peak	28.01718	88.42223	5670	节潘塘	Gyepanthang					
+39460609800	peak	28.03335	88.47305	5553	也日莫波 Yerimopo	Yerimopo					
+56215512508	peak	28.14008	88.63796		仁拉						
+5867103436	peak	28.05551	88.55413		卓巴格布解冷						
+56215512504	peak	28.15938	88.62597		大清						Himalayas
+56215512500	peak	28.15278	88.60819		奴木日						Himalayas
+5867104024	peak	28.08030	88.75474		季米特						
+53409532916	peak	28.12694	88.62187		扎鲁						
+5867104236	peak	28.09096	88.56915		日拉						
+5867103944	peak	28.07797	88.70880		木波则						
+5867101644	peak	28.01582	88.83544		格洪杰格摩						
+56215512516	peak	28.14822	88.61847		江璋拉						Himalayas
+5867102968	peak	28.04310	88.79502		盖尔纳						
+5867103416	peak	28.05445	88.77719		确依隆山						
+5867102988	peak	28.04312	88.51961		确母约母穷						
+57199901956	peak	28.08980	88.60231		美朵朗龙						
+52772376968	peak	28.10507	88.65445		节约杂沙						
+52772376964	peak	28.09442	88.67236		节约虾儿						
+57199901960	peak	28.09693	88.60531		贡日阿加庆						
+56215512496	peak	28.16387	88.61211		邦日思琼						Himalayas
+56215512512	peak	28.14387	88.63059		邦瓦拉						Himalayas
+51947788340	pass	28.06785	88.92038		བྲག་སྐོར་ལ 查果拉	Chaggor La	查果拉山口				Himalayas
+5867104128	saddle	28.08686	88.56268	5775	龙马拉	Kongra La West					
+39460644604	saddle	28.01270	88.45070	5302	那洞拉 Nadung La	Nadung La					
+33555367452	saddle	28.04080	88.48020	5270	拉多拉 / Naku La	Naku La		Q26782379	en:Naku La		
+40352056608	saddle	28.11481	88.61919		Kongra La 开鲁山口	Kongra La					
+52772376960	saddle	28.05282	88.49989		也母拉						
+5867103364	saddle	28.05292	88.78442		塞塞拉						
+52772376972	saddle	28.07839	88.68427		大扎拉						
+5867103932	saddle	28.07776	88.69575		小扎拉						
+5867102200	saddle	28.02796	88.80847		洗洗拉						
+45461486900	saddle	28.07395	88.72717		达吉拉						
+1910287845	glacier	28.00314	88.37246		亚热冰川	Yara					
+1910317717	glacier	28.02468	88.13257		康团次玛冰川	Kangtengcarma Glacier					Himalayas
+1910245049	glacier	28.04040	88.56087		珠穆玉莫冰川 Chomo Yumo Glacier	Chomo Yumo Glacier					
+770444049	lake	28.03092	88.71005	5100	Gurudongmar			Q2264090	en:Gurudongmar Lake		
+1008471893	lake	28.01077	88.32269		亚热错 - Yara Co	Yara Co					
+1626534301	lake	28.02809	88.35264		则拉错	Zeila Co					
+1626534297	lake	28.02098	88.28496		莫姑隆错 - Maigu Co	Maigu Co					
+1626534289	lake	28.01593	88.25676		落羌卡错/洛奔强嘎错/龙巴东错	Lobongkyangga Co / Longba Shar Co					
+3572502277	lake	28.03006	88.46175		错那 Co Na	Co Na					
+37754858688	village	28.15801	88.61003		若木新村	Romu					Himalayas

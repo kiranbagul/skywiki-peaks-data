@@ -1,0 +1,2076 @@
+osm_id	kind	lat	lon	ele_m	name	name_en	alt_names	wikidata	wikipedia	prominence_m	range
+31050244520	peak	17.78983	81.72035	1360	Pedda Konda			Q26820968			
+31050244528	peak	17.75519	81.62086	1125	Jampurāti Konda	Jampurati Konda		Q26820987			
+30936042280	peak	17.58205	81.55923	824	Pāpi Konda	Papi Konda					
+30966185616	peak	17.62033	81.54492	732	Bhīma Konda	Bhima Konda		Q26820956			
+30965900232	peak	17.52606	81.48485	732	Bodulūru Mora	Boduluru Mora		Q26821041			
+30966179816	peak	17.64339	81.49570	698	Pothulu Konda			Q26821054			
+30965840160	peak	17.49620	81.47189	660	Chita Konda			Q26821011			
+30965900184	peak	17.55382	81.41599	574	Puli Konda			Q26821043			
+30966693192	peak	17.68542	81.45582	484	Pāta Konda	Pata Konda					
+30985311504	peak	17.50936	81.30630	357	Pāta Konda	Pata Konda		Q26821078			
+31189639548	peak	17.26085	81.68514	350	Sūdi Konda	Sudi Konda					
+30966179872	peak	17.51627	81.37872	308	Dhanu Konda			Q26821076			
+31043110256	peak	17.88573	81.41509	177	Nīlapparāju Gutta	Nilapparaju Gutta					
+31177425448	peak	17.40085	81.63898		Adda Konda						
+31192658024	peak	17.68570	81.68660		Adda Konda			Q26820944			
+31192467436	peak	17.56489	81.77017		Anapa Konda			Q26818173			
+30935923660	peak	17.45795	81.61458		Ayyavāri Konda	Ayyavari Konda		Q26818246			
+31192544600	peak	17.62991	81.89746		Bagrāi Konda	Bagrai Konda		Q26818165			
+31192440100	peak	17.39002	81.82076		Balasu Konda			Q26818091			
+31083538264	peak	17.93507	81.93125		Bali Konda						
+30966693188	peak	17.67756	81.44908		Bandardevi Konda			Q26821061			
+31192440096	peak	17.36663	81.80909		Bandili Konda			Q26818093			
+30966625360	peak	17.71825	81.63631		Bannapalu Konda			Q26820951			
+31192544604	peak	17.64141	81.84710		Batarāl Konda	Bataral Konda		Q26818164			
+31192440104	peak	17.38584	81.80759		Bhīmarāju Konda	Bhimaraju Konda		Q26818092			
+31226118604	peak	17.79045	81.63059		Bhīmarāti Konda	Bhimarati Konda		Q26820984			
+30966179836	peak	17.61425	81.47570		Bhīmuni Konda	Bhimuni Konda		Q26821047			
+30965840168	peak	17.48290	81.50933		Bison Hill			Q26791377			
+30988704632	peak	17.61062	81.29560		Bodu Gutta			Q26821081			
+31175189504	peak	17.36691	81.63254		Bogga Gutta			Q26818261			
+31005944496	peak	17.48506	81.71009		Bokka Konda			Q26818236			
+30966693200	peak	17.67479	81.47731		Boru Konda			Q26821063			
+31192544636	peak	17.60807	81.75815		Buljar Konda			Q26818177			
+31196879300	peak	17.72586	81.68788		Bālappa Durgam	Balappa Durgam		Q26820946			
+30965840156	peak	17.50598	81.48145		Bāpana Konda	Bapana Konda		Q26821039			
+30928924328	peak	17.48234	81.61170		Būri Konda	Buri Konda		Q26818208			
+30966179824	peak	17.63285	81.47172		Chenchelu Konda			Q26821053			
+31192440092	peak	17.37016	81.84389		Chilmar Konda			Q26818060			
+31180515892	peak	17.30621	81.75369		Chinnagāli Konda	Chinnagali Konda		Q26818080			
+31030564324	peak	17.77717	81.53145		Chinta Konda						
+31083697720	peak	17.96698	81.94041		Chinta Konda						
+31192440084	peak	17.38995	81.84522		Chinta Konda						
+31226118596	peak	17.80110	81.64687		Chinta Konda			Q26820981			
+30965900212	peak	17.50235	81.40599		Chintākonda Katta	Chintakonda Katta		Q26821038			
+31192544648	peak	17.57622	81.78944		Chippa Metta			Q26818175			
+30966693212	peak	17.73353	81.54511		Chitta Konda			Q26820959			
+31083538272	peak	17.92609	81.99294		Choppa Konda			Q26818185			
+30928924324	peak	17.48074	81.61860		Dayyāla Konda	Dayyala Konda		Q26818239			
+31194247188	peak	17.46775	81.73935		Dayāl Konda	Dayal Konda		Q26818234			
+31226118588	peak	17.76619	81.62857		Dega Konda			Q26820986			
+31177912160	peak	17.40842	81.69365		Deval Konda			Q26818224			
+30935923640	peak	17.46501	81.65087		Devar Konda			Q26818245			
+30966185612	peak	17.67468	81.59026		Devara Konda			Q26820953			
+31192544620	peak	17.63993	81.78976		Devara Konda			Q26818181			
+31226914032	peak	17.80639	81.54117		Devara Konda			Q26820962			
+31178497572	peak	17.37497	81.73828		Dhāna Konda	Dhana Konda		Q26818222			
+31192544644	peak	17.59185	81.80371		Diba Konda			Q26818176			
+31192440076	peak	17.38753	81.88312		Dopāla Metta	Dopala Metta		Q26818052			
+30939208164	peak	17.45766	81.68629		Duggan Konda			Q26818232			
+30935923648	peak	17.43919	81.65155		Dupa Konda			Q26818255			
+31030566340	peak	17.75851	81.55385		Durgabba Konda			Q26820990			
+31189639544	peak	17.26675	81.71292		Durgam Konda			Q26818217			
+30928923964	peak	17.48338	81.58173		Dāmaria Konda	Damaria Konda		Q26818242			
+31242508524	peak	17.71674	81.96923		Dāntla Konda	Dantla Konda		Q26818157			
+31242754276	peak	17.74656	81.92775		Dūm Konda	Dum Konda		Q26818160			
+31050244524	peak	17.74607	81.60456		Eddu Konda			Q26820948			
+30966327876	peak	17.69221	81.59502		Eddudukombu Konda			Q26820952			
+31178497588	peak	17.33809	81.77234		Edugurjula Konda			Q26818085			
+30984914476	peak	17.54013	81.36377		Eli Konda			Q26821072			
+30929023944	peak	17.46304	81.52684		Erra Konda						
+30929061656	peak	17.47293	81.57062		Erra Konda						
+30929108316	peak	17.43596	81.59023		Erra Konda						
+30966693176	peak	17.66359	81.47601		Erra Konda			Q26821056			
+31030334528	peak	17.74766	81.49025		Erra Konda			Q26821069			
+31177425440	peak	17.41701	81.67022		Erra Konda						
+31226118576	peak	17.75363	81.59224		Erra Konda			Q26820989			
+30939208168	peak	17.45411	81.70005		Errathārmu Konda	Erratharmu Konda		Q26818233			
+31083697724	peak	17.95612	81.94955		Gabra Konda			Q26818189			
+30966179848	peak	17.65311	81.45951		Gaddarāyi Konda	Gaddarayi Konda		Q26821057			
+31177912164	peak	17.39784	81.70601		Gadi Konda			Q26818210			
+30988699032	peak	17.59325	81.28512		Ganam Konda			Q26821080			
+31242508540	peak	17.76724	81.98058		Ganga Konda			Q26818184			
+31083538256	peak	17.94922	81.92619		Gangal Gutta			Q26818188			
+31029756476	peak	17.73480	81.44708		Gangama Gutta			Q26821067			
+31177425452	peak	17.39519	81.62209		Gangālamma Konda	Gangalamma Konda		Q26818259			
+31192544660	peak	17.54762	81.79137		Gani Konda			Q26818171			
+31180515888	peak	17.31891	81.77416		Godagurati Konda			Q26818081			
+30935923744	peak	17.42315	81.59312		Godla Konda			Q26818253			
+31192544608	peak	17.63510	81.86569		Gong Konda			Q26818166			
+30935923740	peak	17.42845	81.61067		Gumara Konda			Q26818254			
+31226118580	peak	17.76716	81.59954		Gummadi Konda			Q26820988			
+30965900164	peak	17.53917	81.39589		Gundla Konda			Q26821074			
+31192544668	peak	17.53465	81.77984		Gurra Konda			Q26818169			
+30935923656	peak	17.45462	81.61937		Jamarāja Konda	Jamaraja Konda		Q26818247			
+30965900160	peak	17.53465	81.38261		Jogirāju Konda	Jogiraju Konda		Q26821075			
+30966693184	peak	17.67053	81.45867		Kadati Konda			Q26821064			
+30966179832	peak	17.59734	81.48004		Kaddu Konda			Q26821045			
+31226118600	peak	17.78565	81.65022		Kammarigundu Konda			Q26820983			
+31226777568	peak	17.82004	81.59855		Kanasa Konda			Q26820980			
+31178497576	peak	17.34959	81.77160		Kandi Konda			Q26818086			
+30966327880	peak	17.68767	81.56190		Karkareti Parvatam			Q26820957			
+31029756472	peak	17.73582	81.45456		Karki Konda			Q26821066			
+30929061644	peak	17.45942	81.59657		Karralagutta Konda			Q26818248			
+30966179828	peak	17.58947	81.49299		Katan Konda			Q26821044			
+31030334532	peak	17.74527	81.47804		Kira Konda			Q26821037			
+30966693208	peak	17.69657	81.53043		Kommu Konda			Q26820958			
+31083697712	peak	17.93681	81.94423		Koppa Konda						
+31226512052	peak	17.81503	81.68069		Korakala Konda			Q26820971			
+31224748324	peak	17.87665	81.67494		Koriagumpa Konda			Q26820973			
+31226118592	peak	17.77871	81.64593		Korivi Konda			Q26820982			
+31177512652	peak	17.34000	81.66982		Korla Konda			Q26818220			
+30939208156	peak	17.43673	81.73515		Kotappa Konda			Q26818226			
+30929061652	peak	17.46875	81.57753		Koti Konda			Q26818285			
+30965900188	peak	17.56008	81.41018		Kotru Konda			Q26821070			
+30966693196	peak	17.68084	81.46981		Kotta Konda			Q26821062			
+31192227648	peak	17.32000	81.82076		Kovurālla Konda	Kovuralla Konda		Q26818076			
+31030564320	peak	17.79477	81.52660		Kovvūru Budapa Gutta	Kovvuru Budapa Gutta		Q26820995			
+31203884372	peak	17.74220	81.75267		Kumarāju Konda	Kumaraju Konda		Q26818360			
+31192544612	peak	17.62494	81.83836		Kumār Konda	Kumar Konda		Q26818167			
+31226512048	peak	17.82659	81.70025		Kunti Konda			Q26820970			
+31203884376	peak	17.74796	81.74544		Kāmarāju Konda	Kamaraju Konda		Q26820947			
+31242754272	peak	17.73700	81.96259		Kāpa Konda	Kapa Konda		Q26818159			
+30965900220	peak	17.47758	81.43323		Kāra Konda	Kara Konda		Q26821012			
+31084121820	peak	17.86414	81.91219		Kātamrāj Konda	Katamraj Konda		Q26818196			
+31192467440	peak	17.54623	81.76051		Lanka Konda			Q26818172			
+31242911156	peak	17.70863	81.93719		Mahsīr Konda	Mahsir Konda		Q26818158			
+31030564328	peak	17.77986	81.50837		Mai Konda			Q26820994			
+30928923960	peak	17.48660	81.58737		Makarāyi Konda	Makarayi Konda		Q26818243			
+31083538252	peak	17.93709	81.89554		Malla Gutta						
+31193884328	peak	17.68888	81.81542		Malāla Gutta	Malala Gutta		Q26818359			
+30935923636	peak	17.49559	81.62890		Mangala Konda			Q26818237			
+31192544656	peak	17.54906	81.83167		Manikadevi Konda			Q26818168			
+30936092864	peak	17.49987	81.55703		Mankalpalle Konda			Q26818289			
+31178497584	peak	17.33236	81.78408		Marri Konda			Q26818083			
+30966179852	peak	17.64290	81.44469		Musaru Konda			Q26821058			
+30966179856	peak	17.62890	81.44103		Māla Konda	Mala Konda		Q26821048			
+31083537968	peak	17.88513	81.87164		Māli Konda	Mali Konda		Q26818195			
+30929108320	peak	17.44408	81.58130		Māmidi Konda	Mamidi Konda		Q26818284			
+31177534224	peak	17.35836	81.69451		Naila Konda			Q26818221			
+30929023940	peak	17.47356	81.52600		Nalla Konda			Q26818288			
+30966327924	peak	17.61108	81.67391		Nalla Konda			Q26820941			
+31231325324	peak	17.59386	81.93970		Nalla Konda						
+31242911208	peak	17.66193	81.87376		Nemlipūr Konda	Nemlipur Konda		Q26818163			
+31192440088	peak	17.38717	81.86291		Neradi Konda			Q26818053			
+30966693204	peak	17.68242	81.49533		Nīlaswāmi Konda	Nilaswami Konda		Q26821060			
+31192227640	peak	17.35021	81.80241		Nūlī Konda	Nuli Konda		Q26818084			
+31237139248	peak	17.83381	81.81133		Pancha Konda			Q26818199			
+31030334536	peak	17.74078	81.48654		Pandi Konda						
+31202537156	peak	17.84100	81.77246		Peda Konda		Pedda Konda	Q26818200			
+30966179840	peak	17.62370	81.46451		Pedda Konda			Q26821049			
+31178497592	peak	17.32546	81.76325		Pedda Konda			Q26818082			
+31192544624	peak	17.63527	81.77105		Pedda Konda			Q26818182			
+31226512056	peak	17.82131	81.68616		Peddagandi Konda			Q26820972			
+30965900172	peak	17.53346	81.42211		Peddagurra Konda			Q26821042			
+31180515884	peak	17.31432	81.75268		Peddagāli Konda	Peddagali Konda		Q26819046			
+31083537996	peak	17.91400	81.85501		Peddakanchu Gutta			Q26818194			
+31192544652	peak	17.56847	81.80197		Peddapakri Gutta			Q26818174			
+31030564336	peak	17.76463	81.52511		Poludevi Konda			Q26820992			
+31189639540	peak	17.26432	81.74111		Poth Konda			Q26818218			
+31192227644	peak	17.31246	81.82536		Potula Gandi			Q26818075			
+31226512016	peak	17.80020	81.66427		Pulaparuchi Konda			Q26820964			
+30966625356	peak	17.70882	81.65654		Puli Konda						
+31226512020	peak	17.79875	81.68692		Puli Konda			Q26820966			
+31203884380	peak	17.77206	81.72506		Pullangi Pedda Konda			Q26820965			
+30966179820	peak	17.64404	81.47867		Punal Konda			Q26821055			
+30939208160	peak	17.47701	81.68895		Punda Loddi			Q26818229			
+30935923632	peak	17.47942	81.66071		Pusi Konda			Q26818230			
+31030693636	peak	17.78660	81.55858		Pāla Konda	Pala Konda					
+31188985348	peak	17.32989	81.72013		Pāla Konda	Pala Konda		Q26818219			
+31192544640	peak	17.59075	81.72539		Pāli Konda	Pali Konda		Q26820942			
+30985339088	peak	17.52720	81.34801		Pāndavalu Gutta	Pandavalu Gutta		Q26821077			
+30936092860	peak	17.49700	81.53411		Pāpikonda Merri	Papikonda Merri		Q26818212			
+31242508496	peak	17.66907	81.97202		Pāta Konda	Pata Konda		Q26818156			
+31189430528	peak	17.38592	81.75397		Pīsu Konda	Pisu Konda		Q26818088			
+30965900228	peak	17.52646	81.46600		Rati Konda			Q26821040			
+31083537964	peak	17.88936	81.89900		Ravikota Gutta			Q26818193			
+30965900176	peak	17.54190	81.40909		Rācha Konda	Racha Konda		Q26821073			
+30966625364	peak	17.71793	81.61759		Rāllu Konda	Rallu Konda		Q26820949			
+31226512028	peak	17.78821	81.67465		Rāti Konda	Rati Konda		Q26820967			
+31083537972	peak	17.89194	81.85285		Rāvidi Konda	Ravidi Konda		Q26818183			
+30966179844	peak	17.62683	81.45609		Samagalūru Konda	Samagaluru Konda		Q26821050			
+31175149392	peak	17.32497	81.65121		Siddeswara Konda			Q26818263			
+31224748336	peak	17.82429	81.73094		Siru Konda			Q26820969			
+31224748332	peak	17.87386	81.77206		Sobba Konda			Q26818201			
+31193725420	peak	17.68258	81.89029		Somma Konda			Q26818162			
+31177425444	peak	17.41139	81.65470		Sudi Konda						
+31192544616	peak	17.61708	81.81295		Sukha Konda			Q26818180			
+31005944492	peak	17.47980	81.72041		Suppan Konda			Q26818235			
+30965900168	peak	17.55852	81.39514		Sutru Konda			Q26821071			
+30928923972	peak	17.47625	81.59919		Sūdi Konda	Sudi Konda		Q26818240			
+30935923628	peak	17.47533	81.67463		Sūra Konda	Sura Konda		Q26818231			
+30966179812	peak	17.62931	81.49629		Sūti Konda	Suti Konda		Q26821051			
+31030334524	peak	17.75465	81.46805		Tangedu Konda			Q26821105			
+31192658016	peak	17.71196	81.71281		Th?ma Konda	Thuma Konda		Q26820945			
+31226777564	peak	17.80868	81.59258		Tokāna Konda	Tokana Konda		Q26820963			
+30966693180	peak	17.66536	81.43760		Tummal Konda			Q26821065			
+31084121540	peak	17.86774	81.82148		Tummedala Konda			Q26818198			
+31178497580	peak	17.35291	81.76413		Tāmara Konda	Tamara Konda		Q26818087			
+31189430532	peak	17.39244	81.74543		Tūmu Konda	Tumu Konda		Q26818223			
+30939208152	peak	17.42574	81.70810		Vana Konda			Q26818227			
+31189639660	peak	17.25956	81.67221		Vara Konda			Q26818215			
+31192544664	peak	17.53138	81.79832		Varsa Konda			Q26818170			
+31226118584	peak	17.77083	81.63440		Vasa Konda			Q26820985			
+31030564332	peak	17.76339	81.50790		Vattikālu Konda	Vattikalu Konda		Q26820993			
+30965840164	peak	17.48587	81.51238		Veduru Konda			Q26818291			
+30926665660	peak	17.43421	81.65740		Velema Konda			Q26818256			
+31192440108	peak	17.38377	81.78156		Venta Konda			Q26818090			
+30928923968	peak	17.48424	81.59993		Verribadda Konda			Q26818241			
+31230762824	peak	17.85021	81.86829		Visā Konda	Visa Konda		Q26818197			
+30929061648	peak	17.46402	81.60297		Vāla Konda	Vala Konda		Q26818244			
+30936042276	peak	17.57872	81.51076		Vāli Konda	Vali Konda		Q26820954			
+30985339052	peak	17.53545	81.32670		Walsugiri Konda			Q26821079			
+31192410332	peak	17.29826	81.79667		Īnu Konda	Inu Konda		Q26818077			
+30929024004	peak	17.49630	81.59649		Īta Konda	Ita Konda		Q26818211			
+31192440080	peak	17.38447	81.87543		Ūtla Konda	Utla Konda		Q26818061			
+30928924024	pass	17.48189	81.62944		Būsi Gandi	Busi Gandi					
+30935923728	pass	17.44813	81.60363		Devara Gandi						
+31192544632	pass	17.61118	81.77495		Dāra Gandi	Dara Gandi					
+31192658020	pass	17.69252	81.69305		Gullakattu Gandi						
+30966327900	pass	17.69108	81.57933		Kanamarāju Konda	Kanamaraju Konda					
+30965900196	pass	17.60500	81.42619		Suteda Bokka						
+31192544628	pass	17.62701	81.77272		Taler Gandi						
+30929108312	pass	17.43437	81.59452		Tamalrāja Gandi	Tamalraja Gandi					
+30929061640	spring	17.45256	81.58931		Isuka Madugu			Q26818249			
+31193725416	waterfall	17.70307	81.87721		Dūma Dara	Duma Dara		Q26818161			
+31224748316	waterfall	17.84258	81.66499		Tāni Madugu	Tani Madugu		Q26820979			
+5227919137	lake	17.22453	81.77405		Akulaverappa Cheruvu						
+5227910041	lake	17.16406	81.79697		Buchanna Cheruvu						
+4888824337	lake	17.06337	81.93267		Butchamma Cheruvu						
+5227919161	lake	17.24623	81.76932		Challa vari Cheruvu						
+5380710905	lake	17.16705	81.88674		Cheeralavari Cheruvu						
+2679904593	lake	17.08101	81.66905		Chinna chervu						
+5380681465	lake	17.09082	81.81605		Dubbalagoyyi Cheruvu						
+694730845	lake	17.85835	81.69460		Forebay Dam						
+5318697217	lake	17.64179	81.08096		Gannerugoyyapadu Cheruvu						
+5227922533	lake	17.25699	81.82769		Goliboyina Cheruvu						
+5380710833	lake	17.16281	81.85145		Govindarajulu Cheruvu						
+5380681489	lake	17.14978	81.86156		Jaggapa Cheruvu						
+5318746677	lake	17.59710	81.23439		Jaggavaram Cheruvu						
+5380681469	lake	17.08964	81.82143		Jurralagoyyi Cheruvu						
+5227919265	lake	17.26068	81.83343		Kadiamvari Cheruvu						
+5222612109	lake	17.04443	81.95150		Kadumula Cheruvu						
+5222154021	lake	17.08512	81.88213		Katikilamma Cheruvu						
+5380711277	lake	17.15827	81.89088		Kittayya Cheruvu						
+5380711281	lake	17.15785	81.89041		Kittayya Cheruvu						
+5222612189	lake	17.06309	81.97525		Komati 3 Cheruvu						
+5222612061	lake	17.06212	81.90370		Komati Cheruvu						
+5380689617	lake	17.09019	81.86455		Kona Sanyasi Cheruvu						
+5127802553	lake	17.17004	81.91018		Konduri Cheruvu						
+5380681413	lake	17.06905	81.82995		Kotha 1 Cheruvu						
+5380681473	lake	17.09157	81.82535		Kotha 2 Cheruvu						
+5322320069	lake	17.60083	81.35224		Kotha Cheruvu						
+2278877957	lake	17.20057	81.49443		Kovvadakalva Reservoir						
+4888824293	lake	17.08005	81.91608		Kummarivari Cheruvu						
+5227910033	lake	17.16888	81.78394		Kuramenu Cheruvu						
+5227910037	lake	17.17204	81.78655		Kuramenu Cheruvu						
+5227922545	lake	17.25389	81.80059		Mangali kannaya Cheruvu						
+3170781889	lake	17.20833	81.59369		Maraka tank						
+5380681677	lake	17.12160	81.88181		Marrivenkanna Cheruvu						
+4914162173	lake	17.22222	81.85366		Merkara Raju Cheruvu						
+5071748997	lake	17.08435	81.96517		Mirthunieedivari Cheruvu						
+1608284113	lake	17.10375	81.53886		Motinarasu tank						
+4913457881	lake	17.63236	81.04274		Mukkanapalli Tank						
+5227919129	lake	17.21462	81.77612		Mulagadavari Cheruvu						
+5222128037	lake	17.07927	81.90827		Musmula Cheruvu						
+2519198689	lake	17.39635	81.78326		Musurumilli Reservoir						
+5222128009	lake	17.09075	81.98641		Nagula Venkatadasari Cheruvu						
+5321332577	lake	17.56863	81.29340		Nalla Kunta						
+2708912565	lake	17.09127	81.65693		Narsa Chervu						
+4913919857	lake	17.26149	81.84664		Narsavari Cheruvu						
+5318746597	lake	17.59483	81.21058		Palluru Cheruvu						
+3340083189	lake	17.33859	81.65471		Pamidivari Cheruvu						
+5337592061	lake	17.09963	81.45984		Pantula Tank						
+5222127977	lake	17.10080	81.99340		Papayya Cheruvu						
+2709647981	lake	17.15274	81.62577		Patrudu Cheruvu						
+5321332597	lake	17.56133	81.29888		Pedda Cheruvu						
+463077813	lake	17.41924	81.17142		Pedda Vagu Reservoir						
+5227919281	lake	17.21325	81.83003		Perantalu Cheruvu						
+5071749029	lake	17.07590	81.93513		Perraju Cheruvu						
+5071749033	lake	17.07724	81.93042		Perraju Cheruvu						
+5227902941	lake	17.06091	81.77273		Polam Cheruvu						
+5227919205	lake	17.23118	81.79052		Putchakayala vari Cheruvu						
+5222611977	lake	17.06658	81.90943		Ragasai Cheruvu						
+5227910273	lake	17.23250	81.75796		Rajula Cheruvu						
+5227919237	lake	17.24644	81.82177		Rella Cheruvu						
+2299125633	lake	17.08281	81.66908		Sakale chervu						
+4913919865	lake	17.25269	81.85403		Sargam vari Cheruvu						
+2519198685	lake	17.33792	81.90391		Surampalem Reservoir						
+5741112425	lake	17.50755	81.89490		Surempalem Reservoir Project						
+5222154005	lake	17.07645	81.87692		Tamara Cheruvu						
+4913457769	lake	17.58559	81.34224		Thimmaiah Cheruvu						
+5227910073	lake	17.18929	81.79854		Thummadu Cheruvu						
+5071749013	lake	17.08030	81.95285		Timmaraju Cheruvu						
+5071749021	lake	17.08116	81.94712		Timmaraju Cheruvu						
+5201652657	lake	17.60949	81.32891		Uppari Cheruvu						
+2616511913	lake	17.11536	81.67213		Vegeswarapuram						
+5322320193	lake	17.60804	81.35728		Venkampalem Cheruvu						
+5222612193	lake	17.05916	81.98336		Verappa Cheruvu						
+5222619061	lake	17.01258	81.92154		Voora 1 Cheruvu						
+5222154025	lake	17.08635	81.87256		Voora 2 Cheruvu						
+5380710981	lake	17.19381	81.89424		Voora 2 Cheruvu						
+5222612761	lake	17.01192	81.97683		Voora Cheruvu						
+5227903125	lake	17.13402	81.85177		Voora Cheruvu						
+5227919173	lake	17.25362	81.76867		Voora Cheruvu						
+5380681501	lake	17.12777	81.84872		Voti Cheruvu						
+5322319949	lake	17.57182	81.31708		Yerra Kunta						
+462829573	lake	17.12585	81.21737		Yerrakaluva Reservoir			Q131196499			
+2615738349	lake	17.05236	81.57837		bandapuram cheruvu						
+21934110452	village	17.30925	81.67882		A.Veeravaram	A. Veeravaram		Q12991626			
+47680776020	village	17.70238	81.31349		Abhicherla			Q15688886	te:అబిచెర్ల		
+19123119184	village	17.21530	81.38783		Achayya Palem			Q15688152	te:అచ్చయ్యపాలెం		
+21870419728	village	17.06900	81.51538		Achchiyyapalem						
+21806275060	village	17.02210	81.95852		Achutapuram						
+23106866988	village	17.27359	81.04647		Achuthapuram						
+47679612576	village	17.68397	81.06495		Achuthapuram			Q12990066	te:అచ్యుతాపురం (ఎటపాక మండలం)		
+21870419724	village	17.11971	81.46084		Achyutapuram						
+22513705816	village	17.21044	81.83312		Achyutapuram			Q15688166	te:అచ్యుతాపురం (గోకవరం)		
+24004760064	village	17.81480	81.00051		Adavi Ramavaram						
+21934108752	village	17.77304	81.76549		Addarivalsa	Addarivalasa		Q12990209	te:అద్దారివలస		
+21806273488	village	17.02392	81.54033		Admannapalem						
+21934110440	village	17.33141	81.63346		Agraharam		Agrahāram				
+45564627480	village	17.70243	81.36435		Agraharapu Koduru			Q12990046	te:అగ్రహారపు కోడేరు		
+48035606868	village	17.80618	81.25866		Ahmadalipeta			Q15689429	te:అహ్మదాలీపేట		
+19117199808	village	17.16240	81.28449		Akkampeta			Q15687849	te:అక్కంపేట (జంగారెడ్డిగూడెం)		
+21934110316	village	17.46914	81.60488		Akūru	Akuru		Q12991041	te:ఆకూరు		
+19129952744	village	17.28538	81.34452		Alivelu Colony						
+21479789488	village	17.29111	81.35640		Aliveru			Q12990761	te:అలివేరు		
+31044732348	village	17.99516	81.02707		Alkanguda						
+47698862180	village	17.80607	81.16241		Alligudem			Q15689222	te:అల్లిగూడెం (చింతూరు)		
+31237970704	village	17.84467	81.92638		Allurigedda			Q97515992			
+31230762896	village	17.84677	81.92862		Allūrukota	Allurukota		Q15689264	te:అల్లూరిగెడ్డ		
+52545766024	village	17.87968	81.41106		Alma						
+52545761180	village	17.98805	81.90568		Alurkota						
+46945000032	village	17.58283	81.01243		Amaravaram			Q12990515			
+52545760536	village	17.98411	81.81005		Ambapadar						
+46944999936	village	17.57695	81.03968		Ambotalagudem						
+21480823444	village	17.20828	81.41906		Ammapalem			Q12990575	te:అమ్మపాలెం (బుట్టాయగూడెం)		
+31231325328	village	17.60158	81.92267		Ammapeta			Q12990578	te:అమ్మపేట (వై.రామవరం)		
+19106697316	village	17.05096	81.26759		Ammupalem			Q12990574	te:అమ్మపాలెం (జంగారెడ్డిగూడెం)		
+23106866956	village	17.31994	81.06528		Amudalalpadu						
+22513686020	village	17.39434	81.88900		Amuddlabanda			Q15688953	te:అముదాలబండ		
+52545764768	village	17.86751	81.58325		Anantapalli						
+23594565140	village	17.36040	81.19544		Anantharam						
+21934110212	village	17.46883	81.69923		Anempalli						
+48415087312	village	17.26761	81.66369		Anguluru						
+19123225992	village	17.22359	81.19538		Ankampalem			Q16317955	te:పీ.అంకంపాలెం		
+19130008680	village	17.30424	81.24691		Ankannagudem			Q12989775	te:అంకన్నగూడెం (జీలుగుమిల్లి మండలం)		
+21870419716	village	17.14077	81.43185		Ankaragudem						
+19115317300	village	17.11932	81.62459		Annadevarapeta			Q12990337	te:అన్నదేవరపేట		
+31231325332	village	17.60830	81.91871		Annampālem	Annampalem		Q15688766	te:అన్నంపాలెం		
+30985953504	village	17.57587	81.31571		Annavaram			Q12990362	te:అన్నవరం (వరరామచంద్రపురం)		
+19123500892	village	17.27376	81.28964		Antharvadi Gudem			Q12989867	te:అంతర్వేదిగూడెం		
+22517025532	village	17.90230	81.88033		Antilova			Q15687578	te:అంతిలోవ		
+19115496756	village	17.14058	81.15213		Appalarajugudem		Dharmaraopeta	Q12990428	te:అప్పలరాజుగూడెం		
+23594565144	village	17.34417	81.19086		Apparaopeta						
+19106692836	village	17.05187	81.71932		Arikirevula			Q12990680	te:అరికిరేవుల		
+52546479264	village	17.98204	81.43827		Arrraboru		Errabore				
+46944872724	village	17.51914	81.20714		Arvaipalle			Q15689139	te:అర్వైపల్లి		
+7133940808	village	17.24094	81.12817		Ashwaraopet						
+52546479224	village	17.89532	81.38826		Asirguda						
+7133940776	village	17.38789	81.11235		Asupaka						
+23594565064	village	17.42303	81.17763		Asuvari Gudem						
+19117199852	village	17.14766	81.16909		Ayyavari Polavaram			Q12990653	te:అయ్యవారిపోలవరం		
+45564628408	village	17.59940	81.20519		Ayyavarigudem			Q15689046	te:అయ్యవారిగూడెం (కూనవరం)		
+45564629548	village	17.63222	81.03817		Ayyavaripeta			Q15689056	te:అయ్యవారిపేట		
+21958373436	village	17.41608	81.87779		B . Velamalakota			Q16341921	te:బీ. వెలమలకోట		
+47801985780	village	17.34128	81.86353		B Ramannapalem			Q13004042	te:బీ.రామన్నపాలెం		
+47587296440	village	17.34129	81.99507		B Sivaramapatnam			Q16316893	te:బీ. శివరామపట్నం		
+21934108700	village	17.81450	81.89252		Babbilova			Q16315425	te:బబ్బిలోవ		
+22517025604	village	17.99389	81.96409		Bachaluru		Bachalur;Bachlur;Bachlūr	Q16316031	te:బాచలూరు		
+23594565100	village	17.41046	81.17360		Bachuvarigudem						
+52545760936	village	17.96328	81.79186		Badapadar						
+52545761648	village	17.95109	81.75546		Badasailuru						
+21934108684	village	17.78304	81.88834		Baddimamidilanka						
+21934110312	village	17.46695	81.58712		Badiguntapaka						
+21934110104	village	17.47756	81.85149		Balagonda			Q16311083	te:బొలగొండ		
+19106697368	village	17.05566	81.02134		Balavarigudem						
+52546479196	village	17.84121	81.22620		Balengtong						
+19115317292	village	17.09955	81.67321		Ballipadu			Q24946764			
+21934108708	village	17.79183	81.81847		Banda			Q28402382			
+52546479192	village	17.83935	81.31009		Banda						
+46944764600	village	17.49107	81.22729		Bandalaboru						
+30989939188	village	17.73264	81.40207		Bandalagūdem	Bandalagudem					
+47679677544	village	17.69326	81.03851		Bandaluru						
+52064057528	village	17.43816	81.78557		Bandamamidi						
+19106697364	village	17.06829	81.08099		Bandamcherla			Q16315046	te:బండంచెర్ల		
+21934110084	village	17.44881	81.82234		Bandapalli			Q13003579	te:బండపల్లి (రంపచోడవరం)		
+19106646592	village	17.04833	81.57731		Bandapuram			Q13003617	te:బందపురం		
+23594565016	village	17.39612	81.02981		Bandari Gumpu						
+21480823336	village	17.20922	81.25952		Bandarla Gudem						
+21480823432	village	17.21526	81.44671		Bandarla Gudem			Q13003606			
+47680776004	village	17.64232	81.26859		Bandarugudem						
+47698874020	village	17.64776	81.11521		Bandarugudem						
+21934108492	village	17.66718	81.98551		Bandigadda		Boddagundi;Bandigedda	Q13003609	te:బండిగెడ్డ		
+19115496868	village	17.13767	81.11628		Bandivarigudem			Q16315121	te:బండివారిగూడెం		
+46943016672	village	17.51297	81.24576		Bandlaboru						
+19123495800	village	17.25436	81.55308		Bandrilagudem						
+21934110460	village	17.23124	81.63653		Bangarammapeta						
+30989939212	village	17.68553	81.37644		Bangāragūdem	Bangaragudem					
+52546479216	village	17.89189	81.42867		Banjamguda						
+31043865676	village	17.86706	81.02252		Bankamadgu						
+46944999488	village	17.60125	81.08924		Bapanagudem						
+47548265940	village	17.37673	81.79162		Bapanammatalli Gudi						
+52545761024	village	17.86465	81.54297		Bapanguda						
+52545763968	village	17.85046	81.40832		Baribancha						
+18957519884	village	17.55487	81.11049		Barlamadugu						
+45573122492	village	17.49938	81.92638		Barrimamidi			Q13003744			
+22529560428	village	17.22038	81.15778		Barrinkalapadu			Q13003743			
+52545761060	village	17.97526	81.66719		Basalpadar						
+52545680380	village	17.92412	81.58877		Basantinagar						
+48035606252	village	17.69779	81.02653		Basavagu						
+52545761048	village	17.88924	81.59487		Bataguda						
+22513686052	village	17.31583	81.93537		Bayanapalli			Q13003726	te:బయ్యనపల్లి		
+19123396156	village	17.24382	81.23868		Bedadanuru						
+46944873420	village	17.54982	81.19961		Besthagudem						
+47680775992	village	17.67455	81.29240		Bhagavanpuram			Q13004718	te:భగవాన్‌పురం		
+49227104056	village	17.68273	81.28058		Bhagavanpuram Colony						
+52546479108	village	17.86623	81.15015		Bhandarchalka						
+52545761148	village	17.96856	81.60884		Bhandariguda						
+52546479244	village	17.94951	81.04510		Bhattiguda						
+47698862240	village	17.71839	81.24105		Bhavibukka						
+24004760176	village	17.78670	81.01772		Bheemavaram						
+31232342144	village	17.65687	81.84867		Bheemudugadda	Bhimagadda	Bhīmagadda;Bhumudugadda;Bhimunigadda	Q13005006	te:భీముడుగడ్డ		
+21958373484	village	17.39905	81.83401		Bheerampalli			Q13004057	te:బీరంపల్లి		
+21934108880	village	17.46832	81.82587		Bhimavaram			Q13004992			
+47698874048	village	17.59232	81.23376		Bhimavaram						
+19115496648	village	17.14311	81.57707		Bhimolu			Q13005012	te:భీమోలు		
+52545760416	village	17.99892	81.59450		Bhubanpalli						
+47679612580	village	17.67166	81.06570		Bhupatiraopeta						
+21934108652	village	17.65634	81.78281		Bhīmavaram	Bhimavaram		Q13004989	te:భీమవరం (మారేడుమిల్లి)		
+30966179860	village	17.51817	81.36341		Bhīmavaram	Bhimavaram		Q13004990	te:భీమవరం (వరరామచంద్రపురం)		
+52545761640	village	17.98715	81.68661		Bilaguda						
+52545764972	village	17.93602	81.51510		Billiguda						
+21870419692	village	17.18244	81.39603		Billumilli						
+52545764716	village	17.85748	81.40755		Binayakpur						
+21958373488	village	17.40372	81.82040		Birapalli						
+52545762836	village	17.83721	81.63088		Birenpalli.						
+47755701252	village	17.09013	81.75009		Bobbillanka			Q16309923			
+19115317592	village	17.11588	81.12411		Bochhuletigudem						
+47587294524	village	17.41208	81.97356		Bodadam			Q16315314	te:బదడం		
+21934108676	village	17.74390	81.84915		Bodalanka	Bodlanka		Q13004393	te:బొడ్లంక (మారేడుమిల్లి)		
+21934108588	village	17.63299	81.82882		Boddagunta	Buddagunta		Q13004410	te:బొద్దగుంట		
+45573122516	village	17.54941	81.90990		Boddapalle			Q16342192	te:బొడ్డపల్లి		
+45573122748	village	17.77151	81.88921		Boddimamidikota						
+45564626436	village	17.75001	81.22941		Boddugudem			Q13004432	te:బొద్దుగూడెం		
+45564629556	village	17.63682	81.04233		Boddugudem			Q16342210	te:బొడ్డుగూడెం		
+19117199748	village	17.15284	81.44178		Bodi Gudem						
+21480823456	village	17.20951	81.37757		Bodi Gudem						
+22529560456	village	17.25811	81.31891		Bodigudem						
+21934108824	village	17.69500	81.70419		Bodulūru	Boduluru	Boduturu	Q16308851	te:బొదులూరు		
+22517025592	village	17.94748	81.85717		Bodumāmidi	Boddumamidi	Bodumamidi	Q16342215	te:బొడ్డుమామిడి		
+47698873924	village	17.64817	81.20924		Bodunuru			Q13004407	te:బొదునూరు		
+47698873892	village	17.72621	81.37019		Bojjarayigudem			Q16342165	te:బొజ్జరాయిగూడెం		
+44061313068	village	17.47301	81.30970		Bollapalli						
+21480823460	village	17.21269	81.37375		Bollappa Gudem						
+22513705772	village	17.22228	81.78055		Bolledupalem			Q13004559	te:బోడలెద్దుపాలెం		
+47698873928	village	17.62211	81.21035		Bopnapadu						
+23594565048	village	17.38810	81.09065		Boriyala Gutta						
+19117199740	village	17.15259	81.47078		Borketunagaram						
+21958373468	village	17.41722	81.77718		Bornagudem			Q16310730	te:బొర్నగూడెం (రంపచోడవరం)		
+19106757700	village	17.08775	81.19521		Borrampalem			Q16310825	te:బొర్రంపాలెం (టి.నరసాపురం)		
+22529560432	village	17.25808	81.21413		Bothappa Gudem			Q16312344			
+49208352516	village	17.66564	81.02629		Botla Thanda						
+21480823408	village	17.15469	81.38648		Bottappa Gudem						
+19115496696	village	17.12527	81.36179		Boyyanagudem			Q16315462	te:బయ్యనగూడెం		
+21766961360	village	17.00396	81.74027		Bridgepeta						
+19106756032	village	17.07385	81.52346		Bucchayyapalem						
+19117411728	village	17.18345	81.52029		Buchchayyapalem						
+21480823412	village	17.16074	81.49393		Buchempeta						
+31010474644	village	17.69242	81.41491		Buddarāvigūdem	Buddaravigudem					
+19117411808	village	17.19294	81.35819		Buddulavari Gudem						
+55780888468	village	17.49897	81.23660		Budevipeta						
+45565474972	village	17.64213	81.02624		Buittaigudem			Q13004104	te:బుట్టాయిగూడెం (ఎటపాక మండలం)		
+21480823424	village	17.18417	81.43482		Bullampeta						
+31231325488	village	17.57057	81.89367		Bullojupalem	Bulozupalem	Bulozupālem	Q16317509	te:బుల్లోజుపాలెం		
+31237139268	village	17.79596	81.89115		Buradavalasa			Q16317336	te:బురదవలస		
+47698862216	village	17.80441	81.33210		Burakanakota			Q16317303	te:బురకనకోట		
+21934110280	village	17.51596	81.67161		Burdamāmidi	Buradamamidi	Burdamamidi				
+46944764528	village	17.49563	81.24933		Burtogu						
+21934108860	village	17.43399	81.81898		Burugubanda			Q15702238	te:టీ.బురుగుబండ		
+48035605756	village	17.71475	81.04098		Buruguvai			Q16342017	te:బూరుగువాయి		
+31250784412	village	17.61969	81.92402		Buruguwada						
+21479789524	village	17.30368	81.28317		Burugwada						
+22513705884	village	17.12271	81.83265		Bururugupudi			Q16317685	te:బూరుగుపూడి (కోరుకొండ)		
+22529560460	village	17.19358	81.31018		Busarajupalle			Q16317589			
+22513705896	village	17.12311	81.79195		Butchampeta			Q16341944	te:బుచ్చెంపేట		
+19117411840	village	17.20139	81.31910		Buttaya Gudem			Q3418791			
+21933983672	village	17.61629	81.92606		Būrugapālem	Burugapalem	Burugupalem	Q57492480	te:బూరుగువాడ-2 (వై.రామవరం)		
+31180609380	village	17.31192	81.78120		Būrugubanda	Burugubanda		Q15690829	te:ఎం. బూరుగుబండ		
+30984914468	village	17.57694	81.37385		Būruguvāda	Buruguvada		Q13004225	te:బూరుగువాడ (వరరామచంద్రపురం)		
+31202537168	village	17.79815	81.78714		Būsigandi	Busigandi	Boosigandi	Q16341992	te:బుసిగంది		
+21934110116	village	17.50005	81.78107		Būsigūdem	Busigudem		Q16317527	te:బుసిగూడెం		
+31237139232	village	17.79130	81.87538		Būsikota	Busikota	Bushikota	Q16317521	te:బుసికోట		
+19123375640	village	17.24023	81.57064		Cerlagoyyi						
+30989305464	village	17.70765	81.48621		Chadalavāda	Chadalavada		Q12996561	te:చదలవాడ (చింతూరు మండలం)		
+21529838160	village	17.00358	81.37814		Chadarasikunta						
+19129930280	village	17.29956	81.63079		Chagondapalli			Q15701166	te:చేగొండపల్లి		
+21806273576	village	17.05777	81.88359		Chakradwarabandam						
+19117199848	village	17.15617	81.19861		Challavarigudem						
+21934108504	village	17.67726	81.98396		Chamagedda	Chemagadda		Q12996667	te:చామగెడ్డ (వై.రామవరం)		
+21806273676	village	17.09795	81.99843		Chandleru						
+19117411780	village	17.18025	81.38046		Chandragudem						
+31237165432	village	17.83600	81.87510		Chaparai	Saparayi	Sāparāyi	Q15700128	te:చాపరాయి		
+21480823344	village	17.23957	81.29008		Charalamvari Gudem						
+21934108804	village	17.70642	81.68840		Chatlavada	Sattavada	Satlavada;Sattavāda	Q15699908	te:చట్లవాడ		
+48180473976	village	17.75754	81.38133		Chatti			Q15699932	te:చత్తి		
+22529560452	village	17.24793	81.29995		Chavalamvarigudem						
+31203347416	village	17.78090	81.86003		Chavidikota	Sevadikota		Q15700066	te:చవిడికోట		
+21933983668	village	17.61824	81.98389		Chavitidibbalu	Chavadidibbal	Chāvadidibbal	Q12996690	te:చావిటిదిబ్బలు		
+47873401252	village	17.77721	81.95780		Cheedikota			Q12997204	te:చీడికోట		
+19130930680	village	17.37755	81.52518		Cheemaluru						
+46944999484	village	17.59701	81.08586		Cheeravalli			Q15700894	te:చీరవల్లి		
+21934108664	village	17.76339	81.81708		Chekkavada		Chakkavada	Q15699883	te:చక్కవాడ		
+21934110252	village	17.46182	81.67250		Chelakaveedhi			Q15701135	te:చెలకవీధి (రంపచోడవరం)		
+47698874016	village	17.65731	81.11588		Chelempalem			Q15701145	te:చెలెంపాలెం		
+31242723028	village	17.58531	81.92971		Chendurthi	Chendurti		Q12997285	te:చెందుర్తి (వై.రామవరం మండలం)		
+23594565156	village	17.37883	81.24590		Chennapuram						
+19106692860	village	17.07135	81.60186		Cherukumilli			Q12997366	te:చెరుకుమిల్లి (గోపాలపురం)		
+24004760192	village	17.75455	81.02822		Cherupalli						
+21934108872	village	17.44440	81.80056		Cheruvupalem						
+21934110176	village	17.47704	81.74603		Cheruvupālem	Cheruvupalem		Q15701106	te:చెరువుపాలెం		
+47816965972	village	17.50264	81.87688		Cheruvuru			Q15701110	te:చెరువూరు (రంపచోడవరం)		
+19106756004	village	17.09088	81.68135		Chidipi			Q18387269			
+31043865712	village	17.79554	81.38022		Chidumuru			Q15700458	te:చిదుమురుం		
+19131079896	village	17.41694	81.57448		Chiduru			Q12997217	te:చీడూరు		
+44061313056	village	17.48562	81.31189		Chigurumamidi			Q15700364	te:చిగురుమామిడి (వేలేరుపాడు)		
+21934108712	village	17.79078	81.81480		Chikaluru						
+52545760912	village	17.93829	81.65664		Chikapanasa						
+49227518400	village	17.83953	81.38517		Chikkorugudem						
+19130339156	village	17.38080	81.49601		Chilakaluru			Q15700781	te:చిలకలూరు (పోలవరం)		
+31230896024	village	17.84379	81.96366		Chilakaveedhilanka	Chelkavidilanka	Chelkavīdilanka	Q15700782	te:చిలకవీధిలంక		
+21934110172	village	17.48506	81.76429		Chilakāmāmidi	Chilakamamidi		Q15700770	te:చిలకమామిడి		
+19123119156	village	17.20287	81.41683		Chimalavari Gudem			Q15700888	te:చీమలవారిగూడెం		
+45558180244	village	17.44403	81.95798		China Addapalle			Q12996893			
+47680776008	village	17.62314	81.26730		Chinna Arkuru			Q15700693	te:చిన్నరుకూర్		
+47698873976	village	17.71892	81.08177		Chinna Bandirevu						
+31242723024	village	17.56221	81.95069		Chinna Errampādu	Chinna Errampadu					
+22513705684	village	17.35330	81.92581		Chinna Garlapadu			Q15700502	te:చినగార్లపాడు (గంగవరం మండలం)		
+21934110188	village	17.45178	81.73752		Chinna Geddāda	Chinna Geddada	China Geddada	Q15700506	te:చినగెద్దాడ		
+21958373692	village	17.18532	81.69683		Chinna Kondepudi			Q15700490	te:చినకొండేపూడి		
+22513705692	village	17.28900	81.80879		Chinna Malapalli						
+30988929616	village	17.60710	81.32963		Chinna Mattapalle			Q12997060	te:చిన్నమట్టపల్లి		
+45564629320	village	17.62601	81.12410		Chinna Morumuru						
+47801985724	village	17.51270	81.95892		Chinna Munakanagadda			Q15700535	te:చినమునకనగెడ్డ		
+49208197432	village	17.67919	81.01323		Chinna Nallakunta						
+31010474656	village	17.70478	81.41426		Chinna Seetannapalli			Q12997018	te:చిన్న సీతన్నపల్లి		
+23106866984	village	17.29121	81.01131		Chinnagollagudem						
+22513705688	village	17.33976	81.94760		Chinnampalem						
+19115496752	village	17.13271	81.18375		Chinnamvarigudem						
+19123495776	village	17.27280	81.48249		Chinnapalem						
+45564629356	village	17.61662	81.13121		Chinnapolipaka			Q15700660			
+21958373588	village	17.28025	81.72313		Chinnarigandi	Chinnarugandi	Chinnārugandi				
+19106646656	village	17.04593	81.48072		Chinnayagudem			Q12997088	te:చిన్నాయగూడెం		
+22513705716	village	17.29176	81.85045		Chinnuru						
+21934108640	village	17.60787	81.80899		Chinta Koyya		Chintakoyya	Q12996713	te:చింతకొయ్య		
+47698862256	village	17.70410	81.26825		Chintagandi						
+52546412700	village	17.95367	81.30666		Chintagufa						
+21479789532	village	17.31383	81.34104		Chintakonda						
+19123225740	village	17.24271	81.37305		Chintala Gudem			Q12996752	te:చింతలగూడెం (బుట్టాయగూడెం)		
+45565478252	village	17.66125	81.07674		Chintalacheruvu						
+21934110320	village	17.45536	81.60000		Chintalagudem	Calatalagudem		Q12996751			
+21934108660	village	17.63742	81.80806		Chintalapūdi	Chintalapudi	326	Q15700298	te:చింతలపూడి (వై.రామవరం మండలం)		
+21958373712	village	17.31173	81.46355		Chintapalle						
+45564628012	village	17.61439	81.29579		Chintarajupalle						
+45573122736	village	17.74078	81.85607		Chintavalasa						
+15936540708	village	17.68281	81.97366		Chinthakarrapalem	Chintakaripalem	Chintakaripālem;Chintakarrapalem	Q15700182	te:చింతకర్రపాలెం		
+47698873912	village	17.72335	81.31786		Chipuragudem						
+21958373688	village	17.21789	81.72937		Chipurupalli						
+45565478448	village	17.47647	81.32745		Chitrareddipalem						
+47698862272	village	17.75388	81.37337		Chittivirapuram						
+19106756024	village	17.09141	81.59779		Chityala			Q12996841	te:చిట్యాల (గోపాలపురం)		
+30985881544	village	17.51811	81.29447		Chokkanapalle			Q12997467	te:చొక్కనపల్లి		
+21934110364	village	17.38710	81.68710		Choppakonda	Sappakonda		Q15701232	te:చొప్పకొండ		
+31010400304	village	17.67565	81.32980		Choppalle			Q12997474	te:చొప్పల్లి		
+21870419708	village	17.11190	81.42906		Chopparamannagudem			Q15701237	te:చొప్పరామన్నగూడెం		
+45564624852	village	17.80754	81.63053		Choppumamidi						
+45564628316	village	17.59067	81.22574		Chucihrevulagudem			Q15700932	te:చుచిరేవుల గూడెం		
+47801985740	village	17.46992	81.89745		Chupparipalem			Q12997268	te:చుప్పరిపాలెం		
+30989715932	village	17.71768	81.39666		Chutur	Chuturu		Q12997258			
+19130181560	village	17.35842	81.49804		Cinnepalle						
+21934110140	village	17.54016	81.80547		D. Velamalakota	Velamalakota	Velāmalakota;Velamakotla	Q15702333	te:డీ. వెలమలకోట		
+31084121604	village	17.86276	81.84672		D.Mamidivada		Māmidivāda	Q15702332	te:డీ. మామిడివాడ		
+23594565116	village	17.35716	81.14706		Dabba Togu						
+31226725824	village	17.76885	81.56933		Dabbagūdem	Dabbagudem					
+21934108500	village	17.66558	81.99370		Dabbamāmidi	Dabbamamidi	Dobbamamidi	Q12999597	te:దబ్బమామిడి		
+52546479048	village	17.84134	81.30871		Dabbapad						
+21934110244	village	17.42837	81.68539		Dabbavalasa			Q15703956			
+46944873416	village	17.54950	81.19424		Dacharam			Q15704080	te:దాచారం (కుక్కునూరు)		
+21933983680	village	17.60606	81.95488		Dalipadu	Dalepadu	Dālepādu	Q15704019	te:దాలిపాడు		
+46944999760	village	17.59817	81.06153		Damaracharla			Q15703968	te:దమరచర్ల		
+23106866876	village	17.26996	81.00975		Dammapeta			Q3418805			
+49208351104	village	17.68047	81.06461		Dammapeta						
+22513686044	village	17.34404	81.88966		Danalapalli			Q15704672	te:దోనెలపల్లి		
+31188985440	village	17.31806	81.70625		Dandangi			Q15703860	te:దండంగి		
+21934108704	village	17.81053	81.91486		Daragedda	Daragadda	Dāragadda;Dharagadda	Q15704128	te:దారగెడ్డ (వై.రామవరం)		
+21934110184	village	17.45670	81.71327		Daragudem			Q12999614	te:దరగూడెం		
+31242943000	village	17.69985	81.86888		Daralova			Q12999705	te:దారలోవ		
+21958373472	village	17.41938	81.83909		Daramadugulu			Q15703989	te:దరమడుగుల		
+31193725412	village	17.70398	81.84379		Daravāda	Daravada	Dorawada	Q13000191	te:దొరవాడ		
+49227518736	village	17.93235	81.41666		Darbaguda						
+19117199860	village	17.16683	81.16772		Darbhagudem			Q15704001	te:దర్భగూడెం		
+21934110292	village	17.46736	81.64525		Darlavalaru						
+21480823360	village	17.23387	81.33041		Dasayya Palem						
+21958373548	village	17.35372	81.71720		Davanapalle		Davanapalli				
+52545680184	village	17.98028	81.84060		Dayalgundi						
+19130008676	village	17.30969	81.25431		Debbagudem						
+21934110128	village	17.51910	81.79011		Dendulūru	Denduluru	Dendulur	Q15704380	te:దెందులూరు (మారేడుమిల్లి)		
+31256201592	village	17.60930	81.99916		Devaramadugula			Q13000014	te:దేవరమడుగుల		
+982557664	village	17.03639	81.55804		Devarapalle			Q5266541			
+21934110164	village	17.52184	81.72505		Devarapalle		Devarapalli;Devampalli	Q15704451	te:దేవరపల్లి (మారేడుమిల్లి మండలం)		
+31030693624	village	17.80185	81.54902		Devarapalle			Q13000010	te:దేవరపల్లి (చింతూరు మండలం)		
+22513705696	village	17.31630	81.83868		Devarathigudem			Q13000004			
+19130094904	village	17.31782	81.65870		Devipatnam			Q5267556			
+19106697324	village	17.06885	81.25647		Devulapalli			Q19891317			
+21958373596	village	17.27890	81.75218		Devāram	Devaram		Q15704486	te:దేవారం (దేవీపట్నం)		
+19106646632	village	17.01487	81.62809		Dhacherla			Q12998332	te:డేచెర్ల		
+47801985708	village	17.52359	81.95634		Dhanyapalem			Q15704740	te:ధనయంపాలెం		
+32134162224	village	17.95364	81.01947		Dharamapenta						
+19117199780	village	17.15942	81.36571		Dharmaraopeta						
+19106646620	village	17.04851	81.66122		Dharmavaram			Q5269355			
+19130930684	village	17.38721	81.48131		Dharvada			Q15704853	te:ధార్వాడ (పోలవరం)		
+31043865716	village	17.82572	81.38173		Dhondara						
+52546479180	village	17.82143	81.37967		Dhondra						
+19106646648	village	17.02164	81.53814		Dhumancumigudem			Q15704856	te:ధూమంతునిగూడెం		
+19117411968	village	17.18663	81.22388		Dibbagudem						
+21934110332	village	17.32175	81.18650		Dibbagudem						
+23106866944	village	17.32576	81.05756		Dibbagudem						
+23594564744	village	17.22604	81.03834		Dibbagudem						
+23594564992	village	17.43208	81.07830		Dibbagudem						
+23106866948	village	17.33791	81.05553		Dibbagudem Colony						
+21934110092	village	17.46068	81.82374		Dibbalavidhi						
+19117199752	village	17.15928	81.41703		Dippakayalapadu			Q12999778	te:దిప్పకాయలపాడు		
+21958373512	village	17.34637	81.82520		Dirisinapalli	Dirisinapalle		Q15704227	te:దిరిసినపల్లి		
+6743123216	village	17.04481	81.84372		Diwancheruvu			Q5284746			
+52545764936	village	17.98603	81.67534		Dokunda		Doganda				
+52545760440	village	17.91984	81.67698		Doliguda						
+48180478468	village	17.33666	81.36892		Dolugondi						
+19106646624	village	17.03128	81.68753		Dommeru			Q5291275			
+21934110376	village	17.38412	81.70817		Donalanka			Q13000200	te:దోనలంక		
+48180476248	village	17.76082	81.55056		Dondagudem			Q15704577	te:దొండగూడెం		
+21479789484	village	17.25699	81.37917		Dondapudi			Q12999518	te:దండిపూడి		
+21958373736	village	17.21090	81.54675		Dondapudi			Q13000140	te:దొండపూడి (గోపాలపురం)		
+31043865656	village	17.80759	81.10312		Dongala Jaggaram			Q13000120	te:దొంగల జగ్గారం		
+31225172896	village	17.92871	81.80052		Donkarāyi	Donkarai	Donkarayi	Q12998339	te:డొంకరాయి		
+21806275004	village	17.01210	81.98002		Dontamuru			Q12997974	te:జీ.దొంతమూరు		
+31213499192	village	17.55077	81.85218		Dorachintalapālem	Dorachintalapalem		Q13000184	te:దొరచింతలపాలెం		
+19123496020	village	17.27095	81.33196		Doramamidi			Q15704682	te:దొరమామిడి (బుట్టాయగూడెం)		
+22513686032	village	17.38110	81.89766		Doramamidi			Q15704681	te:దొరమామిడి (గంగవరం మండలం)		
+31192467432	village	17.54797	81.76666		Doramamidi		Doramāmidi	Q13000187	te:దొరమామిడి (మారేడుమిల్లి)		
+52546412776	village	17.97182	81.39094		Dorlapara						
+22513705880	village	17.12802	81.85372		Dosakayapalli			Q13000224	te:దోసకాయలపల్లి		
+22529560376	village	17.01965	81.06424		Doshavaram						
+19123120292	village	17.20200	81.17554		Dotlavarigudem			Q15704086	te:దాట్లవారిగూడెం		
+31084122004	village	17.88643	81.88133		Dubela		Doobela	Q15704316	te:దుబేల		
+19106646644	village	17.04261	81.59296		Duddukuru			Q15704300	te:దుద్దుకూరు (దేవరపల్లి మండలం)		
+52545760424	village	17.97320	81.51270		Dugelguda						
+47698874024	village	17.60365	81.15631		Dugguta			Q12999838	te:దుగుట్ట		
+45573122740	village	17.75045	81.86179		Dummanagadda						
+31237139264	village	17.78296	81.88924		Dumpavalasa			Q12999832	te:దుంపవలస		
+52545761668	village	17.85734	81.62419		Dupenkonda						
+47801985732	village	17.51978	81.99892		Duppaulapalem			Q15704310	te:దుప్పలపాలెం		
+30985814720	village	17.57234	81.27425		Durammavārugūdem	Durammavarugudem					
+23594564996	village	17.43154	81.09150		Durdapadu						
+52546479208	village	17.88050	81.20688		Durma						
+30984125692	village	17.54268	81.37236		Dārapalle	Darapalle		Q12999704	te:దారపల్లి		
+31213499200	village	17.56266	81.83336		Dāravāda	Daravada	Darawada	Q12999617	te:దరవాడ		
+45565478444	village	17.48099	81.32666		Edavali						
+19106623604	village	17.00452	81.25033		Edavalli			Q12999127	te:తూర్పు యడవల్లి		
+31237170388	village	17.82732	81.93008		Edlakonda			Q12992061	te:ఎడ్లకొండ		
+19115317600	village	17.10105	81.11811		Edugunta			Q15691259	te:ఏపిగుంట		
+21934108760	village	17.77100	81.74915		Egalavalasa	Egayalasa		Q12991643	te:ఈగవలస		
+45564625860	village	17.77066	81.31801		Ekavarigudem						
+21934108868	village	17.42855	81.79770		Elakaladibba						
+21806273616	village	17.03773	81.94847		Elakolanu			Q5353340			
+52545761196	village	17.99641	81.82679		Elkanur						
+31193884324	village	17.69736	81.79218		Ellivāda	Ellivada	Eliwada	Q12992184	te:ఎలివాడ		
+47698862236	village	17.72115	81.26817		Elugulagondi						
+31224748328	village	17.87034	81.73717		Entalūr Camp	Entalur					
+19130094908	village	17.33533	81.66091		Enugulagūdem	Enugulagudem					
+45565478528	village	17.47748	81.28037		Erraborim						
+21934110384	village	17.38331	81.66246		Errametla			Q13007348	te:యెర్రమెట్ల		
+22513686028	village	17.37379	81.89124		Errampalem			Q13007318	te:యెర్రంపాలెం (గంగవరం మండలం)		
+22513705700	village	17.31638	81.84403		Errampalem			Q12993949	te:కె.యర్రంపాలెం		
+31231948684	village	17.53907	81.87692		Erramreddipālem	Erramreddipalem					
+19130339128	village	17.37186	81.59425		Erravaram						
+19117411756	village	17.17765	81.42778		Errayya Gudem						
+21958373516	village	17.36420	81.80083		Etalapadu						
+21806273596	village	17.06276	81.91369		Farizallipeta						
+45564624728	village	17.85304	81.70179		Forebay Camp						
+22513705704	village	17.31351	81.83995		Foulkspeta			Q13003512	te:ఫౌల్క్స్పేట		
+22513705872	village	17.15774	81.88754		Gadarada			Q15697963	te:గాదరాడ		
+21806273548	village	17.07470	81.81807		Gaddala			Q12995316	te:గదల		
+22513705788	village	17.23836	81.80657		Gadelapalem			Q12995319	te:గదెలపాలెం		
+19129952796	village	17.28029	81.30814		Gadidaboru						
+23594564988	village	17.44532	81.09812		Gadirala						
+21958373668	village	17.24251	81.76635		Gagalampalem						
+21934110100	village	17.45473	81.81428		Gajjalagola						
+21934110416	village	17.33881	81.58553		Gajulagondi						
+19123120252	village	17.20186	81.25961		Ganapavaram			Q12995295	te:గణపవరం (బుట్టాయగూడెం మండలం)		
+31231892532	village	17.54294	81.91403		Gandempalle			Q12995184	te:గండెంపల్లి		
+6743123204	village	17.13919	81.95794		Gandepalli			Q5520625			
+19106646660	village	17.03050	81.48360		Gandhinagaram						
+21766961368	village	17.01280	81.69144		Gandhinagaram						
+47698873952	village	17.68725	81.24359		Gandi Kothagudem			Q12995193	te:గంది కొత్తగూడెం		
+47698873948	village	17.68262	81.20336		Gandi Ramavaram						
+19106757708	village	17.09046	81.08729		Gandigudem		Gollagudem				
+30988704624	village	17.61660	81.29654		Gandigūdem	Gandigudem		Q15698305	te:గుండుగూడెం		
+23594565124	village	17.36965	81.19660		Gandla Gudem						
+22513705764	village	17.25613	81.90028		Gangampalem						
+21958373620	village	17.31760	81.71754		Gangampālem	Gangampalem					
+19117411992	village	17.18488	81.20901		Ganganagudem			Q12995079	te:గంగన్నగూడెం		
+45564625732	village	17.77332	81.32367		Ganganametta			Q15697011	te:గంగనమెట్ట		
+19106756076	village	17.08902	81.39352		Gangannagudem						
+23594564892	village	17.27090	81.14621		Gangaram						
+47586973520	village	17.91213	81.79313		Gangavada						
+19106697300	village	17.04821	81.35681		Gangavaram			Q12995104			
+21934110372	village	17.39123	81.69093		Gangavaram			Q15697110	te:గంగవరం (దేవీపట్నం మండలం)		
+22513685996	village	17.42283	81.91297		Gangavaram			Q12995106			
+19117199884	village	17.16100	81.10185		Gangireddipalem						
+31043865668	village	17.85550	81.03078		Ganglar						
+19123118896	village	17.19467	81.57453		Gangolu			Q12995158	te:గంగోలు (గోపాలపురం)		
+52546412728	village	17.85866	81.21018		Gangrajpad						
+23106866980	village	17.30090	81.03192		Gangulagudem						
+45565477860	village	17.63822	81.07421		Gannavaram			Q12995339	te:గన్నవరం (ఎటపాక మండలం)		
+47698873984	village	17.68859	81.07652		Garbhkunta						
+52545760420	village	17.83212	81.54512		Garisapali						
+19130181460	village	17.36655	81.58644		Garugudu						
+22123410796	village	17.19125	81.05785		Gattugudem						
+21479789520	village	17.29355	81.32433		Gaurampet						
+19106646640	village	17.04220	81.62022		Gauripatnam			Q12996385	te:గౌరీపట్నం (దేవరపల్లి)		
+30989291388	village	17.70559	81.47391		Gavalkota			Q15697751	te:గమల్లకోట		
+19130181468	village	17.36758	81.51279		Geddapalli			Q12995906	te:గెడ్డపల్లి		
+47698862260	village	17.69639	81.27120		Ghatlabanda						
+52545761068	village	17.99692	81.94169		Ghisingbeda						
+52545761260	village	17.99400	81.92929		Gilamadingi						
+21934110240	village	17.41137	81.75173		Ginnepalli	Ginnepalle		Q15698122	te:గిన్నెపల్లి		
+31180307468	village	17.29308	81.78201		Godrātibanda	Godratibanda					
+19106646676	village	17.01450	81.31992		Godugupeta						
+21933983664	village	17.59680	81.98415		Godugurāyi	Godugurayi	Godugurai	Q15699170	te:గొడుగురాయి		
+45564629900	village	17.61985	81.02498		Gogubaka			Q12996163			
+46944999680	village	17.59095	81.07216		Gogubaka						
+19130094992	village	17.32442	81.49722		Gogumilli			Q15699341	te:గోగుమిల్లి (బుట్టాయగూడెం)		
+21934108876	village	17.44377	81.81826		Gogumilli			Q15699344	te:గోగుమిల్లి (రంపచోడవరం)		
+13268109320	village	17.25816	81.85085		Gokavaram			Q5578050			
+31043865692	village	17.93023	81.07218		Golapalli						
+19106646708	village	17.03178	81.22245		Gollagudem						
+19106646732	village	17.02620	81.19572		Gollagudem						
+19106756028	village	17.07816	81.54990		Gollagudem						
+21870416476	village	17.00822	81.15053		Gollagudem						
+22123410816	village	17.14411	81.20957		Gollagudem						
+46944764616	village	17.49725	81.21065		Gollagudem						
+48176669788	village	17.66510	81.37179		Gollagudem			Q12996064	te:గొల్లగూడెం (వరరామచంద్రపురం)		
+47698873964	village	17.76689	81.12004		Gollaguppa			Q12996065	te:గొల్లగుప్ప		
+19123495888	village	17.25268	81.36658		Gollapudi						
+45564628504	village	17.59363	81.19423		Gommu Ayyavarigudem			Q12996015			
+45564629744	village	17.61442	81.02702		Gommu Koyyagudem			Q12996018	te:గొమ్ము కోయగూడెం		
+46943510052	village	17.56148	81.22461		Gommugudem			Q15699205	te:గొమ్ముగూడెం (కుక్కునూరు)		
+47698874032	village	17.58400	81.20570		Gommugudem			Q15699207	te:గొమ్ముగూడెం (కూనవరం)		
+52546412660	village	17.92244	81.26458		Gompad						
+22513685944	village	17.09343	81.91438		Gonagudem						
+31226777560	village	17.79556	81.58525		Gondigūdem	Gondigudem		Q15699084	te:గొందిగూడెం		
+31230762884	village	17.85486	81.89963		Gondikota			Q12995941	te:గొందికోట		
+21934108816	village	17.69330	81.67106		Gondivada	Kondavada	Kondavāda;Gandivada	Q12995930	te:గొండివాడ		
+19131079888	village	17.41475	81.60506		Gonduru						
+21958373636	village	17.28348	81.69108		Gondūru	Gonduru	Ganduru	Q12995947	te:గొందూరు		
+30965868740	village	17.50433	81.50329		Gondūru	Gonduru					
+9632462492	village	17.10288	81.54668		Gopalapuram			Q5584220			
+19115317316	village	17.11021	81.53829		Gopalapuram						
+22513705792	village	17.23885	81.78353		Gopalapuram						
+19106646704	village	17.02267	81.21656		Gopalnagar Colony						
+19129952824	village	17.29661	81.18186		Gopalpuram						
+22506452908	village	17.20407	81.95221		Gopalpuram						
+23594565168	village	17.34620	81.25611		Gopannagudem						
+46944999044	village	17.56075	81.12938		Goparajugudem						
+19117411696	village	17.17417	81.59182		Gopavaram						
+21958373528	village	17.36960	81.79706		Gopavaram			Q12996219	te:గోపవరం (రంపచోడవరం)		
+31237165364	village	17.84396	81.85885		Goppulathotamamidi	Goppulamamadi	Goppulamāmadi;Goppulatotamamidi	Q15699193	te:గొప్పులతోటమామిడి		
+48199425724	village	17.39035	81.93542		Goragummi			Q12996025	te:గొరగొమ్మి		
+21934110132	village	17.54018	81.78998		Goramamidi	Gurramamidi	Gurramāmidi	Q12996027	te:గొరమామిడి		
+52546412796	village	17.95369	81.35198		Gorkha						
+47698873876	village	17.76452	81.35923		Gorrelagudem						
+21958373524	village	17.37800	81.83470		Gotlagudem			Q12995970	te:గొట్లగూడెం		
+19130095020	village	17.32499	81.34621		Gottalavaru						
+21870419704	village	17.11454	81.42383		Gouravaram			Q12995422	te:గవరవరం (కొయ్యలగూడెం)		
+21766961372	village	17.02568	81.65744		Govardhanagirimetta						
+22123410788	village	17.16489	81.08007		Gowriapeta						
+45565477964	village	17.64255	81.08472		Gowridevipeta			Q15699672	te:గౌరిదేవిపేట		
+19106646636	village	17.02714	81.61960		Gowripatnam						
+45565478452	village	17.47680	81.29228		Gubbalagudem						
+19129952792	village	17.27589	81.31634		Gubbisamamidi						
+19117199704	village	17.15679	81.53315		Guddigudem			Q12995701	te:గుడ్డిగూడెం		
+31202537164	village	17.80514	81.73666		Gudisa		Gudisha	Q12995695	te:గుడిస		
+31030566708	village	17.75668	81.51817		Gudlagudem						
+19106697356	village	17.04435	81.10342		Gudlapalli			Q12995705	te:గుడ్లపల్లె		
+19115496636	village	17.13468	81.64380		Gujjaram			Q15697490	te:గజ్జారం		
+30965840272	village	17.58814	81.64598		Gujjumāmidivalasa	Gujjumamidivalasa		Q12995648	te:గుజ్జుమామిడివలస		
+30989580552	village	17.63919	81.41210		Gulletivāda	Gulletivada		Q12995839	te:గుల్లేటివాడ		
+23594565072	village	17.42962	81.17225		Gummadavalli						
+23594565104	village	17.41731	81.17894		Gummadavilli						
+22513705808	village	17.19838	81.83794		Gummalladoddi			Q15698696	te:గుమ్మల్లదుడ్డి		
+22513705892	village	17.11963	81.81362		Gummaluru		Jagannadhapuram				
+31231325316	village	17.61848	81.96666		Gummarapalem	Gumarpalem	Gumarpālem	Q15698685	te:గుమ్మరపాలెం		
+21958373536	village	17.34650	81.72979		Gumpanapalli	Gumpanapalle		Q15698415	te:గుంపనపల్లి (దేవీపట్నం)		
+21934108768	village	17.78757	81.77755		Gumpenagondi		Gumpenagandi	Q15698424	te:గుంపెనగండి		
+46944764652	village	17.51404	81.21899		Gumpenagudem						
+21934108748	village	17.79205	81.78188		Gundarti		Gundrathy	Q15698332	te:గుండ్రాతి		
+48180477420	village	17.42897	81.28252		Gundlamadugu						
+46944872728	village	17.50861	81.19765		Gundugudem						
+45564629360	village	17.61985	81.13387		Gunduvarigudem			Q15698402	te:గుందువారిగూడెం		
+19123218056	village	17.22397	81.56317		Gunjavaram						
+21480823436	village	17.20326	81.42444		Gunjavaram						
+45573122452	village	17.51085	81.83710		Gunjugudem			Q12995547	te:గుంజుగూడెం		
+52545762848	village	17.91916	81.75729		Guntaguda						
+52545760524	village	17.96075	81.56806		Guntawada						
+23594565060	village	17.41449	81.12778		Guntimadugu						
+19106623660	village	17.00387	81.13836		Guntupalli			Q24943655			
+52545761164	village	17.98267	81.87153		Guralur						
+19115317400	village	17.09556	81.28007		Guravaigudem			Q15698746	te:గురవాయి గూడెం		
+19115317672	village	17.10430	81.09366		Guravayyagudem			Q12995776	te:గురవాయిగూడెం		
+23106866736	village	17.26255	81.11017		Gurrala Cheruvu						
+30985984992	village	17.59096	81.31898		Gurrampeta			Q12995817	te:గుర్రంపేట (వరరామచంద్రపురం)		
+21479789504	village	17.27004	81.31480		Gurrappa Gudem						
+32104836940	village	17.97181	81.43363		Guru Raghavendra Nagar						
+19129952748	village	17.28914	81.33243		Gurugumella						
+9632462496	village	17.18468	81.65106		Gutala			Q15698930	te:గూటాల		
+23106866960	village	17.30301	81.05260		Guttavarigudem						
+47698874008	village	17.65809	81.09981		Gutturu						
+21934110448	village	17.32945	81.66590		Gānugulagondi	Ganugulagondi		Q15698003	te:గానుగులగొంది		
+31226875580	village	17.81409	81.50544		Gūdūru	Guduru		Q12995865	te:గూడూరు (చింతూరు)		
+21806273556	village	17.10247	81.77906		Handeshwarapuram			Q13012027	te:హందేశ్వరపురం		
+47698873880	village	17.74450	81.32997		Harvaigudem			Q16341682	te:హర్వెగూడెం		
+49227245020	village	17.72388	81.34308		Harvegudem						
+19123118892	village	17.19692	81.58718		Hukumpeta						
+21958373500	village	17.40426	81.80503		I . Polavaram			Q12991366	te:ఇ. పోలవరం		
+52545680192	village	17.97935	81.73591		Idikonda						
+23015886012	village	17.56590	81.99496		Idukulakonda			Q13009978	te:వెదుల్లకొండ		
+21934108792	village	17.62317	81.56285		Ijjaluru	Izzaluru	Izzalūru	Q12991450	te:ఇజ్జలూరు		
+45573122448	village	17.50636	81.82079		Immadivaram			Q12991546	te:ఇమ్మిడివరం		
+21934110120	village	17.51962	81.82602		Immidivaram						
+21958373568	village	17.27310	81.79151		Indukuru			Q12991402			
+21958373572	village	17.26331	81.78336		Indukurupeta			Q12991407	te:ఇందుకూరుపేట (దేవీపట్నం మండలం)		
+31043865724	village	17.87876	81.38953		Injiram		Injaram				
+21479789528	village	17.30230	81.31044		Inmuru						
+21806273504	village	17.13907	81.71192		Inugantivaripeta						
+19123120204	village	17.20775	81.30030		Ippalapadu						
+49245501776	village	17.49971	81.37916		Ippuru						
+45573122808	village	17.79269	81.90242		Iravada			Q15690356	te:ఇర్లవాడ		
+47698862176	village	17.78460	81.17362		Irkampeta			Q12991560			
+21958373464	village	17.42040	81.79362		Irlapalli			Q15690354	te:ఇర్లపల్లి		
+49206950764	village	17.51365	81.14708		Isukapadu						
+19123225696	village	17.23323	81.43449		Itakalakunta			Q12991455	te:ఇటికలకుంట		
+31180307456	village	17.29969	81.77616		Italapādu	Italapadu					
+21934110284	village	17.50322	81.62155		Itapalli	Itapalle	Ītapalle	Q12991656	te:ఈతపల్లి		
+19123375572	village	17.24830	81.59994		Itikalakota						
+22513705780	village	17.22813	81.79233		Itikyalapalli						
+31193952844	village	17.65105	81.77094		Ivampalle		Ivampally	Q15690390	te:ఇవంపల్లి		
+52546479248	village	17.96420	81.16571		Jabeli						
+45558180020	village	17.48149	81.95334		Jaderu			Q12997714	te:జదెరు		
+47801985736	village	17.42852	81.86000		Jagametlapalem			Q15701563	te:జగమెట్లపాలెం		
+19106697304	village	17.04821	81.34535		Jagannadhapuram						
+19115317348	village	17.11758	81.47113		Jagannadhapuram			Q12997656	te:జగన్నాధపురం (గోపాలపురం)		
+21934110344	village	17.32030	81.22506		Jagannadhapuram			Q12997660	te:జగన్నాధపురం (జీలుగుమిల్లి)		
+22506451252	village	17.27206	81.93590		Jagannadhapuram						
+46944764524	village	17.51959	81.25899		Jagannathapuram						
+21958373504	village	17.40190	81.78986		Jagarampalli			Q12997679	te:జగరాంపల్లి		
+22513705728	village	17.29748	81.86243		Jaggampalem			Q12997683	te:జగ్గంపాలెం		
+45564628312	village	17.59345	81.23007		Jaggavaram			Q12997690	te:జగ్గవరం		
+47698874044	village	17.60065	81.23375		Jaggavaram Colony						
+31242301400	village	17.79707	81.83712		Jajivalasa			Q15701788	te:జాజివలస		
+31237139256	village	17.81474	81.86469		Jalagalova	Jelagalova		Q12997820	te:జలగలోవ		
+23594564336	village	17.21324	81.04274		Jalavagu						
+30989939208	village	17.69375	81.37919		Jallivarigudem		Jallerigudem	Q12997839	te:జల్లివారి గూడెం		
+21806273520	village	17.10698	81.74239		Jallmudi			Q12997830	te:జలిముడి		
+23015886020	village	17.53770	81.98493		Jalluru			Q12997845	te:జల్లూరు (అడ్డతీగల)		
+22513705860	village	17.16270	81.84028		Jambupatnam			Q15701446	te:జంబూపట్నం		
+23106866768	village	17.30301	81.07963		Jammigudem						
+13300339780	village	17.21140	81.13173		Jeelugumilli			Q3418895			
+22123410812	village	17.21030	81.16155		Jeepable						
+21934108560	village	17.69950	81.91119		Jelagalagadda						
+21479789492	village	17.29710	81.34526		Jelleru						
+23594565096	village	17.41343	81.17940		Jettivarigudem						
+19106623664	village	17.01002	81.12763		Jikkaragudem						
+19123500952	village	17.28040	81.20353		Jillellagudem			Q15701925	te:జిల్లెళ్లగూడెం		
+19123375648	village	17.24396	81.53258		Jilleragudem						
+52545760788	village	17.93815	81.46915		Jinalguda						
+47698862232	village	17.73465	81.24443		Jinnatogu						
+24004760196	village	17.77940	81.04341		Jinnegattu						
+45565478532	village	17.48138	81.24716		Jinnelagudem						
+47698874056	village	17.62281	81.26462		Jinnelagudem						
+49208352296	village	17.66190	81.05175		Jinnelagudem						
+22513705724	village	17.29403	81.86745		Jiyyampalem			Q15701907	te:జియ్యంపాలెం		
+22529560440	village	17.22064	81.27740		Jogisettigudem			Q12997692	te:జగ్గిసెట్టి గూడెం		
+19115496744	village	17.13968	81.20890		Jonnavarigudem						
+21934108544	village	17.70135	81.98448		Jājigadda	Jajigadda	Jajigedda	Q15701784	te:జాజిగెడ్డ		
+30985339084	village	17.50247	81.34789		Jīdiguppa	Jidiguppa		Q15701956	te:జీడిగుప్ప		
+21806273536	village	17.06216	81.81066		K Kolamuru						
+31232342316	village	17.56459	81.91742		K. Yerragonda	Erragonda		Q15692989	te:కే. యెర్రగొండ		
+12343857024	village	17.48001	81.37001		Kacharam			Q12993205	te:కాచారం (వేలేరుపాడు)		
+45564628964	village	17.60555	81.15061		Kachavaram			Q12992606	te:కచవరం		
+21934110380	village	17.40244	81.61876		Kachchuluru			Q15691593	te:కచ్చులూరు		
+19123375568	village	17.24849	81.62143		Kacheri						
+52545762820	village	17.95160	81.65155		Kadamaliguda						
+21934110276	village	17.51978	81.60530		Kadumūr	Kadumuru	Kadumur	Q12992718	te:కదుమూరు		
+22517025548	village	17.83795	81.92800		Kadārikota	Kadarikota	Kandrikota	Q15691703	te:కదరికోట		
+21934110272	village	17.46979	81.67293		Kakavāda	Kakavada		Q12993174	te:కాకవాడ		
+46944764592	village	17.45546	81.44185		Kakisnoor			Q15692233	te:కాకిస్నూరు		
+19123396152	village	17.25161	81.30189		Kakulavarigudem						
+21934108772	village	17.68365	81.75506		Kakuru		Kakūru	Q15692237	te:కాకూరు		
+19117199968	village	17.16540	81.06943		Kaladrigudem			Q12994657	te:కొల్లివారిగూడెం		
+47698862192	village	17.79823	81.21488		Kaligundam						
+47698862264	village	17.72413	81.27188		Kalingmeddi						
+31084109892	village	17.87739	81.90160		Kallepugondi		Kallepugonda	Q12993067	te:కల్లెపుగొండ		
+31032485752	village	17.80819	81.39480		Kalleru			Q12993073	te:కల్లేరు		
+30985849536	village	17.49466	81.31895		Kaltunūru	Kaltunuru		Q15695182	te:కోటూరు (వరరామచంద్రపురం)		
+22513705856	village	17.13231	81.90531		Kalvacherla			Q15692028	te:కలవచర్ల		
+52545680188	village	17.97329	81.78173		Kamalapadar						
+52545764732	village	17.84310	81.47100		Kamalapuram						
+21479789464	village	17.24539	81.34628		Kamalavaram						
+47587295328	village	17.29352	81.90739		Kamarajupeta						
+52545762828	village	17.85140	81.57546		Kamarguda						
+47801985772	village	17.33257	81.88043		Kamavarappadu			Q12993284	te:కామవరప్పాడు		
+982557184	village	17.00869	81.19309		Kamavarapukota			Q3423995			
+19123119096	village	17.21648	81.45126		Kamayyakunta			Q12993274	te:కామయ్యకుంట		
+19117411836	village	17.18583	81.33071		Kamma Gudem						
+46944925660	village	17.54874	81.15101		Kammaragudem						
+52546479120	village	17.86780	81.35218		Kamrajpad						
+21480823384	village	17.20596	81.33267		Kamsaligunta						
+19106692872	village	17.06682	81.42575		Kanakadripuram			Q12992725	te:కనకాద్రిపురం		
+21806273604	village	17.04480	81.92181		Kanavaram			Q15691732	te:కనవరం		
+21870416436	village	17.03641	81.06893		Kanchanagudem						
+52545766116	village	17.99433	81.50741		Kandaguda						
+52545761844	village	17.99297	81.75013		Kandalguda						
+19117412484	village	17.18163	81.00510		Kandrikagudem						
+21480823400	village	17.18188	81.34020		Kangalavari Gudem						
+52546412640	village	17.92075	81.23421		Kanhiguda						
+52546412712	village	17.83857	81.30370		Kanhiguda						
+52546412788	village	17.83770	81.28903		Kanhiguda						
+52546479132	village	17.93022	81.23032		Kanhiguda						
+52546412744	village	17.80763	81.02628		Kanhimarka						
+52545765932	village	17.93427	81.65673		Kankripadar						
+23594565148	village	17.32997	81.24044		Kannaigudem						
+46944764572	village	17.49980	81.27556		Kannaigudem						
+48180476244	village	17.65603	81.42079		Kannampeta			Q15691756	te:కన్నంపేట (వరరామచంద్రపురం)		
+9632462500	village	17.18419	81.41317		Kannapuram			Q15691778			
+47679678440	village	17.69430	81.06257		Kannapuram			Q12992783			
+48180326940	village	17.78019	81.35831		Kannapuram			Q15691779	te:కన్నాపురం (చింతూరు)		
+49208629652	village	17.63811	81.19027		Kannapuram						
+19106756068	village	17.08701	81.44669		Kannayagudem			Q15691766	te:కన్నయగూడెం (కొయ్యలగూడెం)		
+21958373520	village	17.33486	81.79485		Kannāram	Kannaram		Q15691775	te:కన్నవరం (రంపచోడవరం)		
+30988929608	village	17.61347	81.30871		Kannāyagūdem	Kannayagudem		Q15691770	te:కన్నయ్యగూడెం		
+31029756460	village	17.71254	81.42412		Kannāyagūdem	Kannayagudem		Q12992777	te:కన్నయగూడెం (చింతూరు)		
+30989421964	village	17.71609	81.45543		Kansulūru	Kansuluru		Q12992807	te:కన్సులూరు		
+52545761624	village	17.96134	81.66119		Kantabanjhiguda						
+23594565160	village	17.34641	81.26960		Kantlam						
+21870416432	village	17.04771	81.00925		Kanupode			Q12992753	te:కనుపాడె		
+22513705828	village	17.19432	81.88820		Kanupuru			Q15691747	te:కనుపూరు		
+19123375668	village	17.25185	81.45226		Kapalle			Q12994817	te:కోపల్లె (బుట్టాయగూడెం)		
+19106646628	village	17.02279	81.66908		Kapavaram						
+45565474888	village	17.62809	81.03520		Kapavaram			Q15692311	te:కాపవరం (ఎటపాక మండలం)		
+48176668820	village	17.62881	81.07468		Kapugampalle			Q12993263	te:కాపుగంపల్లి		
+45564628552	village	17.59235	81.19148		Karakagudem			Q12992881	te:కరకగూడెం (కూనవరం మండలం)		
+19117411724	village	17.18944	81.52033		Karakapadu			Q15691917	te:కరకపాడు (గోపాలపురం)		
+49245717656	village	17.73380	81.40640		Karamgudem						
+21480823356	village	17.21021	81.27687		Karedla Gudem						
+19115496664	village	17.12479	81.49800		Karicherlagudem			Q12992904	te:కరిచర్లగూడెం		
+22517025528	village	17.87959	81.94951		Karnikota			Q15691975	te:కర్ణికోట		
+52545764004	village	17.97463	81.49637		Kartanpalli						
+19115315128	village	17.11232	81.73874		Katavaram			Q12993215	te:కాటవరం (సీతానగరం మండలం)		
+31196879292	village	17.72837	81.71919		Katchalavada	Kitsalavada	Kitsalavāda;Kachalawada	Q12992613	te:కచ్చలవాడ		
+21806274928	village	17.03750	81.78157		Katheru			Q16893202			
+21934110340	village	17.32322	81.22393		Katrapadu						
+21806273484	village	17.02628	81.53274		Kattagudem						
+32104836904	village	17.93261	81.44207		Kattamguda						
+19106646696	village	17.03132	81.26803		Kattavapodalagudem						
+47698873968	village	17.74423	81.15450		Katukapalli			Q15692267	te:కాటుకపల్లి		
+46944764584	village	17.49278	81.34337		Katukur			Q12993223	te:కాటుకూరు		
+21806274932	village	17.00887	81.82138		Kavalagoyya						
+23594565152	village	17.37482	81.26333		Kavidigundla						
+23106866764	village	17.29636	81.09894		Kesappa Gudem						
+47818533244	village	17.30482	81.11929		Kesappagudem						
+19106697360	village	17.05763	81.10915		Ketavaram		Logavaram	Q15693015	te:కేతవరం (టి.నరసాపురం మండలం)		
+19115317388	village	17.10524	81.37116		Ketavaram			Q12994449			
+23594565088	village	17.40466	81.15031		Khammampad						
+19123119160	village	17.20231	81.39681		Khandrika Gudem			Q12994964	te:ఖండ్రికగూడెం		
+52546479236	village	17.92209	81.17873		Kindrelpal						
+52114316856	village	17.50579	81.57395		Kintukuru						
+46944925600	village	17.54964	81.15738		Kishtaram						
+45565478248	village	17.65416	81.06682		Kistaram			Q15692548	te:కిష్టారం (ఎటపాక మండలం)		
+31010474632	village	17.59013	81.33455		Kistāvaram	Kistavaram					
+19117199776	village	17.15153	81.39222		Kitchappa Gudem						
+46944998868	village	17.55683	81.14426		Kivvaka			Q15692533			
+52546479188	village	17.83355	81.38497		Kobalpara						
+21934108788	village	17.73607	81.72543		Kocharlagadda						
+52545764940	village	17.95203	81.64802		Kodamali						
+21934110144	village	17.54153	81.77942		Kodavilanka						
+30989939204	village	17.69793	81.36618		Koderu						
+48180474728	village	17.72381	81.33197		Koderu			Q15695401	te:కోడేరు (కూనవరం మండలం)		
+52545761548	village	17.91006	81.55021		Koikonda						
+31242543452	village	17.64237	81.95537		Kokitagondi	Kokkotagundi		Q12994687	te:కోకిటగొంది		
+21934110400	village	17.46061	81.56038		Kokkeragudem						
+30989939228	village	17.66460	81.41877		Kokkiragūdem	Kokkiragudem		Q15693323	te:కొక్కెరగూడెం		
+19117411812	village	17.18779	81.35507		Kolla Gudem						
+21870416472	village	17.00059	81.14577		Kollivarigudem						
+30965904860	village	17.48597	81.50070		Kollūru	Kolluru		Q15694772			
+31029756468	village	17.71602	81.43857		Koltūru	Kolturu		Q15694624	te:కొల్టూరు		
+21934108536	village	17.68476	81.94854		Komaravaram		Kamaravaram	Q15693833	te:కొమరవరం (వై.రామవరం)		
+45573122476	village	17.52317	81.86477		Komatipalem						
+21958373684	village	17.26424	81.77201		Kombalampalem						
+19115317320	village	17.10016	81.51210		Komdukunta			Q12994822	te:కోమటికుంట (గోపాలపురం)		
+21870419684	village	17.02037	81.20109		Kommagudem						
+22947805988	village	17.80435	81.94075		Kommanuru			Q12994567	te:కొమ్మనూరు		
+19115503744	village	17.12754	81.04238		Kommugudem						
+19123375628	village	17.24540	81.59002		Kommugudem						
+23594565132	village	17.34271	81.18453		Konda Togu						
+19106646736	village	17.01880	81.19516		Kondagudem			Q15693146	te:కొండగూడెం (కామవరపుకోట)		
+45564628508	village	17.59466	81.20223		Kondaigudem			Q12994198	te:కొండైగూడెం (కూనవరం)		
+47801985776	village	17.30073	81.87692		Kondalampalem			Q15693203			
+19131101688	village	17.44679	81.55379		Kondamodalu			Q12994119			
+31010474648	village	17.68874	81.43659		Kondapalle			Q12994097	te:కొండపల్లి (చింతూరు మండలం)		
+46944999244	village	17.57835	81.11749		Kondapalli			Q12994094	te:కొండపల్లి (కుక్కునూరు మండలం)		
+47698874064	village	17.60521	81.26068		Kondarajupeta			Q15693199	te:కొండరాజుపేట		
+21934108812	village	17.63395	81.69388		Kondavada		Kundāda	Q12994130	te:కొండవాడ (మారేడుమిల్లి)		
+46944764568	village	17.48991	81.26593		Kondrajgudem						
+19130181532	village	17.34746	81.60410		Kondrukota			Q15693295	te:కొండ్రుకోట		
+19115317404	village	17.10026	81.26861		Konguvarigudem						
+21806273540	village	17.04578	81.79406		Konthamuru			Q16893630			
+45564627564	village	17.64704	81.31122		Kopalle			Q15693679	te:కొప్పల్లి (వరరామచంద్రపురం)		
+45564627560	village	17.65110	81.31290		Koppalagommu						
+22517025576	village	17.90376	81.99450		Koppulakota			Q12994525	te:కొప్పులకోట		
+31237139228	village	17.80250	81.86776		Koramatigondi	Karamatagondi	Karamatāgondi	Q15694253			
+46943148480	village	17.53326	81.15217		Korlakunta						
+23594565036	village	17.39519	81.09308		Korsa Gudem						
+19130008516	village	17.31199	81.31860		Korsavari Gudem			Q15694270	te:కొరసవారిగూడెం		
+982559312	village	17.16876	81.82972		Korukonda			Q6432754			
+19131101704	village	17.43573	81.53434		Koruturu			Q15694321	te:కొరుటూరు		
+52545765236	village	17.83592	81.42985		Koteguda1						
+45565478540	village	17.49511	81.23441		Kotha Bhadevipeta						
+23594564740	village	17.23313	81.04189		Kotha Cheepuru Gudem						
+23594565164	village	17.38654	81.25964		Kotha Kavidigundla						
+23594565020	village	17.38019	81.08886		Kotha Mamillavari Gudem						
+21480823376	village	17.22691	81.31140		Kotha Nagaram						
+23106866760	village	17.26999	81.07286		Kotha Naramvari Gudem						
+21480823420	village	17.18611	81.42010		Kotha Ramachandrapuram			Q15695095	te:కోటరామచంద్రాపురం		
+22513686036	village	17.35815	81.89919		Kothada			Q15693557			
+21934110216	village	17.40935	81.71872		Kothagudem	Kottagudem		Q12994328			
+45564629708	village	17.61683	81.03306		Kothagudem			Q12994334	te:కొత్తగూడెం (ఎటపాక మండలం)		
+31238107380	village	17.84541	81.93707		Kothakota		Kottakotta	Q12994319	te:కొత్తకోట (వై.రామవరం)		
+24004760184	village	17.75819	81.04885		Kothapalli						
+46326215284	village	17.62777	81.75523		Kothavalasa						
+45573122480	village	17.51957	81.86572		Kothaveedhi						
+23106866752	village	17.27170	81.07247		Kothuru						
+44061313084	village	17.43545	81.18231		Kothuru						
+46944873224	village	17.54722	81.20929		Kothuru						
+22513705924	village	17.17561	81.77006		Koti			Q12994717	te:కోటి (గ్రామం)		
+22513705904	village	17.20452	81.77263		Koti Keshawaram			Q12994718	te:కోటికేశవరం		
+45558180016	village	17.48176	81.96060		Kotta Jderu						
+22513705736	village	17.27838	81.84331		Kotta Malapalli						
+19130008500	village	17.31691	81.61230		Kotta Mamidigandi						
+22513705920	village	17.16463	81.78903		Kotta Munagala						
+21958373764	village	17.19290	81.64447		Kotta Pattesam						
+22513686048	village	17.31157	81.93010		Kotta Ramavaram			Q12994441	te:కొత్తరామవరం		
+21806275076	village	17.00129	81.96597		Kotta Virampalem						
+32133938708	village	17.85009	81.00280		Kottacheru						
+19106646744	village	17.04301	81.14401		Kottagudem						
+47698874060	village	17.60905	81.27080		Kottagudem			Q15691135	te:ఎస్.కొత్తగూడెం		
+21934110392	village	17.45562	81.56989		Kottanapalli						
+21934110180	village	17.47278	81.76150		Kottapakalu			Q12994396	te:కొత్తపాకలు (రంపచోడవరం)		
+31177548276	village	17.41256	81.63900		Kottapalle						
+31226914036	village	17.82402	81.55130		Kottapalle			Q15693450	te:కొత్తపల్లి (చింతూరు మండలం)		
+19106623592	village	17.00053	81.30896		Kottapalli			Q12997941	te:జి.కొత్తపల్లి		
+22513705708	village	17.29208	81.89486		Kottapalli			Q12994354	te:కొత్తపల్లి (గోకవరం మండలం)		
+31010474636	village	17.66466	81.37988		Kottapeta			Q12994423	te:కొత్తపేట (వరరామచంద్రపురం)		
+31083697732	village	17.88949	81.97287		Kottapākalu	Kottapakalu	Kothapakalu	Q12994390	te:కొత్తపాకలు (వై.రామవరం)		
+45565478524	village	17.47435	81.28623		Kotthuru			Q15695185	te:కోటూరు (వేలేరుపాడు)		
+49234118328	village	17.51558	81.30214		Kotthuru						
+31043865680	village	17.83641	81.01495		Kottur						
+21870416480	village	17.00993	81.20711		Kotturu						
+21934110348	village	17.32094	81.25597		Kotturu						
+21934110436	village	17.32362	81.61705		Kotturu						
+22513705732	village	17.27137	81.84043		Kotturu						
+46944999564	village	17.58846	81.07923		Kotturu						
+31180307460	village	17.30091	81.77419		Kottīdi	Kottidi					
+30984125028	village	17.50191	81.37456		Kotārugommu	Kotarugommu		Q12994253	te:కొట్టారుగొమ్ము		
+21480823428	village	17.19566	81.46943		Kovvada			Q12994670			
+19117411720	village	17.17896	81.53360		Kovvurupadu			Q12994676	te:కొవ్వూరుపాడు		
+22529560448	village	17.24331	81.31684		Koya Ankampalem						
+23594565120	village	17.37920	81.16439		Koya Gumpu						
+24004760188	village	17.76290	81.02851		Koya Narsapuram						
+19117411816	village	17.18187	81.36754		Koya Rajamandri			Q15695842	te:కోయరాజమండ్రి		
+23594565068	village	17.43425	81.16306		Koya Rangapuram						
+48035606256	village	17.69516	81.03158		Koyagudem						
+21958373608	village	17.32418	81.70463		Koyala Vīrāvaram	Koyala Viravaram					
+12343856288	village	17.46717	81.19995		Koyamadaram			Q15695836	te:కోయమాదారం		
+12343857396	village	17.48252	81.38173		Koyda			Q15695895	te:కోయిద		
+21934110308	village	17.49282	81.61109		Koyyalagūdem	Koyyalagudem		Q12994594	te:కొయ్యలగూడెం (రంపచోడవరం)		
+9632462504	village	17.12932	81.43031		Koyyalgudem			Q3766916			
+31231325484	village	17.57952	81.89784		Koṭa	Kota		Q12994698	te:కోట (వై.రామవరం)		
+19106623572	village	17.01231	81.52864		Krishnampalem			Q126196984			
+21529838172	village	17.10494	81.40305		Krishnampalem						
+19115503740	village	17.13539	81.07988		Krishnapuram			Q12993889	te:కృష్ణాపురం (టి.నరసాపురం)		
+19123218008	village	17.23445	81.63843		Krishnarayudupeta						
+21529838164	village	17.02013	81.42022		Krishnayagudem						
+22513705756	village	17.26432	81.85805		Krishnun Palem						
+47548265912	village	17.27169	81.84541		Krishnunipalem			Q12993904			
+52545761652	village	17.87635	81.58305		Krushnanagar						
+45564628844	village	17.61558	81.17415		Kudalipadu			Q12993643	te:కుదలిపాడు		
+23594564972	village	17.47933	81.12616		Kudumulapadu						
+52362916080	village	17.55703	81.17018		Kukunoor			Q3428185			
+19106692840	village	17.06652	81.70593		Kumaradevam			Q6443529	te:కుమారదేవం		
+21479789468	village	17.23223	81.35623		Kummarikunta						
+47698873888	village	17.74217	81.36395		Kummuru			Q15692771			
+52545761604	village	17.98936	81.63024		Kunanpali						
+52545764792	village	17.99424	81.58977		Kunanpali						
+22513705900	village	17.15590	81.75993		Kunavaram			Q12993825	te:కూనవరం (సీతానగరం)		
+27801719816	village	17.57540	81.25335		Kunavaram			Q3428312			
+52545763996	village	17.92942	81.48214		Kundanpali						
+30989939224	village	17.66901	81.40814		Kundulūrupādu	Kunduluru		Q12993590	te:కుందులూరు		
+21934108836	village	17.56903	81.66038		Kundāda	Kundada		Q12993584	te:కుందడ		
+30989939220	village	17.67769	81.39600		Kunjagūdem	Kunjagudem		Q15692588	te:కుంజవారి గూడెం		
+21934110088	village	17.45482	81.80241		Kunjavidhi			Q12993564	te:కుంజంవీధి		
+19129930296	village	17.26889	81.52603		Kunkala						
+31193725376	village	17.70582	81.84073		Kunkumamidi	Kumkamamidi	Kumkamāmidi	Q15692580	te:కుంకుమామిడి		
+47801985764	village	17.49234	81.94936		Kuramgondi			Q12993714			
+21480823440	village	17.19703	81.42527		Kurram Kandappa Gudem						
+52545763976	village	17.83887	81.57572		Kursanpalli						
+47698862228	village	17.72637	81.24520		Kurumakotla						
+47679677664	village	17.65394	81.04605		Kusumanapalle			Q12993794			
+21958373444	village	17.42426	81.89991		Kusumari			Q12993791	te:కుసుమరై		
+52545761588	village	17.91950	81.64693		Kusumput						
+21934110360	village	17.36209	81.67602		Kutakarayi	Kulkarayi	Kulkarāyi	Q15692684	te:కుదకరాయి		
+21934108648	village	17.66080	81.71882		Kutravāda	Kutravada		Q12993631	te:కుట్రవాడ		
+31203752876	village	17.77124	81.77503		Kutravādalanka	Kutravadalanka					
+48180474992	village	17.69485	81.29674		Kuturu			Q15692663	te:కుటూరు		
+47680776016	village	17.70443	81.30932		Kuturugattu			Q15692664	te:కుటూరుగట్టు		
+31030334544	village	17.77878	81.39651		Kuyigūru	Kuyiguru		Q15692778	te:కుయుగూరు		
+31237139240	village	17.79746	81.85111		Kānivāda	Kanivada		Q15691736	te:కనివాడ		
+31010474640	village	17.65598	81.39235		Kārampandadugūdem	Karampandadugudem					
+31193952836	village	17.63292	81.73587		Kūdūru	Kuduru		Q12993654	te:కుదురు		
+30985953508	village	17.56403	81.29486		Labadagūdem	Labadagudem					
+23106866968	village	17.32031	81.04953		Lachapuram						
+46943016576	village	17.54218	81.23880		Lachchigudem						
+24004760168	village	17.79331	81.00499		Lachigudem						
+47698862208	village	17.78582	81.25922		Lachigudem			Q13008730	te:లచ్చిగూడెం (చింతూరు)		
+52545763960	village	17.99051	81.55532		Lachipeta						
+52545766148	village	17.86004	81.43465		Lachipuram						
+21958373476	village	17.41791	81.83141		Laddipalem						
+19106697312	village	17.06302	81.29252		Lakkavaram			Q16316504	te:లక్కవరం (జంగారెడ్డిగూడెం)		
+31030293852	village	17.74147	81.51094		Lakkavaram			Q16316499	te:లక్కవరం (చింతూరు)		
+22513686012	village	17.40674	81.93326		Lakkonda			Q16316573	te:లక్కొండ		
+22513686016	village	17.42539	81.93108		Lakkonda						
+19123118952	village	17.20750	81.51275		Lakshminarayana Devipeta			Q13008629	te:లక్ష్మినారాయణ దేవిపేట		
+46944999900	village	17.58360	81.03907		Lakshmipalem						
+19106646680	village	17.02069	81.31030		Lakshmipuram						
+19117199856	village	17.15510	81.17038		Lakshmipuram						
+21806273492	village	17.00904	81.57744		Lakshmipuram			Q13008625	te:లక్ష్మిపురం (దేవరపల్లి)		
+21958373544	village	17.33729	81.74405		Lakshmipuram			Q13008675			
+21958373732	village	17.19760	81.48628		Lakshmipuram			Q16316818			
+47801985704	village	17.52665	81.95239		Lakshmipuram			Q13008661	te:లక్ష్మీపురం (గంగవరం)		
+48180476100	village	17.73865	81.40713		Lakshmipuram			Q13008668	te:లక్ష్మీపురం (చింతూరు)		
+21480823404	village	17.17228	81.33533		Lakshmudu Gudem			Q13008703	te:లక్ష్ముడుగూడెం		
+6960443560	village	17.03018	81.81352		Lalachervu						
+21934110192	village	17.44708	81.74529		Lanjivāda	Lanjivada	Gandhinagaram				
+22123410800	village	17.19702	81.05890		Lankalapalle						
+21479789476	village	17.23427	81.37206		Lankalapalli						
+21934110328	village	17.29100	81.18023		Lankalapalli						
+19130008512	village	17.30373	81.35567		Lankapakala						
+21934110288	village	17.49090	81.63998		Lankapākalu	Lankapakalu	Lankapakal	Q16316390	te:లంకపాకలు (రంపచోడవరం)		
+52545763992	village	17.84976	81.44388		Laxmanguda						
+24004760204	village	17.72365	81.05389		Laxmipuram			Q13008680	te:లక్ష్మీపురం (ఎటపాక మండలం)		
+52546479252	village	17.96644	81.37367		Lendra						
+48035605752	village	17.71141	81.03196		Lingalapalle			Q16344974	te:లింగాలపల్లె		
+52546412652	village	17.81725	81.05399		Linganpalli						
+47698873904	village	17.71742	81.33773		Lingapuram			Q16317375	te:లింగాపురం (కూనవరం మండలం)		
+31241586260	village	17.81950	81.90589		Lingavaram			Q13008841	te:లింగవరం (వై.రామవరం)		
+19130094896	village	17.34462	81.65612		Lingāvaram	Lingavaram		Q13008838	te:లింగవరం (దేవీపట్నం)		
+22506451244	village	17.29437	81.96277		Loddipalem			Q16317910	te:లొద్దిపాలెం		
+21958373580	village	17.28905	81.78334		Lotupālem	Lotupalem		Q13008976	te:లోతుపాలెం		
+22513686080	village	17.33047	81.93189		Low Jeva						
+52545760940	village	17.96218	81.60105		Lugel						
+49257145952	village	17.88382	81.75528		MCD Nagar						
+52545761140	village	17.99327	81.69617		MPV 36						
+52545764916	village	17.98336	81.67913		MPV 41						
+52545761748	village	17.96982	81.65293		MPV 42						
+52545760532	village	17.93877	81.58608		MPV 46						
+52545760932	village	17.95396	81.62415		MPV 53						
+52545763912	village	17.87640	81.53066		MPV 55						
+52545763908	village	17.87200	81.50341		MPV 57						
+52545764804	village	17.95699	81.50274		MPV 79						
+52545762856	village	17.92267	81.56892		MPV 81						
+52545761072	village	17.90487	81.60446		MPV 83						
+52545761492	village	17.91042	81.60700		MPV 83						
+52545766152	village	17.93624	81.57504		MV 114						
+52545761032	village	17.86174	81.53201		MV 131						
+52545761556	village	17.99762	81.67793		MV 72						
+52545764924	village	17.95742	81.68139		MV 75						
+52545765220	village	17.98879	81.58587		MV 76						
+28585734492	village	17.98577	81.57949		MV 79						
+52545761632	village	17.97031	81.58603		MV 80						
+52545761848	village	17.94024	81.58478		MV 80						
+52545760500	village	17.88969	81.54581		MV 88						
+52545761636	village	17.99574	81.65389		MV 96						
+52545765308	village	17.98350	81.60415		MV 96						
+52545765688	village	17.97958	81.51550		MV99						
+31203752872	village	17.75219	81.78505		Machchelavādapadu	Machchelavadapadu					
+19123120296	village	17.19243	81.16829		Madakamvarigudem			Q16342916			
+21480823368	village	17.22226	81.29782		Madanapalli						
+30985669844	village	17.55366	81.30331		Maddalagūdem	Maddalagudem					
+46944872688	village	17.51885	81.22281		Maddigatla						
+46944872720	village	17.52137	81.22692		Maddigatla						
+47698873960	village	17.73690	81.20620		Maddigudem			Q13005428	te:మద్దిగూడెం		
+23106866952	village	17.29559	81.06346		Maddikonda						
+21934110368	village	17.37476	81.69318		Maddirathigudem		Maddiratigudem	Q13005441			
+21934108632	village	17.59035	81.76772		Maddiveedu		Muddividu;Maddividu	Q13005442	te:మద్దివీడు		
+23594564976	village	17.46108	81.05915		Maddulamada						
+30936042272	village	17.59388	81.60398		Madduluru		P.Madduluru	Q16343008			
+31207960068	village	17.60640	81.71793		Madduluru		Y.Maddulur;Modduluru	Q57492167	te:మద్దులూరు-2 (మారేడుమిల్లి)		
+21934110424	village	17.34245	81.60377		Madhapuram						
+47698873980	village	17.71970	81.07544		Madhavaraopeta			Q13006127	te:మాధవరావుపేట		
+21806273528	village	17.09800	81.81385		Madhurapudi			Q16894456			
+31194128480	village	17.58153	81.77664		Madhuvītipādu	Madhuvitipadu					
+19115317568	village	17.10125	81.16825		Madhyannapuvarigudem						
+21934110112	village	17.50418	81.81577		Madicherla			Q13005401	te:మదిచెర్ల		
+31177369976	village	17.34922	81.62299		Madupalle						
+19130181512	village	17.35487	81.61697		Madupalli						
+21870419696	village	17.19527	81.41063		Mahadevapuram			Q16343416			
+52545761644	village	17.95241	81.55864		Maharajpalli						
+19117199812	village	17.15157	81.26281		Maisanagudem			Q13007014	te:మైసనగూడెం (జంగారెడ్డిగూడెం)		
+19117199928	village	17.16426	81.09117		Makkinavarigudem			Q18127717			
+19106692856	village	17.06392	81.66378		Malakapalli			Q16343235	te:మలకపల్లె		
+21958373452	village	17.44674	81.84233		Malapadu						
+21958373480	village	17.42868	81.83912		Malapadu						
+52545765380	village	17.87026	81.54874		Malavaram						
+23106866972	village	17.31387	81.05058		Malkaram						
+23594565128	village	17.34090	81.17362		Mallaigudem						
+48035606944	village	17.85107	81.16169		Mallampeta			Q13005743	te:మల్లంపేట (చింతూరు)		
+31196777116	village	17.69143	81.67075		Mallapalle						
+22506451240	village	17.30190	81.98530		Mallavaram			Q16343296	te:మల్లవరం (గోకవరం మండలం)		
+31194128472	village	17.55241	81.75881		Mallavaram			Q13005761	te:మల్లవరం (మారేడుమిల్లి మండలం)		
+45565478536	village	17.49257	81.23686		Mallavaram						
+22513705836	village	17.15447	81.99317		Mallepalli			Q6744101	te:మల్లేపల్లి (గండేపల్లి)		
+45564627540	village	17.68795	81.33825		Mallethota			Q13005839	te:మల్లెతోట		
+47679677668	village	17.65650	81.05293		Mallipuram						
+22506451276	village	17.23157	81.97413		Mallisala			Q16343342	te:మల్లిసాల		
+19106697332	village	17.05802	81.23712		Mallukunta						
+19129930288	village	17.27500	81.63586		Mamidigandi						
+47698862248	village	17.70916	81.26041		Mamidigandi						
+47698873884	village	17.74748	81.35762		Mamidigudem						
+21934110324	village	17.43976	81.59742		Mamidivalasa			Q16316126			
+52546479228	village	17.92548	81.07657		Mamirguda						
+47971573264	village	17.19498	81.41065		Manadevapuram						
+21480823392	village	17.19955	81.35308		Manchalavari Gudem						
+23106866864	village	17.23962	81.00678		Mandalapalli						
+52546479176	village	17.81701	81.32588		Mangalguda						
+21934108488	village	17.62507	81.91131		Mangalpūdi	Mangalpudi	Mongalapudi;Munagalapudi	Q13006642	te:మునగలపూడి		
+22517025600	village	17.96545	81.89916		Mangampadu		Mangampādu	Q16894583			
+19117199744	village	17.16252	81.44921		Mangapatidevipeta			Q13005114	te:మంగపతిదేవిపేట		
+21529838168	village	17.05442	81.35892		Mangapodderipalem						
+21479789480	village	17.25012	81.37256		Mangayya Palem			Q16342700	te:మంగయ్య పాలెం		
+52545761340	village	17.95776	81.70479		Mangipalli						
+19117199844	village	17.15124	81.21818		Mangisettigudem						
+21870416468	village	17.01951	81.17727		Mankenapalle			Q16342688			
+45573122504	village	17.52737	81.92790		Manoharapuram			Q13007168	te:మోహనపురం		
+19123217996	village	17.23371	81.53153		Manugopalli						
+19130339124	village	17.37010	81.61070		Manuturu	Manturu	Mantūru	Q13005181	te:మంటూరు		
+52546479172	village	17.79449	81.03507		Maraiguda						
+23594564748	village	17.22300	81.03715		Marappagudem						
+24004760180	village	17.78774	81.03025		Marayagudem						
+46944999164	village	17.56381	81.13085		Maredubaka			Q57148216	te:మారేడుమాక (కుక్కునూరు)		
+29979996740	village	17.59890	81.71210		Maredumilli		Māredumilli	Q6758767			
+52545680376	village	17.92195	81.68309		Mariguda						
+19117199804	village	17.16260	81.30002		Marlagudem			Q16343227			
+31227470132	village	17.97774	81.92490		Marriguda		Marrigūdem;Marrigudem	Q13005629	te:మర్రిగూడ (వై.రామవరం)		
+19123120376	village	17.19831	81.06529		Marrigudem						
+21870419700	village	17.17450	81.38664		Marrigudem						
+22517025608	village	17.99188	81.95268		Marrigudem						
+23594565024	village	17.37395	81.07593		Marrigudem						
+45564628320	village	17.59061	81.21547		Marrigudem			Q16343192	te:మర్రిగూడెం		
+47698874028	village	17.58524	81.19877		Marrigudem Colony						
+47801985744	village	17.48137	81.90069		Marripalem			Q16343208	te:మర్రిపాలెం (గంగవరం)		
+21934110096	village	17.45893	81.80306		Marrivada			Q13005662	te:మర్రివాడ (రంపచోడవరం)		
+22947805992	village	17.77298	81.92970		Mattam Bhimavaram			Q13005328			
+55780888476	village	17.45738	81.19198		Medapalle						
+52546479204	village	17.88023	81.18615		Mehta						
+23594565080	village	17.42787	81.15061		Mekala Banda						
+22506451256	village	17.25554	81.95658		Mekata Gandi						
+19123119152	village	17.21216	81.42574		Merakagudem			Q16343734			
+52546479232	village	17.90086	81.41452		Metaguda F						
+47698873920	village	17.67542	81.19815		Metta Ramavaram			Q13006851			
+19117411784	village	17.18610	81.37694		Mettagudem						
+21934110408	village	17.44871	81.54235		Mettagudem						
+47801985760	village	17.49435	81.96487		Mettalapalem						
+19129930292	village	17.29359	81.59897		Mettappakota						
+19130181508	village	17.34834	81.62744		Mettavidi						
+52546479072	village	17.96569	81.06011		Milampalli						
+19106623568	village	17.00647	81.65936		Miranagaram						
+21806273544	village	17.09787	81.77171		Mirthipadu			Q16317052	te:మిర్తిపాడు		
+47801985720	village	17.50300	81.96224		Mittalapalem			Q16343484	te:మిట్లపాలెం		
+30966655460	village	17.72809	81.49857		Mittavada			Q16316833			
+21529838144	village	17.01214	81.27425		Moddulagudem						
+23106866748	village	17.27834	81.08350		Moddulagudem						
+46944873412	village	17.54611	81.19697		Moddulagudem						
+48180478464	village	17.37849	81.37502		Modula						
+52546412636	village	17.97755	81.45148		Molaguda						
+22506451236	village	17.32651	81.99008		Molleru			Q16343930	te:మొల్లేరు		
+21934108844	village	17.55539	81.66286		Mollisala						
+19123375636	village	17.24822	81.57646		Morampalle						
+45564629364	village	17.62848	81.12058		Morumuru			Q16343544	te:మురుమూరు		
+52546479960	village	17.95728	81.11950		Mosalmadagu						
+31226177568	village	17.83005	81.63228		Mothugudem	Motugudem		Q16343968	en:Mothugudem		
+45704569556	village	17.83206	81.40144		Motu						
+52545763876	village	17.82725	81.40427		Motu Ramgada						
+31203852380	village	17.76105	81.77961		Muchilivada			Q13006520	te:ముచిలివాడ		
+19117411732	village	17.18556	81.46609		Muddappagudem			Q13006606			
+31242543440	village	17.63888	81.98485		Mugalvāda	Mugalvada					
+21806273500	village	17.14721	81.70663		Muggulla			Q16343507	te:ముగ్గళ్ళ		
+52545763768	village	17.85953	81.48554		Mukampalli						
+52545765684	village	17.81762	81.49995		Mukumpali						
+21806273644	village	17.05940	81.97477		Mukundavaram			Q13006452	te:ముకుందవరం		
+30989939192	village	17.71439	81.38247		Mukunūru	Mukunuru		Q13006473	te:ముక్కునూరు		
+52546412784	village	17.94324	81.33653		Mukuttong						
+21934110220	village	17.40666	81.70603		Mulagalagūdem	Mulagalagudem		Q13006728	te:ములగలగూడెం		
+19123120260	village	17.19183	81.23060		Mulagalampalle			Q13006748	te:ములుగులంపల్లె		
+19130094988	village	17.34235	81.58603		Mulagulagudem						
+19115315124	village	17.09216	81.74365		Mulakalanka			Q16343553	te:ములకల్లంక		
+30989939216	village	17.67805	81.37222		Mulakanapalle			Q13006713	te:ములకనపల్లి (వరరామచంద్రపురం)		
+30984104236	village	17.50536	81.36413		Mulakapalle			Q16343574	te:ముల్కపల్లి		
+52546412528	village	17.92218	81.43276		Mulakisoli						
+31231948688	village	17.53573	81.88377		Mulasalapālem	Mulasalapalem		Q13006737	te:ములసలపాలెం		
+47680775988	village	17.68173	81.29720		Mulluru			Q16343582	te:ముల్లూరు		
+22513705916	village	17.15958	81.79102		Munagala			Q16318039	te:మునగాల (కోరుకొండ)		
+21806273508	village	17.12172	81.72565		Munikudai			Q16343526	te:మునికూడలి		
+19130008508	village	17.29979	81.45269		Munjaluru			Q13006434	te:ముంజులూరు (బుట్టాయగూడెం)		
+21934108848	village	17.54241	81.66340		Munjumāmidi	Munjumamidi	Munjamamidi	Q13006428	te:ముంజమామిడి		
+31203347420	village	17.78505	81.85460		Muntamāmidi	Muntamamidi	Munthamamidi	Q13006446	te:ముంతమామిడి (మారేడుమిల్లి)		
+19123120180	village	17.22255	81.31960		Muppinavari Gudem						
+52545764788	village	17.88090	81.44848		Muraliguda						
+6743062784	village	17.12605	81.92943		Murari			Q16343540	te:మురారి (గండేపల్లి)		
+31043865636	village	17.82320	81.33200		Murliguda						
+21958373600	village	17.28596	81.76668		Musulli Kuni	Musullakunta					
+21934108840	village	17.57223	81.67144		Musuru	Mosuru	Mosūru	Q13006791	te:ముసురు (గ్రామం)		
+21958373492	village	17.37614	81.76001		Musurumilli			Q13006790			
+22517025536	village	17.88476	81.89460		Mutalapadu						
+31250784416	village	17.64239	81.98427		Muvvalavada			Q13006765	te:మువ్వలవాడ		
+52545765304	village	17.85710	81.46026		Mv 128						
+21958373624	village	17.31685	81.70593		Mālapalle	Malapalle	Malapalli				
+19130094956	village	17.33774	81.61714		Mūlapādu	Mulapadu	Malapadu				
+45564629704	village	17.62968	81.03659		NTR Colony						
+52064057532	village	17.43507	81.79373		Nadavidhi						
+23594565000	village	17.39474	81.03773		Nadimi Reddigudem						
+46944764516	village	17.52289	81.26724		Nadimigommu						
+19123495892	village	17.25208	81.37589		Naga Palem			Q13000816	te:నాగంపాలెం (బుట్టాయగూడెం)		
+19115317396	village	17.09051	81.30486		Nagulagudem						
+22529560444	village	17.25625	81.29141		Nagulagudem						
+46943016668	village	17.52121	81.25127		Nagulagudem						
+21958373644	village	17.29204	81.69607		Nagulapalli	Nagallapalle	Nāgallapalle				
+21958373656	village	17.21793	81.74606		Nagumpalli			Q13000812	te:నాగంపల్లి (సీతానగరం)		
+31242508500	village	17.66851	81.99074		Nakkarātipālem	Nakkaratipalem	Nakkarathipalem	Q13000465	te:నక్కరాతిపాలెం		
+23594564960	village	17.28993	81.12572		Nalla Badu						
+21806273648	village	17.09146	81.99835		Nallacheruvu						
+22513705908	village	17.18351	81.75373		Nallagonda			Q13000713	te:నల్లగొండ (సీతానగరం)		
+21529838140	village	17.00060	81.24177		Nallagopulavari Gudem						
+46943148536	village	17.53314	81.17088		Nallagunta						
+47698874004	village	17.65410	81.08953		Nallagunta			Q15705183	te:నల్లకుంట		
+21958373448	village	17.43853	81.88316		Nallakonda			Q13000710	te:నల్లగొండ (రంపచోడవరం)		
+23106866992	village	17.28451	81.02111		Nallakunta						
+19106623552	village	17.01218	81.69758		Nandamuru			Q15704907	te:నందమూరు (కొవ్వూరు మండలం)		
+21480823464	village	17.21525	81.36608		Nandapuram						
+45564629536	village	17.63989	81.11089		Nandigama			Q15704934	te:నందిగామ (ఎటపాక మండలం)		
+45564629424	village	17.63901	81.11443		Nandigamapadu						
+19117199732	village	17.15935	81.50046		Nandigudem			Q13000436			
+23594564984	village	17.45523	81.12886		Nandipadu						
+22513705888	village	17.12292	81.86334		Nandrada			Q15704908	te:నందరాడ		
+48035606876	village	17.83041	81.16814		Narakonda			Q13000546	te:నరకొండ		
+23106866756	village	17.26164	81.08342		Naramvarigudem						
+23106866740	village	17.25007	81.08205		Naramvarigudem Colony						
+23594565052	village	17.38389	81.05809		Naramwari Gumpu						
+21529838180	village	17.12456	81.33546		Narasannapalem						
+21958373748	village	17.18945	81.54759		Narasannapalem						
+22513705864	village	17.17163	81.85850		Narasapuram			Q13000565	te:నరసాపురం (కోరుకొండ)		
+47679677556	village	17.67025	81.02161		Narasingapeta			Q15705102	te:నరసింగపేట (ఎటపాక మండలం)		
+45564628608	village	17.60459	81.18579		Narasingipeta						
+21958373508	village	17.34335	81.81977		Narasāpuram	Narasapuram		Q13000559	te:నరసపురం (రంపచోడవరం)		
+31213465424	village	17.53723	81.86782		Narasāpuram	Narasapuram		Q13000638	te:నర్సాపురం (మారేడుమిల్లి)		
+23594565084	village	17.38678	81.15796		Narayana Puram						
+19106646700	village	17.03862	81.22944		Narayanapuram						
+45704529844	village	17.57210	81.30094		Narayanapuram						
+48035606684	village	17.79342	81.30307		Narayanapuram			Q13001016	te:నారాయణపురం (చింతూరు మండలం)		
+21806273568	village	17.09633	81.88137		Narendrapuram			Q6965808			
+46944764576	village	17.49614	81.29205		Narlavaram			Q13001073	te:నార్లవరం		
+45564625528	village	17.76475	81.34681		Narsimhapuram			Q15705158			
+30989939196	village	17.70508	81.39450		Narsingapeta			Q57146429			
+19106646752	village	17.03517	81.04087		Narsingapuram						
+31043865628	village	17.83315	81.15949		Narsingpeta						
+31178103196	village	17.29590	81.67614		Narvilanka						
+52546412708	village	17.99736	81.44949		Nayapara						
+21958373664	village	17.23077	81.73506		Nayudupeta						
+21480823452	village	17.20582	81.37719		Nekkavarikunta			Q16344536	te:రామన్నపాలెం (బుట్టాయగూడెం)		
+48035607668	village	17.83248	81.59511		Nelakota			Q15705848	te:నెలకోట (చింతూరు)		
+56674841256	village	17.24622	81.73184		Nelakota						
+982568148	village	17.65930	81.00303		Nellipaka			Q13001344			
+22513686060	village	17.33288	81.92918		Nellipudi			Q13001346	te:నెల్లిపూడి (గంగవరం)		
+30966327916	village	17.66855	81.64491		Nellūru	Nelluru	Nellore	Q15705875	te:నెల్లూరు (మారేడుమిల్లి)		
+23106866880	village	17.26273	81.01493		Nemalipeta						
+46944873164	village	17.53911	81.20036		Nemilipeta						
+21806273532	village	17.08662	81.83728		Nidigatla			Q13001120	te:నిడిగట్ల		
+52545762880	village	17.83959	81.59248		Nilakota						
+52546479220	village	17.89094	81.31943		Nilamadagu						
+19106646684	village	17.02164	81.30095		Nimmala Gudem			Q15705646	te:నిమ్మలగూడెం (జంగారెడ్డిగూడెం)		
+19123225772	village	17.22740	81.37652		Nimmala Gudem			Q15705647	te:నిమ్మలగూడెం (బుట్టాయగూడెం)		
+21480823332	village	17.20721	81.25437		Nimmala Gudem						
+19129952740	village	17.29537	81.35775		Nimmalapadu						
+47816965968	village	17.50611	81.88628		Nimmalapalem			Q13001167	te:నిమ్మలపాలెం (రంపచోడవరం)		
+52545760540	village	17.98615	81.71337		Nuaguda2						
+47801985716	village	17.51462	81.94908		Nugumamidi			Q15705766	te:నువ్వుమామిడి		
+21934108568	village	17.70152	81.91540		Nulakamaddi		Nulakamamidi;Nukalamoddi	Q13001261	te:నులకమామిడి		
+52546412792	village	17.88996	81.24101		Nulkatong						
+21958373560	village	17.35891	81.76478		Nunipalli	Nunipalle	Nūnipalle	Q15705697	te:నీనెపల్లి		
+31256231332	village	17.55229	81.87326		Nuvvugantipalem		Nuvvugandipalem	Q15705765	te:నువ్వుగంటిపాలెం		
+31084121844	village	17.88456	81.89586		Nāgalova	Nagalova		Q15705340	te:నాగలోవ		
+31231892528	village	17.53514	81.91537		Nīlāram	Nilaram		Q15705736			
+31196846740	village	17.71847	81.72238		Nūkaletivāda	Nukaletivada		Q13001272	te:నూకలేటివాడ		
+21934110152	village	17.52272	81.75826		Nūrupūdi	Nurupudi		Q13001259	te:నురుపూడి		
+30988929620	village	17.59937	81.32489		Nūtigūdem	Nutigudem		Q13001283	te:నూతిగూడెం		
+30928923976	village	17.47524	81.60721		Oddacheruvu Bokka						
+47586972824	village	17.86933	81.71406		Odia Camp						
+31044732432	village	17.97875	81.47095		Odinguda						
+19130181456	village	17.34530	81.45849		Orlaka						
+22513705712	village	17.30062	81.85219		Ozubanda			Q15691400	te:ఓజుబండ		
+21806273552	village	17.06740	81.80371		P Kolamuru		Kolamuru	Q16893577	te:కొలమూరు		
+31242543448	village	17.65881	81.94820		P. Yerragonda		Erragondi;P.Yarragonda	Q16317950	te:పీ. యెర్రగొండ		
+46944764596	village	17.48340	81.27588		Padamatimetta						
+52545761672	village	17.94254	81.63213		Padampur						
+21480823388	village	17.21627	81.35229		Padmavari Gudem						
+47698874040	village	17.60345	81.22441		Paidagudem			Q13003012	te:పైదిగూడెం		
+19130008496	village	17.29764	81.65504		Paidipaka			Q13003002	te:పైడిపాక		
+21934108532	village	17.68126	81.94663		Paidiputta		Padiputta	Q16340113	te:పైడిపుట్ట		
+47801985768	village	17.48107	81.97676		Paidiputtapadu			Q16340117	te:పైడిపుట్టపాడు		
+23594565044	village	17.39500	81.07936		Pakala Gudem						
+22123410832	village	17.14111	81.12692		Pakalagudem						
+47679677552	village	17.67761	81.03640		Pakaluru						
+21806273560	village	17.07493	81.83839		Palacherla			Q16317116			
+19117412032	village	17.18142	81.11761		Palacherla Rajavaram			Q16896352			
+22517025596	village	17.97979	81.93094		Palagadda						
+48035606872	village	17.81890	81.14792		Palagodem						
+47698873944	village	17.66840	81.20363		Palagudem			Q16315599	te:పలగూడెం		
+49229143028	village	17.79234	81.36224		Palagudem						
+21480823340	village	17.22080	81.23028		Palakala Gudem						
+19123225768	village	17.22961	81.38525		Palakunta						
+19123225956	village	17.22727	81.27105		Palakunta						
+21806273608	village	17.05985	81.93640		Pallakadiyam						
+19130930672	village	17.38425	81.57873		Pallapuru						
+31203347432	village	17.81632	81.78886		Pamulamamidi			Q16316830	te:పాములమామిడి		
+19117411964	village	17.17687	81.22780		Pamulavari Gudem						
+31242543444	village	17.64816	81.97444		Panasalapālem	Panasalapalem		Q15706309	te:పనసలపాలెం		
+21934108716	village	17.83323	81.85069		Panasalova		Panasalovala	Q13001647	te:పనసలోవ		
+47679677660	village	17.65381	81.03647		Pandevarugudem						
+47680776012	village	17.61274	81.25356		Pandirajupalle			Q13001502			
+21934108856	village	17.43109	81.80819		Pandirimamidi			Q15706110	te:పందిరిమామిడి (రంపచోడవరం మండలం)		
+46326215328	village	17.63780	81.75765		Pandirimamidi Kota			Q13001505	te:పందిరిమామిడికోట		
+45573122352	village	17.43434	81.79901		Pandiriveedhi						
+22513686000	village	17.41192	81.93098		Pandrapottipalem			Q13001515			
+19130008624	village	17.30100	81.29253		Pandrimamidi Gudem						
+19123119100	village	17.20411	81.43048		Pandugudem			Q13001483			
+23594565136	village	17.33118	81.18841		Panduvarigudem						
+19106623564	village	17.01690	81.65095		Pangidi						
+19106697308	village	17.06327	81.33256		Pangidigudem						
+22529560424	village	17.13002	81.02935		Pantangulagudem						
+22529560436	village	17.25302	81.20935		Papidigudem						
+21958373632	village	17.30008	81.69420		Paragasānipādu	Paragasanipadu	Paragasanipudi				
+31230762880	village	17.84667	81.89595		Parisivalsa						
+31242543460	village	17.67971	81.94520		Pasaruginne		Pasaruginni	Q13001847	te:పసరుగిన్నె		
+32155929144	village	17.83014	81.38368		Pasugadda Kunta						
+22513686064	village	17.31504	81.91843		Pata Ramavaram			Q13001954	te:పాతరామవరం		
+19117412080	village	17.18853	81.07459		Pata Tigalapalle						
+21806275044	village	17.00738	81.95996		Pata Virampalem		Virampalem	Q13009677	te:వీరంపాలెం (రంగంపేట)		
+19106623588	village	17.01839	81.38839		Patareddipalem						
+9596821752	village	17.54210	81.19259		Patavuru						
+52546412632	village	17.90674	81.37934		Patelpara						
+23594564760	village	17.22898	81.04804		Patha Cheepuru Gudem						
+46944873448	village	17.53145	81.18876		Patha Koyagudem						
+49206991696	village	17.49964	81.14189		Patha Lankalapalli ( Lankampalli )						
+23594565032	village	17.37965	81.09612		Patha Mamillavari Gudem						
+23594565004	village	17.39896	81.03767		Patha Reddigudem						
+46944764608	village	17.48498	81.21868		Patha Reddigudem						
+22517025560	village	17.88724	81.98381		Pathakota	Pata Kota	Pāta Kota;Patakota	Q16316436	te:పాతకోట (వై.రామవరం)		
+24004760200	village	17.77309	81.03800		Pathipaka						
+19117411844	village	17.19139	81.28038		Pattennapalem			Q13001559	te:పట్టెన్నపాలెం		
+17179912804	village	17.21769	81.63509		Pattiseema			Q25566956			
+48035606280	village	17.71449	81.05423		Pattucheera			Q13001556	te:పట్టుచీర (ఎటపాక మండలం)		
+21479789508	village	17.28192	81.33053		Pedajarpudi						
+21480823468	village	17.22118	81.36076		Pedakapavaram						
+52546479632	village	17.89438	81.38081		Pedakisoli						
+31213499208	village	17.50062	81.69901		Pedamallupadu		Pedamallapadu				
+31256231336	village	17.59420	81.90505		Pedavulempadu						
+45558180176	village	17.45970	81.95081		Pedda Addapalli			Q16339631	te:పెద అద్దపల్లి		
+47698873972	village	17.72850	81.09620		Pedda Bandirevu		Bandirevu	Q16315119	te:బండిరేవు		
+21934110232	village	17.40416	81.75711		Pedda Barangi			Q16339671	te:పెద బరంగి		
+22513705744	village	17.27361	81.82484		Pedda Bhimapalli			Q13002577			
+31010474652	village	17.70073	81.43257		Pedda Chintanapalle			Q13002717	te:పెద్ద సీతన్నపల్లి		
+22513686040	village	17.36725	81.92882		Pedda Garlapadu			Q13002605	te:పెదగార్లపాడు (గంగవరం మండలం)		
+982563252	village	17.45972	81.73384		Pedda Geddāda	Pedda Geddada	Geddada	Q16309243	te:పెదగెద్దాడ		
+21958373648	village	17.22154	81.70962		Pedda Kondepudi						
+21958373456	village	17.44629	81.85473		Pedda Korumilli			Q12994860	te:కోరుమిల్లి (రంపచోడవరం)		
+31032354780	village	17.82635	81.45508		Pedda Madugūru	Pedda Maduguru		Q13005351	te:మడుగూర్		
+30985985004	village	17.59702	81.34410		Pedda Mattapalle			Q16313697	te:పెద్దమట్టపల్లి		
+47801985728	village	17.51996	81.98395		Pedda Munakanagadda			Q16339708	te:పెదమునకనగెద్ద		
+31193952824	village	17.60876	81.74462		Pedda Māredumilli	Pedda Maredumilli					
+47698873932	village	17.62314	81.18773		Pedda Narasingapeta			Q15705101	te:నరసింగపేట (కూనవరం)		
+22513705768	village	17.25256	81.80325		Pedda Ramanayyapeta						
+45564627440	village	17.71031	81.38650		Pedda Sattanapalle						
+31029756456	village	17.71984	81.41207		Pedda Vegithota			Q16346784	te:వెగితోట		
+23015886004	village	17.58276	81.95484		Pedda Vulempadu			Q13002684	te:పెదవులెంపాడు		
+23106866772	village	17.31703	81.02132		Peddagolagudem						
+21934110396	village	17.45746	81.54586		Peddagudem						
+45573122700	village	17.49840	81.72692		Peddamallupadu						
+21934110388	village	17.39851	81.67168		Peddanuthulu	Peddanutulu		Q16312961			
+45564629252	village	17.61915	81.12940		Peddapolipaka						
+19115317308	village	17.09885	81.57151		Peddapuram						
+21934110168	village	17.46809	81.73261		Peddapādu	Peddapadu	Pedapalle	Q16313182	te:పెద్దపాడు (రంపచోడవరం)		
+47680776000	village	17.64842	81.27332		Peddarukuru		Pedda Arukur	Q13002801	te:పెద్దరుకూర్		
+49227104052	village	17.65488	81.26579		Peddarukuru Colony						
+21934110108	village	17.47945	81.80400		Peddathadi			Q16312171	te:పెద్దకొండ		
+47698862244	village	17.71163	81.24547		Peddavaagu						
+19106756012	village	17.08171	81.66776		Peddevam			Q13002851	te:పెద్దేవం		
+21934110224	village	17.40143	81.72815		Peddūru	Pedduru		Q13002845	te:పెద్దూరు (దేవీపట్నం)		
+31213499196	village	17.55867	81.84535		Peddūru	Pedduru		Q13002846	te:పెద్దూరు (మారేడుమిల్లి)		
+19123375644	village	17.24763	81.52597		Pedrala						
+47698862196	village	17.79387	81.21044		Pega			Q13002540	te:పేగ		
+19106692848	village	17.05707	81.68387		Penakanametta			Q16314486	te:పెనకనమెట్ట		
+23594564980	village	17.39190	81.17943		Penchikalapadu						
+52545764928	village	17.98458	81.66476		Pendikonda						
+21958373532	village	17.34939	81.84707		Penkilapadu			Q13002859	te:పెనికలపాడు (రంపచోడవరం)		
+23015885996	village	17.56663	81.95722		Penkilapādu	Penkilapadu	Penkilapdu	Q16314657	te:పెనికెలపాడు		
+21934110444	village	17.34474	81.62442		Penkimpadu	Penkilapadu	Penkilapādu				
+52545761592	village	17.89910	81.63692		Penkurai						
+22513705796	village	17.23061	81.86016		Pentapalli						
+19106757692	village	17.08553	81.32138		Perampeta						
+19500186740	village	17.46510	81.47657		Perantalapalli						
+21934108672	village	17.73919	81.85773		Perikivalasa			Q13002901	te:పెరికివలస		
+52545763740	village	17.91553	81.46276		Peta						
+49227518460	village	17.85199	81.38889		Phandiguda		Fandiguda				
+52545764932	village	17.93925	81.60278		Phulkankonda						
+22513685988	village	17.34982	81.96882		Pidatamamidi			Q16317665	te:పిడతమామిడి (గంగవరం)		
+21934108764	village	17.78498	81.75680		Piddamari		Peedamarri;Peddamarri	Q16339766	te:పెద్దమర్రి		
+19115496632	village	17.13460	81.65938		Pidemetta			Q13003005	te:పైడిమెట్ట		
+21806274944	village	17.00437	81.83895		Pidimgoyya			Q16898363			
+48035607664	village	17.83141	81.44745		Pinamadiguda						
+52545763936	village	17.82958	81.44750		Pinamadiguda						
+21934110304	village	17.48939	81.65269		Pirukonda						
+31202537160	village	17.77531	81.75204		Pirumāri	Pirumari					
+46943016536	village	17.54638	81.24294		Pocharam			Q13003153	te:పోచారం (కుక్కునూరు)		
+21958373772	village	17.15085	81.64267		Pochavaram			Q16340542	te:పోచవరం (తాళ్ళపూడి మండలం)		
+45564629136	village	17.59838	81.14573		Pochavaram			Q13003151	te:పోచవరం (కూనవరం మండలం)		
+45704529848	village	17.47214	81.40532		Pochavaram			Q16340549	te:పోచవరం (వరరామచంద్రపురం మండలం)		
+45565478432	village	17.60231	81.13825		Pochavaram Colony						
+31237139260	village	17.80905	81.87827		Polamanugondi		Palumanugondi	Q13003118			
+52546479956	village	17.91510	81.01747		Polampalli F						
+46944999700	village	17.59197	81.06476		Polaram						
+31237106240	village	17.82934	81.90170		Polava		Polova;Poolova	Q13002491	te:పూలోవ		
+9632462512	village	17.24674	81.64391		Polavaram			Q3420642	en:Polavaram, Eluru district		
+45564624736	village	17.85586	81.65400		Polluru						
+52545765436	village	17.86285	81.65221		Polur						
+45573122500	village	17.52378	81.92235		Pondraprolu			Q13001516	te:పంద్రప్రొలు		
+19106756072	village	17.08881	81.42755		Ponguturu			Q13003024	te:పొంగుటూరు		
+19106646756	village	17.03304	81.06076		Ponukumadu			Q13003084			
+31030334552	village	17.75954	81.43028		Potampalle			Q13003176	te:పోతనపల్లి (చింతూరు)		
+21958373592	village	17.29229	81.74681		Potavaram	Potaram	Potāram	Q13003186	te:పోతవరం (దేవీపట్నం)		
+19106623600	village	17.00099	81.27458		Potepalle			Q15701140	te:చెలికానివాని పోతేపల్లె		
+52545764760	village	17.95196	81.69055		Poteru						
+45573122496	village	17.51606	81.92685		Pothandorapalem			Q16340299			
+982557444	village	17.01782	81.41192		Pothavaram			Q16898795			
+45573122800	village	17.78632	81.90298		Pothavaram						
+45564628556	village	17.60328	81.18984		Potlavarigudem			Q16340264	te:పొట్లవారిగూడెం		
+21934108784	village	17.72781	81.70832		Potlavāda	Potlavada	Patlavada	Q16340260	te:పొట్లవాడ		
+21958373672	village	17.27085	81.75403		Potukonda						
+19106623612	village	17.00318	81.18606		Poturu						
+19123218048	village	17.22071	81.58102		Pragadapalli			Q13003310	te:ప్రగడపల్లి		
+19106624088	village	17.01016	81.01714		Pragadavaram			Q16254835			
+23106866872	village	17.25006	81.00884		Prakash Nagar Colony						
+21766961356	village	17.13133	81.66254		Prakkilanka			Q13003309	te:ప్రక్కిలంక		
+45564627792	village	17.62058	81.29857		Prathipaka			Q13003342	te:ప్రత్తిపాక		
+47586973516	village	17.90345	81.78267		Prem Nagar						
+12343856380	village	17.47153	81.37425		Puchagandi						
+19130008704	village	17.31762	81.23365		Puchikapadu			Q13002438			
+46943016664	village	17.51571	81.23405		Puchirala						
+31207960072	village	17.61012	81.73086		Pujaripakalu			Q16318074	te:పుజారిపాకలు (మారేడుమిల్లి)		
+21934108728	village	17.79551	81.84220		Pulimadala						
+31237170392	village	17.87397	81.96763		Pulimetala	Pulimetta		Q13002365			
+21934108756	village	17.77732	81.76379		Pullangi			Q16339094	te:పుల్లంగి		
+46944999988	village	17.57431	81.02191		Pullapagudem						
+52546479184	village	17.83282	81.30832		Pullipara						
+19123375672	village	17.24708	81.43049		Pullramudugudem			Q16339062	te:పులిరాముడుగూడెం		
+47698874036	village	17.59355	81.21220		Pulluru			Q16338557	te:పల్లూరు (కూనవరం)		
+22517025568	village	17.88143	81.99946		Pulusumamidi						
+47698862252	village	17.70738	81.27267		Pulusumamidigondi						
+30984914376	village	17.58418	81.37644		Pulusumāmidi	Pulusumamidi		Q13002374	te:పులుసుమామిడి (వరరామచంద్రపురం)		
+31231325320	village	17.62711	81.94060		Pulusumāmidi	Pulusumamidi		Q13002375	te:పులుసుమామిడి (వై.రామవరం)		
+22517025544	village	17.85753	81.96870		Pulusurimeta						
+19123218004	village	17.25227	81.66285		Purushottapatnam			Q16338931			
+52546479200	village	17.86820	81.16211		Pusguda						
+52546479908	village	17.84742	81.38605		Pusguda						
+31203852384	village	17.75776	81.77261		Pusiwada		Pusivada	Q16339226	te:పుసివాడ		
+52545763932	village	17.88411	81.51619		Pusuguda						
+19106697320	village	17.07455	81.26025		Putlagudem						
+21934108572	village	17.71828	81.84433		Puttagandi			Q16318089	te:పుట్టగండి		
+21934110160	village	17.54775	81.79757		Puttagondi Lanka		Puttagondilanka	Q16338853	te:పుట్టగొందిలంక		
+31231325492	village	17.56542	81.87062		Puttapalle	Patapalle	Pātapalle;Puttapalli;Puttapally	Q13002261	te:పుట్టపల్లి (వై.రామవరం)		
+19115503700	village	17.13149	81.09880		Puttrapu						
+19130339132	village	17.37708	81.58648		Pydakulamamidi						
+21934110236	village	17.39970	81.71481		Pālem	Palem		Q13001782	te:పలూరు (దేవీపట్నం)		
+31189540984	village	17.39483	81.73077		Pāmugandi	Pamugandi		Q13001672	te:పముగంది		
+21934108808	village	17.66103	81.68913		Pāmuleru	Pamuleru		Q16316846	te:పాములేరు		
+21479789516	village	17.30585	81.32024		R Bodderu						
+48176668816	village	17.64351	81.07318		Rachagampalle			Q16344263	te:రాచగంపల్లి		
+21934108512	village	17.65235	81.98071		Rachapalem	Ratsapalem	Rātsapālem;Rajapalem	Q13007714	te:రాచపాలెం (వై.రామవరం)		
+19130008708	village	17.31578	81.18946		Rachennagudem			Q13007704	te:రాచన్నగూడెం (జీలుగుమిల్లి)		
+21479789472	village	17.23252	81.36265		Rachuru						
+23106866964	village	17.31419	81.06841		Rachurupelli						
+21806274968	village	17.01236	81.89359		Radhayapalem						
+21480823448	village	17.20955	81.39464		Ragappagudem			Q16344233			
+19106646672	village	17.03440	81.32644		Raghavapuram			Q15691277	te:ఐ.ఎస్‌.రాఘవాపురం		
+22513705776	village	17.21087	81.79511		Raghavapuram			Q16344243	te:రాఘవపురం (కోరుకొండ)		
+47698873996	village	17.66681	81.08849		Raghavapuram			Q13007682			
+21958373700	village	17.16623	81.70671		Raghudevapuram			Q16344101	te:రఘుదేవపురం		
+21806274948	village	17.00785	81.84101		Raghunadhapuram						
+22513686072	village	17.31939	81.90225		Raghupeta			Q16344383	te:రాజుపేటలొడ్డి		
+21958373768	village	17.15707	81.64287		Ragolapalli			Q13007669	te:రాగోలపల్లె		
+46944872868	village	17.51913	81.19124		Raikunta						
+22513686068	village	17.32985	81.90421		Rajabanda						
+19123118948	village	17.20586	81.54900		Rajampalem						
+21958373440	village	17.40853	81.90210		Rajampalem			Q7285697			
+21806273496	village	17.12889	81.72188		Rajampeta						
+21958373728	village	17.19578	81.46340		Rajanagaram			Q13007742	te:రాజనగరం (బుట్టాయగూడెం)		
+23594564968	village	17.29259	81.11478		Rajanagaram						
+19106692880	village	17.05853	81.37584		Rajavaram			Q16344323	te:రాజవరం (కొయ్యలగూడెం)		
+22513705720	village	17.29550	81.87688		Rajavaram			Q13007764	te:రాజవరం (గంగవరం)		
+22513705824	village	17.20612	81.90726		Rajavaram						
+52545680304	village	17.94779	81.66722		Rajgiri						
+21480823396	village	17.19831	81.36821		Raji Gudem						
+22513705752	village	17.27731	81.86982		Rajupalem						
+45565478052	village	17.64634	81.07496		Rajupeta			Q16344380	te:రాజుపేట (ఎటపాక మండలం)		
+19106646748	village	17.02544	81.09886		Rajupotepalli			Q16344386	te:రాజుపోతెపల్లె		
+46944764612	village	17.48641	81.21190		Rallapudi			Q13008164	te:రాళ్లపూడి		
+47679677548	village	17.68199	81.02948		Rama Gopalapuram Thanda						
+19123218000	village	17.22366	81.67023		Ramachandrapuram						
+19123396132	village	17.24140	81.30614		Ramachandrapuram						
+21529838152	village	17.00699	81.34947		Ramachandrapuram						
+21934110352	village	17.31868	81.26931		Ramachandrapuram						
+23106866744	village	17.26138	81.06215		Ramachandrapuram						
+47698873936	village	17.66300	81.16234		Ramachandrapuram						
+47679677540	village	17.69034	81.02232		Ramagopalapuram			Q13007910	te:రామగోపాలపురం (ఎటపాక మండలం)		
+23594565076	village	17.43008	81.15707		Ramanakkapeta						
+45533723636	village	17.19793	81.15471		Ramanakkapeta						
+21958373612	village	17.31907	81.69954		Ramanayyapeta			Q15700477	te:చిన రమణయ్యపేట		
+19123119228	village	17.20886	81.38386		Ramanna Palem						
+19123225764	village	17.22254	81.36860		Ramannagudem			Q13007967			
+21934110336	village	17.31491	81.18537		Ramannagudem						
+46944873228	village	17.54299	81.20090		Ramannagudem						
+19106623608	village	17.01601	81.22707		Ramannapalem			Q13007959	te:రామన్నపాలెం (కామవరపుకోట)		
+21958373540	village	17.35342	81.73979		Ramannapalem	Ramanapalle	Rāmanapalle	Q16346271	te:వీ. రామన్నపాలెం		
+22123410828	village	17.10798	81.17342		Ramannapalem			Q13007971	te:రామన్నపాలెం (టి.నరసాపురం)		
+47548265932	village	17.29852	81.84370		Ramannapalem						
+21958373652	village	17.24508	81.75580		Ramannaplem						
+21934110204	village	17.49327	81.69930		Ramannavalasa		Rāvadevalasa;Ravadevalasa	Q13007979	te:రామన్నవలస		
+19106646668	village	17.03584	81.33661		Ramanujapuram						
+19115496700	village	17.14348	81.34752		Ramanujapuram			Q13008047	te:రామానుజపురం (కొయ్యలగూడెం)		
+21480823352	village	17.21348	81.28140		Ramaraopeta						
+21529838156	village	17.00806	81.37000		Ramasingavaram						
+21806273588	village	17.07785	81.92347		Ramaswamipeta						
+45564627548	village	17.67308	81.32504		Ramavaram			Q13008021	te:రామవరం (వరరామచంద్రపురం)		
+47801985752	village	17.46601	81.92974		Ramavaram			Q12991630	te:ఈ. రామవరం		
+52545763928	village	17.84045	81.50142		Ramavaram						
+45564627552	village	17.66444	81.31859		Ramavarampadu						
+19123396180	village	17.24806	81.19093		Ramayyapalem						
+22513705848	village	17.16434	81.94722		Ramayyapalem						
+52545761496	village	17.93083	81.79003		Ramchandrapur						
+21958373460	village	17.45924	81.78163		Rampa			Q16344076	te:రంప (రంపచోడవరం మండలం)		
+22513705800	village	17.24086	81.87878		Rampa Yarrapalem			Q16344078	te:రంప యెర్రంపాలెం		
+19117411700	village	17.17835	81.56221		Rampalem						
+52546479164	village	17.93062	81.08597		Rampuram						
+21806273660	village	17.08358	81.98499		Rangampeta			Q11104446			
+21479789512	village	17.28042	81.32365		Rangapuram						
+48035606284	village	17.70011	81.04934		Rangapuram			Q16344042	te:రంగాపురం (ఎటపాక మండలం)		
+23594564752	village	17.22687	81.02452		Ranguvarigudem						
+21958373704	village	17.17348	81.70449		Rapaka						
+21934110248	village	17.41455	81.69496		Ratimamidi						
+31030334548	village	17.76736	81.42171		Ratnapuram			Q13007531	te:రత్నపురం		
+49206641088	village	17.56322	81.12694		Ravigommu						
+47801985700	village	17.53598	81.95933		Ravigudem			Q16344720	te:రావిగూడెం (అడ్డతీగల)		
+19106697328	village	17.05949	81.25141		Ravikampadu			Q3277289			
+21958373576	village	17.27540	81.77431		Ravilanka			Q13008206	te:రావిలంక		
+23015886016	village	17.55575	81.97697		Ravulapadu			Q16344774	te:రావులపాలెం (అడ్డతీగల)		
+19106756008	village	17.07416	81.67359		Ravurupadu			Q13008228	te:రావూరుపాడు		
+21958373716	village	17.23434	81.43888		Ravvagudem			Q16344184	te:రవ్వారిగూడెం		
+47698873896	village	17.72112	81.36245		Rayigudem						
+49245501492	village	17.51753	81.35549		Rayigudem						
+49227518036	village	17.72496	81.36596		Rayigudem Village Center						
+21806273564	village	17.06473	81.82881		Rayudupakalu						
+19115317724	village	17.10854	81.01268		Recherla			Q16315822	te:రేచర్ల		
+21934110356	village	17.31433	81.33054		Reddi Bodair						
+19130008600	village	17.31769	81.29956		Reddi Komaram						
+21958373740	village	17.21906	81.54070		Reddi Nagampalem						
+19123118956	village	17.20826	81.49171		Reddigudem						
+46944764604	village	17.48974	81.22351		Reddigudem						
+49245500976	village	17.57990	81.32935		Reddygudem						
+52545763900	village	17.82004	81.41672		Redipal						
+52546479212	village	17.88456	81.01834		Redlapalli						
+23015885992	village	17.57296	81.94144		Regadipalem		Regulaplem	Q16315708	te:రేగడిపాలెం		
+45564629552	village	17.63384	81.05279		Regatigattu						
+19117199736	village	17.15650	81.48664		Regulakunta						
+19123120132	village	17.20240	81.33384		Regulakunta						
+19123225952	village	17.23653	81.28621		Regulakunta						
+19130181564	village	17.34642	81.39739		Regulapadu						
+47698873900	village	17.71999	81.34910		Regulapadu			Q16315473	te:రెగులపాడు		
+30985953512	village	17.56897	81.29932		Rekapalle			Q13008362	te:రేకపల్లి		
+47680775996	village	17.66171	81.28187		Repaka			Q16315928	te:రేపాక (కూనవరం)		
+47698873916	village	17.67339	81.27057		Repaka Colony						
+46943016428	village	17.54889	81.26280		Repakagommu			Q13008411	te:రేపాకగొమ్ము		
+19123218052	village	17.21703	81.57158		Repallevada						
+21870419712	village	17.14404	81.42706		Repallivada						
+19130095024	village	17.33524	81.37818		Repli						
+31230762892	village	17.87586	81.93343		Revadikota			Q13008431	te:రేవడికోట		
+24004760172	village	17.78580	81.01356		Rigudigattu						
+46944999908	village	17.57775	81.03645		Rottagudem						
+21480823328	village	17.20514	81.23159		Rowthugudem			Q13008521			
+19115496872	village	17.13309	81.11147		Rudrakotarajugudem						
+44061313080	village	17.56233	81.24692		Rudrammakota			Q16344822	te:రుద్రంకోట		
+30985541880	village	17.55459	81.27997		Rājupeta	Rajupeta		Q13007826	te:రాజుపేట (వరరామచంద్రపురం)		
+31084121704	village	17.87232	81.86425		Rākota	Rakota		Q13007646	te:రాకోట (వై.రామవరం)		
+31010474660	village	17.70406	81.40786		Rāmannapālem	Ramannapalem		Q16344533	te:రామన్నపాలెం (చింతూరు)		
+21958373628	village	17.30387	81.70913		Rāvilanka	Ravilanka	Raillanka				
+21958373552	village	17.36080	81.75295		Rāyavaram	Rayavaram		Q13008142	te:రాయవరం (దేవీపట్నం)		
+45558924632	village	17.50816	81.72734		SUNNAMPADU						
+46944764580	village	17.49036	81.29826		Sadala Mettagudem						
+52545761580	village	17.89667	81.58447		Sadbanpalli						
+12343859436	village	17.49613	81.25852		Sagarapalle						
+21958373760	village	17.17598	81.61489		Saggonda			Q16339168	te:సగ్గొండ		
+21958373744	village	17.20755	81.53737		Sagipadu			Q13011183	te:సాగిపాడు		
+52545764956	village	17.94924	81.75441		Sailur						
+47698862224	village	17.72028	81.23079		Sallagavammu						
+19106646652	village	17.03128	81.49643		Sangayagudem						
+22123410808	village	17.17449	81.09152		Sangdrapeta						
+19117199708	village	17.14995	81.48643		Sanjivapuram						
+52545761088	village	17.99629	81.91520		Sanyasiguda						
+31242723020	village	17.55009	81.95650		Saparatipālem	Saparatipalem					
+47801985712	village	17.51865	81.94764		Sarabhavaram			Q13011071	te:సరభవరం (గంగవరం)		
+19115496656	village	17.14361	81.36778		Saripalle			Q13011083	te:సరిపల్లె (కొయ్యలగూడెం)		
+21958373720	village	17.22767	81.50856		Saripallekunta			Q13011084	te:సరిపల్లికుంట		
+45564626280	village	17.78280	81.28556		Sarivela			Q16317523	te:సరివెల		
+30989305468	village	17.71180	81.49234		Savalūru	Savaluru		Q12997536	te:చౌలూరు (చింతూరు)		
+19106646692	village	17.01807	81.26773		Sayampalem						
+47698873908	village	17.72144	81.31114		Seetarampuram			Q16340150	te:సీతారాంపురం (కూనవరం)		
+45573159172	village	17.53848	81.29563		Seethampeta			Q13011508	te:సీతంపేట (వరరామచంద్రపురం)		
+19117411688	village	17.17795	81.69318		Seethanagaram			Q3420857			
+49208199228	village	17.62886	81.05056		Seethapuram						
+31230896100	village	17.85031	81.98581		Selumalova						
+45564627532	village	17.69366	81.36466		Selvamvari Gudem						
+21958373660	village	17.25067	81.76106		Serabhjvaram			Q13011074	te:సరభవరం (దేవీపట్నం)		
+21934108556	village	17.72379	81.94035		Sesharāyi	Sesharayi	Shesharai;Sesharai	Q13010559	te:శేషరాయి		
+47801985696	village	17.54112	81.94757		Settipalle			Q16338648			
+21870416400	village	17.00321	81.05313		Shankhuchakrapuram			Q13010346	te:శంకుచక్రాపురం		
+22506451248	village	17.28320	81.95927		Shivarampatnam			Q16347108	te:శివరామపట్నం		
+21870419720	village	17.16396	81.47325		Shriramanagaram						
+21870416416	village	17.01824	81.00696		Shriramapuram						
+21934108852	village	17.45904	81.51392		Shriramavaram						
+19115496672	village	17.13407	81.45980		Shrirangapatnam						
+22513705912	village	17.18084	81.80467		Shrirangapatnam			Q13010690	te:శ్రీరంగపట్నం		
+22947805996	village	17.77468	81.93660		Siddikota						
+54308274264	village	17.86795	81.99984		Silgonuri						
+52545764816	village	17.95465	81.76506		Simagandhi						
+31231965260	village	17.55347	81.91112		Simhādripālem	Simhadripalem		Q16339643	te:సింహాద్రిపాలెం		
+22123410824	village	17.18611	81.17487		Simlavarigudem						
+52546412668	village	17.95894	81.02422		Sindurguda						
+52545760996	village	17.94928	81.71120		Singajukhunda						
+21934110432	village	17.32276	81.63783		Singanapalli						
+45564625484	village	17.77187	81.35063		Singannagudem			Q13011389	te:సిగన్నగూడెం		
+31083538280	village	17.92049	81.95755		Singannakota		Chingankota	Q13011301	te:సింగనకోట		
+52546412664	village	17.95759	81.16580		Singaram F						
+49039988928	village	17.17513	81.93192		Singarampalem						
+19106757696	village	17.08980	81.22049		Singarayapalem						
+21934108496	village	17.67986	81.99349		Singavaram	Singavarem		Q13011342	te:సింగవరం (వై.రామవరం)		
+21958373696	village	17.19072	81.67611		Singavaram			Q13011345	te:సింగవరం (సీతానగరం)		
+31030566344	village	17.74491	81.52995		Sirasanapalle			Q16339822	te:సిరసనపల్లి		
+31256201596	village	17.60899	81.89533		Sirimetla			Q16339897	te:సిరిమెట్ల		
+31242754260	village	17.71575	81.95626		Siripaka						
+31203347428	village	17.78734	81.82381		Siripanlova		Siripanalova	Q16339859			
+19131111224	village	17.44287	81.52273		Sirivaka						
+19115317392	village	17.12140	81.34288		Sitampeta						
+22123410804	village	17.17016	81.10228		Sitampeta						
+21958373496	village	17.40151	81.80060		Sitapalli						
+21958373556	village	17.35199	81.71375		Sitapalli						
+52545761612	village	17.91314	81.69182		Sitapalli						
+47548265936	village	17.38463	81.79474		Sitapalli R&R Colony			Q25561888			
+21480823364	village	17.22021	81.32900		Sitappa Gudem						
+22513705868	village	17.14606	81.91260		Sitarampuram						
+19131101696	village	17.43607	81.55607		Sivagiri			Q16347088			
+45565478544	village	17.50571	81.23908		Sivakasipuram						
+21529838176	village	17.11655	81.36899		Sobanadripalem						
+21934110196	village	17.44142	81.72257		Sokulagūdem	Sokulagudem					
+21934110404	village	17.45022	81.57403		Somalapadu						
+52546479628	village	17.91201	81.00876		Somalguda						
+52545764292	village	17.98244	81.85909		Somanathpur						
+45564627556	village	17.65654	81.31651		Somulagudem			Q16341285	te:సోములగూడెం (వరరామచంద్రపురం)		
+31227470160	village	17.95070	81.86257		Sondalva						
+21806274996	village	17.00757	81.87225		Srikrishnapatnam			Q16338962	te:శ్రీకృష్ణపట్నం		
+19115496728	village	17.14470	81.27752		Srinivasapuram						
+31213465428	village	17.53498	81.84721		Sripuram	Siripuram		Q13010669	te:శ్రీపురం (మారేడుమిల్లి)		
+30985669856	village	17.52620	81.29474		Sriramagiri			Q16315821	te:శ్రీరామగిరి		
+19115317596	village	17.10201	81.12946		Sriramavaram						
+21806274972	village	17.02267	81.85073		Srirampuram						
+46944764508	village	17.52236	81.26553		Srirampuram						
+48176668824	village	17.60607	81.25127		Srirampuram			Q25575279	te:శ్రీరాంపురం		
+19123120348	village	17.20568	81.11792		Sriratnagudem						
+22123410792	village	17.15155	81.07389		Srisampuram						
+19123120300	village	17.18746	81.13668		Srivarigudem						
+31030693632	village	17.79051	81.46061		Stafordpeta	Staffordpeta		Q13011939			
+19106646664	village	17.02705	81.40845		Subadrapalem						
+21806273516	village	17.09348	81.74954		Subbarao Peta						
+22513705840	village	17.17092	81.98595		Subbayampeta						
+21806274896	village	17.06663	81.99232		Subhadrampeta			Q13011672	te:సుభధ్రంపేట		
+48035606864	village	17.80541	81.35469		Suddagudem			Q16340393	te:సుద్దగూడెం (చింతూరు)		
+48176669792	village	17.56790	81.31039		Suddagudem			Q16340396	te:సుద్దగూడెం (వరరామచంద్రపురం)		
+46944764520	village	17.51567	81.25951		Suddagumpu						
+45573122336	village	17.32519	81.83573		Suddagunna						
+23594565012	village	17.38988	81.03692		Sudhagothulagudem						
+21934110464	village	17.24117	81.58540		Sukaligudem						
+31226118684	village	17.80051	81.63299		Sukmāmidi	Sukmamidi		Q12997477	te:చొప్పుమామిడి		
+52545763832	village	17.82898	81.53371		Sunabeda						
+52546479856	village	17.84119	81.34118		Sunampenta						
+52545761280	village	17.98684	81.88606		Sundarpalli						
+19123495796	village	17.26903	81.57794		Sundlagandi						
+23594565028	village	17.40352	81.08825		Sunnam Batti						
+30988929612	village	17.61063	81.31800		Sunnamgūdem	Sunnamgudem					
+21934110208	village	17.50328	81.73075		Sunnampādu	Sunnampadu		Q16340437	te:సున్నంపాడు (మారేడుమిల్లి)		
+47698862188	village	17.80019	81.18738		Surakunta			Q13011677	te:సురకుంట		
+22513686056	village	17.33531	81.90805		Surampalem			Q16340585			
+19115317548	village	17.10477	81.19771		Surampudi						
+21480823348	village	17.22052	81.28370		Surappavari Gudem						
+19115496644	village	17.13685	81.59827		Surayyapeta						
+52545760876	village	17.99270	81.76661		Suripada						
+21934110256	village	17.45231	81.66215		Surlavāda	Surlavada		Q16340723	te:సువర్లవాడ		
+48035607660	village	17.82023	81.43492		Surranagondi			Q13011737	te:సూరన్నగండి		
+19117199840	village	17.15817	81.22505		Swarnavarigudem			Q16341469			
+21958373584	village	17.29516	81.77774		Sāprālupalle	Sapralupalle	Saprolupalli				
+31231325476	village	17.60730	81.89305		Sīrmetta	Sirmetta					
+21958373604	village	17.33523	81.70048		Sītāram	Sitaram					
+30989301020	village	17.67791	81.53278		Sūruvāda	Suruvada					
+19123119132	village	17.20892	81.36341		T Kottapalli						
+19115317680	village	17.10244	81.07704		T. Narasapuram			Q7668037			
+19117199696	village	17.16347	81.65787		Tadipudi			Q12998601	te:తాడిపూడి		
+19131101684	village	17.44859	81.52901		Tadivada						
+22513705760	village	17.27202	81.90733		Takurupalem			Q15702432			
+46944764588	village	17.46755	81.37908		Talagandi						
+48180474604	village	17.71862	81.36823		Tallagudem			Q12998516	te:తల్లగూడెం		
+45573122360	village	17.46170	81.82389		Tallapalem						
+5182636864	village	17.12252	81.66484		Tallapudi			Q3420790			
+19130094960	village	17.33124	81.59435		Tallivaram						
+19131079892	village	17.41123	81.58995		Talluru						
+46295791564	village	17.36415	81.77624		Tamarapalle			Q15702770			
+30985985000	village	17.58409	81.33650		Tammayapeta			Q15702533	te:తమ్మయ్యపేట		
+52545764796	village	17.97448	81.53448		Tandabai						
+19117412028	village	17.18535	81.17006		Tanduvarigudem						
+19130181464	village	17.36202	81.52839		Tangedukonda						
+21480823416	village	17.17120	81.41531		Tangella Gudem						
+22513705784	village	17.24818	81.82624		Tantikonda			Q12998380	te:తంటికొండ (గోకవరం)		
+21958373724	village	17.22824	81.54029		Tara Nagampalem						
+52546479240	village	17.94702	81.05491		Tarlaguda F						
+54308274260	village	17.87610	81.99735		Tarnawada						
+19130930676	village	17.38884	81.60136		Tatagunta			Q12999091	te:తూటిగుంట		
+21480823380	village	17.23340	81.31597		Tatakula Gudem						
+47698873940	village	17.67674	81.15843		Tatilanka			Q15702693			
+19129952800	village	17.29496	81.20091		Tatiramudugudem			Q12998582	te:తాటిరాముడు గూడెం		
+19123226000	village	17.21917	81.13083		Tativakkula Gudem			Q12998583	te:తాటియాకులగూడెం		
+19106623672	village	17.01038	81.08754		Tedlam			Q12999158	te:తెడ్లం		
+19106646688	village	17.04170	81.29413		Tekkinavarigudem						
+19131054488	village	17.40432	81.58383		Tekoru			Q15702270	te:టేకూరు (పోలవరం)		
+45564628740	village	17.59120	81.17607		Tekubaka			Q12999146	te:తెకుబాక		
+45564628220	village	17.58193	81.25316		Tekulaboru						
+47698862268	village	17.71874	81.28744		Tekuloddi			Q12999149	te:తెకులొద్ది		
+30989580548	village	17.64696	81.42953		Tekulūru	Tekuluru		Q12998250	te:టేకులూరు		
+19500186736	village	17.46292	81.40720		Tekupalle			Q12998236	te:టేకుపల్లి (వేలేరుపాడు)		
+12343858644	village	17.48853	81.35800		Tekuru			Q12998247	te:టేకూరు (వేలేరుపాడు)		
+21870416412	village	17.02644	81.00376		Telesamvaram			Q12998508	te:తలార్లపల్లె		
+19131101692	village	17.43217	81.57830		Tellaeru						
+19123396108	village	17.24144	81.32626		Tellamvari Gudem						
+48180477424	village	17.45907	81.25401		Tellapalli						
+21934108680	village	17.75698	81.86379		Tenalamamidi						
+45573122744	village	17.75329	81.86812		Tenkalagadda						
+31194128476	village	17.55926	81.78598		Thadepalle	Tandepalle	Thadepalli	Q15702726	te:తాడేపల్లి (మారేడుమిల్లి)		
+23106866976	village	17.30793	81.05858		Thallamada						
+31230366232	village	17.92746	81.97783		Thangedukota			Q15702400	te:తంగెడుకోట		
+21934108864	village	17.43183	81.81162		Thativada			Q12998585	te:తాటివాడ (రంపచోడవరం)		
+46944764512	village	17.49707	81.26245		Thatukur			Q15702698			
+21806274952	village	17.01051	81.92579		Thokada			Q15703756	te:తోకాడ		
+45564629540	village	17.62620	81.05873		Thotapalle			Q12999414	te:తోటపల్లి (ఎటపాక మండలం)		
+19117411848	village	17.18228	81.27369		Thotapalli						
+47801985692	village	17.52257	81.97531		Thungamadugula						
+19115317720	village	17.09624	81.04079		Tigalavalasa			Q12998952	te:తీగలవంచ		
+52546479260	village	17.97532	81.05094		Tiganpalli						
+19106756080	village	17.08159	81.38884		Timmannakunta						
+52545764884	village	17.87805	81.60255		Tinrajpalli						
+21934110300	village	17.47771	81.65482		Tirugatirallu			Q12998851			
+19106756016	village	17.08179	81.63870		Tirugudumetta			Q12998852	te:తిరుగుడుమెట్ట		
+19115317588	village	17.09846	81.15393		Tirumaladevipeta			Q15703007	te:తిరుమలదేవిపేట		
+23594565056	village	17.38310	81.06721		Tirumalakunta						
+19106757688	village	17.09525	81.34486		Tirumalapuram			Q15703009	te:తిరుమలపురం		
+44061313072	village	17.50685	81.28675		Tirumalapuram			Q12998914	te:తిరుమలాపురం (వేలేరుపాడు)		
+22513705820	village	17.22771	81.91792		Tirumalayapalem			Q15703029	te:తిరుమలాయపాలెం (గోకవరం మండలం)		
+19106697336	village	17.04694	81.22892		Tirupathipadu						
+21806273600	village	17.07251	81.92032		Tirupathirajapuram			Q12999539	te:దక్షిణ తిరుపతి రాజపురం		
+22513705852	village	17.15620	81.96658		Tirupatirajapuram			Q15690536	te:ఉత్తర తిరుపతి రాజాపురం		
+47801985688	village	17.53430	81.96831		Tiyyamamidi			Q15702936			
+31225298144	village	17.89210	81.77588		Tiyyampādu	Tiyyampadu					
+21934110428	village	17.33307	81.60897		Tobacco Borns						
+19115496748	village	17.13578	81.19633		Toduvayi			Q12998610	te:తాడువాయి (జంగారెడ్డిగూడెం మండలం)		
+23594565008	village	17.39268	81.04257		Togu Gudem						
+52545761616	village	17.89067	81.63588		Togurkota						
+52545763924	village	17.92808	81.50745		Tokelguda						
+19115496652	village	17.14383	81.52943		Tokkireddigudem						
+32134160836	village	17.97499	81.03526		Tongavagu						
+22123410820	village	17.18687	81.18265		Toprivarigudem						
+21806273524	village	17.08156	81.76791		Torredu			Q15703743	te:తొర్రేడు		
+31242543432	village	17.62824	81.98916		Totakurapalem		Totakūrapālem;Thotakurapalem	Q12999406	te:తోటకూరపాలెం (వై.రామవరం)		
+22517025564	village	17.86512	81.96288		Tottamamillu						
+19115496668	village	17.12952	81.46645		Trinadhapuram						
+53202407716	village	17.62642	81.04960		Tripurapentaveedu			Q12999467	te:త్రిపుర పెంటవీడు		
+45564627568	village	17.62738	81.30176		Tuastivarigudem						
+30966655464	village	17.73277	81.52112		Tulasipākalu	Tulasipakalu		Q12999077	te:తులసిపాకలు		
+31230366228	village	17.93432	81.90303		Tulusuru		Tulsur	Q12999085	te:తులుసూరు		
+52546479256	village	17.95688	81.07789		Tumalbhatti						
+30989939200	village	17.70094	81.38241		Tummanagūdem	Tummanagudem		Q12999018	te:తుమ్మర్గూడెం		
+30965900216	village	17.46805	81.44839		Tummileru			Q12998466	te:తమ్మిలేరు		
+45564626056	village	17.78095	81.31332		Tumula			Q15703199	te:తుమ్మల (చింతూరు)		
+23015886000	village	17.57951	81.96073		Tunikelapadu			Q12999016	te:తుమికెలపాడు		
+21934110268	village	17.44982	81.63487		Tunnūru	Tunnuru		Q15703235	te:తుమ్మూరు		
+19117199700	village	17.15474	81.64190		Tupakulagudem			Q15703179	te:తుపాకులగూడెం (తాళ్ళపూడి)		
+45564628224	village	17.58451	81.25031		Turakalagudem						
+31203347424	village	17.76953	81.83150		Turravāda	Turravada					
+21934110200	village	17.49240	81.69056		Turrūru	Turruru	Thurruru;Thurroor	Q12999067	te:తుర్రూరు		
+30935986960	village	17.53225	81.61439		Turumāmidi	Turumamidi	Thurumamidi	Q12999059	te:తురుమామిడి (మారేడుమిల్లి)		
+31242911204	village	17.65543	81.89505		Tādikota	Tadikota	Thadikota	Q15702704	te:తాడికోట		
+30989580556	village	17.64569	81.38502		Tāllagūdem	Tallagudem					
+21934110228	village	17.41480	81.74182		Tātivāda	Tativada		Q12998584	te:తాటివాడ (దేవీపట్నం)		
+31226879100	village	17.78308	81.58265		Tūlugonda	Tulugonda		Q12999083	te:తులుగొండ		
+19130008504	village	17.31092	81.57071		Udatapalli						
+19106697352	village	17.05055	81.13621		Ulamcherlarajupalem			Q12990788	te:అల్లంచెర్లరాజుపాలెం		
+45573122684	village	17.61004	81.96682		Ulavapadu						
+21870416428	village	17.05526	81.00430		Ullagudem			Q12991905	te:ఉర్లగూడెం		
+22506451268	village	17.27154	81.98274		Ullapatipalem						
+45564627536	village	17.68822	81.35337		Ulmuru			Q12991917	te:ఉలుమూరు		
+47587295332	village	17.29091	81.92237		Ummetha			Q12991871			
+30985953500	village	17.58244	81.32715		Ummidivaram			Q12991865	te:ఉమ్మడివరం (వరరామచంద్రపురం)		
+19106646712	village	17.02848	81.21534		Uppalapadu			Q15690615	te:ఉప్పలపాడు (కామవరపుకోట మండలం)		
+19123495884	village	17.26657	81.43649		Uppaleru			Q12991823	te:ఉప్పరిల్లి		
+47698873956	village	17.69884	81.22471		Uppanapalle			Q12991804	te:ఉప్పనపల్లి		
+46944873264	village	17.54527	81.22358		Upparamaddigatta						
+21958373676	village	17.25164	81.76717		Uppayyapalem						
+46944999904	village	17.58072	81.03502		Upperu			Q12991855	te:ఉప్పేరు (కుక్కునూరు)		
+52545760764	village	17.90567	81.51044		Uruvali						
+45558923684	village	17.40468	81.85220		Usirikijonnalu			Q15690751	te:ఉసిరికజొనలు		
+23594565040	village	17.37234	81.08262		Usirla Gudem						
+52546479064	village	17.89412	81.32111		Uskawaya						
+46944873232	village	17.54442	81.20580		Utaboru						
+22513686024	village	17.37946	81.86853		Utla			Q12991723	te:ఉట్ల		
+19106756064	village	17.08356	81.52012		Vadalakunta			Q13009149	te:వదలకుంట		
+45573122472	village	17.52409	81.85602		Vadapalle			Q13009392	te:వాడపల్లి (రంపచోడవరం మండలం)		
+19130181556	village	17.35864	81.60562		Vadapalli						
+30985541712	village	17.56050	81.27538		Vaddigūdem	Vaddigudem		Q13009127	te:వడ్డెగూడెం (వరరామచంద్రపురం)		
+21806273612	village	17.08849	81.95163		Vadisaleru			Q16345125	te:వడిసలేరు		
+23594564888	village	17.28169	81.16298		Vagu Voddu Gudem						
+23594565092	village	17.40334	81.17762		Vagu Voddugudem						
+21934108780	village	17.72601	81.76418		Vakkalūru	Vakkaluru	Vakkuluru	Q16345060	te:వక్కులూరు		
+30966327920	village	17.63249	81.63496		Valamūru	Valamuru		Q13009272	te:వలమూరు		
+21934108580	village	17.63646	81.84807		Valasapādu	Valasapadu					
+19106697340	village	17.06930	81.21871		Vallampeta			Q13009294	te:వల్లంపట్ల (టి.నరసాపురం)		
+21934108484	village	17.63603	81.94682		Vanamamidigondi	Vanamamidigundi	Vanamāmidigundi	Q13009193	te:వనమామిడిగొండి		
+23015886008	village	17.58439	81.98312		Vangalamadugu			Q16318176	te:వంగలమడుగు		
+19117411692	village	17.19719	81.67292		Vangalapudi			Q13009014	te:వంగలపూడి		
+19123120344	village	17.20561	81.16013		Vankavarigudem			Q16318101	te:వంకవారిగూడెం		
+27801719812	village	17.56917	81.28384		Vararamachandrapuram		Vararāmachandrapuram	Q3428127			
+46944764620	village	17.50686	81.21965		Vasantavada						
+21934108508	village	17.65332	81.95052		Vattigadda		Vattigedda	Q13009094	te:వట్టిగెడ్డ		
+22517025552	village	17.83844	81.94512		Vattigadda		G.Vattigedda;G.Vattigadda	Q15701949	te:జీ.వట్టిగెడ్డ		
+19117199784	village	17.15926	81.35198		Vedantapuram			Q13010148	te:వేదాంతపురం (కొయ్యలగూడెం)		
+23594564964	village	17.28872	81.13575		Vedanthapuram						
+19106756060	village	17.07285	81.50939		Vedullakunta						
+21806273512	village	17.13334	81.71711		Vedullapalli						
+31231325480	village	17.59273	81.88939		Vedullapalli	Vaidunlapalle	Vāidunlapalle;Vedullapalle	Q16312465	te:వేదుల్లపల్లి		
+22513705804	village	17.20768	81.85172		Vedurupaka						
+45321016316	village	17.06442	81.17518		Veerabhadrapuram						
+49208352412	village	17.65943	81.01445		Veeraigudem						
+31238107376	village	17.83992	81.95047		Veerampalem			Q13009678	te:వీరంపాలెం (వై.రామవరం)		
+19123120248	village	17.21193	81.28560		Veeranna Palem			Q13009691			
+31043865652	village	17.87634	81.09264		Veerapuram						
+22513705812	village	17.22568	81.85190		Veerlankapalli						
+19115496736	village	17.12479	81.24161		Vegavaram			Q16311417	te:వేగవరం (జంగారెడ్డిగూడెం మండలం)		
+19115317296	village	17.11403	81.67141		Vegeshwarapuram			Q16311687	te:వేగేశ్వరాపురం		
+45573122720	village	17.72230	81.77790		Vejuvada						
+21934108724	village	17.80828	81.78686		Vejuwada						
+19106697348	village	17.06507	81.14562		Velagapadu			Q13010021	te:వెలగపాడు (టి.నరసాపురం)		
+21958373564	village	17.35011	81.73151		Velagapalli	Velagapalle		Q13010018	te:వెలగపల్లి		
+45573122348	village	17.43026	81.79834		Velagaveedhi						
+21934110296	village	17.48091	81.63379		Velamāmidi	Velamamidi	Verlamamidi	Q13009744	te:వీర్లమామిడి		
+19115317312	village	17.09696	81.55936		Vellachintalagudem			Q16346852	te:వెల్లచింతలగూడెం		
+21806273572	village	17.09012	81.87079		Velugubanda			Q13010062	te:వెలుగుబండ		
+19117411956	village	17.18911	81.25224		Velutullagudem						
+21934110264	village	17.45834	81.65571		Vemulakonda			Q13010178	te:వేములకొండ		
+31226914040	village	17.83560	81.57773		Vemularāyi	Vemularayi		Q13010010	te:వెముల్రై		
+22513685992	village	17.36888	81.98045		Vemulova			Q13010012	te:వెములోవ		
+22506452888	village	17.21930	81.98657		Vengayyammapuram						
+47698862204	village	17.79559	81.24192		Venkagudem			Q13009775	te:వెంకగూడెం		
+21870416440	village	17.02247	81.01807		Venkammapalem			Q13009912	te:వెంకమ్మపాలెం		
+30985984996	village	17.60837	81.35523		Venkampālem	Venkampalem		Q13009773	te:వెంకంపాలెం		
+30988929604	village	17.63829	81.31605		Venkanagūdem	Venkanagudem		Q13009908	te:వెంకన్నగూడెం		
+21806273592	village	17.07946	81.91802		Venkannapeta						
+21806273580	village	17.08246	81.87579		Venkatanagaram						
+48415027248	village	17.06526	81.75572		Venkatanagaram						
+19106757704	village	17.08947	81.17985		Venkatapuram						
+21529838148	village	17.03460	81.25579		Venkatapuram						
+21806273584	village	17.07256	81.89501		Venkatapuram			Q13009843	te:వెంకటాపురం (రాజానగరం)		
+22513705748	village	17.28608	81.84186		Venkatapuram						
+52546479060	village	17.82793	81.36253		Venkatapuram						
+23594564756	village	17.23774	81.03985		Venkatarajapuram						
+19106757684	village	17.09763	81.33310		Venkataramanujapuram						
+19123375624	village	17.23697	81.57995		Venkatareddigudem						
+45564628692	village	17.59981	81.18063		Venkataryapalem			Q13009801	te:వెంకటయ్యపాలెం (కూనవరం)		
+19106756020	village	17.08747	81.61195		Venkatayapalem			Q13009887	te:వెంకటాయపాలెం (గోపాలపురం మండలం)		
+47698874052	village	17.60971	81.25165		Venkatayapalem			Q13009906	te:వెంకట్రాయపాలెం		
+47698862212	village	17.79377	81.27303		Venkatrampuram			Q16346671			
+47698862220	village	17.70816	81.21314		Vepalapadu						
+19130008648	village	17.31310	81.27085		Vepulapadu						
+21479789500	village	17.27305	81.36907		Verumureddipalli						
+47554783736	village	17.47783	81.99934		Vetamamidi			Q13010132	te:వేటమామిడి		
+21934110260	village	17.44029	81.67182		Vettichaluka	Vettichelaka		Q13009096			
+31193952828	village	17.61609	81.74590		Vetukuru		Etukūru	Q16346788	te:వెతుకూరు		
+47698862172	village	17.78065	81.16229		Vijayarampuram						
+31227470164	village	17.95395	81.86912		Villarti		Villarthi	Q13009608	te:విల్లర్తి		
+23594565112	village	17.35943	81.11657		Vinayakapuram						
+47698862184	village	17.81456	81.18567		Vinayakapuram			Q13009567	te:వినాయకపురం		
+47698874000	village	17.67571	81.09468		Vinayakapuram						
+23594565108	village	17.35332	81.11824		Vinayakapuram Colony						
+19123375632	village	17.24960	81.58182		Vinjaram			Q16345829	te:వింజరం (పోలవరం)		
+46944999248	village	17.58351	81.11192		Vinjaram Colony						
+46943148512	village	17.52589	81.16623		Vinjivarigudem						
+49229143088	village	17.77014	81.38517		Virapuram						
+21934110456	village	17.29710	81.68149		Viravaramlanka		Pūdupalle				
+47698873988	village	17.69164	81.09801		Viswapuram			Q16346217	te:విశ్వాపురం		
+21934110412	village	17.34813	81.49527		Vodesalapadu						
+31237139252	village	17.82640	81.84933		Vootlabanda	Utlabanda	Ootlabanda	Q16346474	te:వూట్లబండ		
+47873401248	village	17.79701	81.92527		Vudutha			Q16346463	te:వుడుత		
+21934108800	village	17.63690	81.67445		Vuthaluru	Uttaluru	Uttalūru;Ootalur	Q16346467	te:వుతలూరు		
+23594564956	village	17.29075	81.11723		Vutlapalli						
+47587294528	village	17.39012	81.95531		Vuyyalamadugu			Q13009749	te:వుయ్యాలమడుగు		
+31213499204	village	17.55847	81.80951		Vyadapudi	Vaidapudi	Vaidapūdi	Q13010281	te:వ్యదపూడి		
+31237139220	village	17.75791	81.88577		Vālagūdem	Valagudem					
+982566376	village	17.67980	81.95699		Y. Ramavaram		Rāmavaram	Q11104782			
+19106692864	village	17.06161	81.47382		Yadavolu			Q16312727	te:యాదవోలు		
+22513686076	village	17.32106	81.90592		Yamanapalli			Q8052065			
+45564626616	village	17.74419	81.17811		Yedugurallapalle			Q13007303	te:యెదుగురల్లపల్లి		
+46944999816	village	17.58479	81.05374		Yellappagudem						
+47801985756	village	17.49168	81.92378		Yellapuram			Q16314499	te:యెల్లపురం		
+47801985748	village	17.46575	81.91533		Yendapalle			Q13007283	te:యెండపల్లి (గంగవరం)		
+47698873992	village	17.68126	81.08454		Yerraboru			Q13007344	te:ఎర్రబోరు (ఎటపాక మండలం)		
+47698874012	village	17.66653	81.11262		Yerragattu						
+19115503768	village	17.14434	81.00955		Yerraguntapalli			Q12992141	te:ఎర్రగుంటపల్లె		
+19106692876	village	17.06895	81.39842		Yerrampeta			Q13007319	te:యెర్రంపేట (కొయ్యలగూడెం)		
+45565478436	village	17.48381	81.32587		Yerrampeta						
+45573122488	village	17.54266	81.87426		Yerramreddipalem			Q13007350	te:యెర్రమ్రెడ్డిపాలెం		
+45558180076	village	17.47351	81.96337		Yetipalle			Q16314812			
+21934108528	village	17.68884	81.95898		Yārlagadda	Yarlagadda		Q25567300	te:యార్లగడ్డ (వై.రామవరం)		
+52545761660	village	17.95889	81.58527		lugal						
+52545761488	village	17.92653	81.65456		manyamkonda						
+30989580560	village	17.65052	81.35726		veerappanikunta	Irayagudem		Q13009697	te:వీరప్పనికుంట		
+21934108668	village	17.74403	81.80082		Ākumāmidikota	Akumamidikota		Q12989949	te:అకుమామిడికోట		
+30985339080	village	17.50317	81.35241		Īsunūru	Isunuru		Q12991605	te:ఇసునూరు		

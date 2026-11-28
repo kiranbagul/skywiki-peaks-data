@@ -1,0 +1,103 @@
+osm_id	kind	lat	lon	ele_m	name	name_en	alt_names	wikidata	wikipedia	prominence_m	range
+542785809	lake	21.09186	81.03060		Budha Sagar						
+1039490689	lake	21.23011	81.63654		Budha Talab						
+5956626625	lake	21.31789	81.81396		Chandkhuri Temple Pond						
+1496298157	lake	21.22686	81.60875		Changorabhata Talab						
+1067601041	lake	21.10838	81.03672		Chhota Talab						
+542785913	lake	21.10898	81.04026		Chikhli Talab						
+1454476069	lake	21.25547	81.59642		Dabri talab						
+1454476057	lake	21.23310	81.60329		Daganiya Talab						
+3312148869	lake	21.27914	81.67349		Daldal Seoni Talab						
+542785777	lake	21.09348	81.03997		Indra Sarovar						
+2682656201	lake	21.09944	81.77641		Jungle Safari Lake						
+2558687629	lake	21.27370	81.69860		Kachna Pond						
+3281634765	lake	21.23609	81.62791		Kankali Talab						
+2565409521	lake	21.27547	81.63585		Khamtarai Talab						
+1820162801	lake	21.23044	81.62080		Khokho Talab						
+1496248949	lake	21.22905	81.61418		Kushalpur Talab						
+1821162229	lake	21.26447	81.63139		Macchi Tariya Talaab						
+1495489733	lake	21.22907	81.63045		Maharajband Talab						
+2557560629	lake	21.26896	81.66706		Mandi Gate Talab						
+5548224829	lake	21.16592	81.82285		Marine Drive						
+458040633	lake	21.16627	81.36754		Maroda-1 Reservoir						
+458040441	lake	21.14464	81.37027		Maroda-2 Reservoir						
+542785841	lake	21.09918	81.03173		Moti Talab						
+1534817529	lake	21.26803	81.67210		Mowa Talab						
+5955037221	lake	21.43153	81.95531		Nahardih Talab						
+1455376149	lake	21.05410	81.74000		Nakta Talab						
+1495518409	lake	21.22771	81.64119		Narhareshwar Talab						
+1821162233	lake	21.26520	81.62940		Naya Talab						
+1455390213	lake	21.04443	81.75642		Nayakbandha Talab						
+3063846761	lake	21.20163	81.32048		Nehru Nagar Talab						
+1534817537	lake	21.26820	81.66661		Pandri Talab						
+1821207589	lake	21.25573	81.66909		Pandri Talab						
+1242688345	lake	21.26072	81.63867		Paras Nagar Talab						
+1042604893	lake	21.39400	81.87572		Pikridih Dam						
+1461929141	lake	21.02765	81.08411		Pond Of Malpuri						
+1461925013	lake	21.02423	81.08614		Pond of Malpuri (Purana Basti)						
+1039807633	lake	21.41383	81.87392		Pt. Lakhan Lal Mishra Reservoir (Pendravan)						
+1220904965	lake	21.19131	81.30411		Raipurnaka Pond, Durg						
+973173929	lake	21.24856	81.65565		Raja Talab						
+5442548513	lake	21.27374	81.63565		Ravi Meshram Talab						
+1496311505	lake	21.22226	81.63666		Sarjubandha Talab						
+1242688333	lake	21.19791	81.33424		Sector 7 Pond						
+3347686253	lake	21.19950	81.81545		Sendh Lake						
+973173769	lake	21.23786	81.65884		Telibandha Talab						
+1454476101	lake	21.25683	81.59697		mahant talab						
+1454476085	lake	21.25997	81.59520		petu talab						
+5973914717	lake	21.41183	81.66413		pond						
+5973914721	lake	21.41657	81.66751		pond						
+5973914737	lake	21.40950	81.67408		pond						
+5973914749	lake	21.41003	81.65687		pond						
+5973914753	lake	21.41097	81.65588		pond						
+5909411129	lake	21.14967	81.77844		pondd						
+1454453697	lake	21.29019	81.60927		sitla mandir kund						
+4969194609	lake	21.27876	81.69253		talab						
+5973914705	lake	21.41410	81.66109		talab						
+5973914709	lake	21.41582	81.66207		talab						
+5973914713	lake	21.41347	81.66442		talab						
+5973914729	lake	21.41586	81.66267		talab						
+5973914733	lake	21.41079	81.66930		talab						
+5973914741	lake	21.41093	81.67347		talab						
+5973914745	lake	21.41017	81.67214		talab						
+43110024872	viewpoint	21.98032	81.07020		Mandaghat waterfall						
+4972630957	shelter	21.23363	81.59559		D.D.U. Nagar Bus Stop						
+4972630961	shelter	21.23349	81.59514		D.D.U. Nagar Bus Stop						
+2656626640	village	21.05463	81.74846		Abhanpur			Q4667322			
+30553003836	village	21.32472	81.87625		Ameri						
+982781032	village	21.52453	81.47849		Berla						
+24374121064	village	21.15963	81.71576		Bhatgaon						
+30553003768	village	21.22402	81.79340		Chhatauna						
+10732138304	village	21.56485	81.31788		Deokar						
+30670917692	village	21.07036	81.49830		Devada						
+982779700	village	21.46069	81.33053		Dhamda						
+11688932608	village	21.10677	81.20037		Dheri						
+18002028932	village	21.15163	81.39201		Dundera						
+18189283828	village	21.66883	81.10061		Gandai			Q1656707			
+30553003572	village	21.14715	81.84986		Ganod						
+24777810164	village	21.62742	81.84612		Hathbandh						
+30670917588	village	21.14017	81.52411		Jamagon						
+16796393304	village	21.15196	81.78087		Jhangh						
+30905445812	village	21.58633	81.98275		Jhipan						
+24374121068	village	21.09963	81.73798		Kendri						
+21533107068	village	21.23567	81.31210		Khapri						
+16796393308	village	21.15496	81.80877		Kuhera						
+30674510552	village	21.68032	81.29793		Masawa						
+54517371160	village	21.39289	81.90290		Math						
+30551797524	village	21.50085	81.94676		Mohra						
+982796836	village	21.77062	81.81188		Nanghat						
+31243938092	village	21.22954	81.77092		Nawagaon						
+32076850272	village	21.21972	81.81504		Nawagaon						
+982804904	village	21.90621	81.60803		Nawagarh						
+2656626076	village	21.03923	81.54362		Patan						
+50106300952	village	21.11597	81.34521		Purai						
+17669282252	village	21.73505	81.86756		Rohra						
+982790084	village	21.66641	81.31401		Saja						
+11688875908	village	21.11403	81.17946		Sankara						
+33669142732	village	21.31032	81.73197		Semariya-2						
+10729909164	village	21.78425	81.12519		Silhati						
+12580220160	village	21.12361	81.14684		Somni						
+25962038528	village	21.70094	81.57533		Tendubhatha						
+28498477960	village	21.79943	81.33493		Thanakhamria						
+30905474780	village	21.53974	81.99880		Tilda-Ban						
+49156234856	village	21.11572	81.38794		Utai						

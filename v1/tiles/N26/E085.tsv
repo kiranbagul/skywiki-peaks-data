@@ -1,0 +1,750 @@
+osm_id	kind	lat	lon	ele_m	name	name_en	alt_names	wikidata	wikipedia	prominence_m	range
+40846746692	fort	26.17077	85.89959		Anandbag Palace						
+54853244548	fort	26.03904	85.59954		Md Mustafa Home Bangra Matlupur						
+6203001453	fort	26.35298	85.09862		Mehsi Mahal						
+56419225232	fort	26.35365	85.09812		Mehsi Mahal						
+27793883552	fort	26.99910	85.48297		Ram saran singh						
+40966444724	fort	26.16076	85.89138		Rambag Palace						
+20096704652	spring	26.75176	85.97129		थान पोखरी						
+3800464477	lake	26.77928	85.98451		Aadhikari Pokhari						
+4204808725	lake	26.78566	85.98478		Arun ko Pokhari						
+2994545129	lake	26.26145	85.95062		Badh Pokhar						
+2287826597	lake	26.76719	85.28253		Barahawa Taal						
+3856754253	lake	26.77628	85.26926		Barahawa Taal						
+3037689721	lake	26.30048	85.66288		Bari Pokhar						
+4632995037	lake	26.75771	85.99181		Bechan Yadav ko pokhari						
+2532852973	lake	26.18307	85.32561		Bengali Pokhri						
+3037689717	lake	26.30388	85.66333		Bhannsari						
+2287826561	lake	26.76269	85.27475		Bidhyapati Pokhari						
+3811618637	lake	26.81071	85.99074		Biro						
+3673844797	lake	26.67136	85.86619		Chatra						
+357626785	lake	26.72752	85.92889		Dhanusha Sagar						
+1495930945	lake	26.68437	85.85846		Didiya pokhari						
+2953217349	lake	26.14612	85.90697		Dighi Pokhar						
+3037689713	lake	26.30642	85.66420		Dubiyani Pokhar (Dubiyani Pond)						
+3698856917	lake	26.68436	85.79691		Fish Pond						
+3811618749	lake	26.80704	85.98753		Ganesh Das						
+357626789	lake	26.72745	85.93082		Ganga Sagar						
+2954347709	lake	26.13854	85.90669		Ganga Sagar Pokhar						
+1497417013	lake	26.66741	85.86456		Gorhi Pokhari						
+3037689733	lake	26.30345	85.67207		Govind Pokhar						
+3800464085	lake	26.77614	85.98344		Gudara Pokhari						
+3037689737	lake	26.30877	85.66780		Gudri Bazar Pokhar						
+3037689741	lake	26.30684	85.66897		Hajma Pokhar						
+2953217345	lake	26.15396	85.90657		Harahi Pokhari			Q106982409	en:Harahi Lake		
+3800464089	lake	26.77588	85.98407		Hem Shankar ko Pokhari						
+942036181	lake	26.86908	85.16472		Jhadokhal Pond						
+3797002949	lake	26.76760	85.98187		Kataer Pokhari						
+2561765021	lake	26.68566	85.79684		Kutti Pond						
+6109981309	lake	26.35471	85.09794		Mehsi Mahal Pokhar (Raja Pokhra)						
+3800479857	lake	26.77847	85.98087		Mithila Bihari Mandir Pokhari						
+2953406429	lake	26.16882	85.90974		Mitthu Thakur Pond						
+942057689	lake	26.87537	85.21139		Mnawa						
+5667561989	lake	26.14402	85.92448		Mohi Pokhar						
+1497416965	lake	26.66518	85.86266		Nabki Pokhair						
+3813852585	lake	26.79265	85.98958		Naya Pokhari						
+4204808737	lake	26.80933	85.98868		Nebai Adhikari						
+1249464397	lake	26.74242	85.92246		Paapmochan						
+3800464121	lake	26.77716	85.98510		Purani Pokhari						
+4204808733	lake	26.79251	85.98736		Purano Pokhari						
+1497417053	lake	26.66644	85.86591		Purni Pokhair						
+3797003629	lake	26.77980	85.98723		Rajesh Yadav Ko Pokhari						
+3800479865	lake	26.77380	85.98002		Ram Bhajan ko Pokhari						
+3872337017	lake	26.80284	85.99117		Ram Janki Pokhari						
+3831707537	lake	26.77989	85.96254		Ramshagar Pokhari						
+4204808729	lake	26.78677	85.99460		Salhesh Pokhari						
+3797676313	lake	26.98408	85.88784		Shiva Kunda						
+6212548077	lake	26.41867	85.04847		Sugar Mill Area			Q1924830	en:Chakia, Bihar		
+2394969985	lake	26.86226	85.46299		baniiya math pokhari						
+2951060017	lake	26.11754	85.89510		city lake						
+2953314369	lake	26.14613	85.89744		gangasagar lake						
+2323252865	lake	26.03366	85.00123		masjid's pokhar						
+532989649	lake	26.64708	85.80296		municipal pond						
+2395203541	lake	26.85544	85.46016		pathasala pokhari						
+5966329273	lake	26.61898	85.80098		pond						
+5966329277	lake	26.62034	85.80139		pond						
+3037689729	lake	26.30341	85.66924		sarkari pokhar						
+2953314317	lake	26.15477	85.90153		small lake						
+2953314361	lake	26.14987	85.89413		small lake						
+3062687165	lake	26.17089	85.89202		small pond						
+3063760189	lake	26.18527	85.89447		small pond						
+3149164717	lake	26.09856	85.90197		small pond						
+5959249389	lake	26.84627	85.32157		water						
+3870550649	lake	26.84608	85.32705		पानी टंकी						
+2056869537	lake	26.74927	85.97406		पारो पोखरी						
+10024219460	village	26.30463	85.66877	56	Jajuara		Yajuar	Q6124385	en:Jajuara		
+49110721080	village	26.27526	85.54943		Amnuar						
+33894612900	village	26.85091	85.95274		Arjanma						
+36269124824	village	26.16402	85.98131		Atihar						
+982988476	village	26.31727	85.56362		Aurai						
+33849712328	village	26.84365	85.92939		Baddhuriya						
+52107614072	village	26.17244	85.94228		Badhiyapur						
+27869182356	village	26.10797	85.90957		Bahadurpur						
+9571254884	village	26.49575	85.83461		Baingra		Minti Baingra				
+982998724	village	26.55394	85.62215		Bajpatti						
+15981650860	village	26.32775	85.96699		Balat						
+36298699484	village	26.39234	85.88479		Balia						
+28455020700	village	26.37684	85.39338		Balua						
+15083420380	village	26.68318	85.88242		Banauli						
+36246602000	village	26.14134	85.80535		Banauli						
+27782353100	village	26.06754	85.63207		Bandra						
+27759496804	village	26.83301	85.06800		Bankatwa						
+23949124848	village	26.18850	85.31715		Bariarpur						
+36291437808	village	26.21063	85.83316		Bariaul						
+56460460408	village	26.31060	85.14280		Barji						
+27781529924	village	26.26197	85.11615		Baruraj (Motipur)						
+36298699496	village	26.37319	85.69924		Basant						
+9571261748	village	26.53252	85.85245		Basbaria						
+983003460	village	26.63742	85.57692		Bathnaha						
+982995656	village	26.44226	85.40062		Belsand						
+36285689912	village	26.17310	85.99441		Bhagwanpur						
+36285696304	village	26.17308	85.99441		Bhagwanpur						
+36291437800	village	26.21292	85.75005		Bhawanipur						
+9228694368	village	26.62927	85.76955		Bhitthamor						
+33849712356	village	26.89683	85.90758		Bhuchakrapur						
+36285689908	village	26.20525	85.96027		Bhuskaul						
+27878931544	village	26.32461	85.88272		Bisfi						
+36268840724	village	26.04222	85.92486		Bishanpur						
+33857666356	village	26.92774	85.97671		Bishrampur						
+27780154404	village	26.36551	85.66023		Bokhara						
+36285689944	village	26.44108	85.71990		Chandauna						
+23910365548	village	26.17297	85.33065		Chapra Dharampur Jaddu						
+51876100188	village	26.24767	85.99271		Chhatwan			Q30595144	en:Chhatwan		
+46001315800	village	26.70196	85.48201		Chhaurahiya						
+51876100176	village	26.23175	85.99109		Chhotaipatti						
+983005768	village	26.69525	85.07045		Chiraiya						
+4315216504	village	26.53265	85.79382		Choraut						
+23949292256	village	26.19650	85.33908		Dhamauli Ramnath						
+36269124828	village	26.14911	85.96486		Dhoi						
+18326074708	village	26.72848	85.40261		Dhumari Khurd						
+51955931396	village	26.27294	85.94654		Dighiyar			Q16928439	en:Dighiar		
+37063763416	village	26.16956	85.98074		Dih Berai						
+36298699488	village	26.35750	85.72831		Doghra						
+15083417948	village	26.68388	85.89442		Donauli						
+982990152	village	26.39032	85.40622		Dumra						
+27770283940	village	26.46977	85.25364		Dumri Katsari						
+33849712332	village	26.84655	85.92410		Durgasintol						
+34572977340	village	26.93876	85.68308		Gachhiyatola						
+27782376844	village	26.13379	85.65413		Gaighat						
+51854685528	village	26.22297	85.99428		Gairpur		Chaukhara				
+36285689948	village	26.39694	85.75905		Garri						
+36269124836	village	26.17326	85.95094		Gausaghat						
+22688489116	village	26.96533	85.62236		Gerukatol						
+36285689936	village	26.43717	85.73459		Ghograha						
+15056708060	village	26.80702	85.97423		Gopalpur						
+36285689932	village	26.25460	85.83160		Hariharpur						
+5079806120	village	26.63493	85.98396		Harlakhi						
+33849712308	village	26.82611	85.97722		Harsar						
+982965704	village	26.02333	85.87846		Hayaghat						
+27869181756	village	26.38603	85.72688		Jale						
+34024106744	village	26.40742	85.75043		Jogiara						
+36291437812	village	26.10146	85.96226		Jogiara						
+36268840744	village	26.01410	85.98693		Jorja						
+35745280876	village	26.03327	85.00084		Kabauli						
+36246602008	village	26.17074	85.80996		Kansi						
+982980368	village	26.21454	85.29818		Kanti						
+36269292860	village	26.20652	85.73612		Katasa						
+982985240	village	26.21729	85.63986		Katra						
+33857666128	village	26.94532	85.97118		Kemalipakha						
+33857666124	village	26.94553	85.96401		Kemalipur						
+982985772	village	26.29698	85.95025		Keotiranway						
+36285689916	village	26.18116	85.99473		Kharua						
+36285696308	village	26.18209	85.99495		Kharua						
+982995328	village	26.49082	85.95202		Khirhar						
+36285689956	village	26.24986	85.91405		Khirma						
+36269124832	village	26.16881	85.96512		Khutwara						
+36268840748	village	26.00326	85.99233		Kunwar						
+33894613124	village	26.83712	85.92066		Kusahatol						
+33858793544	village	26.92036	85.98794		Lalbhitti						
+23949491388	village	26.17848	85.34415		Lashkaripur						
+36298699492	village	26.36553	85.72201		Latraha						
+51926563372	village	26.21493	85.99629		Loam						
+36285689928	village	26.22920	85.83317		Madhopatti						
+14026251064	village	26.60217	85.84863		Madhwapur						
+33858361788	village	26.92338	85.99387		Magartol						
+983017736	village	26.88425	85.02051		Mahuawa						
+15056585200	village	26.85047	85.90379		Mahuwatol						
+7395488128	village	26.16215	85.47859		Majhauli						
+4301108144	village	26.75302	85.43886		Majorganj						
+36291437804	village	26.20045	85.84077		Maknahi						
+34572977296	village	26.97547	85.66521		Mansiptol						
+33858793548	village	26.90862	85.98702		Marladhar						
+27781257956	village	26.10706	85.25822		Marwan						
+982984968	village	26.27877	85.33202		Minapur						
+34572977336	village	26.93624	85.68309		Miyatol						
+36246442620	village	26.63548	85.97664		Naharniyan						
+33858361784	village	26.89380	85.95911		Naktajhij						
+36285689952	village	26.23663	85.90440		Nanaura						
+27780163596	village	26.44032	85.66476		Nanpur						
+23949194664	village	26.19314	85.31793		Narsanda						
+33857666168	village	26.93333	85.96349		Nayatol Kemalipur						
+36268840736	village	26.02724	85.97665		Paharpur						
+983000000	village	26.55436	85.06220		Pakridayal			Q16864335			
+28479225188	village	26.12810	85.83165		Panchobh						
+983006676	village	26.71197	85.68104		Pariharpur						
+27781529748	village	26.09132	85.07079		Paroo						
+4301082312	village	26.51420	85.40248		Parsauni						
+41076730240	village	26.38543	85.91299		Parsauni						
+36268840716	village	26.06399	85.95163		Pator						
+36268840732	village	26.01803	85.89314		Pauram						
+27759367152	village	26.53120	85.18986		Phenhara						
+27770191256	village	26.56980	85.31274		Piprarhi						
+22688489008	village	26.94613	85.66346		Pokhariya						
+45998520516	village	26.58434	85.46166		Punaura						
+5989564084	village	26.75941	85.99296		Purbari						
+27770285780	village	26.62047	85.32643		Purnahiya						
+33786169864	village	26.89550	85.92035		Purvaritol						
+982988276	village	26.35741	85.55864		Raj Khand						
+36268840740	village	26.02296	85.97984		Rajkha						
+36246602012	village	26.12260	85.81825		Rampurdih						
+36269124840	village	26.06995	85.90142		Ratanpur						
+36298699500	village	26.39967	85.70329		Reorha						
+4301111348	village	26.65620	85.43133		Riga						
+27780154340	village	26.39172	85.50567		Runisaidpur						
+54609681480	village	26.54272	85.85749		Saharghat						
+52107614104	village	26.16771	85.92440		Sara Mohanpur						
+27781497640	village	26.03510	85.14933		Saraiya						
+23949040428	village	26.16423	85.32089		Shahbazpur						
+33849712364	village	26.91248	85.94690		Shivanagar						
+36268840720	village	26.05596	85.95598		Shobhnathpatti						
+36268840728	village	26.04666	85.93740		Sidhauli						
+36246602004	village	26.16422	85.76141		Simri						
+27869181752	village	26.19314	85.73460		Singhwara						
+15101556840	village	26.83987	85.86011		Singyahi						
+23949040736	village	26.17423	85.31806		Sirsian						
+983004820	village	26.67720	85.35370		Sisaula Kalan						
+33786169072	village	26.88330	85.90083		Sitapur						
+983015344	village	26.84693	85.58035		Sonbarsa						
+27778716776	village	26.70348	85.35739		Suppi						
+27770283540	village	26.40136	85.32918		Tariani Chowk						
+27759433544	village	26.39952	85.18730		Tataria, (Mehsi Subdivision)						
+36268840712	village	26.07747	85.89590		Thalwara						
+36285689940	village	26.43219	85.74022		Yogiara						
+55500095636	village	26.92367	85.66543		dumariya						
+18417630344	village	26.95207	85.42668		hamlet						
+51331023604	village	26.94183	85.50393		shreepur pound						
+33966825544	village	26.67119	85.77370		अंकार	Ankar					
+34373093460	village	26.90898	85.84568		अक्वानटोल	Akawantol					
+34089387356	village	26.67446	85.82891		अगेपुर	Agepur					
+15083523260	village	26.81145	85.94202		अघेलाश्वा	Agalesawa					
+14027014444	village	26.82218	85.89267		अजगेवा	Ajgewa					
+33966825536	village	26.67611	85.77730		अजमरपट्टी	Ajamarpatti					
+17500647664	village	26.77420	85.91692		अडेरवा	Aderwa					
+15074864496	village	26.66488	85.85435		अताराध	Ataradh					
+34220714192	village	26.80104	85.82578		अध्ययनपुर	Adhyanpur					
+14027014392	village	26.81243	85.87535		अनारबान	Anarban					
+15070546116	village	26.75386	85.80691		अमरपुर	Amarpur					
+15074874024	village	26.67259	85.84644		अलिपट्टी	Alipatti					
+52686617072	village	26.96234	85.55288		अस्पताल टोल	Hospital Tole					
+52679977668	village	26.94653	85.13085		आदर्श कोतवाल	Adarshkotwal					
+52686617080	village	26.96260	85.55800		आदर्स नगर स्कुल टोल	Aadarsa Nagar School Tole					
+15074874160	village	26.64161	85.86277		आबर	Abar					
+25254145416	village	26.90184	85.13749		इटवाल टोले	Itwal Tole					
+33955314116	village	26.75291	85.73443		इटहर्वा	Itaharwa					
+34626061604	village	26.91745	85.82826		इटाटार	Itatar					
+52705593552	village	26.85169	85.48924		इनरवा	Inarawa					
+25229761732	village	26.96949	85.05020		इनर्वा	Inarwah					
+15090418996	village	26.84655	85.80895		इनारवा	Inarwa					
+52586484704	village	26.97721	85.42393		उप्रेती टोल	Upreti Tole					
+15086238804	village	26.69975	85.76199		एकडारा	Ekdanra					
+15096247200	village	26.66847	85.86449		एकरहिया	Ekrahiya					
+33848636864	village	26.95681	85.94964		एकालेबार	Ekalebar					
+22688520132	village	26.89045	85.53287		औरही	Aurahi					
+34220714188	village	26.82827	85.80209		कंचनपुर	Kanchanpur					
+34572977360	village	26.96495	85.70855		कच्छरीटोल	Kachaharitol					
+25251204404	village	26.94513	85.07997		कञ्चनपुर	Kanchanpur					
+52587333040	village	26.97692	85.48396		कटानी टोल	Kataani Tole					
+52587333044	village	26.97335	85.48463		कटानी टोल	Kataani Tole					
+52587333048	village	26.97059	85.48571		कटानी टोल	Kataani Tole					
+15056582400	village	26.83771	85.89366		कटैया	Kataiya					
+15086237256	village	26.70574	85.73350		कटैया	Kataiya					
+34270899348	village	26.87436	85.77408		कठुधार	Kathudhar					
+34373093532	village	26.87923	85.76870		कठुधारतोल	Kathudhartol					
+33966825596	village	26.73238	85.73493		कत्ती	Katti					
+52686617144	village	26.92793	85.55950		कदम धाट टोल	Kadam Dhaat Tole					
+34152584564	village	26.72085	85.85183		कबिरगामा	Kabirgama					
+52701667192	village	26.91018	85.55614		कमलैया टोल	Kamlaiya Tole					
+5989331008	village	26.77829	85.99381		करहिया	Karahiya					
+22688524504	village	26.97946	85.61065		कर्महीन	Karmuhan					
+34373093456	village	26.91576	85.84226		कर्माटोकी	Karmatoki					
+52705649540	village	26.86349	85.51225		कल्वार टोल	Kalwar Tole					
+14028783784	village	26.82075	85.85246		कविलासा	Kavilasa					
+34270899352	village	26.86164	85.77442		कविलासा	Kavilasa					
+52686617148	village	26.92391	85.56569		कविलासी भूइ टोल	Kabilasi Bhui Tole					
+52585596940	village	26.98610	85.43509		काने टोल	Kane Tole					
+18394898804	village	26.96323	85.73862		कान्ति बजार	Kanti Bajar					
+33894552956	village	26.87642	85.93647		कालीपुर	Kalipur					
+34373093492	village	26.94857	85.75550		कालीपुर	Kalipur					
+52575270868	village	26.98807	85.42407		किचदिया टोल	Kichhadiya Tole					
+34463055876	village	26.93535	85.90008		किसन नगर	Kisannagar					
+52586978560	village	26.98887	85.48302		किसन पुर	Kisanpur					
+52669090908	village	26.99014	85.48353		किसनपुर चोक	Kisanpur Chowk					
+25251227568	village	26.93510	85.09825		कुडवा	Kudawa					
+33849712304	village	26.83206	85.96015		कुम्हारौल	Kumharaul					
+34373093524	village	26.89330	85.77240		कुरैसाटोल	Kuraisatol					
+34373093476	village	26.94028	85.80203		कुसमारी	Kusmari					
+52586978544	village	26.99581	85.48142		कुसुम टोल	Kusum Tole					
+33786169848	village	26.93167	85.92929		कुसुम्बिसौना	Kusumbisauna					
+33786169880	village	26.94978	85.88977		कृष्णपुर	Krisnapur					
+52585596944	village	26.98514	85.44076		कोइरी टोल	Koiri Tole					
+52586458136	village	26.99538	85.42579		कोइरी टोल	Koiri Tole					
+34373093464	village	26.90370	85.85026		कोइरीटोल	Koiritol					
+52575304404	village	26.99015	85.42588		कोईरी टोल	Koiri Tole					
+52585596932	village	26.99011	85.42644		कोईरी टोल	Koiri Tole					
+52686617124	village	26.94368	85.55171		कोरियारी टोल	Koriyari Tole					
+34007119380	village	26.68930	85.78933		कोल्हुवा	Kolhuwa					
+52758037804	village	26.86249	85.51177		कौडेना	Kaudena					
+52705649548	village	26.86140	85.51325		कौडेना बजार	Kaudena Bajar					
+14026254216	village	26.60783	85.87695		खटबैयाटोल	Khatbaiyatol					
+5989563948	village	26.76234	85.99403		खटावे (क)	Khatawe (A)					
+52585979516	village	26.98315	85.44119		खड्का टोल	Khadka Tole					
+33955314148	village	26.82328	85.72973		खाकाना	Khakana					
+33857666120	village	26.94749	85.94728		खाेलालेटाेल	Kholaletol					
+34175571072	village	26.75316	85.86484		खुट्टा	Khutta					
+54137494852	village	26.75996	85.87234		खुट्टा मुसहरी टोल	Khutta Musahari Tole					
+33786169844	village	26.92393	85.86224		खुलालटोल	Khulaltol					
+18394776888	village	26.85384	85.71059		खेसरहा	Kheshraha					
+15074871908	village	26.66048	85.86442		खैरबा	Khairba					
+34089387340	village	26.63121	85.79199		खैरा	Khaira					
+52575190468	village	26.98873	85.42113		खैरा टोल	Khaira Tole					
+34220714064	village	26.83343	85.76238		खैराटोल	Khairatol					
+33894613108	village	26.82961	85.92185		गजरिया	Gahariya	Gajariyatokatol				
+34619912560	village	26.96463	85.79492		गारान्जाटोल	Garanjatol					
+52669877952	village	26.98036	85.48597		गुरु रबिदास चोक	Guru Rabidas Chowk					
+18394776884	village	26.85960	85.71468		गुलरिया	Gulariya					
+34007119364	village	26.67961	85.78443		गेना बथनाहा	Gena Bathnaha					
+33955314128	village	26.79113	85.74153		गैढा	Gaida					
+52686617076	village	26.96187	85.55547		गैर बजार	Gair Bajar					
+33966825488	village	26.82694	85.76734		गोठ	Goth					
+15086240048	village	26.71499	85.79178		गोनरपुरा	Gonarpura					
+15086238704	village	26.70684	85.77927		गोनरपुरातोला	Gonarpuratol					
+15121957484	village	26.67013	85.89244		गोबरौडा	Gobarauda					
+34205288420	village	26.72930	85.80705		गोरीगँमा	Gorigamma					
+15037333108	village	26.85673	85.83390		गोर्हन्ना	Gorhanna					
+52686419988	village	26.95198	85.52473		घरदौरी टोल	Ghardauro Tole					
+18394898840	village	26.96893	85.72126		घाटटोल	Ghattol					
+33966825548	village	26.66267	85.76473		चकवा	Chakawa					
+52758037800	village	26.89958	85.51170		चक्रघट्टा	Chakraghatta					
+52758037788	village	26.93436	85.62156		चन्द्रनगर	Chandranagar					
+33849712348	village	26.86213	85.92312		चन्द्रपुर	Chandrapur					
+52586163524	village	26.98015	85.44865		चमार टोल	Chamar Tole					
+52609424768	village	26.99285	85.50420		चाइनाटोल	China Tole					
+33955314144	village	26.82890	85.74367		चाणक्य	Chhanakiya					
+33786169852	village	26.91611	85.92368		चित्रपुर	Chitrapur					
+15056709356	village	26.79327	85.96208		चुआरवा	Chuarwa					
+15038357064	village	26.88128	85.80033		चेपकट	Chepkat					
+52575143380	village	26.99575	85.41562		चौरासी टोल	Chaurasi Tole					
+33966825588	village	26.71365	85.74247		चौरीया	Chauriya					
+34089419100	village	26.60705	85.82573		चौरीया	Chauriya					
+33786300096	village	26.94314	85.91349		चौलिखा	Chaulikha					
+52706097652	village	26.85117	85.51399		छपकहिया	Chhapakhiyaa					
+22685476556	village	26.95174	85.11109		छपकहियाँ	Chhapkahiya					
+33966825584	village	26.71912	85.73736		छोटका कत्ती	Chhotkakatti					
+14029320812	village	26.78239	85.89057		जगतिया	Jagatiya					
+33786169892	village	26.95729	85.91460		जमिनदारटोल	Jamindartol					
+33848636860	village	26.95194	85.94095		जमुनिबास	Jamunibas					
+52676058020	village	26.94206	85.51731		जमुनिया टोल	Jamuniya Tole					
+34628254836	village	26.91538	85.72920		जयपुर	Jayapur					
+33966825524	village	26.72366	85.78231		जवाख	Jawakh					
+34628254828	village	26.92997	85.72876		जामुनिया	Jamuniya					
+34628254824	village	26.93331	85.73116		जामुनियाटोल	Jamuniyatol					
+54137494860	village	26.75593	85.86820		जिमदार टोल	Jimdaar Tole					
+7285697336	village	26.88553	85.66460		जीङदवा	Jinggarwa					
+33786169076	village	26.88777	85.85427		जुडीटोल	Juditol					
+34463055868	village	26.93756	85.88237		जुरेटोल	Juretol					
+34220714208	village	26.76369	85.77465		झिंगस्थान	Jhingasthan					
+52686617104	village	26.94568	85.55338		टावर टोल	Tower Tole					
+52609424780	village	26.97494	85.50649		टिकुलिया टोल	Tikuliya Tole					
+15090418692	village	26.85642	85.80897		टिमकिया	Timkiya					
+22688271092	village	26.80860	85.75235		टेङ्गर	Tengar					
+52575285100	village	26.98408	85.42305		टोकर टोल	Tokar Tole					
+52585876628	village	26.98875	85.44026		ठाकुर टोल	Thakur Tole					
+52585861088	village	26.98007	85.42778		ठुलो खोर्कट्टी टोल	Thulo Khorkatti Tole					
+33786169840	village	26.91653	85.85343		डाँडाटोल	Dadatol					
+15083418068	village	26.70885	85.81469		डाम्ही	Damhi					
+34619912528	village	26.94347	85.84630		डिपुटोल	Diputol					
+34373093496	village	26.93945	85.75577		डुम्राबन्ना	Dumarbanna					
+15149604180	village	26.75885	85.79217		डेमानामा	Demanama					
+52586484732	village	26.96487	85.42123		डेरा टोल	Dera Tole					
+52701879724	village	26.86630	85.48234		डोम टोल	Dom Tole					
+52705649524	village	26.86508	85.51438		डोल टोल	Dol Tole					
+34619912540	village	26.96639	85.80529		ढल्केबर	Dhalkewar					
+34089387332	village	26.66575	85.87868		ढेकहा	Dhekaha					
+14029317952	village	26.78733	85.90373		तपनपुर	Tapanpur					
+34270899368	village	26.86596	85.73741		तर्हरी	Tarhari					
+34628254816	village	26.88363	85.73279		ताराहारीटोला	Taraharitola					
+34619910036	village	26.97382	85.76329		तारेचौरी	Tarechauri					
+52586163520	village	26.98690	85.45212		तिनधरिया टोल	Tindhariya Tole					
+52675375240	village	26.98410	85.53477		तिनबेलवा	Tinbelawaa					
+22688489188	village	26.97261	85.63733		तीनघरिया	Tinghariya					
+33966825552	village	26.65443	85.76305		थरुआही	Tharuwahi					
+34221451096	village	26.78504	85.78698		थलाही	Thalahi					
+52686617136	village	26.92854	85.55599		थाना चोक	Thana Chowk					
+34373093488	village	26.94021	85.77267		थापाटोल	Thapatol					
+52586484724	village	26.97303	85.42321		थारु टोल	Tharu Tole					
+33894613116	village	26.76514	85.95365		थुम्हौना	Thumhauna					
+33849712312	village	26.77711	85.96256		थेरा	Thera					
+52686617120	village	26.94402	85.55365		दक्षिण बारी पोखरी टोल	Dakshin Baari Pokhari Tole					
+14025693280	village	26.78962	85.84525		दठोरा	Dathora					
+52586484716	village	26.97386	85.42866		दमदार टोल	Damdaar Tole					
+52729384280	village	26.84447	85.32838		दुर्गा भगवती	Durga Bhagwati					
+52679977676	village	26.94400	85.01626		देवताल	Devtal					
+15075365604	village	26.68144	85.92466		देवपुरा	Devpura					
+34221451100	village	26.80082	85.79362		दोलाठी	Dolathi					
+33849712352	village	26.87364	85.89645		धतियाटोल	Dhatiyatol					
+34619912580	village	26.95235	85.75920		धन नारायण टाटोल	Dhananarayantatol					
+18359226240	village	26.90331	85.41801		धनकौल	Dhankaul					
+14092363464	village	26.84460	85.82691		धनसपुर	Dhanaspur					
+52703679520	village	26.67586	85.99227		धनौजी	Dhanauji					
+14027014012	village	26.79473	85.82084		धमौरा	Dhamaura					
+15089912960	village	26.76705	85.82469		धमौरा	Dhamaura					
+34220714200	village	26.78145	85.82533		धमौरा	Dhamaura					
+33894613148	village	26.85904	85.93900		धरातोल	Dharatol					
+33849712324	village	26.82879	85.87278		धर्मपुर	Dharmapur					
+34007119368	village	26.64563	85.78431		धवौली	Dhabauli					
+34619912532	village	26.93693	85.84132		धामिटोल	Dhamitol					
+33849712360	village	26.89925	85.92264		धुमाशान	Dhumashan					
+34373093468	village	26.89170	85.84729		नगरपालिका	Chalkitol					
+52686617132	village	26.92931	85.55636		नगरपालिका चोक	Nagarpalika Chowk					
+52609493960	village	26.96186	85.48616		नयाँ वस्ती टोल	Naya Basti Tole					
+52609493964	village	26.96268	85.48622		नयाँ वस्ती टोल	Naya Basti Tole					
+34572977320	village	26.95805	85.65780		नयाटोल	Nayatol					
+34619912568	village	26.96023	85.79253		नयातोल	Nayatol					
+52676058028	village	26.93114	85.51419		नहर टोल	Nahar Tole					
+18394775488	village	26.95425	85.64740		नाथटोल	Nattol					
+34089419096	village	26.61886	85.83772		नायटोल	Nayatol					
+34205288408	village	26.73745	85.83032		नायटोल	Nayatol					
+52669090940	village	26.97703	85.46881		नारायण चोक	Narayan Chowk					
+33894613160	village	26.79931	85.94309		निकाल	Nikal					
+34373093516	village	26.90362	85.78479		निगौल	Nigaul					
+34373093520	village	26.90149	85.77553		निगौलतोला	Nigaultola					
+52585596936	village	26.98514	85.43005		निम टोल	Neem Tole					
+33786169856	village	26.92435	85.92047		नीरजपुर	Nirajpur					
+52585876624	village	26.99192	85.44249		नुनिया टोल	Nuniya Tole					
+34572977300	village	26.97633	85.66164		नैनपुरटोल	Nainpuretol					
+33966825556	village	26.64525	85.76175		नैन्ही	Nainhi					
+33894612908	village	26.84414	85.94030		पकडिया	Pakadiya					
+33894612896	village	26.85650	85.94530		पकरिया	Pakariya					
+52686617164	village	26.91725	85.55599		पक्षियारी टोल	Pakshiyari Tole					
+52686419984	village	26.95038	85.52136		पचगछिया टोल	Pachagachhiya Tole					
+5989563972	village	26.76030	85.98961		पचबारी	Pachabari					
+52686617100	village	26.94571	85.55226		पछियारी पोखरी टोल	Pachhiyaari Pokhari Tole					
+34089419104	village	26.61395	85.82135		पटैली	Pataili					
+33786169836	village	26.90982	85.87042		पथलैया	Pathaliya					
+14027009864	village	26.80026	85.87011		पररिया	Parariya	Padariya				
+34572977372	village	26.95375	85.73290		पराडिया	Paradiya					
+15083420008	village	26.66522	85.81926		परिकौली	Prakauli					
+15074872324	village	26.68070	85.83981		पर्सा	Parsa					
+15154376968	village	26.61579	85.82834		पर्सा	Parsa					
+22688524632	village	26.87698	85.63988		पर्सा	Parsa					
+33894613112	village	26.83326	85.93110		पर्सा	Parsa					
+33966825540	village	26.67490	85.76332		पर्सा	Parsa					
+18359227288	village	26.86153	85.50745		पर्सा गाउँ	Parsa Gaun					
+33786169876	village	26.91148	85.88571		पशुपतिनगर	Pashupatinagar					
+54085681328	village	26.78406	85.87148		पहलमान चोक	Pahalman Chowk					
+52586978536	village	26.99705	85.48543		पाडामार टोल	Padamaar Tole					
+52585979512	village	26.98450	85.44087		पाश्वान टोल	Pashwan Tole					
+54142872264	village	26.79734	85.85147		पाश्वान टोल	Pashwan Tole					
+52705649532	village	26.86458	85.51122		पास्वान टोल	Paswan Tole					
+34089387364	village	26.65181	85.82706		पिगौना	Pigauna					
+33238696892	village	26.99344	85.53823		पिडारी	Pidari					
+9214747996	village	26.68496	85.85385		पिपरा	Pipra	Pipara	Q7001415	en:Pipra, Nepal		
+15056585348	village	26.84309	85.89414		पिपरा	Pipara					
+54137494840	village	26.76959	85.85662		पिपरादी उत्तरवारी टोल	Piparadi Uttarwari tole					
+54137494844	village	26.76817	85.85465		पिपरादी दखिनवारी टोल	Piparadi Dakhinwari tole					
+52586484712	village	26.97474	85.42681		पिपराभित्ता टोल	Piparabhitta Tole					
+52675375244	village	26.98132	85.52982		पिपरिया	Pipariya					
+25251204408	village	26.94965	85.07003		पिप्राहा	Pipraha					
+52686070136	village	26.95426	85.50938		पुरानो बहेरिया टोल	Purano Baheriya Tole					
+52686617116	village	26.94471	85.55245		पुरानो मठ टोल	Purano Math Tole					
+52609424772	village	26.98807	85.50829		पुरानो रेन्जर अफिस टोल	Purano Renjar Office Tole					
+52686617160	village	26.91896	85.56318		पुर्बहारी टोल	Purbahaari Tole					
+52586978548	village	26.99468	85.48509		पैना टोल	Paina Tole					
+33955314120	village	26.77818	85.74001		पोखरभिन्डा	Pokharbhinda					
+52701879708	village	26.87484	85.49413		पोखरी टोल	Pokhari Tole					
+52575214924	village	26.99068	85.40514		प्रति टोल	Prati Tole					
+15056711152	village	26.79809	85.97071		प्रास्टोकी	Prastoki					
+52586978564	village	26.98991	85.48683		प्रेम टोल	Prem Tole					
+52586978568	village	26.99093	85.48803		प्रेम टोल	Prem Tole					
+33862961080	village	26.90974	85.90040		प्रेमनगर	Premnagar					
+22688520344	village	26.95116	85.51860		फर्छाहियन	Pachagachhiyan					
+52701879728	village	26.86401	85.48945		फुलपरासी	Phoolparasi					
+20432247332	village	26.89168	85.80135		फुलवरिया	Phulbariya					
+34205288404	village	26.74968	85.84146		फुलवरिया	Phulbariya					
+15083419864	village	26.67360	85.81507		फुलाहट्टा	Phulhatta					
+34373093512	village	26.90935	85.75342		फुल्कहा	Phulkaha					
+34463055872	village	26.92595	85.88037		फुल्बारिटोल	Phulbaritol					
+14026252708	village	26.63088	85.88008		फेचाहा	Phechaha					
+34089387344	village	26.66877	85.78375		बखरीभाठ	Bakharibhath					
+14029317940	village	26.78700	85.87351		बगडा	Bagada					
+15088309576	village	26.69773	85.79097		बगेया	Bageya					
+15083615584	village	26.78351	85.94540		बगेवा	Bagewa					
+18394775320	village	26.93576	85.71252		बगेवा	Bagewa					
+34089387352	village	26.65695	85.79919		बजराही	Bajarahi					
+52701879696	village	26.88149	85.49524		बजार टोल	Bajar Tole					
+54143045952	village	26.80287	85.85346		बजार टोल	Bajar Tole					
+34572977344	village	26.94645	85.67622		बजारटोल	Bajartol					
+52701721204	village	26.90694	85.56258		बजारटोल	Bajar Tole					
+33862961084	village	26.88265	85.92788		बटेश्वर	Bateshwor					
+34619910040	village	26.96320	85.77122		बटौवा	Batauwa					
+33786169884	village	26.95250	85.92875		बडहरी बजार	Badahari Bajar					
+34463055864	village	26.96712	85.88461		बडेलखादी	Badelkhadi					
+52609424760	village	26.99924	85.50300		बड्डीटोल	Badditol					
+52686617060	village	26.96568	85.55419		बढी टोल	Badhi Tole					
+15083418452	village	26.72591	85.81818		बढैया	Badhiya					
+34205288424	village	26.73303	85.81707		बढैयाटोल	Badiyatol					
+34619910044	village	26.96247	85.78032		बदेरवा	Baderwa					
+34572977304	village	26.96838	85.65249		बधटोल	Badhtol					
+15083418568	village	26.73059	85.82810		बनचौरी	Banchauri					
+15100393752	village	26.89039	85.86598		बनरा	Banara					
+15056710760	village	26.80796	85.96663		बनिनिया	Baniniya					
+15089917824	village	26.76774	85.81123		बनौटा	Banauta					
+52585876632	village	26.98831	85.44732		बम्बैया टोल	Bambaiya Tole					
+14026254196	village	26.62617	85.87878		बलहाटी	Balhati					
+22688488972	village	26.91919	85.69884		बसन्तपुर	Basantapur					
+18359227224	village	26.91582	85.44998		बसबरीया	Basbariya					
+22688520144	village	26.88720	85.58962		बसबरीया	Bramhapuri					
+25254142620	village	26.87628	85.15819		बसवारिया	Baswaria					
+33966825496	village	26.81442	85.76357		बसविट्टी बसन्तपुर	Basbitti Basantapur					
+34572977328	village	26.95209	85.67533		बसानिया	Basaniya					
+34572977348	village	26.94974	85.68086		बहागरवा	Bahagarwa					
+34007119384	village	26.68545	85.78233		बहेडा	Baheda					
+52587242940	village	26.98521	85.48943		बहेरिया टोल	Baheriya Tole					
+52587242944	village	26.98243	85.48741		बहेरिया टोल	Baheriya Tole					
+52585876616	village	26.99504	85.44854		बानिया टोल	Baniya Tole					
+33894613144	village	26.87318	85.92306		बामजान्टोल	Bamjantol					
+52679977664	village	26.98915	85.11281		बारागढी	Baragadhi					
+33786169860	village	26.90614	85.91148		बिजयपुर	Bijaypur					
+22688271212	village	26.89850	85.85657		बिजलपुरा	Bijalpura		Q4907151	en:Bijalpura, Nepal		
+33849712336	village	26.85396	85.92253		बिन्टोल	Bintol					
+52676058024	village	26.93471	85.50698		बिरंगरा  टोल	Birangara Tole					
+38632105808	village	26.80177	85.99451		बिश्वकर्मा	Bishwakarma					
+34373093504	village	26.91984	85.75879		बिसहरपुर	Bisaharpur					
+33786169888	village	26.95625	85.92531		बेगादवार	Bengadawar					
+52586484728	village	26.96877	85.41917		बेल टोल	Bel Tole					
+52686617088	village	26.94824	85.55648		बेल टोल	Bel Tole					
+15071385276	village	26.58291	85.86941		बेलहिटोल	Belhitol					
+15086241024	village	26.70012	85.75374		बेला	Bela					
+33966825532	village	26.66043	85.77933		बेला	Bela					
+33966825504	village	26.79542	85.76648		बेल्कापौना	Belkapauna					
+34619912520	village	26.93641	85.85040		बैङ्गकट्टी	Baingakatti					
+33966825500	village	26.79862	85.76626		बैरगिया	Bairagiya					
+34270899364	village	26.85519	85.75990		बैरिया	Bairiya					
+34619912556	village	26.96042	85.81367		बैलबास	Bailbas					
+34572977368	village	26.97907	85.70941		बोडान्टोल	Bodantol					
+52686617108	village	26.94525	85.55607		ब्रम्ह टोल	Bramha Tole					
+52686617140	village	26.92758	85.55647		ब्रम्ह टोल	Bramha Tole					
+52586978540	village	26.99718	85.48185		ब्रम्हास्थान  टोल	Bramhasthan Tole					
+15056710360	village	26.79750	85.95329		भँगाहा	Bhangaha					
+33966825580	village	26.68296	85.74802		भंगहिया	Bhangahiya					
+34572977308	village	26.95660	85.64176		भक्तपुर	Bhaktipur					
+14027009908	village	26.81824	85.83715		भगवतीपुर	Bhagvatipur					
+15083612892	village	26.77679	85.93755		भगवतीपुर	Bhagavatipur					
+52587333052	village	26.97589	85.47539		भगवान चोक	Bhagwan Chowk					
+33966825528	village	26.68524	85.76097		भटौलिया	Bhatauliya					
+34373093500	village	26.93055	85.76242		भरतपुर	Bharatpur					
+34619912576	village	26.95159	85.76672		भरतपुर खोर	Bharatpurkhor					
+52701545804	village	26.90158	85.56748		भलुवाहाटोल	Bhaluwaha Tole					
+14092367208	village	26.83588	85.81448		भवानीनगर	Bhavaninagar					
+14027009768	village	26.78485	85.82694		भवानीपुर	Bhawanipur					
+52586978556	village	26.99010	85.48303		भाबरी टोल	Bhabari Tole					
+34463055860	village	26.95352	85.87089		भाब्सिटोल	Bhabsitol					
+34089387336	village	26.65102	85.87285		भारदह	Bardaha					
+14026252692	village	26.64379	85.87418		भारदहटोल	Bardahatol					
+14027009848	village	26.79157	85.83758		भालनी	Bhalni					
+33894613128	village	26.83941	85.90626		भीमगढ	Bhimgadh					
+15112617588	village	26.87106	85.90863		भुचक्रपुर	Bhuchakrapur					
+33955314132	village	26.80120	85.74604		भेटपुर	Bhetpur					
+15090420684	village	26.86965	85.81015		भोइल	Bhoil					
+33786169828	village	26.90752	85.87511		भोलाटोल	Bholatol					
+33894613152	village	26.85315	85.94551		मङ्गलपुर	Mangalpur					
+14026250964	village	26.65200	85.88213		मझौरा	Majhaura					
+34286313156	village	26.86703	85.83186		मझौलिया	Majhauliya					
+52701879700	village	26.87915	85.49053		मण्डल टोल	Mandal Tole					
+52705649552	village	26.85941	85.50494		मण्डल टोल	Mandal Tole					
+52609424764	village	26.99857	85.51566		मण्डलटोल	Mandal Tole					
+52676058036	village	26.92271	85.51049		मदनपुर टोल	Madanpur Tole					
+33966825572	village	26.66839	85.73147		मधवा	Madhawa					
+14029318404	village	26.77877	85.87830		मधेपुरा	Madhepura					
+33966825600	village	26.72933	85.74845		मनरा	Manra					
+14026253740	village	26.61654	85.88008		मनसुखटोल	Mansukhtol					
+34628254832	village	26.90430	85.72259		मनहर्वा	Manaharwa					
+34007119388	village	26.70079	85.80546		मरई	Marai					
+33966825564	village	26.65855	85.73663		मरुवाही	Maruwahi					
+33955220424	village	26.83961	85.74722		मर्धर	Mardhar					
+54143045956	village	26.79938	85.85680		मलाह टोल	Malaha Tole					
+52686617112	village	26.94458	85.55406		महतो टोल	Mahato Tole					
+52609424776	village	26.98643	85.49667		महन्ती टोल	Mahanti Tole					
+34089387348	village	26.66472	85.77950		महादेवपट्टी	Mahadevpatti					
+14029319100	village	26.76354	85.88731		महादैया	Mahadaiya					
+15083418036	village	26.68815	85.81811		महोत्तरी	Mahottari		Q60753786	en:Mahottari Rural Municipality		
+54137494856	village	26.75878	85.87007		मा. वि. स्कुल टोल	Ma. Vi. School Tole					
+52585876620	village	26.99087	85.44865		माझी टोल	Majhi Tole					
+34007119376	village	26.63304	85.77507		मालीबरा	Malibara					
+34572977312	village	26.97148	85.65815		मियाँखोर	Miyakhor					
+52585876612	village	26.99918	85.44423		मुखिया टोल	Mukhiya Tole					
+52705649536	village	26.86400	85.51375		मुखिया टोल	Mukhiya Tole					
+52703679508	village	26.60861	85.86057		मुखियापट्टी मुसहरनिया	Mukhiyapatti Musarmiya					
+52686617096	village	26.94617	85.55332		मुडियारी टोल	Mudiyari Tole					
+52619185444	village	26.99378	85.42590		मुना चोक	Muna Chowk					
+34089419092	village	26.61944	85.80596		मुसरपट्टी	Musarpatti					
+52686617064	village	26.96637	85.55371		मुसहर टोल	Musahar Tole					
+52686617092	village	26.94708	85.55400		मुसहर टोल	Musahar Tole					
+52586458132	village	26.99810	85.42659		मुसहर वस्ती	Musahar Basti					
+34628254820	village	26.88371	85.73895		मुसहरतोला	Musahartola					
+15071390292	village	26.57794	85.85326		मुसहरनियाटोल	Musaharniyatol					
+15085637292	village	26.82253	85.87695		मुसहरीटोल	Musaharitol					
+52675375248	village	26.97866	85.52480		मुस्लिम टोल	Muslim Tole					
+52686617068	village	26.96717	85.55773		मुस्लिम टोल	Muslim Tole					
+52705649544	village	26.86251	85.51152		मुस्लिम टोल	Muslim Tole					
+54137494864	village	26.75813	85.86430		मुस्लिम टोल	Muslim Tole					
+54142872272	village	26.79309	85.85319		मुस्लिम टोल	Muslim Tole					
+15035842772	village	26.87387	85.83153		मेघराउल	Megharaul					
+15037332556	village	26.84389	85.85202		मैयारा	Maiara					
+22688520336	village	26.92783	85.58635		मोहनपुर	Mohanpur					
+33966825492	village	26.81772	85.75647		मोहनपुर	Mohanpur					
+52729384284	village	26.82453	85.30387		यमुनामाई	Yemunamai					
+33955314152	village	26.83140	85.71371		रघुनाथपुर	Raghunathpur					
+15096247852	village	26.74221	85.87981		रतनपुर	Ratanpur					
+15083419920	village	26.66545	85.79573		रतवाडा	Ratwada					
+15083420552	village	26.71631	85.87443		रतौली	Ratauli̇					
+52686419980	village	26.96612	85.52830		रनिया टोल	Roniya Tole					
+15083523216	village	26.83390	85.94856		रमेशपुर	Rameshpur					
+15083419288	village	26.66591	85.80574		रमौल	Ramaul					
+34167289016	village	26.75327	85.87997		रहमानपुर	Rahamanpur					
+34373093484	village	26.92243	85.80265		राजखोर	Rajkhor					
+35818145544	village	26.76766	85.31740		राजदेवितोल	Rajdevi Tol					
+15056582484	village	26.86471	85.90481		राजपुर	Rajpur					
+34619912572	village	26.95106	85.77233		रानाटोल	Ranatol					
+15159821624	village	26.67915	85.79474		रानी रतवारा	Rani Ratbara					
+52686617156	village	26.91806	85.55986		राम जानकी टोल	Ram Janaki Tole					
+54143045960	village	26.79955	85.85365		राम जानकी टोल	Ram Janaki Tole					
+52686617152	village	26.92156	85.56082		राम टोल	Ram Tole					
+52705649520	village	26.86596	85.51336		राम टोल	Ram Tole					
+15056708180	village	26.81830	85.96275		रामदिया	Ramdaiya					
+33786169872	village	26.90203	85.89805		रामनगर	Ramnagar					
+34373093480	village	26.94040	85.82076		रामनगर	Ramnagar					
+52758037816	village	26.84061	85.38032		रामनगर	Ramnagar					
+15100391936	village	26.88458	85.88449		रामनगर बिर्ता	Ramnagarbirta					
+54137494848	village	26.76387	85.85308		राष्ट्रिय मा. वि. टोल	Rastriye Ma. Vi. Tole					
+21078122104	village	26.68699	85.92585		रुपेठा	Rupaitha					
+13537545060	village	26.83756	85.42177		रोहुवा	Rohuwa		Q3425562	en:Rohuwa		
+34220714196	village	26.80256	85.83072		रौजा	Rauja					
+15083612396	village	26.78616	85.93952		लक्ष्मीनिया	Lakshminiya					
+33966825508	village	26.78980	85.76581		लक्ष्मीनिया	Laksminiya					
+34619910048	village	26.95031	85.74524		लक्ष्मीनिया	Laksminiya					
+14029320564	village	26.77698	85.88840		लक्ष्मीपुर	Laksmipur					
+34220714184	village	26.81550	85.78587		लक्ष्मीपुर	Laksmipur					
+25251225896	village	26.92155	85.11075		लक्ष्मीपुर कोतवाली	Lakshmipur Kotwali					
+52701879720	village	26.86793	85.48609		लक्ष्मीपुर गाउँ	Laxmipur Gaun					
+52701879716	village	26.87198	85.48755		लक्ष्मीपुर बजार टोल	Laxmipur Bajar Tole					
+34619912512	village	26.94816	85.78528		लक्ष्मीपूर	Laksmipur					
+34628254812	village	26.90092	85.76245		लखनपुर	Lakhanpur					
+14092369264	village	26.84052	85.81560		लङ्का	Lanka					
+33786169832	village	26.91246	85.86098		लामाटोल	Lamatol					
+15255194136	village	26.96464	85.92006		लालभिट्टी	Lālbhitti					
+34619912564	village	26.95882	85.79971		लिख्तोल	Likhtol					
+14025693200	village	26.77167	85.83857		लेउरी	Leuri					
+34089387360	village	26.66219	85.83694		लोचना	Lochana					
+34619912516	village	26.95270	85.84606		लोप्चनटोल	Lopchantol					
+34619912544	village	26.95530	85.81555		ल्याङ्गुरेटोल	Languretol					
+14025693492	village	26.76946	85.84154		ल्योरी मुसहरी टोल	Lyori Musahari Tole					
+54137494872	village	26.74824	85.85973		वन टोल	Ban Tole					
+33849712316	village	26.80008	85.93008		वनिगामा	Banigama					
+34089387372	village	26.63364	85.83295		वहुअर्वा	Bahuarwa					
+54137494868	village	26.75247	85.86367		विचला टोल	Bichalaa Tole					
+18359227372	village	26.82009	85.48518		विष्णु	Bishnu					
+15062270264	village	26.66339	85.88969		विष्णुपुर	Bishnupur					
+34089419108	village	26.61157	85.81328		विष्णुपुर	Bishnupur					
+33849712344	village	26.85889	85.93191		शान्तिपुर	Shantipur					
+52705649528	village	26.86492	85.51330		शाह टोल	Shah Tole					
+34572977332	village	26.93155	85.66558		शाहपुर	Shahpur					
+52686070148	village	26.95198	85.51324		शिव मन्दिर चोक	Shiva Mandir Chowk					
+34373093528	village	26.89494	85.75802		शिवनगर	Shivanagar					
+52707906896	village	26.82777	85.50985		शिवनगर गाउँ	Shivanagar Gaun					
+52609493968	village	26.94342	85.50285		श्री टोल	Shree Tole					
+52609493972	village	26.93993	85.50279		श्री टोल	Shree Tole					
+14092367544	village	26.82742	85.82620		श्रीनगर	Shrinagar					
+51225525612	village	26.94114	85.50372		श्रीपुर	Shreepur					
+13537545064	village	26.85465	85.66166		संग्रामपुर	Sangrampur					
+15085636296	village	26.84045	85.83898		संग्रामपुर	Sangrampur					
+33894613132	village	26.84680	85.89087		सकरी	Sakari					
+33966825560	village	26.65198	85.74654		सकरी	Sakari					
+52707680516	village	26.84356	85.49550		सक्रौल गाउँ	Sakraul Gaun					
+52707680520	village	26.84355	85.49657		सक्रौल टोल	Sakraul Tole					
+22688520380	village	26.86909	85.60830		सखूअवा	Sakhuawa					
+33894613120	village	26.83467	85.90899		सखूअवाटोल	Sakhuwatol					
+33955314124	village	26.78268	85.74603		सग्रामपुर	Sangrampur					
+34619912536	village	26.94553	85.84245		सत्खोली	Satkholi					
+15056709392	village	26.80461	85.94614		सपही	Sapahi					
+52705649516	village	26.86687	85.51460		सलेश टोल	Salesh Tole					
+52586484708	village	26.97557	85.42292		सहनी टोल	Sahani Tole					
+52701879712	village	26.87528	85.49680		सहनी टोल	Sahani Tole					
+33966825512	village	26.78185	85.76535		सहसौला	Sahasaula					
+15086240600	village	26.69820	85.74257		सहस्राम	Sahasram					
+13881023376	village	26.97802	85.48388		सहिद रामाआश्रय चोक	Sahid Ramaashraye Chowk					
+15083380528	village	26.68899	85.87033		सहोरवा	Sahorawa					
+22688491352	village	26.99978	85.66724		सागरनाथ	Sagarnath					
+52585979520	village	26.98323	85.43193		सानो खोर्कट्टी टोल	Sano Khorkatti Tole					
+34619912524	village	26.93134	85.85990		सान्यासीटोल	Sanyasitol					
+33955314136	village	26.80790	85.73062		साम्सी	Samsi					
+33955314140	village	26.81620	85.74406		साम्सीतोला	Samsitola					
+34220714204	village	26.78155	85.80519		सारान्चिया	Saranchiya					
+34089387328	village	26.64606	85.81063		सारी	Sari					
+52701667196	village	26.90839	85.55959		साविक २ नं टोल	Sabik 2 no. Tole					
+54085489888	village	26.79375	85.87717		साविक-१ उत्तरवारी टोल	Sabik-1 Uttarwari Tole					
+54085489892	village	26.79047	85.87289		साविक-२  बन तोलुवा टोल	Sabik-2 Ban Toluwa Tole					
+54085489896	village	26.78884	85.87411		साविक-२ बिचका टोल	Sabik-2 Bichka Tole					
+54085489908	village	26.78849	85.87072		साविक-३ पछियारी टोल	Sabik-3 Pachhiyari Tole					
+54085489904	village	26.78393	85.87183		साविक-४ दखिनवारी टोल	Sabik-4 Dakhinwari Tole					
+54085489900	village	26.78787	85.87387		साविक-५ पुर्वावारी टोल	Sabik-5 Purbawari Tole					
+54143045964	village	26.79787	85.85346		साहुजी टोल	Sahuji Tole					
+18394775472	village	26.96870	85.64307		सिङ्गेटोल	Singetol					
+52586978552	village	26.99192	85.47897		सितापुर टोल	Sitapur Tole					
+33894613136	village	26.86480	85.88045		सिद्धापूर	Siddhapur					
+15083613136	village	26.78820	85.91977		सिनुर्जोरा	Sinurjora					
+15090420092	village	26.87976	85.75334		सिन्हासानी	Simhasani					
+15140894384	village	26.64157	85.83621		सिमरदही	Simardahi					
+34089387324	village	26.64237	85.83022		सिमरदहीटोल	Simardahitol					
+15074872160	village	26.65728	85.85189		सिरसिया	Sirsiya					
+33894613140	village	26.86660	85.89381		सीतापुर	Sitapur					
+52575408808	village	26.96185	85.41530		सुकुम्बासी टोल	Sukumbasi Tole					
+52701879704	village	26.87620	85.49222		सुखचैन गाउँ	Sukhachain Gaun					
+15167543268	village	26.79382	85.88766		सुखैनियाँ	Sukhainiya					
+24596675164	village	26.63381	85.81295		सुगा भवानी	Suga Vawani	Suga Bhawanipatti				
+52686617128	village	26.93249	85.55605		सुनैना माइ टोल	Sunaina Maai Tole					
+34572977352	village	26.94458	85.68298		सुरनाहा	Surnaha					
+34007119372	village	26.64527	85.77396		सुरियाही	Suriyahi					
+52679977680	village	26.91196	85.02977		सुवर्ण	Suwarna					
+34270899360	village	26.86090	85.76242		सेदाहा	Sedaha					
+52586484720	village	26.97174	85.43078		सैतपुर टोल	Saitpur Tole					
+34270899372	village	26.85747	85.73966		सोनमा	Sonama					
+33786169868	village	26.90362	85.91800		सोनापुर	Sonapur					
+33966825516	village	26.75703	85.75963		सोनौल	Sonaul					
+15083614472	village	26.79232	85.92313		सोहानि	Sohani					
+33849712320	village	26.77491	85.92684		सोहानिटोल	Sohanitol					
+52686617084	village	26.95084	85.55496		स्कुल टोल	School Tole					
+54142872268	village	26.79596	85.85257		स्कुल टोल	School Tole					
+54142872260	village	26.79724	85.84814		स्टेशन टोल	Station Tole					
+54143045948	village	26.80152	85.84748		स्टेशन टोल	Station Tole					
+52575155828	village	26.98545	85.42598		हजरिया चमार टोल	Hajariya Chamar Tole					
+52676058032	village	26.92077	85.51902		हथमरी टोल	Hathamari Tole					
+52587242936	village	26.99608	85.46804		हनुमान चोक	Hanuman Chowk					
+52689770340	village	26.96597	85.55566		हनुमान चोक	Hanuman Chowk					
+52586484736	village	26.95360	85.41980		हरपुरवा टोल	Harpurawa Tole					
+34221451092	village	26.78670	85.77631		हरमढी	Harmarhi					
+14027014436	village	26.81446	85.90635		हरिनामरी	Harinmari					
+15101556156	village	26.82742	85.90714		हरिहरपुर	Hariharpur	Kanchanvaan ?				
+25254145412	village	26.90166	85.11917		हरिहरपुर	Hariharpur		Q5657446			
+33894613156	village	26.84021	85.95340		हरैया	Haraiya					
+18394898848	village	26.96596	85.69865		हर्कत्वा	Harkatwa					
+15037332256	village	26.85456	85.82326		हर्कपुर	Harkapur					
+15083420012	village	26.69915	85.86687		हर्दिया	Hardiya					
+33894612904	village	26.84342	85.95566		हसनपुर	Hasanapur					
+34463055856	village	26.95140	85.85983		हाथिलेट	Hathilet					
+34205288416	village	26.73377	85.80695		हार्री	Harri					
+34205288412	village	26.73555	85.80021		हिर्दुवा	Hirduwa					
+52686070140	village	26.95265	85.51266		होमपुर गाउँ	Hompur Gaun					
+52686070144	village	26.95216	85.51939		होमपुर बजार टोल	Hompur Bajar Tole					
+18394775324	village	26.92699	85.71478		हौरसाहा	Haursaha					
+52701667200	village	26.90745	85.55918		३ नं टोल	3 no. Tole					

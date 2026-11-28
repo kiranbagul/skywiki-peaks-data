@@ -1,0 +1,107 @@
+osm_id	kind	lat	lon	ele_m	name	name_en	alt_names	wikidata	wikipedia	prominence_m	range
+21017420932	peak	28.04729	90.45488	7570	岗嘎本松峰 གངས་དཀར་སྤུན་གསུམ་	Gangkhar Puensum		Q219986		2990	
+36624821628	peak	28.06440	90.44246	7535	良岗岗日			Q18457036			
+37190659492	peak	28.15549	90.07761	7204	康普岗 I 峰	Kangphu Kang I		Q4212255			
+5867757308	peak	28.15596	90.06529	7147	康普岗西峰	Kangphu Kang West					
+32169612716	peak	28.16468	90.18321	7047	增康布岗 I	Zongophu Kang I		Q20771094			
+39455390080	peak	28.15609	90.19777	6988	增康布岗 II	Zongophu Kang II					
+38317359044	peak	28.14924	90.21880	6985	增康布岗 III	Zongophu Kang III					
+37190659484	peak	28.14149	90.10054	6945	康普岗 II 峰	Kangphu Kang II	多普岗				
+5867757428	peak	28.15752	90.29537	6930	安比康雄	Nganbi Kangxong					
+37190659500	peak	28.14485	90.02442	6910	杰杰康普岗	Jejekangphu Kang	什磨宗				
+32169612724	peak	28.17205	90.06231	6902	什磨日	Shimo Ri					
+32169612748	peak	28.06679	90.50601	6902	珍康日 / 梅隆吉岗 Zhen Kangri / Melunghi Kang	Zhen Kangri / Melunhi Kang					
+39455320808	peak	28.18547	90.16845	6728	晓拉日 I 峰	Xolha Ri I					
+36772803888	peak	28.08124	90.36846	6613	穷哈日岗	Chumhari Kang	逛那嘎姆				
+39455320812	peak	28.19193	90.16101	6524	晓拉日 II 峰	Xolha Ri II					
+38317198216	peak	28.15196	90.12879	6502	康普岗 III 峰	Kangphu Kang III					
+36767319048	peak	28.13697	90.30154	6468	安比岗日						
+39455225220	peak	28.19240	90.15227	6461	晓拉日 III 峰	Xolha Ri III					
+36636667948	peak	28.05152	90.74981	6369	楚热岗 Chura Kang	Chura Kang					
+5867757712	peak	28.17425	90.12357	6256	什娥岗日 Shier Kangri	Shier Kangri	什娥康日				
+36812018996	peak	28.06252	90.38994	6230	良岗罗拉						
+39536470600	peak	28.04777	90.79299	6222	色布岗仑  Saibu Kanglun	Saibu Kanglun					
+36624126640	peak	28.04966	90.55843	6154	岗嘎平松						
+36624130876	peak	28.07977	90.69722	6123	奇桑岗 / 次龙岗日 Chisang Kang / Cêlung Kangri	Chisang Kang / Cêlung Kangri					
+36636667960	peak	28.04206	90.78041	6090	喜嘎拉	Shigalha					
+39463326260	peak	28.19313	90.11828	6080	什娥布桑	Shier Pusang					
+36624130872	peak	28.07613	90.68204	6056	拿打几米	Nadagyimi					
+36624126644	peak	28.05441	90.53269	6019	错噶龙						
+36812018988	peak	28.10590	90.35129	5951	康普 Kangphu	Kangphu					
+39536601148	peak	28.04743	90.85236	5928	岗嘎则吉	Gangga Zêgyi					
+32169612712	peak	28.22387	90.20265	5923	克章查日	Kezhangcha Ri					Himalayas
+39536470608	peak	28.04616	90.81368	5920	色布仓巴	Saibu Camba					
+37527268936	peak	28.24476	90.02015	5895	巴雄	Baxong					Himalayas
+32169612720	peak	28.24818	90.07708	5681	奶磨日	Naimo Ri					Himalayas
+36637532448	peak	28.05948	90.66675	5674	麦拉嘎俊  Mela Karchung	Mela Karchung					
+5868379280	peak	28.04601	90.62825	5619	拿布达江嘎 Nabugda Gyangkar	Nabugda Gyangkar					
+48407112336	peak	28.03252	90.92026	5567	冷母则吉日	Lingmo Zêgyi Ri					
+48407112344	peak	28.00890	90.89593	5224	朗错努日	Nangco Nup Ri					
+37158708120	peak	28.01701	90.85292	5215	岗通仓木	Gangtongcam					
+48407112340	peak	28.02247	90.91428	5045	朗错夏日	Nangco Shar Ri					
+48407112348	peak	28.00524	90.98659	4720	色隆	Sailung					
+56192453328	peak	28.15632	90.07442		安孜东俗						
+5868384196	peak	28.05327	90.74431		热当拉						
+37158708196	peak	28.01677	90.93643		纳贡瑞白隆						
+37158708116	peak	28.00173	90.86037		色布岗仓						
+5868384488	pass	28.05460	90.64905	5316	麦拉嘎俊拉 Mela Karchung La	Mela Karchung La					
+5868375200	pass	28.02820	90.89955	5069	董布拉 Dongbu La	Dongbu La	洛布拉克拉 Lhobrak La				
+28190101448	pass	28.01340	90.03876		Kechi La						
+31989917880	pass	28.00233	90.93974		冷母公拉						
+32002987532	pass	28.01552	90.95746		切公拉	Chegong La					
+39536470596	saddle	28.06196	90.72761	5570	姐不拉  Gyeb La	Gyeb La					
+39536470592	saddle	28.02887	90.58153	5530	卓玛曲几拉	Chomo Qugyi La					
+37158708176	saddle	28.06931	90.72096	5505	昂格拉 Ngangge La	Ngangge La					
+5867758404	saddle	28.19225	90.13089		康日拉						
+52963067864	saddle	28.09463	90.36235		逛那嘎姆拉						
+3692906757	glacier	28.04197	90.48528		Chamkhar Glacier						
+3694288289	glacier	28.06862	90.70530		Chisang Glacier						
+3692662057	glacier	28.02779	90.44681		Gangkhar Puensum Glacier						
+3800338613	glacier	28.13117	90.05120		Kangphu Glacier						
+3985127709	glacier	28.10214	90.34767		Kuangnam Gam Glacier						
+3969654165	glacier	28.01218	90.33231		Phagu Glacier						
+3692959265	glacier	28.01633	90.58723		Thana Glacier						
+3590643505	glacier	28.04595	90.44022		West Gangkar Puensum Glacier						
+115208765	glacier	28.10353	90.01473		དོམ་ཆེ་ཏང་འཁྱགས་རོམ།	Domchetang Glacier					
+3590666361	glacier	28.19349	90.13170		东什娥冰川	East Shier Glacier					
+4409905725	glacier	28.16100	90.06060		什娥冰川						
+3436503673	glacier	28.23204	90.05467		什磨宗普冰川	Shimo Zongpu Glacier					Himalayas
+3436503677	glacier	28.14184	90.02808		什磨宗普冰川	Shimo Zongpu Glacier					
+3590643489	glacier	28.18955	90.28069		增冰川	Zing Glacier	错嘉冰川				
+3692118885	glacier	28.15453	90.35713		安比冰川	Nganbi Glacier					
+3694288337	glacier	28.02544	90.86448		岗则嘎吉冰川						
+3590666353	glacier	28.19592	90.17669		巴冰川	Ba Glacier					
+2023664349	glacier	28.05180	90.62546		拿布达江嘎冰川	Nabugda Gyangkar Glacier					
+115208849	glacier	28.23779	90.01029		曲玛普冰川	Qumapu Glacier					Himalayas
+3692906793	glacier	28.05037	90.45958		朗姆桑冰川	Namsang Glacier					
+3693990009	glacier	28.03228	90.74736		楚布达冰川 Chubuda Glacier	Chubuda Glacier					
+3694288309	glacier	28.05502	90.73960		楚热冰川	Chura Glacier					
+3692906785	glacier	28.08378	90.52711		珍嘎冰川	Chemga Glacier					
+5530361101	glacier	28.07461	90.77575		白朗冰川		楚布达冰川				
+3692662101	glacier	28.08059	90.39726		良岗冰川	Liangkang Glacier					
+3693918681	glacier	28.01066	90.82458		色布冰川	Sebu Glacier					
+3693918665	glacier	28.05691	90.88507		色布岗仑冰川	Saibu Kanglun Glacier					
+4068550897	glacier	28.15229	90.21769		西增冰川	West Zing Glacier					
+2023664345	glacier	28.06946	90.54507		错嘎龙冰川	Cogalung Glacier					
+3573749309	lake	28.02767	90.36452	5220	Gam Ngo Tsho						
+3692662085	lake	28.01373	90.36624	5180	Gang Tsho						
+3573749577	lake	28.03599	90.54479	4990	Bumthang Puen Gyi Shar Tsho						
+3982241989	lake	28.08587	90.32823	4720	Kuangnam Gam Tsho						
+3455383749	lake	28.03157	90.66281	4720	Mela Tsho						
+3573749281	lake	28.09425	90.31734	4520	Luggye Thso / Kangphu Tsho						
+3590643509	lake	28.10013	90.24176	4370	Rapstreng Tsho / Zongophu Tsho						
+3590675049	lake	28.09737	90.22918		Bechung Tsho						
+2803382637	lake	28.00744	90.97955		公姆拉错						
+2876111669	lake	28.01498	90.93144		冷错	Ling Co					
+2876111657	lake	28.02523	90.96158		则兰错 Zêlan Co	Zêlan Co					
+2023664369	lake	28.07303	90.65829		加朗卡错	Gyalangka Co					
+3454475753	lake	28.04434	90.92054		日西错	Rixi Co					
+2803382641	lake	28.01021	90.98310		桑错						
+3455383769	lake	28.01646	90.70434		楚布达错 Chubuda Tsho	Chubuda Tsho					
+2803427561	lake	28.01463	90.98042		琼错						
+2803427581	lake	28.02171	90.94432		达巴亚错 Dabaya Co	Dabaya Co					
+2803427589	lake	28.01202	90.94952		达巴错 Daba Tso	Daba Tso					
+49147997044	village	28.03446	90.09125		Lheydhi						
+49165727292	village	28.09003	90.21366		Thanza						
+49165727376	village	28.08000	90.20828		Toenchoe						
+49165727288	village	28.06303	90.16456		Tshojong						

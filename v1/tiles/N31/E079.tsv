@@ -1,0 +1,40 @@
+osm_id	kind	lat	lon	ele_m	name	name_en	alt_names	wikidata	wikipedia	prominence_m	range
+8479334172	peak	31.03275	79.50307	6940	Saraswati Parvat I						
+1368431156	peak	31.01695	79.17904	6932	Sri kailas			Q19843294			
+21010709860	peak	31.00708	79.12961	6803	Sri Kailas West						
+21021859144	peak	31.01464	79.50794	6775	Saraswati Parvat II			Q61788066			
+21010792272	peak	31.01361	79.07146	6721	Matri						
+21010798828	peak	31.03471	79.05319	6529	Chirbas Parbat			Q93427166	en:Chirbas Parbat		
+21010644872	peak	31.03545	79.19796	6422	Trimukhi Parbat						
+21021845008	peak	31.02270	79.43369	6416	Balbala			Q97065594			
+21010892216	peak	31.04358	79.02174	6373	Kalidhang						
+21020760036	peak	31.02112	79.41304	6282	Balbala West						
+21020723732	peak	31.05112	79.20770	6280	Trimukhi East						
+8479334840	peak	31.15055	79.31153	6108	Sarup Choti						
+21020749236	peak	31.04692	79.36992	6069	Tara						
+14449001488	peak	31.15034	79.15552	5610	库日						
+34242426968	peak	31.23019	79.07020	5290	Jadhang						
+8479339260	peak	31.42324	79.14442		塔加拉						
+52638547324	peak	31.15996	79.07233		桑松多						
+14449006964	peak	31.20827	79.15165		索囊						
+52638547328	peak	31.22798	79.13188		索囊日						
+14449006196	peak	31.16155	79.12568		贾达普						
+8479334360	pass	31.06973	79.41479	5674	Mana Pass		Chongnyi La;Dungri La;Mana La	Q3260542	zh:玛那山口		
+3968153340	pass	31.21647	79.30058	5650	Muling La						
+14451370308	pass	31.34100	79.22873	5450	桑觉拉 Tsang Chok La	Tsang Chok La	Zangchok La				
+3961895568	pass	31.45056	79.10472	5001	Thaga La		T’ang-chia Shan-k’ou				
+21090390456	saddle	31.06874	79.41660	5611	仲尼拉	Mana Pass		Q3260542	en:Mana Pass		
+25870857032	saddle	31.19829	79.30492	5550	saddle	Muling La					
+40554264896	saddle	31.11434	79.40441		Drongnyi La						
+25874827052	saddle	31.44438	79.14321		塔加拉	Tajia La					
+52638570044	saddle	31.20924	79.30326		莫林山口						
+1423526181	glacier	31.04481	79.46687		Drongnyi Glacier						
+1422967113	glacier	31.14871	79.30005		Nilapani Bamak						
+1422810701	glacier	31.05456	79.37318		Surali Bamak						
+1422810673	glacier	31.04669	79.35322		Tara Bamak						
+9541886748	village	31.18152	79.04417		Jadhang						
+1368446412	village	31.11266	79.00537		Neelang		Neylang，Neelang;Neelung;Congsa				
+9526381772	village	31.11335	79.15536		Nilapani						
+9534551292	village	31.36436	79.13154		Sumla						
+14448906360	village	31.27649	79.10668		Tirpani						
+52693843052	village	31.30639	79.13049		波林三多	Pulam Sumda					

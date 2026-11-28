@@ -1,0 +1,100 @@
+osm_id	kind	lat	lon	ele_m	name	name_en	alt_names	wikidata	wikipedia	prominence_m	range
+2884982429	fort	23.50669	91.31618		Neermahal			Q3360985	en:Neermahal		
+643663277	fort	23.83419	91.28244		Ujjayanta Palace			Q3360963	en:Ujjayanta Palace		
+7395746764	waterfall	23.05646	91.43956		Selonia River Link Canal						
+2629031613	lake	23.44015	91.23231		Borpukor Par						
+1008373621	lake	23.37840	91.27718		Boxer Pukur						
+4550419733	lake	23.82980	91.27017		Buri's Pukur						
+1009981601	lake	23.38099	91.27188		Chowdhury Pukur						
+1444493101	lake	23.82662	91.29534		College  Tilla Lake						
+1444493117	lake	23.82679	91.29201		College Lake						
+1049288189	lake	23.84048	91.28227		Dim Sagar						
+2199520129	lake	23.83684	91.26207		Domestic Fishing Pond						
+2199520161	lake	23.83684	91.26194		Domestic Fishing Pond						
+2332433949	lake	23.32383	91.28718		Fresh water pond						
+1008374673	lake	23.37481	91.26422		Himmoth Pur Pukur						
+1868672081	lake	23.84928	91.29110		I						
+2108989157	lake	23.13321	91.33075		Jagannath Dighi						
+1009977417	lake	23.37959	91.27506		Jamaddar Bari Pukur						
+1043796105	lake	23.51065	91.49908		Kalyan Sagar						
+1010015005	lake	23.37854	91.26300		Kamolpur mazumdar bari pond						
+1010014305	lake	23.37931	91.26196		Kamolpur mosque pond 1						
+1010014261	lake	23.37892	91.26178		Kamolpur mosque pond 2						
+2108051433	lake	23.36179	91.24982		Kanon South Dighee Pond Fish Supplier						
+1010013097	lake	23.37646	91.26092		Lampur Pukur						
+2923857321	lake	23.29136	91.28181		MAJUMDER AGRO AND FISHERIES						
+1444084029	lake	23.82548	91.28469		Machh Bajar Dighi						
+1444018781	lake	23.82933	91.27285		Melarmath Lake						
+6125869941	lake	23.08001	91.35604		Mitha Pukhur						
+1008376913	lake	23.38015	91.27283		Moggha Dhigi						
+1008368877	lake	23.38162	91.27467		Mori pukur						
+2730781761	lake	23.83261	91.27364		Mukta Pukur						
+2920552013	lake	23.11200	91.33544		Munshi Pukur						
+2191627313	lake	23.47177	91.25690		Nodi Hirja Pond						
+6125859229	lake	23.08335	91.35823		Noilla Pukur						
+2332452585	lake	23.32311	91.28827		Pond (Fish Culture)						
+2108947701	lake	23.19351	91.31859		Pond - Batisha Dighee						
+2108937861	lake	23.20986	91.31460		Pond - পুকুর						
+4532139881	lake	23.34789	91.26025		R & H Lake						
+4532139885	lake	23.34607	91.26141		R & H Lake						
+1008375637	lake	23.37410	91.24082		Suagazi Dhigi						
+2199576653	lake	23.83103	91.26799		Yuva Samaj Lake						
+1010026153	lake	23.37979	91.26854		govindhapur Mosque Pond						
+2862515709	lake	23.83010	91.37556		private pond						
+1444023649	lake	23.83098	91.28201		r						
+2941529305	lake	23.08009	91.35606		ইন্দ্রার পুকুর						
+4926823813	lake	23.86613	91.20960		কৃষ্ণসাগর দিঘি						
+6332456057	lake	23.86627	91.20729		জাহ্নবী সাগর						
+2941538485	lake	23.08344	91.35820		নইল্লা পুকুর						
+4846302589	lake	23.64932	91.15822		নারায়নপুর পুরাতন পুকুর	Narayanpur Old Pond					
+6332424501	lake	23.79921	91.21759		বড় পুকুর						
+4865019409	lake	23.64739	91.14488		মল্লিকার দীঘি	Mollikar Dighi					
+2108937345	lake	23.21130	91.31552		রাজার দিঘী						
+19316178100	viewpoint	23.80952	91.31363		Plot 2160						
+28647886416	village	23.67528	91.63457		Ampinagar						
+5891002280	village	23.89340	91.88614		Auliraipara						
+15983384292	village	23.54888	91.18073		Baksimail						
+982873500	village	23.96126	91.28535		Bamutia						
+28647727132	village	23.23551	91.39277		Bardos						
+28647886420	village	23.61158	91.16704		Boxanagar						
+42194465280	village	23.80429	91.48913		Champaknagar						
+28647576228	village	23.85421	91.99646		Chawmanu						
+28647841524	village	23.79748	91.29583		Dulki						
+15983384332	village	23.41272	91.25153		Galiara						
+29140470032	village	23.77710	91.84628		Ganganagar						
+10686633044	village	23.83154	91.19772		Gangasagar						
+15983384336	village	23.77387	91.20286		Gupinathpur						
+28647727136	village	23.12380	91.52225		Hrishyamukh						
+15983384344	village	23.44289	91.23200		Jagannathpur						
+28647886408	village	23.70780	91.45676		Jampuijala						
+982868316	village	23.81921	91.44568		Jirania						
+19542402876	village	23.21914	91.61466		Jolaibari						
+28647679300	village	23.48627	91.40475		Kakraban						
+19069282776	village	23.36852	91.24305		Kalikapor						
+15983384348	village	23.30901	91.27367		Kalikapur						
+28648020524	village	23.93233	91.60774		Kalyanpur						
+28647576208	village	23.34257	91.74983		Karbook						
+28647727128	village	23.36046	91.32990		Kathalia						
+9846367852	village	23.84781	91.34518		Khayerpur						
+28647886412	village	23.61476	91.51856		Killa						
+39289271336	village	23.28264	91.76237		Krishna Dayalpara						
+9846607740	village	23.28856	91.55330		Luaogang Bazar						
+28647948216	village	23.86186	91.48105		Mandwi						
+15983384364	village	23.80634	91.18692		Maniand						
+7145731028	village	23.07607	91.64325		Manu Bazar						
+15983384372	village	23.83017	91.23395		Mogra						
+28647841528	village	23.98978	91.40698		Mohanpur						
+28647576216	village	23.88223	91.70670		Mungiakami						
+24791244436	village	23.42875	91.75365		Nutan Bazar						
+20930140084	village	23.45309	91.91299		Raishyabari, PHC	Raishyabari					
+28647797940	village	23.07523	91.69863		Rupaichhari						
+29138896932	village	23.23159	91.77350		Silachari						
+53110254452	village	23.95208	91.96092		Sindhukumar Para						
+42194585776	village	23.70594	91.41981		Takarjala						
+44762605296	village	23.38350	91.88523		Tarunisenbari						
+15983384464	village	23.33220	91.28367		উজিরপুর	Ujirpur					
+24651371392	village	23.43380	91.23147		কমলপুর	Komolpur					
+52349592264	village	23.64998	91.15778		নারায়নপুর	Narayanpur		Q6965566	en:Narayanpur		
+48605555624	village	23.25376	91.44347		নিজ কালিকাপুর						
+48552480520	village	23.41375	91.80573		পশ্চিম কালাজরি R.F. পার্ট	Paschim Kalajari R.F. part					
+16863235584	village	23.43106	91.94383		লোগাং	Logang					

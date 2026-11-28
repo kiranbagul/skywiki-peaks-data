@@ -1,0 +1,1159 @@
+osm_id	kind	lat	lon	ele_m	name	name_en	alt_names	wikidata	wikipedia	prominence_m	range
+17853310748	peak	19.90648	75.30451		Gogababa tekdi						
+17986402436	peak	19.86862	75.24924		Khavda Dongar						
+4987311469	fort	19.94200	75.21192		Daulatabad Fort			Q88667786	en:Daulatabad Fort		
+5401407460	cave	19.91722	75.31199		Aurangabad Caves						
+17955284860	cave	19.92164	75.31845		Aurangabad caves (6-9)						
+1295499897	lake	19.94363	75.21832		Hathi Houz						
+504554865	lake	19.83929	75.86329		Moti Talao						
+1031727741	lake	19.88958	75.35963		Nehru Lake						
+6133758597	lake	19.89246	75.35824		Overhead water tank						
+1417961113	lake	19.61195	75.79388		Pushkarini						
+1268585801	lake	19.90017	75.34273		Salim Ali Lake						
+223940257	lake	19.81236	75.49768		Sukhana Reservoir						
+1405624801	lake	19.60250	75.79770		ambad lake						
+1417961949	lake	19.61173	75.79144		kawandi						
+13639834492	viewpoint	19.90755	75.32606		Hilltop (good view of Bibi-ka-maqbara)						
+3721036124	village	19.88976	75.30267	572	Bidri workshop						
+40361366648	village	19.29817	75.81630		Aandawadi						
+39883232620	village	19.93628	75.22568		Abdimandi						
+39848980540	village	19.70035	75.52124		Abdullapur						
+40361366408	village	19.23798	75.78627		Abutanda						
+40339875580	village	19.11634	75.91675		Adgaon						
+39885714572	village	19.78926	75.57891		Adgaon Kh						
+39885714728	village	19.95505	75.47227		Adgaon Maholi						
+39883232648	village	19.96731	75.49415		Adgaon Sarak						
+39885612832	village	19.82078	75.43338		Adgson Bk						
+39848980636	village	19.69956	75.52819		Adool Tanda 2						
+40361366348	village	19.26836	75.52924		Adpimpri						
+40339875772	village	19.10220	75.61512		Adsulwasti						
+5401428192	village	19.71500	75.53492		Adul						
+39848980708	village	19.70061	75.53062		Adul Tanda						
+39881456732	village	19.65516	75.09769		Agar Wadgaon						
+39838096280	village	19.89786	75.96093		Ahankar Deolgaon						
+40339875792	village	19.11264	75.69556		Aherchincholi						
+40361366164	village	19.14099	75.78230		Aherwahegaon						
+12891978228	village	19.26888	75.28429		Akhegaon						
+12891516500	village	19.16972	75.24499		Akola						
+39834323628	village	19.89587	75.71849		Akola						
+39848982092	village	19.73382	75.77567		Alamgaon						
+39883232524	village	19.66161	75.27385		Aliyabad						
+39834323568	village	19.82939	75.74104		Ambadgaon						
+39873567072	village	19.87892	75.17910		Ambegaon						
+39873566984	village	19.83692	75.13932		Ambelohal						
+40339874828	village	19.01981	75.93253		Ambesawali						
+39873431964	village	19.71506	75.01615		Ambewadi						
+39835031328	village	19.93244	75.98949		Ambhorachiwadi						
+39849608720	village	19.48287	75.80850		Ambunaik Tanda						
+40361366108	village	19.14069	75.91892		Amla						
+40354480632	village	19.04254	75.47178		Anandgaon						
+40361328304	village	19.15509	75.51330		Anandwadi						
+5401428252	village	19.39330	75.70837		Ankushnagar						
+40361366564	village	19.31329	75.82074		Antarvali Bk						
+39838109652	village	19.77104	75.84886		Antarwala (Jalna)						
+40679631260	village	19.43156	75.09377		Antarwali						
+39848926436	village	19.66993	75.97238		Antarwali Rathi						
+39848926440	village	19.66325	75.97742		Antarwali Rathi Zopadpatti						
+11809101592	village	19.45411	75.69120		Antarwali sarati						
+40339874896	village	19.01910	75.81487		Antherwan Pimpri						
+40679631232	village	19.43982	75.16620		Antre						
+39834153576	village	19.96652	75.77541		Anvi						
+39885612820	village	19.80169	75.47625		Apatgaon						
+40348364628	village	19.07345	75.01742		Aranvihira						
+40349469264	village	19.09250	75.00821		Aranvihira Tanda						
+39873567116	village	19.90660	75.03426		Arapur						
+40361366520	village	19.26583	75.50558		Ardhapimpri						
+39883232624	village	19.94134	75.23151		Arifwadi						
+26822072412	village	19.08463	75.51953		Arvi						
+39873567076	village	19.90191	75.19646		Asegaon						
+39834184724	village	19.95258	75.83875		Asola						
+39885714648	village	19.95530	75.64576		Aurangpur						
+40339875608	village	19.08743	75.82254		Aurangpur						
+40354480572	village	19.01661	75.59152		Aurangpur						
+39848982088	village	19.73944	75.75044		Awa						
+40339875972	village	19.07307	75.63660		Awalpur						
+39873431948	village	19.73106	75.07670		Babargaon						
+40339875500	village	19.06401	75.91933		Babhalwadi						
+39873567256	village	19.96354	75.03901		Babhulgaon						
+39883232592	village	19.75606	75.27400		Babhulgaon						
+12892008864	village	19.37266	75.29145		Babulgaon						
+40679631416	village	19.53100	75.02499		Babulkheda						
+39883232668	village	19.99215	75.60175		Babuwadi						
+39849921840	village	19.50064	75.90744		Bachegaon						
+39834153596	village	19.99083	75.66443		Badadiwadi						
+39848982100	village	19.75890	75.72135		Badapur						
+40354480836	village	19.05576	75.32925		Badewadi						
+982744656	village	19.86744	75.72623		Badnapur						
+40361366548	village	19.29595	75.73395		Bagpimpalgaon						
+40339876060	village	19.09971	75.62676		Bahadarpur						
+11809392820	village	19.53490	75.95627		Bahiregaon						
+40354480832	village	19.05283	75.31244		Bahirwadi						
+39885714720	village	19.93265	75.42029		Bakapur						
+39849178452	village	19.63110	75.59484		Bakshiwadi						
+12891978232	village	19.40986	75.14027		Baktapur						
+982733552	village	19.30032	75.47276		Balam Takli						
+39849601392	village	19.38421	75.61259		Balegaon						
+40361206308	village	19.20600	75.49194		Balnaik Tanda						
+39849921672	village	19.35478	75.91169		Banegaon						
+40361366316	village	19.20285	75.59355		Bangali Pimpla						
+39849608948	village	19.52915	75.86006		Bangaon						
+39885714696	village	19.91992	75.54408		Bangaon						
+40354480620	village	19.03035	75.37129		Bangarwadi						
+39849609996	village	19.57558	75.74599		Bantakli						
+39849608512	village	19.50699	75.71552		Baraswada						
+40348364592	village	19.04428	75.01289		Bardewasti						
+40354480840	village	19.04952	75.34565		Bargajwadi						
+39873567064	village	19.86788	75.14472		Bargipur						
+40339875036	village	19.07182	75.84050		Barhanpur						
+39838109660	village	19.71904	75.87780		Bathan Bk						
+39848979924	village	19.71156	75.87260		Bathan Kh						
+39834153560	village	19.98401	75.87806		Bavane Pangri						
+40354480804	village	19.07590	75.48044		Bawi						
+40339875504	village	19.07493	75.95449		Bedkuchiwadi						
+40339875040	village	19.05224	75.78822		Belapuri						
+40361366552	village	19.30691	75.71122		Belgaon						
+40361366688	village	19.26671	75.88402		Belgulwadi						
+40361366156	village	19.15623	75.82069		Beltaratanda						
+40339875248	village	19.04229	75.61605		Belura						
+40339874916	village	19.03919	75.92570		Belwadi						
+39838096196	village	19.79191	75.89310		Bethlam						
+40361328360	village	19.15647	75.68638		Bhadangwadi						
+39849921852	village	19.51723	75.95104		Bhadregaon						
+39881456676	village	19.69565	75.16744		Bhagatwadi						
+39873567248	village	19.92930	75.01492		Bhagthan						
+40361366832	village	19.36753	75.57883		Bhagwan Nagar						
+39849606940	village	19.41048	75.69394		Bhagwan Nagar NV						
+39849606564	village	19.41699	75.79525		Bhagyanagar						
+39849921828	village	19.47507	75.92325		Bhaigavan						
+12891609896	village	19.10282	75.45400		Bhalgaon						
+39849610080	village	19.59612	75.85585		Bhalgaon						
+39885612824	village	19.82315	75.48149		Bhalgaon						
+39885714684	village	19.90126	75.56460		Bhambarda						
+39849606428	village	19.42133	75.87315		Bhanangjalgaon						
+39834184680	village	19.92616	75.76339		Bharadkheda						
+39849607984	village	19.46323	75.85987		Bhardi						
+39849607988	village	19.46117	75.85167		Bhardi Zopadpatti						
+39849105584	village	19.60329	75.72955		Bhasunaik Tanda						
+40361366512	village	19.26986	75.62793		Bhat Antarwali						
+40361366420	village	19.22198	75.84914		Bhatepuri						
+40679631240	village	19.37936	75.12152		Bhatkudgaon						
+40339875604	village	19.08591	75.84444		Bhatsangvi						
+40679631220	village	19.46683	75.18427		Bhavi Nimgaon						
+40361366436	village	19.20486	75.92996		Bhend Bk						
+40361366432	village	19.19894	75.92886		Bhend Kh						
+39881456740	village	19.68248	75.06979		Bhendala						
+40679631328	village	19.45812	75.03733		Bhende Bk						
+40679631324	village	19.46277	75.03834		Bhende Kh						
+45614006124	village	19.11674	75.29718		Bhilawade						
+39834323524	village	19.82699	75.78497		Bhilpuri Bk						
+39838242076	village	19.76896	75.94914		Bhimnagar						
+39849176916	village	19.60531	75.72561		Bhimnaik Tanda						
+39883232496	village	19.79047	75.37562		Bhindon						
+39849177284	village	19.63679	75.73604		Bhivandi bodkha						
+40361366772	village	19.37894	75.88135		Bhogalgaon						
+39885714656	village	19.96596	75.59087		Bhogalwadi						
+39849792860	village	19.31236	75.91347		Bhoggaon						
+39873431956	village	19.73706	75.07370		Bhoigaon						
+40361366488	village	19.29096	75.64978		Bhojgaon						
+39849178240	village	19.60974	75.61186		Bhokarwadi						
+45614291800	village	19.19537	75.28315		Bhute Takali						
+12970669372	village	19.70381	75.30228		Bidkin						
+40348356428	village	19.03062	75.14701		Birangalwadi						
+12305477016	village	19.30633	75.44533		Bodhegaon						
+11685982496	village	19.55376	75.89989		Bodhlapuri						
+39849921820	village	19.46038	75.99181		Bodkha Bk						
+39883232508	village	19.76317	75.33407		Bokud Jalgaon						
+39873566904	village	19.82204	75.10868		Borgaon						
+40354480784	village	19.13980	75.47897		Borgaon Chakla						
+40361366768	village	19.38778	75.91288		Borgaonthadi						
+10815120936	village	19.62798	75.83836		Bori						
+39838096272	village	19.89005	75.99533		Borkhedi						
+39881456720	village	19.64444	75.17361		Borodi						
+49446087548	village	19.05482	75.15599		Borsewadi						
+39883232692	village	19.99701	75.49904		Borwadi						
+39883232688	village	19.98983	75.48986		Borwadi Tanda						
+40361328228	village	19.16347	75.76701		Brahmanpur						
+40361366360	village	19.23693	75.59688		Bramhgaon						
+40354480800	village	19.10144	75.48148		Bramnath Yelamb						
+11693852636	village	19.71062	75.95889		Bu. Hiswan						
+40361366376	village	19.24817	75.69283		Budhanaikthanda						
+40348356420	village	19.01546	75.16572		Burudwadi						
+39834323488	village	19.76033	75.77591		Butegaon						
+39873567144	village	19.84605	75.00761		Butte Wadgaon						
+40361366344	village	19.23241	75.48762		Chaklamba						
+39848982096	village	19.73387	75.77843		Chambharwadi						
+39849472808	village	19.45844	75.64185		Chandanapuri Bk						
+39849644956	village	19.46426	75.64177		Chandanapuri Kh						
+11643464996	village	19.45657	75.62587		Chanddnapuri						
+11734921076	village	19.65153	75.99383		Chapadgoan						
+40339875588	village	19.12306	75.87412		Chavanwadi						
+40361328268	village	19.28344	75.86489		Chavhanwadi						
+45639812468	village	19.10276	75.13630		Chekewadi						
+12891664288	village	19.00801	75.30138		Chichpur Pangul						
+39848982104	village	19.76311	75.68881		Chikangaon						
+40679631372	village	19.56526	75.15344		Chikani Khamgaon						
+40361366304	village	19.19178	75.66698		Chikhli						
+40679631252	village	19.42101	75.08979		Chilekhanvadi						
+39883232632	village	19.96140	75.27019		Chillitanda						
+39849609992	village	19.59032	75.70050		Chinchkhed						
+39883232476	village	19.78511	75.43034		Chincholi						
+40339874848	village	19.00063	75.81813		Chincholi Mali						
+12891664292	village	19.08869	75.26063		Chinchpur Ijade						
+12889536968	village	19.26081	75.14259		Chitali						
+39885612812	village	19.78790	75.48569		Chitegaon						
+39834184716	village	19.94331	75.82387		Chitoda						
+39885612808	village	19.78538	75.48656		Chitte Pimpalgaon						
+39849607036	village	19.42289	75.66452		Churmapuri						
+39834153628	village	19.98450	75.74440		Dabkatanda						
+40361366352	village	19.25705	75.56072		Dadewadi						
+39849608712	village	19.50100	75.75474		Dadhegaon						
+40361328224	village	19.11587	75.85152		Dagadgaon						
+40339875764	village	19.06791	75.69838		Dagadi Shhajanpur						
+39834184732	village	19.95597	75.88705		Dagadwadi						
+39873431932	village	19.73653	75.14528		Dahegaon						
+12891978236	village	19.50243	75.18173		Dahigaon Ne						
+39849921824	village	19.45872	75.95960		Dahigavan Bk						
+39849608952	village	19.53197	75.84432		Dahigavan Kh						
+40339874844	village	19.00234	75.83295		Dahiphal Chincholi						
+12601451200	village	19.60358	75.91115		Dahipuri						
+39849177708	village	19.63521	75.88431		Dahipuri						
+40354480816	village	19.07535	75.43447		Dahiwandi						
+39849607204	village	19.44260	75.63074		Dahyala						
+39873567128	village	19.92294	75.04020		Daigaon						
+39885714556	village	19.76125	75.55663		Daigavhan						
+40361366572	village	19.34998	75.80513		Daithan						
+39848979920	village	19.69146	75.91091		Daithana Bk						
+39849606352	village	19.42210	75.88298		Daithna Kh						
+39885714576	village	19.78636	75.60185		Darakwadi						
+39885714636	village	19.93663	75.63290		Daregaon						
+39838096212	village	19.83709	75.83206		Daregaon(Jalna)						
+11761192856	village	19.57745	75.90531		Darga (Sakladi-baba)						
+39835031344	village	19.93300	75.91361		Datta Mandir						
+982745680	village	19.93916	75.21960		Daulatabad			Q2249594	en:Daulatabad, Maharashtra		
+39834323640	village	19.86527	75.80410		Dawalwadi						
+39849610008	village	19.57476	75.79642		Dawargaon						
+40679631268	village	19.37241	75.03677		Dedgaon						
+39885714620	village	19.86279	75.63353		Demani						
+39834323592	village	19.84023	75.69184		Deogaon						
+40679631280	village	19.41519	75.02307		Deogaon						
+40361366800	village	19.33185	75.75721		Deoki						
+40348364576	village	19.02927	75.09300		Deolali						
+39834323520	village	19.80708	75.79276		Deopimpalgaon						
+40361366504	village	19.24917	75.64496		Deopimpri						
+40679631236	village	19.42174	75.15663		Deotakli						
+39873566976	village	19.85081	75.09638		Derda						
+39873567400	village	19.98627	75.05461		Derhal						
+39848982108	village	19.75169	75.66786		Deshgavhan						
+39848980976	village	19.70770	75.57742		Devgaon						
+39848980756	village	19.69917	75.56456		Devgaon Tanda						
+39849921900	village	19.48427	75.95870		Devhivra						
+39849177004	village	19.61098	75.70919		Devlannaik Tanda						
+39873567112	village	19.90898	75.03031		Devli						
+40679631248	village	19.40500	75.09336		Devsade						
+39849608060	village	19.47578	75.73206		Dhakalgaon						
+12943328484	village	19.58013	75.30194		Dhakephal						
+11685987820	village	19.58194	75.90187		Dhalaskheda						
+39849610016	village	19.57255	75.88319		Dhalaskheda						
+39834153648	village	19.99468	75.81822		Dhamangaon						
+39834153644	village	19.99904	75.81573		Dhamangaon Tanda						
+39873567124	village	19.93220	75.04911		Dhamori Kh						
+39848981844	village	19.69844	75.81308		Dhanagarpimpri						
+39848981392	village	19.72754	75.71546		Dhangar Pimpalgaon						
+39848981464	village	19.69785	75.72282		Dhangar Pimpalgaon						
+39881456728	village	19.61714	75.12726		Dhangarpatti						
+40361366112	village	19.15088	75.88521		Dhanora						
+40361328296	village	19.14436	75.46429		Dharewadi						
+40361328348	village	19.10403	75.59308		Dharwanta						
+39885714644	village	19.94956	75.66393		Dhasla						
+39885714632	village	19.93079	75.66544		Dhawalapuri						
+39835031316	village	19.91735	75.94218		Dhawedi						
+39834323532	village	19.81386	75.74884		Dhoksal						
+40354480636	village	19.06596	75.51732		Dhokwad						
+40361366540	village	19.31152	75.66886		Dhondrai						
+39883232728	village	19.96911	75.29315		Dhopateshwar						
+39834323588	village	19.85218	75.72738		Dhopteshwar						
+39883232732	village	19.97663	75.29222		Dhoptewadi						
+12891978240	village	19.32109	75.09481		Dhor						
+39881456652	village	19.71539	75.10464		Dhoregoan						
+12979517744	village	19.61440	75.36576		Dhorkingaon						
+40361366524	village	19.27441	75.52095		Dhumegaon						
+39873432036	village	19.77542	75.09762		Dighi						
+40679631392	village	19.52619	75.05518		Dighi						
+40361328428	village	19.13348	75.89896		Digrass						
+40339875816	village	19.08384	75.64707		Dimakwadi						
+12980160560	village	19.61689	75.31258		Dinnapur						
+39873567408	village	19.98553	75.00443		Dinwada						
+39873567384	village	19.98174	75.11642		Diwashi						
+39849608224	village	19.49688	75.70594		Dodadgaon						
+39849608588	village	19.52040	75.70302		Dodadgaon Tanda						
+40361366480	village	19.26441	75.86693		Doiphadwadi						
+39849601612	village	19.37235	75.67134		Domalgaon						
+39849609524	village	19.55191	75.66831		Domegaon						
+39873566900	village	19.81070	75.10159		Domegaon						
+12924155848	village	19.54470	75.61817		Domegoan						
+14785037700	village	19.51760	75.65850		Dongaon						
+39873567272	village	19.95209	75.08198		Dongaon						
+39834323512	village	19.76811	75.76545		Dongargaon						
+39849921692	village	19.43250	75.97466		Dongarwadi						
+39885714652	village	19.96424	75.57432		Dongharachiwadi						
+39885714688	village	19.90397	75.57372		Dudhad						
+39838242068	village	19.70397	75.91590		Dudhana Kalegaon						
+39834323616	village	19.90011	75.69330		Dudhanwadi						
+39848979752	village	19.66251	75.87000		Dudhpuri						
+39873567340	village	19.91392	75.10796		Ekburji Waghlogaon						
+39849607796	village	19.44944	75.87553		Eklahara						
+39885714596	village	19.81442	75.55479		Eklahara						
+39873567056	village	19.84597	75.17381		Eklahera						
+39849607208	village	19.45127	75.73930		Eknath Nagar						
+39849921860	village	19.47697	75.95958		Ekrukha						
+39848981044	village	19.73469	75.61012		Ektuni						
+39848980932	village	19.72177	75.59798		Ektuni Tanda						
+40361328416	village	19.10974	75.80039		Erandgaon						
+39873567368	village	19.93486	75.19279		Fatiyabad						
+39873567084	village	19.90582	75.14769		Fatulabad						
+40361328344	village	19.12562	75.56849		Fulsangvi						
+39873567104	village	19.86625	75.07074		Fulshevra						
+11693850968	village	19.69610	75.96536		Gade Sawargaon						
+12970675712	village	19.63893	75.26051		Gadegaon						
+40361328328	village	19.15125	75.61332		Gadewadi						
+39885714680	village	19.88420	75.59379		Gadhe Jalgaon						
+40679631388	village	19.50203	75.03100		Gadhegaon						
+39849606796	village	19.42059	75.71305		Gahininath Nagar NV						
+40348364588	village	19.03669	75.03743		Gahukhel						
+40361366532	village	19.30945	75.54016		Gaikwad Jalgaon						
+39873566972	village	19.84788	75.06806		Gajgaon						
+40679631440	village	19.59182	75.07807		Galnib						
+39849601564	village	19.36243	75.69685		Gandhari						
+39883232500	village	19.82598	75.39142		Gandheli						
+40679631320	village	19.44838	75.02694		Ganeshwarnagar						
+39849606080	village	19.37481	75.84772		Gangachincholi						
+40348364644	village	19.08433	75.05333		Gangadevi						
+40339875496	village	19.05999	75.90128		Ganganathwadi						
+39885612776	village	19.88987	75.47981		Gangapur Jahagir						
+39849177052	village	19.61444	75.71381		Gangaramwadi						
+40361366536	village	19.34215	75.66559		Gangawadi						
+40361366760	village	19.32374	75.90248		Gangawadi						
+39838096276	village	19.86983	75.97478		Gaoli Pokhri						
+40361366428	village	19.23075	75.92516		Gaonkhor Tanda						
+39885612800	village	19.82265	75.51742		Garkheda						
+39885612816	village	19.78693	75.49376		Garkheda						
+40361366492	village	19.27507	75.67602		Gaundgaon						
+39834184664	village	19.93106	75.84612		Gavaliwadi						
+40361366444	village	19.20603	75.96801		Gavalwadi Tanda						
+39873567108	village	19.87819	75.06812		Gavli Shivra						
+39835031396	village	19.89045	75.84953		Gavliwada						
+39834184660	village	19.92641	75.85130		Gayaran Wasti						
+40354480652	village	19.11021	75.54835		Gazipur						
+39834323608	village	19.89001	75.66673		Georai						
+39883232520	village	19.78649	75.29230		Georai						
+40679631348	village	19.50646	75.08831		Georai						
+39885714700	village	19.93931	75.54548		Georai Kubri						
+39835031392	village	19.90095	75.86267		Ghanewadi						
+39848926196	village	19.56972	75.97361		Ghansawangi Tanda						
+39848981036	village	19.74877	75.57762		Gharegaon						
+39885714560	village	19.75396	75.57685		Gharegaon						
+10867042316	village	19.41384	75.33995		Ghari						
+39834153552	village	19.98248	75.90337		Gharwandi Tanda						
+40339874820	village	19.01740	75.95915		Ghat Javla						
+40348364560	village	19.00473	75.08914		Ghata Pimpri						
+40351092692	village	19.12058	75.37442		Ghatshilpargaon						
+39873432056	village	19.80161	75.04782		Ghodegaon						
+40354480860	village	19.11548	75.36606		Ghodke Wasti						
+40361328288	village	19.20129	75.42490		Ghogas Pargaon						
+40339875044	village	19.05654	75.77145		Ghosapuri						
+10867083608	village	19.40018	75.28937		Ghotan						
+39834323496	village	19.73459	75.79425		Ghotan						
+39849607740	village	19.43084	75.82111		Ghungarde Hadgaon						
+39883232516	village	19.78289	75.31159		Girnera						
+40679631432	village	19.56828	75.06323		Gogalgaon						
+39835031352	village	19.96697	75.95383		Gokulnagar						
+39834153556	village	19.98681	75.86626		Gokulnagar Tanda						
+39834323612	village	19.88589	75.69553		Gokulwadi						
+47062283844	village	19.82468	75.92430		Gokulwadi						
+11761385740	village	19.73324	75.83843		Gola-Pangri						
+40361366144	village	19.21410	75.89149		Golar Tanda						
+39873567136	village	19.85650	75.04739		Golegaon						
+40361366700	village	19.27247	75.93103		Golegaon						
+40361366468	village	19.25957	75.94572		Golegaon Tanda						
+40679631352	village	19.50711	75.11951		Golgavhan						
+40354480612	village	19.01910	75.38269		Gomalwada						
+39835031348	village	19.94297	75.92869		Gondegaon						
+14420039796	village	19.35692	75.74222		Gondi						
+39849605812	village	19.40510	75.78670		Gondi						
+40361366788	village	19.39721	75.78730		Gondi Kh						
+39869956592	village	19.97576	75.26567		Gopalchawdi						
+12893068812	village	19.54968	75.13531		Gopalpur						
+39885612752	village	19.90947	75.39787		Gopalpur						
+11734921080	village	19.65157	75.98786		Gopalwada						
+39849601512	village	19.35744	75.68499		Gori						
+39849177500	village	19.63633	75.81836		Govindpur						
+39873567092	village	19.87807	75.11490		Govindpur						
+40361366384	village	19.24721	75.74163		Govindwadi						
+40361366676	village	19.28629	75.84119		Govindwadi						
+36641226504	village	19.37433	75.58329		Gulaj						
+49591258916	village	19.39987	75.14616		Gumfa						
+39835031304	village	19.90111	75.88906		Gundewadi						
+40339875508	village	19.07873	75.91370		Gundha						
+40339875512	village	19.07996	75.89585		Gundhawadi						
+40339875520	village	19.10298	75.90722		Gunjala						
+40361366840	village	19.39778	75.52539		Guntegaon						
+11615650872	village	19.58920	75.98919		Guru-Pimpri						
+39873432008	village	19.76699	75.00252		Hadiyabad						
+40361328248	village	19.11289	75.55463		Hajipur						
+40348356424	village	19.01962	75.13416		Hakewadi						
+39834323576	village	19.83718	75.77014		Haldola						
+11615087864	village	19.61376	75.93377		Hanuman Nagar						
+39849607040	village	19.42895	75.64807		Hanuman Nagar						
+12889536976	village	19.25056	75.07949		Hanuman Takli						
+39848981940	village	19.70536	75.84812		Haratkheda						
+39873567244	village	19.93069	75.00574		Harsul						
+39881456704	village	19.67191	75.18064		Harsula						
+39885714676	village	19.86935	75.60972		Hasanabadwadi						
+12891985844	village	19.31436	75.32723		Hasnapur						
+39849605956	village	19.39376	75.80984		Hasnapur						
+39848981616	village	19.67972	75.77113		Hastepokhari						
+12892772644	village	19.36259	75.46204		Hatgaon						
+39883232676	village	19.99761	75.57601		Hatmali						
+49429203016	village	19.21708	75.14136		Hatra						
+40361366792	village	19.38095	75.76389		Hingangaon						
+40339875776	village	19.11026	75.76459		Hingni Haveli						
+39848981040	village	19.74271	75.58114		Hirapur						
+40361328400	village	19.11663	75.74383		Hirapur						
+39885612788	village	19.85515	75.53037		Hivra						
+39834153572	village	19.96372	75.79887		Hiwara						
+39834153568	village	19.96517	75.82725		Hiwara Tanda						
+40361366340	village	19.23490	75.52001		Hiwarwadi						
+40361206316	village	19.14559	75.48464		Inam Wasti						
+39849606136	village	19.38440	75.85984		Indalgaon						
+39838096200	village	19.80320	75.86486		Indewadi						
+40367789144	village	19.15619	75.99864		Irla Majra						
+39849609084	village	19.54013	75.75730		Ishwarnagar						
+39885612732	village	19.94637	75.33074		Islalmpurwadi						
+39869956596	village	19.98734	75.27239		Islampurwadi						
+39838242088	village	19.73265	75.94835		Islamwadi						
+39873567364	village	19.92539	75.18099		Ismailpur						
+40361328392	village	19.12579	75.72140		Itkur						
+40339874912	village	19.05127	75.90319		Itt						
+39885612796	village	19.83476	75.52769		Jadgaon						
+39885714692	village	19.90432	75.52922		Jaipur						
+39883232588	village	19.74648	75.25554		Jaitpur						
+39885714624	village	19.89878	75.63537		Jalgaon Feran						
+40679631420	village	19.56838	75.00794		Jalke Bk						
+40679631424	village	19.55470	75.02013		Jalke Kh						
+39849607280	village	19.45336	75.80308		Jalura						
+40354480640	village	19.06787	75.53970		Jamb						
+39873567372	village	19.95579	75.15738		Jambhala						
+12891516504	village	19.13798	75.31651		Jambhali						
+40361366424	village	19.23037	75.89799		Jambhali Tanda						
+39849178672	village	19.64513	75.65385		Jamkhed						
+39885612736	village	19.93891	75.33973		Jammanjyoti						
+39835031308	village	19.89776	75.90435		Jamwadi						
+39848980760	village	19.70715	75.55870		Jamwadi Tanda						
+40361366696	village	19.24402	75.92113		Jategaon						
+40361206336	village	19.24176	75.92981		Jategaon Tanda						
+40354480828	village	19.04562	75.29607		Jatwad						
+39883232636	village	19.95516	75.28658		Jatwada						
+45639794944	village	19.13894	75.35793		Jawalwadi						
+39834323580	village	19.84501	75.79955		Jawasgaon						
+40679631272	village	19.40799	75.06499		Jeur						
+39873432040	village	19.76774	75.14953		Jikthan						
+40339874888	village	19.02636	75.75899		Jirewadi						
+45612002876	village	19.21636	75.32152		Jirewadi						
+39835031360	village	19.97315	75.93961		Joda Tanda						
+40361206324	village	19.14044	75.55264		Jodwadi						
+39849178120	village	19.65390	75.68213		Jogeshwarwadi						
+39883232628	village	19.94388	75.27666		Jogwada						
+40361366292	village	19.19201	75.68084		Joharwadi						
+40339874792	village	19.00108	75.88490		Jovisgavhan						
+39416248032	village	19.98923	75.97801		Jumda						
+40361366848	village	19.41317	75.51371		June Borgaon						
+39883232652	village	19.97828	75.52089		Junyapanyachiwadi						
+39849608724	village	19.48845	75.84392		Jyotiba Tanda						
+40354480644	village	19.10073	75.57999		K Dhanora						
+39885714716	village	19.91567	75.44099		Kacchi ghati						
+39838096180	village	19.79534	75.96721		Kacharewadi						
+39834323596	village	19.84084	75.67061		Kadegaon						
+39869956572	village	19.97352	75.21041		Kagjipura						
+39881456736	village	19.65487	75.05550		Kaigaon						
+39834323504	village	19.76419	75.81125		Kajala						
+40361328324	village	19.14282	75.58630		Kajla						
+40361366120	village	19.18098	75.86660		Kajlyachiwadi						
+39873432032	village	19.77425	75.09410		Kalegaon						
+40339874908	village	19.01551	75.88600		Kalegaon						
+40339874904	village	19.02282	75.87226		Kalegaon Tanda						
+40339874832	village	19.00600	75.90240		Kalegaonwadi						
+40339874868	village	19.00864	75.62413		Kalewasti						
+40361366464	village	19.25225	75.93457		Kalutanda						
+40361328372	village	19.12455	75.64138		Kalwadi						
+12892150756	village	19.36391	75.51296		Kambi						
+40339875616	village	19.07752	75.73239		Kambi						
+40339875252	village	19.08101	75.72580		Kamkheda						
+39849609772	village	19.58539	75.66347		Kanadgaon						
+39885714640	village	19.94819	75.66242		Kanchanpur						
+39834153580	village	19.95974	75.71920		Kandari Bk						
+39834153624	village	19.97978	75.71708		Kandari Kh						
+39883232644	village	19.98036	75.44245		Kankora						
+39873432028	village	19.77757	75.05465		Kankori						
+39883232492	village	19.79858	75.38563		Kannanayak Tanda						
+40354480628	village	19.04461	75.43990		Kanobachiwadi						
+39849607472	village	19.45737	75.80826		Karanjala						
+39885714672	village	19.88786	75.60974		Karanjgaon						
+39885714592	village	19.80646	75.60072		Karhol						
+39848981536	village	19.69755	75.74324		Karjat						
+40348364624	village	19.04532	75.00036		Karkhel Kh						
+39885612784	village	19.87008	75.54058		Karmad						
+12891609900	village	19.11493	75.26069		Karodi						
+39883232608	village	19.88512	75.21504		Karodi						
+40354480820	village	19.09277	75.42089		Kasalwadi						
+40361206312	village	19.21331	75.49882		Kasarwadi						
+39834153600	village	19.99313	75.64715		Kasewadi						
+39834323552	village	19.77878	75.66210		Kashigir tanda						
+39848926272	village	19.63898	75.93316		Kashinath Tanda						
+40339875984	village	19.10418	75.63099		Kashiwasti						
+39873566980	village	19.82360	75.16009		Kasoda						
+39834323564	village	19.82478	75.70067		Kasturwadi						
+40361366784	village	19.38504	75.81158		Katchincholi						
+40339875244	village	19.02648	75.60523		Katetwadi						
+40361366752	village	19.28875	75.94004		Kathoda						
+40361366704	village	19.26778	75.95228		Kathodatanda						
+39848979928	village	19.70750	75.88984		Katkheda						
+39848981104	village	19.71031	75.68352		Kauchalwadi						
+40361328256	village	19.19541	75.62216		Kaudgaon						
+39885714580	village	19.78557	75.63087		Kawadgaon Ambad						
+39885714584	village	19.78685	75.63319		Kawadgaon Jalna						
+40361366664	village	19.26705	75.83132		Kekatpangri						
+39834184676	village	19.91378	75.77601		Keligavhan						
+39883232600	village	19.76361	75.24940		Kesapuri						
+40339875980	village	19.06581	75.63175		Ketura						
+39873567264	village	19.91318	75.08047		Khadak Narala						
+39849921696	village	19.42750	75.98698		Khadaka						
+39834184700	village	19.93523	75.68703		Khadakwadi						
+40354495568	village	19.03314	75.22180		Khadakwadi						
+39834184656	village	19.89633	75.81135		Khadgaon						
+39849610076	village	19.57771	75.85296		Khadkeshwar						
+40361328240	village	19.13708	75.62986		Khadki						
+39849921688	village	19.43655	75.96516		Khalapuri						
+40354480576	village	19.04239	75.56409		Khalapuri						
+40361366356	village	19.25443	75.56871		Khalegaon						
+12956367108	village	19.59556	75.30433		Kham Jalgon						
+40354480584	village	19.05970	75.57529		Khamba						
+12893068816	village	19.52874	75.16593		Khamgaon						
+40339875788	village	19.11169	75.71535		Khamgaon						
+40361366808	village	19.35241	75.70739		Khamgaon						
+40354480792	village	19.13803	75.46800		Khamkarwadi						
+40339874900	village	19.02769	75.83519		Khandepargaon						
+40361366396	village	19.21313	75.79517		Khandvi						
+39838242104	village	19.76522	75.98444		Khanepuri						
+40339874880	village	19.03536	75.70382		Khapar Pangri						
+14721052920	village	19.47377	75.88726		Khapardeo Hiwara						
+40348364564	village	19.03568	75.11903		Kharkatwadi						
+39838096216	village	19.82552	75.93813		Kharpudi						
+12891516508	village	19.16189	75.37635		Kharwandi						
+39848981176	village	19.73702	75.69069		Khedgaon						
+40679631444	village	19.58941	75.04306		Khedle Kajli						
+40361366100	village	19.16774	75.96808		Kherda Bk						
+40361366096	village	19.17593	75.98824		Kherdawadi						
+39869956584	village	19.99359	75.22530		Khirdi						
+39873567080	village	19.89244	75.16502		Khojewadi						
+40339875584	village	19.12109	75.89291		Khundras						
+39848980296	village	19.67589	75.68607		Kingaon						
+40361366580	village	19.29088	75.80004		Kingaon						
+39848980396	village	19.69088	75.69534		Kingaonwadi						
+39873567396	village	19.99696	75.07121		Kinhal						
+40339875492	village	19.07826	75.79252		Kinhipai						
+39873431960	village	19.75689	75.05690		Kobapur						
+40361328340	village	19.16029	75.62654		Kolgaon						
+39873432024	village	19.77888	75.03199		Kolghar						
+39885714564	village	19.75572	75.60820		Kolghar						
+40361366560	village	19.30102	75.76011		Kolher						
+39849608384	village	19.53160	75.61733		Koli Bodkha						
+39849609196	village	19.54117	75.68867		Kolishirasgaon						
+39885612744	village	19.95353	75.38795		Kolthana						
+40361366472	village	19.23798	75.88567		Koltyachiwadi						
+40361366508	village	19.25928	75.65569		Komalwadi						
+39849178072	village	19.64646	75.67677		Kombadwadi						
+39885714628	village	19.91467	75.61913		Konewadi						
+12891516512	village	19.23227	75.29225		Koradgaon						
+39849606048	village	19.39109	75.83088		Kothala Kh						
+14745585264	village	19.34844	75.97677		Kothi						
+40361328336	village	19.18382	75.64792		Krashna Nagar#						
+39885612740	village	19.95159	75.38356		Krishnapur						
+39849606308	village	19.40461	75.88279		Krushna Nagar						
+11693860620	village	19.70855	75.97054		Ku. Hiswan						
+40339875592	village	19.10728	75.87087		Kukadgaon						
+12893196684	village	19.43656	75.07041		Kukana						
+15048353760	village	19.52151	75.81425		Kukkadgaon						
+39834323516	village	19.78574	75.76035		Kumbhari						
+40361328396	village	19.14826	75.73055		Kumbharwadi						
+40361366364	village	19.23083	75.62196		Kumbhejalgaon						
+39838096204	village	19.78962	75.83510		Kumbhephal						
+39416343288	village	19.97490	75.98202		Kumbhephal Shindkhed						
+40339875052	village	19.05297	75.72667		Kumsi						
+39849605676	village	19.35967	75.74772		Kuran						
+40361366908	village	19.43910	75.48722		Kuranpimpri						
+40339875612	village	19.08651	75.80056		Kurla						
+39834323560	village	19.81792	75.68789		Kusali						
+12891985848	village	19.26219	75.44415		Ladjalgaon						
+39883232664	village	19.97136	75.62040		Ladsawangi						
+40361366656	village	19.25995	75.82792		Laksman Tanda						
+39885714588	village	19.81242	75.62585		Lal wadi						
+39834153604	village	19.99876	75.66164		Lalwadi						
+39848981708	village	19.66158	75.80644		Lalwadi						
+40361328276	village	19.31629	75.71241		Laman Tanda						
+40348364584	village	19.03760	75.05757		Laman Tanda Gahukhel						
+40349134892	village	19.06352	75.22404		Laman Tanda Pangra						
+40361328420	village	19.13153	75.82420		Lamanwadi						
+40361366160	village	19.15227	75.80617		Lamanwadi						
+40361366332	village	19.23782	75.53468		Lamanwadi						
+39883232656	village	19.98064	75.55093		Lamkana						
+39883232660	village	19.98325	75.56762		Lamkanawadi						
+39849609368	village	19.55323	75.68238		Lasura						
+39834184696	village	19.96193	75.70071		Laxman Nagar						
+39834153584	village	19.97202	75.71615		Laxman Tanda						
+39885612804	village	19.75438	75.47946		Laygaon						
+39849178388	village	19.63171	75.61104		Lembhewadi						
+40339875236	village	19.02661	75.65812		Limba						
+40354480580	village	19.05618	75.57864		Limba						
+40339875560	village	19.09091	75.97883		Limbarui Devi						
+17986320760	village	19.77254	75.17041		Limbe Jalgaon						
+40349469248	village	19.02450	75.07042		Lokhandwadi						
+40339875488	village	19.07136	75.79198		Loladgaon						
+40361328388	village	19.11621	75.69343		Loladgaon						
+40361366136	village	19.19072	75.99077		Lonala						
+39838096188	village	19.79212	75.91796		Londhyachi Wadi						
+40354480848	village	19.05875	75.36719		Loni						
+40339875572	village	19.10600	75.94205		Loni Shahajanpur						
+40361366568	village	19.32331	75.79182		Lukhamasla						
+40361328364	village	19.16171	75.70284		Madalmohi						
+25257032668	village	19.15448	75.10581		Madhi						
+40361366372	village	19.24128	75.64647		Mahadevthanda						
+39881456716	village	19.64796	75.17891		Mahalakshmikheda						
+40339875016	village	19.05029	75.86475		Mahalasjawla						
+40361366816	village	19.36390	75.66991		Mahalaspimpalgaon						
+39885612760	village	19.90747	75.42740		Mahalpimpri						
+39885714600	village	19.82055	75.55249		Mahamadpur						
+40361366336	village	19.22985	75.53783		Mahandula						
+40361366528	village	19.29312	75.52620		Mahartakli						
+39848982112	village	19.74951	75.63846		Maherbhaigaon						
+40354495576	village	19.08526	75.20717		Mahinda						
+26642020472	village	19.82311	75.97164		Majarewadi						
+40679631200	village	19.44084	75.13612		Majle Shahar						
+40339875008	village	19.05847	75.87182		Majra Pimpalgaon						
+12893196688	village	19.31604	75.02322		Maka						
+40339875484	village	19.08428	75.76671		Malapuri						
+36641226500	village	19.35157	75.54650		Malegaon Budruk						
+40361328436	village	19.12812	75.94975		Malegaon Budruk						
+40361328292	village	19.18358	75.43037		Malegaon Chakla						
+39834323556	village	19.80228	75.65092		Malegaon Kh						
+39835031372	village	19.98497	75.92024		Malegaon Kh						
+36641226496	village	19.34862	75.55069		Malegaon Khurd						
+39834184692	village	19.93587	75.67521		Malewadi						
+40354480656	village	19.11490	75.53036		Malewadi						
+40354495564	village	19.04867	75.25868		Malewadi						
+40679631548	village	19.60320	75.00203		Malewadi Khalsa						
+40361366412	village	19.25205	75.80517		Malhivra						
+39838242092	village	19.69445	75.99273		Mali Pimpalgaon						
+39883232616	village	19.92759	75.20874		Maliwada						
+39873567404	village	19.98605	75.02922		Maliwadgaon						
+39869956752	village	19.99559	75.13430		Malkapur						
+39873566964	village	19.80248	75.12340		Malkapur						
+39835031376	village	19.95746	75.90263		Malshendra						
+39873432016	village	19.77223	75.01290		Malunja Bk						
+39873432012	village	19.76917	75.00997		Malunja Kh						
+39849178244	village	19.61691	75.61358		Malyachiwadi						
+11628102324	village	19.48414	75.98677		Mandala						
+39834184728	village	19.94547	75.86971		Mandeolgaon						
+39885612756	village	19.91187	75.40897		Mandki						
+39834184668	village	19.91755	75.82747		Mandwa						
+39881456700	village	19.65377	75.20623		Mandwa						
+39848926428	village	19.66821	75.92854		Manepuri						
+40679631448	village	19.58862	75.04821		Mangalapur						
+39881456724	village	19.65835	75.17777		Mangegaon						
+40354480856	village	19.07476	75.37877		Mangewadi						
+14745573084	village	19.30631	75.96656		Mangrul						
+39885714604	village	19.84232	75.54819		Mangrul						
+11627351344	village	19.58639	75.95645		Mangu-Jalgaon						
+45639818352	village	19.08639	75.14792		Manikdaundi						
+39834323528	village	19.79878	75.74826		Manjargaon						
+40361328356	village	19.12401	75.61974		Mankapur						
+40361366300	village	19.20934	75.70056		Manmodi						
+39849607524	village	19.44547	75.78514		Mansing Tanda						
+40361366748	village	19.29563	75.96371		Manubaijawla						
+40351092700	village	19.07378	75.30779		Manur						
+40361366380	village	19.24915	75.72035		Manyarwadi						
+40361366132	village	19.19164	75.95751		Manzra Kambi						
+39849177356	village	19.64273	75.76230		Mardi						
+40361366452	village	19.21572	75.98238		Marfala						
+40361328244	village	19.10598	75.56720		Markadwadi						
+40361366516	village	19.27194	75.59904		Marotiwadi						
+39849177824	village	19.64995	75.83853		Masai						
+39849177712	village	19.64058	75.82940		Masai Tanda 1						
+39849177772	village	19.64973	75.85125		Masai Tanda 2						
+40348364556	village	19.01372	75.04211		Masobachiwadi						
+40361366368	village	19.25750	75.60805		Mategaon						
+39849608640	village	19.51902	75.75865		Math tanda						
+39849178004	village	19.63764	75.71379		Mathjalgaon						
+39848982080	village	19.72724	75.82455		Mathpimpalgaon						
+36641180620	village	19.17039	75.46866		Matori						
+39834323632	village	19.86569	75.75687		Matrewadi						
+39873431944	village	19.72712	75.06972		Maujadabad						
+39869956576	village	19.97708	75.21776		Mawsala						
+39849608772	village	19.51006	75.85483		Meharban Tanda						
+40339875012	village	19.04803	75.87088		Mhalasapur						
+39883232584	village	19.72571	75.27288		Mharola						
+40679631396	village	19.50535	75.01274		Mhasle						
+45639852384	village	19.16092	75.42318		Midsangavi						
+45612851276	village	19.05788	75.25833		Miradwadi						
+40361366780	village	19.36945	75.83598		Mirgaon						
+40361366288	village	19.19949	75.73809		Mirkala						
+39849178508	village	19.63510	75.59224		Mohannaik Tanda						
+11809392816	village	19.54971	75.92046		Mohapuri						
+12891609904	village	19.12390	75.19258		Mohari						
+12891609908	village	19.13135	75.24033		Mohate						
+40361328236	village	19.13372	75.70300		Mohitewadi						
+45614192276	village	19.15268	75.28520		Mohoj Devadhe						
+40354480812	village	19.06634	75.45590		More Wasti						
+40361366416	village	19.23401	75.81779		Mudhapuri						
+39848926432	village	19.69429	75.94270		Mudhegaon						
+39849792856	village	19.31394	75.98245		Mudregaon						
+40339875000	village	19.06857	75.97168		Muggaon						
+12980160568	village	19.58100	75.28331		Mulani Wadgon						
+40361366284	village	19.19571	75.71475		Mulkiwadi						
+12892008868	village	19.41068	75.44528		Mungi						
+39848980988	village	19.74837	75.54658		Muradabad Wadi						
+39849921684	village	19.41457	75.95252		Murma						
+40339874876	village	19.00778	75.65327		Murshadpur Rajuri						
+39885714660	village	19.94774	75.58503		Murumkheda						
+39881456680	village	19.68256	75.19822		Nagapur						
+40339875028	village	19.05519	75.83327		Nagapur Bk						
+40339875032	village	19.05261	75.83545		Nagapur Kh						
+40349134888	village	19.04679	75.23466		Nagazari Morala						
+39849609776	village	19.59120	75.66633		Nagesh Wasti						
+39885714608	village	19.83725	75.58124		Nagonyachiwadi						
+40354480588	village	19.02845	75.48933		Nagryachiwadi						
+40349134896	village	19.01719	75.21976		Nagtala						
+39834153640	village	19.99656	75.76894		Nagthana						
+39848982084	village	19.72494	75.79709		Nagzari						
+40348364568	village	19.04135	75.09626		Nagzariwasti						
+39883232724	village	19.96707	75.35130		Naigaon						
+39883232680	village	19.99622	75.55805		Naigavhan						
+40679631384	village	19.49113	75.04666		Najik Chincholi						
+39834184672	village	19.91351	75.79469		Najik Pangri						
+11643455824	village	19.45404	75.67633		Nalawadi						
+40339874836	village	19.00228	75.86688		Nalwandi Tanda						
+40339875048	village	19.05821	75.78066		Namalgaon						
+40361366088	village	19.14542	75.96403		Nanalgaon						
+39881456668	village	19.69110	75.13672		Nandabad						
+40361328440	village	19.13575	75.96284		Nandalgaon						
+39835031324	village	19.91155	75.98428		Nandapur						
+39873567060	village	19.85771	75.17710		Nandeda						
+40354480780	village	19.12046	75.50472		Nandewali						
+39848980240	village	19.66591	75.72320		Nandi						
+39869956568	village	19.98823	75.19886		Nandrabad						
+45612002492	village	19.20232	75.34896		Nandur Nimbadaitya						
+40679631264	village	19.45961	75.11513		Nandur Shikari						
+40339875784	village	19.11331	75.73339		Nandur haveli						
+39834323540	village	19.76631	75.72228		Nanegaon						
+40339876064	village	19.09650	75.61469		Nanvarewasti						
+39849610000	village	19.58478	75.75539		Narayangaon						
+39873567068	village	19.87339	75.18341		Narayanpur Kh						
+40361328312	village	19.14395	75.53834		Narayanwadi						
+39849177228	village	19.63862	75.67825		Narlchiwadi						
+40339875576	village	19.12084	75.96136		Nathapur						
+39849601452	village	19.39564	75.66378		Nathnagar						
+40679631368	village	19.57344	75.15161		Nava Ramdoh						
+40679631364	village	19.56861	75.13303		Nava Varkhade						
+40361366904	village	19.41018	75.48761		Nave Bprgaon						
+14721312012	village	19.52583	75.82232		New Kukkadgaon						
+39849607212	village	19.46069	75.77374		New Siraswadi						
+39835031400	village	19.89545	75.85258		Nidhona						
+39848981052	village	19.70927	75.63569		Nihalsinghwadi						
+39834184684	village	19.90458	75.72086		Niklak						
+40361328308	village	19.12644	75.51532		Ningaon Mayamba						
+39885612828	village	19.82999	75.45643		Nipani						
+40361366220	village	19.17059	75.81146		Nipani Jaulka						
+11609462144	village	19.62495	75.91450		Nipani Pimpalgaon						
+40361366216	village	19.17604	75.79990		Nipani Tanda						
+39885612728	village	19.94767	75.31399		Ohar						
+16528391080	village	19.91381	75.38751		PISADEVI						
+39838242080	village	19.77626	75.95520		Pachan Wadgaon						
+39873567380	village	19.96412	75.11474		Pachapirwadi						
+40361366152	village	19.14195	75.82062		Pachegaon						
+5401428184	village	19.57364	75.62732		Pachod						
+39883232468	village	19.78534	75.45709		Pachod						
+40354480624	village	19.04162	75.35698		Pachpirwasti						
+26822071768	village	19.05437	75.50609		Padali						
+39873567260	village	19.97292	75.05247		Padalsa						
+40361328404	village	19.15360	75.75642		Padalsingi						
+12923753228	village	19.88195	75.29310		Padegon						
+39834323584	village	19.85765	75.73361		Padli						
+14408205484	village	19.38460	75.98156		Paduli bu		ghule pabuli				
+40361366140	village	19.21334	75.90399		Padulyachiwadi						
+39849177164	village	19.61840	75.66520		Pagirwadi						
+39883232596	village	19.75033	75.25434		Paithan Kheda						
+39873567352	village	19.93094	75.16493		Pakalwadi						
+39873566896	village	19.81926	75.07106		Palasgaon						
+40361366824	village	19.37138	75.62074		Panchaleshwar						
+39881456708	village	19.64832	75.19076		Pandharohal						
+40361366496	village	19.27102	75.71482		Pandharwadi						
+40361366776	village	19.37125	75.85616		Pandhri						
+39849177704	village	19.66103	75.90545		Panegaon						
+21441577256	village	19.57506	75.83493		Pangerkheda						
+40354495572	village	19.05521	75.20735		Pangra						
+40361366668	village	19.27441	75.82811		Pangricha Tanda						
+39834323500	village	19.76835	75.80257		Pankheda						
+39838096284	village	19.88862	75.91890		Panshendra						
+11761196700	village	19.59163	75.89306		Parada						
+39883232488	village	19.79309	75.40755		Pardari						
+39883232484	village	19.78554	75.40674		Pardari Tanda						
+39848980492	village	19.69878	75.51452		Pardeshiwadi						
+39834153588	village	19.96960	75.70732		Pardesiwadi						
+40339875780	village	19.11042	75.74236		Pargaon Japti						
+40339875808	village	19.07114	75.66542		Pargaonsiras						
+39849177416	village	19.64808	75.78629		Parner						
+39849177896	village	19.66119	75.76112		Parner Tanda						
+40339875556	village	19.08738	75.98956		Pategaon						
+39834153564	village	19.97467	75.85085		Pathar Deolgaon						
+39849605808	village	19.39332	75.75773		Patharwala Bk						
+40361366836	village	19.38634	75.54532		Patharwala Bk						
+39849606724	village	19.42222	75.73854		Patharwala Kh						
+40361366844	village	19.40301	75.51572		Patharwala Kh						
+40679631344	village	19.48941	75.10765		Patharwale						
+39885714724	village	19.94606	75.43944		Patilwasti						
+39873431952	village	19.72979	75.08911		Pendapur						
+40339875256	village	19.08474	75.75087		Pendgaon						
+40679631412	village	19.52092	75.00986		Pichadgaon						
+39885714664	village	19.95510	75.61150		Pimpal Khunta						
+39873567392	village	19.98944	75.09796		Pimpalgaon						
+40361328412	village	19.11158	75.77989		Pimpalgaon Kanada						
+40339874852	village	19.01083	75.69664		Pimpalgavhan						
+40354495560	village	19.06670	75.28725		Pimpalgoan Tappa						
+40339875004	village	19.05652	75.94739		Pimpalnair						
+40354480616	village	19.01314	75.36419		Pimpalner						
+39881456656	village	19.71695	75.09504		Pimpalwadi						
+39849609844	village	19.59948	75.69288		Pimparkhed Kh						
+40679631360	village	19.50412	75.12398		Pimpri Shahali						
+17986320756	village	19.79341	75.53478		Pipri						
+39835031384	village	19.93230	75.87590		Pirpimpalgaon						
+39834323572	village	19.83221	75.75320		Pirsawangi						
+39885714712	village	19.93613	75.47982		Pirwadi						
+14728374572	village	19.47386	75.78114		Pithori Sirasgaon						
+40339875768	village	19.08357	75.59416		Pohandul						
+40361366652	village	19.29531	75.82390		Poitanda						
+39838242072	village	19.74988	75.92791		Pokalwadgaon						
+39885612748	village	19.93553	75.39533		Pokhari						
+39835031368	village	19.98236	75.96197		Pokhari Shindkhed						
+40361328368	village	19.14930	75.65844		Pokhri						
+39873567344	village	19.92452	75.13301		Potul						
+39873567100	village	19.86691	75.07773		Pratappur						
+982740800	village	19.60486	75.01248		Pravara Sangam						
+39838242084	village	19.73182	75.94250		Punegaon						
+39881456664	village	19.69619	75.12333		Puri						
+39849921832	village	19.49668	75.93780		Rahera						
+39849921836	village	19.49870	75.92927		Rahera Tanda						
+40361366764	village	19.36018	75.90802		Raheri						
+39873431940	village	19.75140	75.16000		Rahimpur						
+39849105648	village	19.60140	75.72894		Rahuwadi Sant Sevalalnagar						
+39873567388	village	19.97035	75.09031		Raipur						
+39873567096	village	19.89748	75.11893		Rajangaon Pol						
+40361366756	village	19.30964	75.90829		Rajapur						
+39848980980	village	19.71540	75.57021		Rajapura						
+39834323620	village	19.88581	75.76875		Rajewadi						
+40361366500	village	19.25962	75.68748		Rajpimpri						
+39873432048	village	19.78209	75.13717		Rajura						
+40339874872	village	19.00090	75.63297		Rajuri						
+40361366680	village	19.29057	75.86374		Rajuri Mala						
+40339875600	village	19.08743	75.85066		Rakshas Bhuwan						
+40354480596	village	19.02009	75.42936		Rakshash Bhuwan						
+40361366820	village	19.37781	75.63798		Rakshashbhuwan						
+12891990168	village	19.35718	75.31783		Rakshi						
+39834184712	village	19.94657	75.77586		Rala						
+39849921680	village	19.38844	75.92392		Ramasgaon						
+11686005748	village	19.39342	75.90218		Ramasgaon-Shevta						
+39834323624	village	19.88717	75.74492		Ramdulwadi						
+40361328432	village	19.12856	75.93158		Rameshwar						
+39849644960	village	19.47261	75.68204		Ramgavan Bk						
+39849921856	village	19.52065	75.95531		Ramgavan kh						
+26642057416	village	19.84287	75.96968		Rammurti						
+39849610004	village	19.57429	75.78219		Ramnagar						
+40361366544	village	19.29698	75.67987		Ramnagar						
+39885612764	village	19.89730	75.43441		Rampur						
+40361366744	village	19.30290	75.98340		Rampuri						
+40361366576	village	19.34180	75.83523		Ramunagarthanda						
+40361366660	village	19.26166	75.83073		Ramunaiktanda						
+27663262180	village	19.63935	75.95542		Rani-Unchegaon						
+39834323492	village	19.73749	75.77687		Ranjangaon						
+6159171196	village	19.84251	75.21700		Ranjangoan						
+40361366228	village	19.18835	75.76283		Ranjani						
+40679631216	village	19.50755	75.16114		Ranjani						
+40339875568	village	19.13092	75.98385		Ranjegaon						
+40361366400	village	19.21345	75.82101		Ranmala						
+39848981656	village	19.67369	75.78322		Rashtrawadi Nagar						
+40361366328	village	19.22025	75.51283		Rasulabad						
+39869956588	village	19.97114	75.25592		Rasulpura						
+40361366448	village	19.21077	75.99865		Rathodthanda						
+11609247712	village	19.59919	75.91402		Ravna						
+39838109664	village	19.76045	75.90238		Reogaon						
+39849608716	village	19.48769	75.78125		Revalgaon						
+40361366804	village	19.33470	75.75922		Revki						
+39838096192	village	19.80584	75.91969		Rohanwadi						
+39848981048	village	19.69894	75.66085		Rohilagad						
+40361366476	village	19.25281	75.85802		Rohithal						
+40361366672	village	19.28148	75.84100		Rokda						
+39834323536	village	19.80714	75.72267		Roshangaon						
+40339875976	village	19.06779	75.62920		Rudrapur						
+14721052916	village	19.49422	75.85309		Rui						
+40339875240	village	19.03143	75.65739		Rui						
+40361366116	village	19.17089	75.87920		Rui						
+40354480608	village	19.02363	75.40798		Rupur						
+39849606304	village	19.38565	75.87120		Sadegaon						
+40361328316	village	19.14678	75.56610		Saidapur						
+39834323508	village	19.76169	75.76332		Saigaon						
+39848980984	village	19.74934	75.54169		Sailajanagar						
+39834153636	village	19.99404	75.75741		Sakharwadi						
+40339876068	village	19.10021	75.60671		Sakshalpimpri						
+39849178564	village	19.63783	75.59085		Sakunaik Tanda						
+40679631428	village	19.55049	75.05156		Salabatpur						
+39838109656	village	19.75820	75.86616		Samangaon						
+40354480864	village	19.11281	75.37936		Sanap Wasti						
+40339875552	village	19.08378	75.95670		Sandarwan						
+40361366796	village	19.36605	75.76009		Sangamjalgaon						
+39848979932	village	19.69375	75.86848		Sarangpur						
+39883232640	village	19.98140	75.41011		Sarola						
+39838096184	village	19.79209	75.94023		Sarwadi (Jalna)						
+11730740164	village	19.38447	75.64304		Sasth-Pimpalgaon						
+40361328332	village	19.17517	75.64166		Sathewadi						
+40679631332	village	19.46107	75.02087		Saundala						
+40339875056	village	19.05113	75.69750		Saundana						
+39881456712	village	19.64679	75.18684		Savkheda						
+39873567240	village	19.91873	75.01439		Sawangi						
+40354480788	village	19.13822	75.48185		Sawargaon Chakla						
+40348364640	village	19.10049	75.08072		Sawargaon Ghat						
+26521536652	village	19.16250	75.67029		Sawargaon Pokhri						
+39849601396	village	19.38597	75.63484		Sawase Wasti						
+40361366812	village	19.35283	75.68462		Sawleshwar						
+40361366456	village	19.23788	75.96235		Selu						
+40361206340	village	19.22798	75.95119		Selu Tanda						
+15053370076	village	19.99397	75.58843		Selud						
+39883232672	village	19.99409	75.59128		Selud						
+14420034120	village	19.35975	75.71106		Shahagad						
+40361328384	village	19.12188	75.67639		Shahajanpur Chakla						
+40339875232	village	19.03516	75.67092		Shahajanpur Limba						
+11809230432	village	19.50026	75.74811		Shahapur						
+39873566892	village	19.81995	75.04768		Shahapur						
+40679631276	village	19.39844	75.01531		Shahapur						
+40679631224	village	19.44999	75.16612		Shahar Takali						
+39873567356	village	19.91391	75.17234		Shahpur Banjar						
+40348364648	village	19.09245	75.03973		Shedala						
+40348364580	village	19.11488	75.10901		Shedgewadi						
+39834323604	village	19.87001	75.62223		Shekta						
+39873567140	village	19.83612	75.00696		Shekta						
+39883232580	village	19.67567	75.25652		Shekta						
+39834323636	village	19.87107	75.77267		Shelgaon						
+10533984252	village	19.87228	75.47133		Shendra						
+12973206292	village	19.87690	75.49279		Shendra MIDC						
+39885612780	village	19.88708	75.48334		Shendraban						
+39881456684	village	19.68423	75.21041		Shendurwada						
+39849921676	village	19.37506	75.92368		Sheota						
+39883232612	village	19.90187	75.23986		Sher napur						
+40354480844	village	19.05997	75.35334		Sherewadi						
+16539271696	village	19.68105	75.83545		Shevga						
+39885714668	village	19.90913	75.59496		Shevga						
+16590453092	village	19.68917	75.82459		Shevga pati						
+982735004	village	19.35434	75.22223		Shevgaon						
+40339874892	village	19.03448	75.77364		Shidod						
+40361328232	village	19.11314	75.70839		Shimpegaon						
+40349469260	village	19.09771	75.08642		Shindewadi						
+40361366224	village	19.18769	75.78508		Shindewadi						
+39849607744	village	19.43445	75.83198		Shindewasti						
+39838096220	village	19.81898	75.99156		Shindhi Kalegaon						
+40361328260	village	19.24189	75.83371		Shirala						
+40354480648	village	19.09390	75.55573		Shirapurgat						
+39834153592	village	19.98508	75.65396		Shirasgaon						
+39849105580	village	19.61466	75.74030		Shirner						
+39873566968	village	19.80888	75.13902		Shirodi						
+40348364572	village	19.04088	75.10058		Shivacha Mala						
+11693831512	village	19.63323	75.94665		Shivaji Nagar Tanda						
+39848980244	village	19.67448	75.71464		Shivalalwadi						
+39883232480	village	19.77861	75.38415		Shivgad Tanda						
+39881456688	village	19.66543	75.22212		Shivpur						
+39849607992	village	19.47487	75.75995		Shobha Nagar						
+39849606840	village	19.42599	75.70686		Shrikrushna Nagar						
+39835031312	village	19.89850	75.91117		Shrikrushnagar						
+40354492868	village	19.13820	75.40031		Shripatwadi						
+39873566888	village	19.81714	75.00328		Siddhanath Wadgaon						
+39849921844	village	19.52088	75.87725		Siddheshwar Pimpalgaon						
+39873567148	village	19.86998	75.00585		Sillegaon						
+39834184720	village	19.94064	75.83925		Sindhi Pimpalgaon						
+39873567088	village	19.90221	75.14631		Sindhi Sirasgaon						
+40361366296	village	19.20220	75.68454		Sindkhed						
+39883232504	village	19.79007	75.35934		Sindon						
+40361366092	village	19.15948	75.98636		Sindphanachincholi						
+39873567132	village	19.85493	75.04572		Singpur						
+39848980028	village	19.67371	75.74823		Siradhan						
+39873432020	village	19.76428	75.03744		Sirajgaon						
+40361366148	village	19.20815	75.87776		Sirasdevi						
+40679631376	village	19.55065	75.11198		Sirasgaon						
+39838096208	village	19.81118	75.83302		Siraswadi						
+39873567236	village	19.90077	75.00128		Siregaon						
+39849177956	village	19.65368	75.74327		Sirodhone						
+14408231744	village	19.38340	75.98554		Small Paduli						
+39881456660	village	19.70351	75.11104		Solegaon						
+12970675708	village	19.67485	75.30221		Sompuri Gon						
+39834184688	village	19.91704	75.69797		Somthana						
+39849609192	village	19.54602	75.72889		Sonakpimpalgaon						
+39849921668	village	19.34010	75.90630		Sondalgaon Bk						
+39849645028	village	19.46616	75.71401		Sondalgaon Kh.						
+40339875812	village	19.08014	75.64343		Songaon						
+35401673404	village	19.35198	75.42149		Sonvihir						
+14408462316	village	19.52085	75.80799		Sukhapuri						
+40679631208	village	19.47033	75.12700		Sukli Bk						
+40679631204	village	19.46635	75.12720		Sukli Kh						
+39873567120	village	19.90744	75.04645		Sultanabad						
+40361366124	village	19.17011	75.91863		Sultanpur						
+40679631340	village	19.48067	75.09258		Sultanpur						
+39885612772	village	19.89594	75.45321		Sultanpur W						
+40361366708	village	19.26505	75.99398		Surdi Bk						
+40679631436	village	19.58852	75.09402		Suregaon						
+40361366828	village	19.38018	75.59450		Surlegaon						
+39869913628	village	19.97781	75.15313		Suryakund						
+40361366320	village	19.20536	75.54989		Sushi						
+40361366312	village	19.21835	75.63763		Sushithanda						
+40361366308	village	19.19750	75.66173		Sushiwadgaon						
+39849610012	village	19.55405	75.85613		Tadhadgaon						
+40339874920	village	19.04287	75.97441		Tadsonna						
+26821954608	village	19.02359	75.51527		Tagadgaon						
+40348364632	village	19.06190	75.02975		Tagadkhel						
+39849608312	village	19.48360	75.66503		Taka						
+40361366484	village	19.27584	75.77427		Takadgaon						
+40361328408	village	19.11967	75.76266		Takalgaon						
+40361328376	village	19.12090	75.63726		Takalgavan Taraf Georai						
+40361206332	village	19.24473	75.98470		Takalgavan Taraf Talkhed						
+45614187972	village	19.09573	75.32752		Takali Manur						
+40361328252	village	19.17780	75.55998		Taklewadi						
+39873567348	village	19.93145	75.15422		Takli						
+40361366128	village	19.18838	75.94553		Takli						
+40361366440	village	19.21626	75.94701		Takli Tanda						
+39885714568	village	19.77708	75.55504		Taklimali						
+40361328280	village	19.32167	75.64377		Talanyachiwadi						
+11615588464	village	19.66827	75.96013		Talegaon						
+40361366392	village	19.21691	75.76925		Talewadi						
+39881456696	village	19.66201	75.18950		Talpimpri						
+40361366684	village	19.31365	75.86160		Talwada						
+40361328424	village	19.13379	75.85526		Talwat Borgaon						
+39885612724	village	19.93564	75.30431		Tandagaondari						
+40361328320	village	19.15938	75.56759		Tandala						
+40339875796	village	19.11212	75.67748		Tandalwadi haveli						
+39835031300	village	19.89369	75.86670		Tandulwadi						
+39873432060	village	19.79727	75.00759		Tandulwadi						
+39881456692	village	19.64802	75.21594		Tandulwadi						
+40339875800	village	19.09599	75.68606		Tandulwadi Bhill						
+11741158112	village	19.49761	75.96003		Tanwadi						
+26822072164	village	19.10358	75.53755		Taradgavan						
+40361366324	village	19.20151	75.52796		Taradgavan						
+40679631336	village	19.45188	75.06836		Tarodi						
+39835031388	village	19.93076	75.86657		Tatewadi						
+40679631244	village	19.36905	75.09060		Telkudgoan						
+39873431936	village	19.73479	75.18365		Tembhapuri						
+11686022456	village	19.37291	75.97347		Tembhi-Antarwali						
+40351092696	village	19.14082	75.34554		Tembhurni						
+40361366692	village	19.25341	75.89222		Thakar Adgaon						
+39849178620	village	19.64057	75.61455		Thakurwadi						
+39848980816	village	19.71169	75.58369		Thapati Tanda						
+39835031320	village	19.91306	75.96240		Thar						
+11716883336	village	19.74666	75.98235		Thargaon						
+40351092688	village	19.11218	75.35324		Thombarewasti						
+45612941156	village	19.10067	75.29631		Tinakhadi						
+36641181152	village	19.17276	75.51141		Tintarwani						
+11615674468	village	19.43962	75.92380		Tirthpuri						
+9089327576	village	19.18813	75.06709		Tisgaon						
+39883232604	village	19.86383	75.26354		Tisgaon						
+39883232472	village	19.77204	75.42969		Tohla NaikTanda						
+39885612792	village	19.84355	75.50769		Tongaon						
+40361366404	village	19.22808	75.78830		Tukanaik Tanda						
+39873432044	village	19.78938	75.16172		Turkabad Kharadi						
+14321549188	village	19.39175	75.97839		Udhan kandhari						
+39834184708	village	19.94704	75.75760		Ujjainpuri						
+40354480796	village	19.13287	75.44434		Ukhanda Chakla						
+40361328352	village	19.10771	75.61352		Ukkadpimpri						
+12305556116	village	19.29340	75.59648		Umapur						
+40354480852	village	19.06771	75.35474		Umbarmuli						
+40339875228	village	19.05430	75.66993		Umrad Jagir						
+40339875024	village	19.04191	75.82459		Umrad Khalsa						
+40339875020	village	19.03961	75.82747		Umri						
+40348364552	village	19.01693	75.01380		Underkhel						
+45614244752	village	19.01271	75.32840		Vadgaon						
+40361328264	village	19.25141	75.98489		Vaheggaonamla						
+40361366104	village	19.15109	75.93825		Vaheggaonamla						
+39873567252	village	19.96413	75.01083		Vairagad						
+39849606568	village	19.42208	75.78895		Vaitag wadi						
+14420063136	village	19.36481	75.73197		Vaitagwadi						
+40339874816	village	19.01959	75.97472		Valipurthanda						
+40339874824	village	19.02221	75.96586		Valipurthanda						
+40361328300	village	19.15514	75.51683		Varangalwadi						
+39849609080	village	19.53668	75.75806		Vasantnagar						
+11730733604	village	19.37631	75.62222		Vidnyaneshwar Mandir (Apegaon)						
+40354480592	village	19.01871	75.44917		Vighanwadi						
+27673092348	village	19.45467	75.58137		Vihamandwa						
+40361366556	village	19.32034	75.73367		Vijaynagar						
+39849606432	village	19.41399	75.82664		Vilas Nagar						
+40361328272	village	19.29144	75.86926		Vithalnagar						
+39849792864	village	19.33354	75.93001		Vitthal Nagar						
+39849177160	village	19.62131	75.67925		Vitthalwadi						
+45612930460	village	19.08610	75.23773		Vitthalwadi						
+39848980896	village	19.72783	75.59880		Wadacha Tanda						
+39885714612	village	19.83341	75.61643		Wadachiwadi						
+40361206320	village	19.17055	75.52427		Wadachiwadi						
+39873566988	village	19.84621	75.13258		Wadgaon						
+40339875804	village	19.07151	75.65966		Wadgaon						
+40361366388	village	19.21989	75.74430		Wadgaon Dhok						
+40339875516	village	19.08832	75.90448		Wadgaon Gundha						
+12891990172	village	19.28335	75.30869		Wadgaon Savtal						
+39883232512	village	19.77446	75.32727		Wadgson						
+12557960748	village	19.45446	75.71028		Wadi Godri						
+14728860400	village	19.49524	75.81887		Wadikalya Goan						
+39849609280	village	19.54820	75.69429		Wadilasura						
+39849921848	village	19.52198	75.91862		Wadiramasgaon						
+39885714708	village	19.92586	75.50012		Wadkha						
+40679631256	village	19.42752	75.10163		Wadule						
+39848979836	village	19.67484	75.87403		Waghalkheda						
+39835031356	village	19.96183	75.97999		Wagrul jahagir						
+39834323544	village	19.77012	75.67962		Wahegaon						
+39885714616	village	19.86048	75.63405		Wahegaon						
+40679631356	village	19.51803	75.11857		Wakdi						
+40339875596	village	19.07821	75.84944		Waknathpur						
+39834323548	village	19.75866	75.64472		Wakulni						
+12956390552	village	19.83143	75.25496		Waladgaon						
+39834184704	village	19.93985	75.71758		Walha						
+982743536	village	19.79801	75.22484		Waluj Buzurg						
+39838242108	village	19.78561	75.99489		Wanadgaon						
+39835031380	village	19.93862	75.90976		Wanjar Umrad						
+39834153632	village	19.99622	75.73907		Wanjarwadi						
+40348356416	village	19.00771	75.16432		Wanjarwadi						
+40349134884	village	19.04046	75.25429		Wanvewadi						
+39835031364	village	19.97221	75.94708		Warkheda						
+40354480824	village	19.05920	75.40404		Warni						
+39885612768	village	19.89596	75.45648		Warood kazi						
+39834323600	village	19.85165	75.65706		Warudi						
+39873567376	village	19.96174	75.13572		Warzadi						
+39885714704	village	19.92650	75.51275		Warzadi						
+40339874884	village	19.02886	75.73067		Wasanwadi						
+12891525416	village	19.21828	75.25011		Wasu						
+39873567268	village	19.90027	75.08960		Wasusaigaon						
+40348364636	village	19.06316	75.05651		Welturi						
+40361366460	village	19.25023	75.93870		Yamgarwadi						
+39873432052	village	19.78556	75.09831		Yesgaon						
+39881456672	village	19.68250	75.15232		Zanzardi						
+40354480808	village	19.06911	75.46348		Zapewadi						
+40348356412	village	19.00188	75.12702		Zinjurkevasti-Ghat Road						
+37867467964	village	19.55518	75.77240		Zirpi Tanda						
+39849609076	village	19.53323	75.76307		Zirpi Tanda						
+39849609584	village	19.55896	75.66502		Zodegaon						
+39848981252	village	19.72959	75.71012		Zopadpatti						
+40361328284	village	19.39757	75.48625		bORGAON bK						
+40679631380	village	19.54775	75.08645		gidegaon						
+40679631228	village	19.43564	75.18198		hirsade						
+14408222696	village	19.54684	75.80074		kawadgao						
+40361328380	village	19.10934	75.65562		shiras Marg						
+12970675716	village	19.63771	75.28883		toduli gon						
+40679631212	village	19.47333	75.15500		ultanpur Bk						

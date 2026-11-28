@@ -1,0 +1,54 @@
+osm_id	kind	lat	lon	ele_m	name	name_en	alt_names	wikidata	wikipedia	prominence_m	range
+5867758092	peak	28.18617	89.95647	7207	同山加布 I 峰	Tongshanjiabu I	通商夹布/夹布岗日		zh:同山加布	1797	
+16339987080	peak	28.17169	89.94236	7125	特里岗	Teri Kang		Q20785788	de:Teri Kang		
+37190659516	peak	28.19268	89.97449	6916	同山加布 II 峰	Tongshanjiabu II					
+18326539820	peak	28.16598	89.76593	6710	Masang Kang - 玛桑岗	Masang Kang		Q20191047			
+38305862508	peak	28.10311	89.54751	6678	岗钦达	Gangchenta					
+17959200584	peak	28.08755	89.53306	6560	策加岗	Tseja Kang					
+18326539816	peak	28.10734	89.86131	6481	Tsenda Kang			Q20799116			
+17963962156	peak	28.18438	89.89571	6480	错嘎布岗日	Cogarbo Kangri	面桑岗日				
+50055658204	peak	28.09386	89.51365	6390	窝尖岭	Ogjainling					
+17963970912	peak	28.24742	89.79705	6303	格勒普	Galhaipu					Himalayas
+17959200728	peak	28.12758	89.57410	6295	康钦通波	Kangchentongbo					
+36344223488	peak	28.16441	89.59736	6140	阿里过母	Ngari Gomo					
+38304466240	peak	28.03444	89.46049	6028	日嘎拉波	Rikar Lhapo					
+39265611720	peak	28.24059	89.81754	6015	切古东	Qêgudong					Himalayas
+5867759120	peak	28.22709	89.85315	6000	卡典岗日	Kadeng Kangri					Himalayas
+38305999340	peak	28.16976	89.61349	5990	拥姆果热	Yungmo Gori					
+17963962316	peak	28.22447	89.76736	5970	普拉	Pu Lha					Himalayas
+50055658212	peak	28.06279	89.48139	5880	宁热	Nyin Ri					
+39460225432	peak	28.19704	89.76815	5855	查玛桑叶	Chama Samye					Himalayas
+39265605696	peak	28.17939	89.70893	5830	泽莫元桑	Zêmoyoinsam					
+50055658220	peak	28.00656	89.45099	5823	育着拉	Yüzo Lha					
+50055658216	peak	28.04328	89.47592	5763	亚弄日	Yalung Ri	亚弄普				
+18800356312	peak	28.01368	89.46809	5756	雅加	Yagya					
+50055658224	peak	28.02159	89.47157	5746	写嘎扎	Xêkarzhag					
+39265664768	peak	28.17972	89.73171	5635	加乌岗日	Gyau Kangri	康日加乌				
+27060142796	peak	28.22029	89.87035	5617	拉桑日	Lasang Ri					Himalayas
+27060142792	peak	28.22501	89.86384	5605	俄尖珠日	Ngojainzhub Ri					Himalayas
+39265779428	peak	28.18056	89.67506	5559	多吉扎阿	Dorje Zha'nga					
+39265802792	peak	28.17034	89.64432	5455	查拉孜古朴昌	Chalhazê Gupuchang					
+5867676744	peak	28.18545	89.68249	5431	多吉扎阿东峰	Dorje Zha'nga Shar					Himalayas
+52963067832	peak	28.08608	89.50548		五间岭						
+5867677164	peak	28.20796	89.78258		包冲萨						Himalayas
+5867758784	peak	28.22551	89.83798		卡典米让那布						Himalayas
+5867677232	peak	28.21243	89.77470		夏尔脚						Himalayas
+5867677484	peak	28.22755	89.77751		拉夏拉						Himalayas
+52963067852	peak	28.18934	89.93542		拉桑						
+5867677116	pass	28.20301	89.77985	5286	雅拉						Himalayas
+28160617580	pass	28.05050	89.86971	5160	Karchung La						
+37527268992	saddle	28.22342	89.86711	5403	瓦姐拉	Wagye La					Himalayas
+37527268988	saddle	28.20985	89.87708	5390	面桑拉	Mainsang La					Himalayas
+28162564772	saddle	28.03501	89.55839	5005	Shinge La						
+42372071832	saddle	28.17186	89.63734		加山康拉	Gyashankang La					
+115208925	glacier	28.12580	89.97253		East Teri Glacier						
+4102725389	glacier	28.18560	89.76039		Masang Glacier - 玛桑冰川	Masang Glacier					
+4068550901	glacier	28.11769	89.92873		Teri Glacier						
+4068550905	glacier	28.24183	89.98074		同山加布冰川	Tongshanjiabu Glacier					Himalayas
+4068550945	glacier	28.19138	89.94302		嘎布冰川	Garbo Glacier					
+1905666893	glacier	28.20114	89.77635		夏觉冰川	Sharjor Glacier					Himalayas
+4068550917	glacier	28.23411	89.96071		杂曲冰川	Zaqu Glacier					Himalayas
+5273770009	lake	28.20238	89.77822		桑叶错						Himalayas
+18326441536	viewpoint	28.13507	89.78411		Chetola's viewpoint						
+12808818016	village	28.06166	89.68327		Laya						
+18342498268	village	28.08203	89.71381		Lungo						

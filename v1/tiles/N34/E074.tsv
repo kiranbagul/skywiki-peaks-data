@@ -1,0 +1,723 @@
+osm_id	kind	lat	lon	ele_m	name	name_en	alt_names	wikidata	wikipedia	prominence_m	range
+16321514756	peak	34.40392	74.90201	5080	Harmukh						
+54278806396	peak	34.01589	74.33106	4218	Shark's Fin						
+2052571968	peak	34.02044	74.33699	4143	Apharwat		Aparwat				
+39290283500	peak	34.15214	74.98741	3966	Mount Mahadev		Mahadev Peak	Q17560880	en:Mount Mahadev		
+28236677068	peak	34.07904	74.84372	1852	Shankaracharya Hill			Q24883877			
+28234222560	peak	34.10596	74.81639	1705	Hari Parbat		Koh-i-Maran	Q52152668			
+52053410400	peak	34.22602	74.86576		Aleshteng						
+49145626596	peak	34.04197	74.45897		Baderkote						
+27163512112	peak	34.66018	74.39967		Birindur						
+38623663700	peak	34.52970	74.81532		Brakun						
+38606685992	peak	34.20891	74.90251		Burzakut						
+38606685988	peak	34.17816	74.99483		Chatchul						
+26874756736	peak	34.21443	74.24191		Chitrakot						
+38613164476	peak	34.67347	74.34225		Churung						
+38624695624	peak	34.38922	74.73843		Danar						
+38623663688	peak	34.31589	74.84058		Dandwar						
+38613110064	peak	34.42620	74.36484		Darnar						
+27163512128	peak	34.57931	74.36869		Dedbal						
+38613164068	peak	34.42322	74.34542		Dional						
+26893743040	peak	34.68065	74.73321		Durmat						
+26897365740	peak	34.40082	74.90830		Eastern summit						
+38613110056	peak	34.04984	74.26260		Garang Patri						
+38624695620	peak	34.31370	74.74561		Gralawal						
+26890999344	peak	34.58220	74.53116		Grang						
+26893743012	peak	34.62826	74.90144		Habkhatun						
+27163512132	peak	34.58927	74.37633		Hamnag						
+38612360360	peak	34.58885	74.72268		Handmagar						
+38625179640	peak	34.40258	74.48442		Hapatbut						
+38606685740	peak	34.23459	74.85346		Harawar						
+27163512116	peak	34.60241	74.43280		Hunmar						
+38623663692	peak	34.54685	74.77487		Jatun						
+27163512144	peak	34.61575	74.47104		Kainagrad						
+38623663684	peak	34.34607	74.77794		Kanzdor						
+37999494224	peak	34.28460	74.96282		Karkut						
+27163512136	peak	34.58899	74.42224		Khobalmarg						
+38623663696	peak	34.58809	74.83028		Kisar						
+38613164604	peak	34.72618	74.49217		Kor						
+26893743020	peak	34.67215	74.93620		Laging						
+38625179644	peak	34.57869	74.34920		Lainat						
+38624695652	peak	34.70579	74.65099		Losar						
+38625285432	peak	34.06700	74.26041		Mar Pathri						
+27163512184	peak	34.43735	74.38259		Menganwar						
+38623663704	peak	34.52548	74.85295		Mianmarg						
+2052610724	peak	34.04455	74.39138		Monkey Hills						
+39146072608	peak	34.69498	74.32335		Naglat						
+38624695628	peak	34.57608	74.68535		Ninao						
+38297197156	peak	34.41130	74.90240		Northern Summit						
+38612422380	peak	34.52722	74.53550		Pathardar						
+31390842832	peak	34.58142	74.07627		Pharkian Gali						
+27163512160	peak	34.49927	74.47975		Poslut						
+27163512124	peak	34.65001	74.36319		Rangtop						
+27163512108	peak	34.69456	74.35392		Razdain						
+38624695632	peak	34.53468	74.63224		Razdhainangan						
+38624695616	peak	34.28188	74.71330		Safapura						
+27163512100	peak	34.68221	74.27642		Sonapindi						
+26897492168	peak	34.41426	74.88972		Station Peak						
+39325429076	peak	34.07925	74.84084		Takht-i-Sulaiman						
+39146072612	peak	34.73773	74.33324		Tand						
+38297205940	peak	34.37756	74.89517		Tilwānkaīn						
+38624695644	peak	34.71803	74.53796		Tingrei Gali						
+38625179632	peak	34.08597	74.29043		Washtu						
+38297197152	peak	34.40375	74.89665		Western Summit						
+27784197144	fort	34.07598	74.82930		15 Corps						
+43432120444	fort	34.21794	74.42370		Gurdwara Chhevin Patshahi		Thara Sahib;Chhati Patshahi				
+4791501045	fort	34.10656	74.81664		Hari Parbhat Fort						
+2863638737	fort	34.07219	74.80628		Sher Garhi Palace			Q7494618			
+31304697244	hill	34.00904	74.59245		Bhairam hill						
+31550541124	pass	34.63117	74.92591		Ashhu Chhish Gali						
+31390842796	pass	34.64078	74.28652		Atnam Gali						
+31550541136	pass	34.56056	74.52714		Bagalwargali pass						
+31438025708	pass	34.42048	74.40435		Balkul Gali						
+31390883940	pass	34.34728	74.08797		Bangas Gali						
+31438025688	pass	34.58829	74.38609		Baran Gali						
+31390866332	pass	34.39941	74.05612		Belyan Gali						Shamshabari range
+31550630708	pass	34.57099	74.74695		Bizhigali pass						
+31438025696	pass	34.41775	74.32457		Bob Sangari Gali						
+31049211340	pass	34.42494	74.83983		Dadan Gali						
+31550630696	pass	34.62835	74.76927		Darikhun Gali						
+31550197052	pass	34.58894	74.51140		Darkuchgali pass						
+31390842840	pass	34.54735	74.04112		Dat ki Gali						
+31550197060	pass	34.64033	74.52952		Dubregali pass						
+31550541128	pass	34.57412	74.58841		Gasaigali pass						
+31390878524	pass	34.33875	74.05008		Gormatnar Gali						Shamshabari range
+38613110052	pass	34.03074	74.27547		Gurdali Gali						
+31390842776	pass	34.60252	74.43948		Hunmar Gali						
+31438025716	pass	34.66836	74.18876		Jabba Gali						
+31390878528	pass	34.34351	74.00578		Jatti Gali						Shamshabari range
+31390931668	pass	34.33509	74.78682		Kaindalau Gali						
+31390931680	pass	34.44730	74.84590		Kaiyinmarg pass						
+31390842812	pass	34.62669	74.20072		Kanarikhan Gali						
+31390931672	pass	34.35592	74.77923		Kanzdor Gali						
+38624695640	pass	34.72155	74.50684		Katwor Gali						
+31390842828	pass	34.58716	74.08797		Kayan ki Gali						
+31390878568	pass	34.72672	74.48271		Khanabal Gali						
+38624695576	pass	34.72693	74.47219		Khanbal						
+31390931676	pass	34.39464	74.82725		Khasar Pass						
+38624695636	pass	34.49871	74.52118		Kimsar Gali						
+36644348564	pass	34.58092	74.82872		Kisar Gali						
+31390842804	pass	34.63653	74.24902		Krupanwali Gali						
+31550630704	pass	34.55130	74.68583		Kuljan Gali						
+31438025684	pass	34.64149	74.40191		Kurkursina Gali						
+31390931648	pass	34.41655	74.97664		Kutdhung Bar Gali						
+38624695580	pass	34.71769	74.46336		Larbibal						
+38830270512	pass	34.45490	74.48215		Lolab gali						
+26897515564	pass	34.44951	74.90257		Lolgul Gali						
+30684548748	pass	34.38644	74.93332		Lul Gul						
+31391278768	pass	34.11494	74.14594		Maina Gali						
+31390931664	pass	34.34264	74.81521		Malud Gali						
+31550541116	pass	34.51069	74.78116		Mantrargali pass						
+36644541540	pass	34.53204	74.85558		Mianmarg Gali						
+31391278776	pass	34.02052	74.20060		Mindi Gali						
+31550197056	pass	34.61025	74.55637		Mingulgali pass						
+31390866336	pass	34.38055	74.07262		Moldari Gali						
+18428512908	pass	34.69503	74.32982		Mountain pass						
+38613110060	pass	34.22601	74.27196		Mountain pass						
+31390842788	pass	34.67005	74.34998		Murdarri Gali						
+31390878560	pass	34.69250	74.28800		Muthul Gali						
+31390842824	pass	34.58195	74.13176		Naid Khur Gali						
+31391278760	pass	34.14377	74.00622		Nanga Tak						
+31390878572	pass	34.60391	74.45540		Nao Gali						
+31390842816	pass	34.60531	74.18699		Nawan Gali						
+31390931656	pass	34.49887	74.93241		Nilnai Gali						
+38612360196	pass	34.55845	74.70062		Ninao Gali						
+31438025700	pass	34.42372	74.35386		Parintib						
+36644362988	pass	34.55617	74.86541		Patalwan Gali						
+31550541132	pass	34.54381	74.52715		Pathardar Gali						
+31390842792	pass	34.58987	74.29479		Rangat Gali						
+31390842800	pass	34.64994	74.27802		Ranwali Gali						
+31438025692	pass	34.45506	74.48228		Rasikol		Lolab Gali				
+31390842844	pass	34.56202	74.00988		Rauje Ki Gali						
+31390842808	pass	34.63182	74.23185		Sagawali Gali						
+31390931644	pass	34.43714	74.99510		Satsaran Bar Gali						
+31390842836	pass	34.57553	74.04996		Shundi Kali						
+31391278752	pass	34.23982	74.02462		Sidh Kanu Shah pass						Shamshabari range
+31391278764	pass	34.11779	74.23587		Sirthana Gali						
+31390878564	pass	34.69144	74.31134		Sonapind Gali						
+38625179636	pass	34.47691	74.36131		Songam Gali						
+38188191928	pass	34.51678	74.91390		Sukhnai Gali						
+31390931660	pass	34.44849	74.87298		Surlat Gali						
+38624695648	pass	34.71445	74.54484		Tingrei Gali						
+31390931684	pass	34.53848	74.63722		Tragbal Pass						
+31390842784	pass	34.65133	74.38716		Uragari Gali						
+31391278772	pass	34.05613	74.13135		Uruskhan Gala						
+31550541120	pass	34.52325	74.88737		Warli Gali						
+31438025704	pass	34.41633	74.45134		Wat Bal						
+31438025712	pass	34.55287	74.13708		Watnar Gali						
+31390931652	pass	34.42863	74.97433		Zajibal Gali						
+38613110048	pass	34.01632	74.30100		Zajsur Gali						
+38612422440	pass	34.69641	74.55938		Zand Dudi Gali						
+31390842780	pass	34.61806	74.42288		Zimdarkhan Gali						
+31550630700	pass	34.54894	74.65748		kulzhangali pass						
+31391278756	pass	34.21678	74.00363		pass						
+36644398984	pass	34.58297	74.77214		pass						
+37854383224	pass	34.32029	74.75227		pass						
+26890993572	saddle	34.39956	74.05581		Saddle						Shamshabari range
+4706809077	ridge	34.46100	74.10568		Hafthrada Road						
+52104059648	spring	34.08533	74.88694		Cheshmashahi Spring						
+2059893625	lake	34.45377	74.90517		ATMAS						
+2050810473	lake	34.02006	74.33236		Al Pathri						
+2059893617	lake	34.45332	74.93206		Andarun Sar						
+3369967365	lake	34.37498	74.92577		Braham Sar						
+3365560121	lake	34.46834	74.41061		Butasar						
+2443701913	lake	34.09427	74.83920		Dal Lake						
+2059930901	lake	34.43490	74.31645		Devsar Lake						
+403196137	lake	34.14951	74.84770		Duck Pond						
+5901295925	lake	34.51132	74.16987		Fish Pond Trehgam						
+1203526789	lake	34.43651	74.91676		Gangabal			Q5054974	en:Gangabal Lake		
+224963553	lake	34.12570	74.80380		Gil Sar			Q19891573	en:Gil Sar		
+4201757409	lake	34.59777	74.73585		Handmagar Talao						
+2059930873	lake	34.45357	74.32858		Kandi Water Reservoir						
+3236558053	lake	34.47576	74.41276		Kansar						
+2059893589	lake	34.46984	74.96431		Karun pathar sar						
+2861850353	lake	34.38775	74.94472		Kaul Sar						
+3966185201	lake	34.56302	74.76115		Kaul Sar						
+4781782489	lake	34.10777	74.80111		Khushal Sar			Q19892808	en:Khushal Sar		
+3966185197	lake	34.56172	74.77748		Kisar Sar						
+4382631237	lake	34.57614	74.73043		Lake						
+222731081	lake	34.25517	74.68724		Manasbal Lake			Q2089664	en:Manasbal Lake		
+1203526841	lake	34.41819	74.93836		Nundkol						
+3966185193	lake	34.53554	74.82971		Patalwan Sar						
+6211619569	lake	34.07749	74.81565		SPC Lily pond						
+5744904313	lake	34.53243	74.17670		SWIMMING LAKE KABABMARG						
+2059893609	lake	34.49620	74.92080		Sarbal						
+5748420425	lake	34.01676	74.93370		Sarbal Lake						
+673280021	lake	34.16024	74.90872		Sarband lake						
+3364702001	lake	34.43920	74.99676		Sat sar						
+2059930905	lake	34.43711	74.32827		Tirch Water Reservoir						
+1972804289	lake	34.45634	74.98928		Watal sar						
+4706814501	lake	34.44587	74.06338		Water Supply Asthanwali						
+5985922457	lake	34.47971	74.22199		Woghbal Pond						
+248434933	lake	34.38160	74.63752		Wular Lake		Wullar Lake	Q744741			
+2059893633	lake	34.45018	74.81533		Yamok Sar						
+3369967361	lake	34.36565	74.84967		Zad Sar						
+4158475505	lake	34.46914	74.91487		adisar						
+4158475805	lake	34.46027	74.94828		baribal sar						
+4158475845	lake	34.45960	74.94799		baribal sar						
+4159073725	lake	34.37836	74.87827		chammar sar						
+2059893621	lake	34.44966	74.94102		kana sar		Shokh Sar				
+2059893637	lake	34.42932	74.87143		kunda paani						
+2059893641	lake	34.42641	74.87098		kunda paani lake						
+2059893629	lake	34.45008	74.90892		lolgul sar						
+4201212805	lake	34.52513	74.86029		mianmarg sar						
+4158475509	lake	34.46664	74.92622		nadisar						
+2059893613	lake	34.45314	74.92244		parisar						
+4201026357	lake	34.54865	74.82626		patalwan sar						
+1972804261	lake	34.44911	74.89173		salnai sar						
+2059893645	lake	34.39129	74.87213		sarbal sar						
+2059893649	lake	34.39349	74.88670		shira sar						
+6113399197	lake	34.05663	74.86097		temple pond						
+1296877596	viewpoint	34.01683	74.34729		C						
+3094571920	viewpoint	34.08568	74.88689		Chesmeshahi						
+6289670877	viewpoint	34.10364	74.81656		Kastoor Pend						
+26029686740	viewpoint	34.35117	74.12882		Mankal						
+3094569152	viewpoint	34.08095	74.87682		Parimahal						
+7178356640	viewpoint	34.07953	74.84374		Shankaracharya Reserved Forest						
+26573227944	viewpoint	34.36823	74.97622		भूतेश्वर	Bhooteshwar					
+5771205565	shelter	34.11154	74.82105		Badamwari view point						
+5852591429	shelter	34.15163	74.80864		Bus Stop Ellahi Bagh						
+4439486733	shelter	34.15034	74.87451		Diwan-e-Khas						
+5852167329	shelter	34.14835	74.87118		Diwan-e-aam						
+50060580584	shelter	34.12005	74.80376		Khushal Sar Jetty						
+25043237560	shelter	34.04593	74.38789		Kolahoi green						
+5790580361	shelter	34.15670	74.81717		Lunch Bay						
+26573227540	shelter	34.39767	74.97000		वन विभाग कुटी	Forest Department Huts					
+47266086000	village	34.12966	74.61998		ARAMPORA						
+48499207872	village	34.03421	74.58292		Aarwah						
+49145072328	village	34.05678	74.53618		Aboora						
+11108970520	village	34.63409	74.87263		Achoora						
+49127737900	village	34.08269	74.59198		Adina						
+39092943072	village	34.52128	74.48198		Affan						
+31304648776	village	34.09948	74.60266		Agri kalan						
+56218160768	village	34.10952	74.58292		Ahmadpora						
+16648496772	village	34.32878	74.67737		Ajas						
+31242926480	village	34.24958	74.90275		Akhall						
+31242917732	village	34.27742	74.85961		Akhall Najwan						
+49128094072	village	34.04584	74.54158		AllahaPora						
+16535516548	village	34.43006	74.23257		Ander Hama						
+16647599968	village	34.31296	74.81449		Anderwan						
+16535963920	village	34.01089	74.98237		Androosa						
+31800268152	village	34.28816	74.88685		Ar						
+30808837240	village	34.22098	74.77411		Arampora						
+51038303576	village	34.08754	74.65890		Arath						
+30808892968	village	34.23488	74.77045		Arch						
+49127704056	village	34.11266	74.61045		Archanderhama						
+18351057064	village	34.29848	74.81723		Arehama						
+48495107464	village	34.06103	74.57691		Aripanthan						
+48495225664	village	34.05737	74.57812		Aripanthan						
+16647633384	village	34.25164	74.63272		Asham						
+49064071680	village	34.49158	74.69806		Athwatoo						
+31304722504	village	34.00409	74.61966		Atinu						
+16535465560	village	34.12681	74.20063		Azard Pora						
+55435675220	village	34.63372	74.10742		BANDWALI						
+38213332168	village	34.16336	74.06813		BRALIPURA						
+38213332172	village	34.16659	74.07197		BRARIPURA						
+38705579288	village	34.22258	74.82848		Baba Darya Din						
+38705524436	village	34.09528	74.90828		Baba Gulamdin Sahib						
+31242696036	village	34.30964	74.92630		Baba Nagri						
+31800268120	village	34.27163	74.82342		Baba Wayil						
+37601611452	village	34.19541	74.16305		Babagail						
+26959147444	village	34.07765	74.39375		Babareshi			Q24934316			
+31243731104	village	34.25121	74.77636		Babosipora						
+31304691184	village	34.22652	74.69270		Badampora						
+37601611460	village	34.17856	74.15998		Badarali						
+49128049948	village	34.07556	74.57652		Badran						
+30163669160	village	34.67275	74.67861		Bagtore						
+16647633388	village	34.25600	74.63691		Bahar Abad						
+31800268172	village	34.28098	74.90513		Baimlun						
+31304595364	village	34.18582	74.84041		Bakura						
+30066724496	village	34.60413	74.22928		Balhom						
+47265987776	village	34.14192	74.63268		Baliharan						
+31304739668	village	34.05949	74.54868		Bamurada						
+16768821864	village	34.02453	74.65433		Bandagam						
+49128087168	village	34.07040	74.57803		Bandarven						
+49127772356	village	34.05878	74.64927		Bandgam						
+48577766984	village	34.09342	74.63817		Bandnor (Lohar Chak)		Lohar Chak				
+31304630912	village	34.01363	74.63968		Banet						
+31242932160	village	34.28163	74.89072		Barawala						
+37595029636	village	34.66043	74.00591		Barian						
+31800268180	village	34.28761	74.91592		Barnbug						
+19405324128	village	34.60845	74.95221		Barnoi						
+16535949480	village	34.24015	74.72129		Barsoo						
+31304752216	village	34.08616	74.55590		Barzulla						
+11261416336	village	34.09320	74.61579		BataPora						
+34230946696	village	34.70970	74.09511		Batangy						
+48495609456	village	34.08804	74.51544		Batapora Kunzer						
+30066724472	village	34.54803	74.25166		Batpora						
+31242800376	village	34.24819	74.91329		Batpora						
+31304592896	village	34.26084	74.67134		Batpora						
+31304675608	village	34.21404	74.67877		Batwina						
+31800268208	village	34.32010	74.79988		Benawas						
+31242880640	village	34.27466	74.78454		Benhama						
+31803080844	village	34.32091	74.87347		Berindor						
+16535757476	village	34.29841	74.31437		Bichewari						
+31800268076	village	34.25252	74.96240		Bodpathar						
+31803080924	village	34.29670	74.83108		Boinzil						
+31304752448	village	34.01500	74.65865		Bonahama						
+47265987788	village	34.13357	74.62462		Bonichakal						
+28664322880	village	34.13760	74.17806		Boniyar						
+26893743616	village	34.36424	74.50201		Botingoo			Q16255281			
+37595029644	village	34.62565	74.00817		Bralan						
+30047260992	village	34.40928	74.29657		Braripora						
+31800268204	village	34.32547	74.81694		Brimshan						
+48576429988	village	34.09782	74.62750		Buchipora						
+31243688984	village	34.23394	74.79211		Buderkund						
+37601611464	village	34.16256	74.15142		Bujathala						
+31803080912	village	34.27913	74.87262		Buna Muang						
+38569102292	village	34.37901	74.14092		Buna wadar						
+49145310140	village	34.06792	74.49808		Bungam						
+31243776676	village	34.17060	74.85970		Burzahama						
+49128005864	village	34.06846	74.63688		Chairhara						
+51038419684	village	34.07416	74.66078		Chak Wazir Punoo						
+38705524460	village	34.18709	74.91533		Chak i Dara						
+27163294212	village	34.47699	74.38886		Chandigam						
+1324477148	village	34.07035	74.45211		Chandiloora						
+31800268068	village	34.25605	74.93789		Charriwan						
+30684496616	village	34.28614	74.91484		Chatragul						
+51038314308	village	34.06860	74.67159		Chattabugh						
+12861825708	village	34.30123	74.86725		Chattergul	Chatergul					
+49127855960	village	34.08559	74.61790		Chayera						
+31304624952	village	34.10920	74.65615		Checki kawoosa						
+12861825712	village	34.24334	74.94546		Cherwan						
+51038303580	village	34.07634	74.65482		Chewa						
+31304729028	village	34.02676	74.60550		Chewdara						
+49145434820	village	34.07067	74.44582		Chhanpora						
+1324477196	village	34.09300	74.57130		Chichilora						
+48495416268	village	34.09686	74.57267		Chichilora						
+31800268140	village	34.28970	74.86347		Chimar						
+16647816356	village	34.37676	74.71049		Chiti Bandi						
+31800268088	village	34.25106	74.76501		Chok-i-Watalbagh						
+38569190916	village	34.35610	74.24847		Chontipora						
+17028902580	village	34.03813	74.72800		Chowderi Bagh						
+57287128404	village	34.17485	74.72827		Chundina						
+16647602208	village	34.28263	74.75445		Chunt Valiwar		Chountwaliwar				
+39141603972	village	34.72032	74.42092		Chuntwari						
+38201462600	village	34.11563	74.12311		DOBAGIRAN						
+31304603284	village	34.19794	74.68385		Dab						
+30153566032	village	34.67854	74.47219		Dabpal						
+37665682092	village	34.18405	74.07631		Dachhawa						
+51038448592	village	34.07740	74.69402		Daharmuna						
+12936756716	village	34.15854	74.69164		Dangerpora						
+30856928228	village	34.23857	74.74790		Dangerpora						
+31304711320	village	34.12796	74.78100		Danmar						
+37665729788	village	34.14204	74.07942		Dara						
+38705579268	village	34.17916	74.90868		Dara						
+38705524432	village	34.22459	74.99255		Dardawurdur						
+31310741652	village	34.20551	74.79958		Darend						
+30276271372	village	34.51177	74.41611		Darpora						
+26893743472	village	34.63338	74.82936		Dawar			Q96376056			
+30070423408	village	34.38450	74.39823		Dever Inder Bug						
+37665751376	village	34.13535	74.07163		Dhannisaiyidan						
+1324477192	village	34.08969	74.54854		Dhobiwan						
+48495525124	village	34.08899	74.54371		Dhobiwan						
+31304726436	village	34.20783	74.84570		Dignibal						
+30266550736	village	34.44975	74.45262		Diver Anderbugh						
+52831788840	village	34.45534	74.45141		Diver Anderbugh						
+31800268144	village	34.28771	74.86844		Dragliyung						
+49145396484	village	34.03930	74.41383		Drung						
+49145191228	village	34.07394	74.46835		Druroo						
+49184404828	village	34.01683	74.50898		Dudoora						
+38705524456	village	34.19771	74.92069		Faqir Gujar						
+51038448448	village	34.06602	74.68188		Farashgund						
+49145307596	village	34.05383	74.43192		Ferozpura						
+38201410220	village	34.08288	74.07948		GARHKOT						
+30048203444	village	34.46375	74.35422		Gagal						
+48484076104	village	34.11500	74.66589		Gagarpora		Jawaharpora				
+31304739672	village	34.18207	74.62708		Gamdu						
+31304595864	village	34.18726	74.64061		Ganastan						
+31304723620	village	34.23140	74.78248		Ganderbal(giraj)						
+30808806572	village	34.21669	74.76411		Gangerhama						
+31800268128	village	34.28266	74.83745		Ganiabardarun chak						
+16769064264	village	34.05557	74.67590		Garand Kalan						
+16647767720	village	34.36941	74.67059		Garoora						
+31304710852	village	34.17088	74.85308		Gassu						
+31800268096	village	34.26037	74.79627		Ghapargund						
+31800268044	village	34.34787	74.96645		Goas						
+31800268168	village	34.28257	74.89738		Gobal						
+37678686456	village	34.05460	74.00613		Gohalan						
+34230845440	village	34.72041	74.12580		Gohri						
+31304573528	village	34.08226	74.56933		Goigam						
+49145324936	village	34.07786	74.49019		Gokhama						
+49145189444	village	34.07906	74.50667		Gonipora						
+56218160764	village	34.10248	74.58169		Goom						
+12861825716	village	34.28654	74.88573		Goripora						
+31304652996	village	34.11970	74.74975		Goripora						
+31304750756	village	34.00609	74.58563		Goripora						
+17029083056	village	34.08673	74.67833		Gotapora						
+31242920716	village	34.27571	74.82502		Gotli Bagh						
+31243646168	village	34.17680	74.81951		Gulab bagh						
+2052633520	village	34.04897	74.39212		Gulmarg			Q1025272	en:Gulmarg		
+31304715232	village	34.05233	74.56129		Gumboora						
+39989728920	village	34.46313	74.14033		Gund						
+51211114628	village	34.11290	74.69581		Gund Hassi Bhat						
+56217526668	village	34.12564	74.60721		Gund Khawaja Qasim						
+16647566660	village	34.30285	74.66025		Gund Sadarkote						
+31800268156	village	34.28725	74.88657		Gundar						
+31304592892	village	34.01636	74.62158		Gundipora						
+30276271360	village	34.49434	74.40562		Gundmancher						
+31800268136	village	34.28842	74.86125		Gundrandar						
+30048203436	village	34.44063	74.33182		Gung Bug						
+31800268148	village	34.29195	74.87485		Guripur						
+31800268124	village	34.27568	74.83024		Gutilbagh						
+30808895148	village	34.22617	74.77353		Guzerbal						
+56217385092	village	34.12568	74.61615		Habak						
+56218047720	village	34.11774	74.59490		Hagerpora						
+16768865164	village	34.09713	74.41117		Hajibal						
+30066724480	village	34.56862	74.23358		HalmatPora						
+49184361168	village	34.01356	74.51350		Hamchipora						
+38705524440	village	34.08782	74.98693		Hamlet						
+50957224020	village	34.08218	74.60197		Hanji Bough						
+56219108092	village	34.13892	74.58587		Hanjiwera Bala						
+56219108096	village	34.14462	74.59226		Hanjiwera Payeen						
+56217786688	village	34.15147	74.62483		HaraTreth						
+16769017628	village	34.05785	74.46697		Hardu Madam						
+49184297000	village	34.02956	74.54700		Hardu Sorish						
+1368477040	village	34.29069	74.83736		Haripura						
+30070423400	village	34.39957	74.39629		Harwan						
+38705524416	village	34.23010	74.96456		Hayan						
+30070423424	village	34.39944	74.38818		Hayat Pora						
+48584697020	village	34.06311	74.57334		Hazerpora						
+56219108100	village	34.14026	74.58764		HeanzYor						
+49144985476	village	34.06761	74.53263		Heing						
+16647511556	village	34.22863	74.66947		Hilal Abad						
+37710744960	village	34.19229	74.21806		Hilan						
+31304685316	village	34.03402	74.56322		Ichehama						
+31304708428	village	34.22483	74.63342		Inderkot						
+49184227228	village	34.02622	74.56743		Iskanderpora						
+30163669164	village	34.65611	74.68766		Izmarg						
+31800268264	village	34.40839	74.75545		Jaban						
+16768607416	village	34.33817	74.49390		Janawara						
+38213332160	village	34.16975	74.06086		KAHAL						
+31800268184	village	34.29519	74.91232		Kachh-i-Nambal						
+16768865168	village	34.13620	74.40411		Kachumaqam						
+17028902584	village	34.03134	74.70274		Kakan Maran						
+37567632560	village	34.66946	74.23919		Kamkaribaihk						
+48495397504	village	34.05885	74.56278		Kandhama						
+48495448504	village	34.06182	74.56785		Kandhama						
+16535478512	village	34.38823	74.29465		Kandi Khas						
+1368477068	village	34.26361	74.90341		Kangan			Q6548068			
+48469012192	village	34.09962	74.61761		Kanihama						
+49127751688	village	34.10164	74.61686		Kanihama						
+48577600392	village	34.08972	74.62907		KanthBagh						
+33838885760	village	34.64505	74.70171		Kanzalwan						
+49145146588	village	34.06188	74.51852		Karhama						
+49145492504	village	34.07961	74.43628		Katipora						
+39141514832	village	34.69311	74.47994		Katwara						
+38705579280	village	34.19812	74.81730		Khalamul						
+30684496628	village	34.31210	74.94104		Kham						
+30684496624	village	34.29977	74.92717		Khanan						
+16535533188	village	34.46138	74.65740		Kheyer						
+37595158876	village	34.65240	74.09984		Khojabaihk						
+56218047712	village	34.13057	74.57523		Khore						
+31304717844	village	34.24600	74.74492		Khranihama						
+11885331904	village	34.05764	74.94926		Khunmoh						
+16535604664	village	34.47646	74.44116		Khurhama						
+31242844072	village	34.27392	74.89071		Kijpora						
+16768865172	village	34.15039	74.32013		Kitcha Hama						
+16648788076	village	34.41579	74.69610		Konan Baba Gund						
+56217921388	village	34.11853	74.58816		Kongamdara						
+31719406820	village	34.61535	74.67565		Koragbal						
+28664322884	village	34.17130	74.44284		Kreeri						
+30276271376	village	34.52630	74.39943		Krusan						
+31800268260	village	34.41268	74.76616		Kudor						
+31800268312	village	34.42197	74.78492		Kudor						
+26890999248	village	34.41234	74.30238		Kulangam						
+983100036	village	34.54657	74.42762		Kuligam						
+16535190084	village	34.33200	74.28558		Kultra						
+49145396460	village	34.07705	74.47564		Kunchipora						
+16768709404	village	34.25912	74.32152		Kungrusa						
+31242917736	village	34.25657	74.89502		Kunmulla						
+48495664464	village	34.08386	74.50272		Kunzer						
+31304663164	village	34.23472	74.71207		Kurhama						
+38213332144	village	34.18014	74.08913		LACHHIPURA						
+16535981596	village	34.00984	74.94938		La Pora						
+30684496620	village	34.30590	74.93747		Lailum						
+16535604668	village	34.54370	74.46576		Lal Pora						
+30070423420	village	34.40008	74.39287		Lal Pora						
+31304691784	village	34.00910	74.57401		Lalpora						
+30066724484	village	34.56344	74.22729		Lamb Chak						
+11340356456	village	34.03828	74.71880		Lassipora						
+1324479096	village	34.11733	74.69867		Lawaypora						
+16535465564	village	34.15129	74.19978		Limber						
+16768607420	village	34.33769	74.43723		Logri Pora						
+16535931460	village	34.45977	74.23258		MAGAM						
+38201448136	village	34.12388	74.10449		MAHURA						
+38213332152	village	34.17865	74.05265		MAIYAN						
+38213332164	village	34.16839	74.06662		MUQAMPIRAN						
+49128020060	village	34.04936	74.61668		Machama						
+30065194468	village	34.55110	74.32228		Machhal						
+39141514836	village	34.65177	74.44911		Machil						
+56218302584	village	34.11917	74.59335		MaharajPora						
+26890999244	village	34.40691	74.31566		Maidan-e-chogal						
+48487283428	village	34.07359	74.59374		Makhama						
+49127850072	village	34.07496	74.60363		Makhama						
+49127954296	village	34.06139	74.63492		Malapora						
+31304737528	village	34.16547	74.65921		Malikpora						
+56218047724	village	34.10451	74.59493		Malmooh						
+30808859900	village	34.22613	74.76966		Malpora						
+31304696612	village	34.00869	74.63153		Malpora						
+31310814344	village	34.21054	74.79226		Malshahibagh						
+38705524428	village	34.23343	74.98655		Mamar						
+31803080936	village	34.29666	74.85636		Mangam						
+12861825724	village	34.28156	74.79960		Manigam						
+1368476768	village	34.25537	74.91577		Margund						
+38569290700	village	34.28098	74.19444		Markut						
+51926108228	village	34.13908	74.62085		Mattipora						
+4307628896	village	34.10186	74.62165		Mazhama						
+51505062216	village	34.10006	74.62178		Mazhama						
+49145339072	village	34.07973	74.46740		Merchipora						
+17029143248	village	34.13523	74.66280		Mirgund						
+49128061024	village	34.04173	74.62060		Mirpora						
+39141603964	village	34.67450	74.48092		Misri baihk						
+37573573268	village	34.11161	74.05086		Mohalla		Mohala;Mahura				
+1324477188	village	34.08841	74.52545		Monglora						
+12936757496	village	34.13323	74.70635		Mujgund						
+31800268132	village	34.28494	74.84866		Mukaralri						
+31304754448	village	34.16721	74.87801		Mulphaq						
+34230845432	village	34.74171	74.13749		Mundkaro						
+16535963952	village	34.01945	74.96421		Munpora						
+37595029640	village	34.61745	74.00813		Muri						
+31243672148	village	34.16720	74.82843		Mustafa-abad						
+38201405452	village	34.07197	74.10776		NAMBLA						
+16648522856	village	34.39520	74.65747		Nadihal						
+31304710848	village	34.19782	74.80693		Nagbal						
+37710744964	village	34.18611	74.23689		Nagonari						
+51038325620	village	34.06945	74.66450		Naidgaam						
+983098848	village	34.26451	74.60331		Naidhal						
+31800268188	village	34.29784	74.90795		Nambal						
+34391059456	village	34.04373	74.75561		Narakara						
+12861825732	village	34.35023	74.97212		Naranag			Q6548063			
+17029212580	village	34.17466	74.69049		Narayan Bagh						
+49128073780	village	34.03684	74.62461		Narwarah						
+31304717848	village	34.23658	74.65896		Nasbal						
+51038545448	village	34.04388	74.70368		Nasrullahpora						
+49184291056	village	34.01779	74.53989		Nassarpora						
+5615148148	village	34.16404	74.90820		New Theed						
+38579972744	village	34.39148	74.14244		Nichahom						
+31803080856	village	34.26172	74.88886		Nila						
+31803080920	village	34.28998	74.82197		Nizjipur						
+49127655968	village	34.10542	74.61277		Nooripora						
+56218047716	village	34.12441	74.57803		Nowlari						
+48504051568	village	34.09503	74.63580		Nowpora						
+30070423404	village	34.38263	74.39709		Nowpora Tujar						
+12933859884	village	34.21080	74.44493		Nowpora jageer						
+31243764292	village	34.25412	74.79260		Nuner						
+31304752220	village	34.02139	74.63202		OTLIGAM						
+16768865176	village	34.11986	74.51787		Ochli Pora						
+49145201292	village	34.06412	74.51067		Ogmuna						
+49128052316	village	34.04125	74.59482		Ohangam						
+38201449628	village	34.19158	74.08715		PAIYANBAIHK						
+38213332156	village	34.17505	74.05821		PATHRIBALBAIHK						
+31757917076	village	34.08030	74.99905		Pahlihunth						
+31304595372	village	34.05308	74.54992		Palpora						
+31304707232	village	34.11513	74.75645		Palpora						
+38705524408	village	34.23587	74.94692		Palpura						
+49127900532	village	34.06198	74.64199		Panches						
+49145310260	village	34.08632	74.46987		Panditpora						
+31800268192	village	34.27553	74.90146		Panrin						
+12936756760	village	34.15080	74.70025		Panzinara						
+26736538432	village	34.15152	74.64382		Parihaspora						
+49128090656	village	34.07787	74.59135		Paripora						
+38569244792	village	34.38298	74.11104		Patha wadar						
+26890991948	village	34.61488	74.02017		Pathro						
+30066724476	village	34.56008	74.24991		Payarpora						
+49184171420	village	34.05299	74.56773		Peerpora						
+31803080940	village	34.31388	74.86612		Pethapur						
+31304707236	village	34.08575	74.60306		Pethkanihama						
+49145134324	village	34.07257	74.55863		Pinjoora						
+49184361148	village	34.02298	74.53619		Pinjyara						
+31800268176	village	34.28998	74.92167		Posharnar						
+30066724508	village	34.54290	74.35186		Potushahi Lolob						
+31242852992	village	34.28313	74.87099		Prang						
+31803080904	village	34.27860	74.86032		Prangbor						
+48575214988	village	34.11911	74.62020		Purni SadarShah						
+51038620236	village	34.05907	74.69208		Pymus						
+16535949484	village	34.25707	74.75601		Qasba Lar						
+38311469168	village	34.42236	74.60262		Qazipora Patushi			Q111167960	en:Qazipora Patushi		
+38480763636	village	34.44438	74.57543		Quilmuqam						
+17029212584	village	34.17158	74.69662		Rabtar Gundi Roshan						
+49127849904	village	34.06850	74.61302		Radbugh						
+17029302456	village	34.17124	74.78023		Rakh Harran						
+16535981600	village	34.02615	74.89638		Rakh Shalina						
+31803080836	village	34.32623	74.87854		Ramradhan						
+31304561532	village	34.13801	74.68898		Ranbeergarh						
+31304711692	village	34.00333	74.79281		Rangreth						
+30066724488	village	34.57159	74.22516		Ras Chak						
+49127891428	village	34.05712	74.59398		Rathsun						
+49081502436	village	34.07994	74.63280		Razwen						
+27163294208	village	34.50168	74.43130		RedNag						
+10539345284	village	34.22036	74.50748		Rengee						
+31304652992	village	34.25111	74.74447		Repore						
+49145345860	village	34.07666	74.48199		Reram						
+30070423428	village	34.37384	74.45077		ReshiPora						
+39141603980	village	34.73502	74.38258		Ring Bala						
+39141603976	village	34.75331	74.40193		Ring pain						
+16768986080	village	34.09582	74.61823		Roshanabad						
+31803080932	village	34.29122	74.84447		Roten Pethapur						
+48484194288	village	34.08162	74.64508		Russu						
+16647727164	village	34.32028	74.65048		Sadhunara Hasti Khan						
+16648494916	village	34.33463	74.69153		Sadrakote Pain						
+9447889828	village	34.26019	74.66669		Safapora						
+16535555736	village	34.29165	74.31013		Sahi Pora						
+31800268116	village	34.26688	74.80323		Sahipur						
+30153566036	village	34.75740	74.59902		Sajid Abad						
+31800268272	village	34.38659	74.75990		Salnaglar						
+30808811084	village	34.20742	74.76099		Saloora						
+11108970536	village	34.65413	74.89351		Sandiyal Chorwan						
+31304592884	village	34.13655	74.77030		Sangam						
+48577654236	village	34.08454	74.62600		Sanoor Kalipora						
+30684494048	village	34.34189	74.90309		Sarabal						
+31800268212	village	34.31788	74.79359		Sartwas						
+51038383420	village	34.05944	74.69989		Sebdan						
+26893743620	village	34.33152	74.42257		Seeloo			Q17031651			
+17029575860	village	34.19105	74.73711		Seh Pora						
+49127893324	village	34.08075	74.61684		Sehpora						
+31304727064	village	34.18847	74.66846		Shadipora						
+11108970404	village	34.65218	74.89045		Shahpora						
+17029374028	village	34.16703	74.73647		Shallabugh						
+31304726428	village	34.11121	74.74781		Shalteng						
+30066724468	village	34.54819	74.26997		Shatpora						
+16535263260	village	34.41447	74.24934		Shedi Pora						
+31304595360	village	34.20348	74.65858		Shilwath						
+31800268164	village	34.28923	74.89137		Shodawan						
+31800268160	village	34.28634	74.88418		Shodguna						
+49145397920	village	34.06801	74.46487		Shraie						
+31304648764	village	34.18977	74.82674		Shuhama						
+56217737912	village	34.15046	74.61606		Singhpora						
+43432120548	village	34.19446	74.45561		Singhpora Kalan						
+16535604672	village	34.49704	74.37746		Sogam						
+51038345184	village	34.05984	74.71215		Soibugh						
+51038347972	village	34.07034	74.71038		Soibugh						
+51038448596	village	34.07487	74.70411		Soibugh						
+49145302408	village	34.07726	74.51553		Soipora						
+30276271368	village	34.50592	74.42208		Sonnar						
+30048203448	village	34.46814	74.32781		Sorigam						
+51210986104	village	34.11421	74.68448		Sozeith						
+14249641976	village	34.71278	74.11000		Subhi						
+38705524404	village	34.24290	74.93301		Sutrun						
+48484164356	village	34.09544	74.67294		SyedPora						
+31800268084	village	34.25386	74.76250		Taihwadan						
+31243761628	village	34.15132	74.85966		Tailbal(Habak Shanpora)						
+38705579284	village	34.20718	74.81946		Takia Khalamul						
+38705579272	village	34.20541	74.87694		Takia Sangrish						
+16648791276	village	34.40872	74.70872		Takiya Ahmad Shah						
+30684494044	village	34.33476	74.87912		Tamnar						
+38705524400	village	34.24699	74.91547		Tang i Chhitar						
+30163669156	village	34.68157	74.68555		Tarabal						
+49145038552	village	34.07099	74.54315		Tarhama						
+30265840012	village	34.46756	74.42617		Tekipora						
+31304756404	village	34.22824	74.78025		Tengpora						
+16535348740	village	34.05782	74.06967		Thajal						
+39141514840	village	34.68474	74.42673		Thali						
+38705524420	village	34.23722	74.97350		Thiun						
+16535896896	village	34.23105	74.75078		Thuru						
+31800268092	village	34.25830	74.79054		Tikebagh						
+31800268108	village	34.25987	74.78325		Tokyo Nunar						
+30070423412	village	34.39202	74.40020		TolaBagh						
+49184408896	village	34.01671	74.52061		Traapay						
+16769017632	village	34.06420	74.44743		Treran						
+18328408028	village	34.27497	74.75217		Tsanthan						
+31800268100	village	34.26314	74.79447		Tsapargund						
+38705524412	village	34.23892	74.95626		Tserawan						
+31800268268	village	34.40720	74.75054		Tsuntimul						
+39141603968	village	34.71067	74.41632		Tsuntwari						
+16768607412	village	34.37808	74.40216		Tujar						
+7435563548	village	34.22154	74.73293		Tullamulla			Q110488258			
+16535028540	village	34.38183	74.11466		Tulwari						
+31304729024	village	34.17475	74.66610		Turgam						
+1324479112	village	34.11134	74.72826		Umrabad						
+16689048348	village	34.25736	74.80705		Urpash						
+49145157056	village	34.08116	74.54077		Utikoo Bangil						
+51038421036	village	34.07724	74.67738		Wadwan						
+16535079292	village	34.37673	74.13958		Wagat						
+16768502596	village	34.17370	74.43253		Wagura						
+30783907812	village	34.22475	74.76067		Wahidpora						
+1324477152	village	34.07022	74.45583		Wahipora						
+31304666144	village	34.20976	74.69426		Wakura						
+56227436948	village	34.08877	74.63467		Wamin						
+30684496632	village	34.32490	74.94562		Wangat						
+49128008864	village	34.04022	74.60934		Wanihama						
+30808386312	village	34.21005	74.76450		Wanipora						
+31803080824	village	34.31659	74.94631		Wanyearam						
+48499073960	village	34.04986	74.57814		Warihama						
+33623144204	village	34.09664	74.55754		Waripora						
+27163294204	village	34.52915	74.47992		Warnow						
+31092393004	village	34.21923	74.77082		Warpora						
+16647508060	village	34.21688	74.66606		Was Kora						
+30047260812	village	34.40619	74.27335		Waskura						
+49127508168	village	34.08683	74.59224		Wata Magam						
+48577663952	village	34.07158	74.64728		Watal Pora						
+31242909148	village	34.26873	74.77070		Watlar						
+16535604676	village	34.53647	74.37738		Wavoora						
+16535949488	village	34.27030	74.80297		Wayil		Wayul	Q7975903	en:Wayil, Jammu and Kashmir		
+31304713752	village	34.16321	74.63797		Woodena						
+31242840904	village	34.28771	74.84283		Wussan						
+49145070720	village	34.07896	74.53068		Wussan Bangil						
+16535858732	village	34.02545	74.96672		Wuyan						
+16648479724	village	34.23839	74.70103		Yan Goora						
+50964897472	village	34.10550	74.65283		Yarigund						
+18354519120	village	34.29600	74.79847		Yarmugam						
+31304596332	village	34.30416	74.81034		Yarmuqam						
+31243678224	village	34.25264	74.76344		Yenhama						
+38705524424	village	34.22739	74.98061		Yichhahom						
+30153501624	village	34.75955	74.39484		Yigoban						
+31803080928	village	34.29413	74.83833		Zairikhan						
+31304595368	village	34.22872	74.68486		Zazna						
+38705524464	village	34.18470	74.90470		Ziarat						
+31800268112	village	34.27139	74.77632		bagh-i-Zaman						
+17029175156	village	34.13930	74.64704		chanabal						
+31803080908	village	34.28341	74.86406		dargah Tiyungu						
+20072147336	village	34.66937	74.44378		dudi						
+31304737960	village	34.10469	74.64501		kawoosa Khalisa		Kowus	Q48732403	en:Kawoosa Khalisa		
+31803080916	village	34.28133	74.87577		lar						
+37575551096	village	34.69273	74.20091		lashdat						
+31800268196	village	34.26688	74.87936		najawan						
+20194701572	village	34.64527	74.47490		pushwari						
+31800268080	village	34.25684	74.76777		takye Nunar						
+31800268104	village	34.29209	74.75909		tsunt War						
+37595158872	village	34.63481	74.09855		urniwalibaihk						
+34230845436	village	34.72275	74.13818		تہجیاں	Tehjian					
+30213173572	village	34.70335	74.10553		دودھنیال	Dudhnial					
+51406823020	village	34.01013	74.60388		سن پاہ	Sonpah		Q108101726	en:Q108101726		
+34230946700	village	34.71948	74.06253		چانگن	Changan					

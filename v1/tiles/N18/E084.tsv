@@ -1,0 +1,2340 @@
+osm_id	kind	lat	lon	ele_m	name	name_en	alt_names	wikidata	wikipedia	prominence_m	range
+4263656248	peak	18.96634	84.36484	1501	Mahendragiri			Q6733785	en:Mahendragiri (Odisha)		
+37765318060	peak	18.96738	84.36545	1500	Mahendragiri Bhima Teample Point						
+27085901236	peak	18.96435	84.36476	1469	jagarnath point						
+52818559356	peak	18.77385	84.42868		Nemali konda						
+47669527100	peak	18.77812	84.42521		Sudhi konda						
+20703886484	range	18.97020	84.36696		Eastern Ghats			Q465055	en:Eastern Ghats		
+4851923337	lake	18.72565	84.38197		Aapupuram Cheruvu						
+4848896325	lake	18.64236	84.35087		Aarikakarra Cheruvu						
+4848747737	lake	18.43288	84.05882		Achipothakarra Cheruvu						
+4851993781	lake	18.60551	84.20028		Adivi Cheruvu						
+4852036689	lake	18.55934	84.06184		Adivi Cheruvu						
+4852036801	lake	18.57114	84.06855		Adivi Cheruvu-1						
+4848913929	lake	18.68134	84.35227		Aggi Cheruvu						
+4852017113	lake	18.66882	84.30959		Aguruvani Cheruvu						
+5018356373	lake	18.61156	84.18399		Akirlavani Cheruvu						
+4851993921	lake	18.57530	84.26768		Akkalavudi Cheruvu						
+4848882873	lake	18.58439	84.21932		Akkavaram Cheruvu						
+4905570205	lake	18.84310	84.51917		Alluvani Cheruvu						
+4852077165	lake	18.69205	84.08263		Amadala Cheruvu						
+4942287949	lake	18.73448	84.44440		Amaravathi Cheruvu						
+4852017089	lake	18.67633	84.27242		Amma gari Cheruvu						
+4852037053	lake	18.70226	84.05288		Amudala Cheruvu						
+4848866477	lake	18.51903	84.18882		Ananda Sagaram						
+4851969393	lake	18.61552	84.13339		Ananta Sagaram						
+4848866333	lake	18.51503	84.17764		Anantha Cheruvu						
+4848896013	lake	18.57881	84.28964		Anantha Sagaram						
+4848909781	lake	18.63823	84.32760		Anantha Sagaram						
+4848866169	lake	18.50776	84.20406		Annamayya Cheruvu						
+4848747929	lake	18.51535	84.07187		Annamma Cheruvu						
+4851993845	lake	18.60557	84.21563		Annayyasastram Banda						
+4848747849	lake	18.50635	84.11689		Appadu Banda						
+3873751809	lake	18.84286	84.46175		Atthibanda						
+4851993945	lake	18.60806	84.26939		Avurla Banda						
+4851993949	lake	18.60720	84.26911		Avurla Banda						
+4852036733	lake	18.56215	84.09286		Babani Cheruvu						
+4857023869	lake	18.55445	84.09666		Babani Cheruvu						
+4851994001	lake	18.58081	84.29732		Bade Cheruvu						
+4857036617	lake	18.45809	84.03412		Bagguasirinaidu Tank						
+4851969369	lake	18.63665	84.10511		Balabhadra Cheruvu						
+4929249901	lake	18.63060	84.25308		Balancing Reservoir						
+4857033617	lake	18.42431	84.04439		Bandilaxminarayana Tank						
+4848909829	lake	18.64864	84.32295		Banjeeru Cheruvu						
+4852017109	lake	18.67332	84.29613		Banjeeru Cheruvu						
+5216876265	lake	18.65491	84.33979		Banjeeru Cheruvu						
+4857033645	lake	18.43772	84.03431		Bankupalli Vani Tank						
+4848838417	lake	18.44598	84.15414		Bapanna Banda						
+5018477809	lake	18.62645	84.10195		Barunaidu Cheruvu						
+4857036625	lake	18.45485	84.03854		Basivadaramanna Tank						
+4857033337	lake	18.50376	84.03770		Battavadi Cheruvu						
+4848733405	lake	18.46724	84.11322		Batti Cheruvu						
+4851969469	lake	18.60051	84.21322		Bayyim Gundam Cheruvu						
+4851923261	lake	18.72851	84.43108		Bhavangundam						
+4848909845	lake	18.66137	84.31063		Bhusidi Cheruvu						
+4848909853	lake	18.66302	84.31198		Bhusidi Cheruvu						
+4848815933	lake	18.47385	84.19648		Billa banda						
+4942255969	lake	18.86335	84.54671		Boda Banda						
+4851923569	lake	18.76015	84.22832		Bodda Cheruvu						
+4851993873	lake	18.58482	84.24959		Bodda Ramudu Cheruvu						
+4942255937	lake	18.84984	84.52343		Bodda tank						
+4848866501	lake	18.54436	84.21378		Bodinaidu Cheruvu						
+4848815901	lake	18.44643	84.13421		Bokala Vani Cheruvu						
+4848914025	lake	18.68367	84.31226		Bonga Cheruvu						
+4848914029	lake	18.68615	84.30665		Bonga Cheruvu						
+4848799021	lake	18.48256	84.06286		Boorle Narayana Cheruvu						
+4848733533	lake	18.47685	84.20811		Borubhadra Cheruvu						
+4848866201	lake	18.50592	84.22016		Burlokonda Cheruvu						
+4865546841	lake	18.50278	84.07129		Burrala Banda						
+3114667721	lake	18.53806	84.21372		Burulla Gundu Cheruvu						
+4848882817	lake	18.57553	84.25462		Busi Cheruvu						
+4942358649	lake	18.87207	84.45301		Chakala Cheruvu						
+4848815929	lake	18.47080	84.19235		Chaki Banda						
+4934099045	lake	18.61975	84.14541		Chandrayyanaidu Cheruvu						
+4851946529	lake	18.74533	84.14472		Chaparaya Cheruvu						
+5393010817	lake	18.63184	84.21642		Chavakapunu Cheruvu						
+4905570193	lake	18.84881	84.50846		Cheepuru Jola Cheruvu						
+4857023753	lake	18.57590	84.14929		Chilaka Sagaram						
+4848866289	lake	18.52161	84.20394		Chinapathruni Cheruvu						
+5392987245	lake	18.72031	84.29485		Chinki Cheruvu						
+4848882869	lake	18.58215	84.21397		Chinna Cheruvu						
+4848910053	lake	18.70415	84.33971		Chinna Cheruvu						
+4852017261	lake	18.64178	84.29363		Chinna Cheruvu						
+4852017273	lake	18.64346	84.27932		Chinna Cheruvu						
+5393010597	lake	18.68022	84.26377		Chinna Cheruvu						
+5227550237	lake	18.48288	84.13559		Chinna yerra Cheruvu						
+4848747725	lake	18.42859	84.06091		Chinnamma Koneru						
+4848896037	lake	18.59033	84.31029		Chinnappa Cheruvu						
+4848896041	lake	18.59320	84.30628		Chinnappa Cheruvu						
+4848838365	lake	18.46638	84.15215		Chinta Banda						
+4848882673	lake	18.55413	84.24623		Chinta Banda						
+4926915953	lake	18.53287	84.12362		Chinta Banda						
+4905666737	lake	18.97991	84.57150		Chintala Banda						
+4848882593	lake	18.55236	84.19308		Chintala Cheruvu						
+4852037061	lake	18.69988	84.06458		Chintala Cheruvu						
+5018356597	lake	18.72563	84.25147		Chintala Cheruvu						
+5393010537	lake	18.71651	84.25180		Chintala Cheruvu						
+5393010489	lake	18.69227	84.27442		Chintala Punu Cheruvu						
+5018477689	lake	18.57627	84.09645		Chintala Sagaram						
+4851969177	lake	18.68447	84.09712		Chintala cheruvu						
+4848838425	lake	18.44668	84.16298		Chinthala Cheruvu						
+4848815845	lake	18.43211	84.11927		Chittevalasa Cheruvu						
+4848896113	lake	18.63225	84.28080		Chitti Ramudu						
+4857033685	lake	18.42477	84.01922		Chittivani Tank						
+4900954165	lake	18.44488	84.06656		Chittivani cheruvu						
+4848747909	lake	18.49530	84.08936		Chukkavani Banda						
+4848775277	lake	18.52561	84.06340		Chuppavani Cheruvu						
+4848747757	lake	18.48299	84.12069		Dali Cheruvu						
+5018356601	lake	18.72850	84.25187		Dali Cheruvu						
+4857023977	lake	18.48409	84.07995		Dalivani Cheruvu						
+2248619961	lake	18.86659	84.47136		Damuni Tank						
+4851969145	lake	18.69845	84.09192		Dari Punu Cheruvu						
+4848838721	lake	18.49297	84.20674		Dasari Banda						
+4857023833	lake	18.55772	84.12092		Dasari Banda						
+4857023749	lake	18.58079	84.15363		Dasu Cheruvu						
+4848896297	lake	18.63290	84.36212		Davemma Banda						
+4851946561	lake	18.74298	84.16144		Deguva Cheruvu						
+4851923297	lake	18.71190	84.41542		Desha Banda						
+4851923301	lake	18.71255	84.41148		Desha Banda						
+4857033669	lake	18.43075	84.02493		Devalla tank						
+4857033673	lake	18.43062	84.02430		Devalla tank						
+5393010765	lake	18.65934	84.25058		Devara Cheruvu						
+4851994077	lake	18.69859	84.36771		Devaraju Cheruvu						
+4857033601	lake	18.42653	84.03428		Devarivani Tank						
+5227522149	lake	18.68715	84.36252		Devi Sagaram						
+2248619969	lake	18.84209	84.44563		Dhamodhar Sagar						
+4934088309	lake	18.67106	84.22004		Dhanyarasi Cheruvu						
+4848913969	lake	18.70754	84.37825		Dharma Koneru						
+4851946649	lake	18.73247	84.10098		Dharma Sagaram Gedda						
+4848866357	lake	18.52270	84.15739		Dharma Sagram						
+5407058261	lake	18.76265	84.05875		Dhongala Karra Cheruvu						
+4851993853	lake	18.60010	84.23471		Dhumpala Cheruvu						
+4848747689	lake	18.40771	84.02474		Dibbavani Tank						
+4848882613	lake	18.54865	84.17942		Diguva Cheruvu						
+4857033625	lake	18.42709	84.04254		Dimidi Karra						
+4852036845	lake	18.57889	84.06552		Dommadi Karra Cheruvu						
+4857033341	lake	18.50311	84.03014		Dommitu Cheruvu						
+4857033345	lake	18.50186	84.02968		Dommitu Cheruvu						
+4851898201	lake	18.72888	84.43500		Dora Cheruvu						
+4848882725	lake	18.56920	84.23024		Dundugula Banda						
+4848910069	lake	18.71580	84.34698		Edurla Cheruvu						
+4852017245	lake	18.65195	84.29173		Eedula Cheruvu						
+4851898445	lake	18.72475	84.37408		Eelabodi Cheruvu						
+4851946677	lake	18.72182	84.08288		Eetha Sagaram						
+3141208509	lake	18.54638	84.17740		Eguva Cheruvu						
+4848909973	lake	18.68752	84.32159		Eguva Cheruvu						
+4852017045	lake	18.68899	84.31625		Eguva Cheruvu						
+4848747869	lake	18.49359	84.11820		Eguva kari Cheruvu						
+4848747873	lake	18.49351	84.11622		Eguva kari Cheruvu						
+4857023889	lake	18.55271	84.08277		G.Kotha Cheruvu						
+4857036589	lake	18.44730	84.02558		Gaitala Banda						
+4852036849	lake	18.58491	84.06002		Gajapati Sagaram						
+4852036853	lake	18.58960	84.05274		Gajapati Sagaram						
+4851923225	lake	18.71285	84.44233		Ganga Sagaram						
+4848747985	lake	18.51815	84.06045		Gangadhara Cheruvu						
+4848896001	lake	18.57594	84.28413		Gangaram Cheruvu						
+5227522205	lake	18.60001	84.36318		Gangaram Cheruvu						
+4851969225	lake	18.66343	84.10745		Ganguwada Cheruvu						
+4848775253	lake	18.52971	84.07252		Gantalavani Cheruvu						
+4087566981	lake	18.81591	84.23305		Gaon Bandha						
+4938441857	lake	18.27551	84.00593		Garikilam tank						
+4848799093	lake	18.45748	84.05850		Gavalamma Cheruvu						
+4848838385	lake	18.47701	84.14647		Gedda Cheruvu						
+4852036749	lake	18.56838	84.09808		Ginni Cheruvu						
+4848747733	lake	18.43575	84.06385		Godduvani Cheruvu						
+4848775505	lake	18.50990	84.03541		Godiya Karra Cheruvu						
+4848775245	lake	18.53380	84.07074		Godiyya Banda						
+4905570161	lake	18.83906	84.50084		Gokarla Cheruvu						
+5137224693	lake	18.59472	84.21497		Golla Gandi Cheruvu						
+5151567497	lake	18.88452	84.45534		Golpal Sagar lake						
+4848866213	lake	18.52961	84.21891		Gone Cheruvu						
+3130534085	lake	18.70178	84.02934		Gopala Sagaram						
+4852036989	lake	18.70085	84.03034		Gopala Sagaram						
+4852077585	lake	18.58938	84.03377		Gopala sagaram/Dora Cheruvu						
+4851994053	lake	18.60649	84.36091		Gotti Banda						
+4848909785	lake	18.63825	84.32502		Guchidi Cheruvu						
+4848909789	lake	18.63872	84.32418		Guchidi Cheruvu						
+4848866389	lake	18.51544	84.13958		Gudem Cheruvu						
+4848838749	lake	18.48584	84.24026		Gundamma Cheruvu						
+4851923285	lake	18.71631	84.43372		Gundika Cheruvu						
+4848747749	lake	18.42587	84.05792		Gurumurthy Tank						
+4851851345	lake	18.93374	84.59376		Gusirigai Cheruvu						
+4857023901	lake	18.54136	84.09164		H.Komati Cheruvu						
+4848866337	lake	18.50537	84.17347		Hari Cheruvu						
+4851821877	lake	18.88782	84.53679		Hetha Banda						
+4851822657	lake	18.92180	84.58610		Hetha Banda						
+4851880637	lake	18.93016	84.50398		Hetha Cheruvu						
+4848896169	lake	18.62656	84.32026		Idhi Cheruvu						
+5138202405	lake	18.92614	84.44920		Ippa Cheruvu						
+4852037021	lake	18.69683	84.06859		Ippala Cheruvu						
+4851969413	lake	18.61613	84.15912		Jabbu Cheruvu						
+4852037037	lake	18.70604	84.07865		Jabbuvani Cheruvu						
+4848896253	lake	18.62711	84.34894		Jaga Banda						
+2349555585	lake	18.54314	84.19962		Jagannatha Sagaram						
+4848882617	lake	18.53810	84.18296		Jagannatha Sagaram						
+4848882885	lake	18.57443	84.20904		Jagannatha Sagaram						
+4851993889	lake	18.58177	84.25252		Jaggaraju Cheruvu						
+4857036565	lake	18.42208	84.02223		Jagggunaidu Tank						
+4851821865	lake	18.90853	84.50269		Jaggu Naidu Cheruvu						
+4851994017	lake	18.60581	84.34654		Jalum Narayana Cheruvu						
+4851880685	lake	18.91708	84.49369		Jamili Cheruvu						
+4848838665	lake	18.47784	84.24542		Jayakrishna Sagaram						
+4848882881	lake	18.57875	84.21167		Jeelugu Banda						
+4848896233	lake	18.61572	84.35609		Jimkara Cheruvu						
+4848896237	lake	18.61608	84.35787		Jimkara Cheruvu						
+5227522181	lake	18.61598	84.35735		Jimkara Cheruvu						
+4848866129	lake	18.49258	84.17147		Jinni Karra Cheruvu						
+4852017141	lake	18.64010	84.25795		Jiyanna Cheruvu						
+5393010737	lake	18.64591	84.23078		Jodu Banda						
+4848909769	lake	18.64541	84.33829		Jodu Bandhula Cheruvu						
+4848909773	lake	18.64540	84.33650		Jodu Bandhula Cheruvu						
+5020677113	lake	18.55876	84.03845		Jogidora Cheruvu						
+4848775273	lake	18.52826	84.06717		Jonanki pedda Cheruvu						
+4848866173	lake	18.50608	84.20753		Jonnalapadu Cheruvu						
+4857023933	lake	18.52000	84.09184		K.Kotha Cheruvu						
+4857023877	lake	18.54208	84.10228		Kailasa Sagaram						
+4851993953	lake	18.60609	84.27117		Kakarla Banda						
+4857023969	lake	18.49565	84.11135		Kakitha Banda						
+4851946701	lake	18.71737	84.08592		Kalapala Cheruvu						
+4848913949	lake	18.70473	84.37973		Kalima Cheruvu						
+2349555689	lake	18.95409	84.43552		Kalingadal Project						
+4848866545	lake	18.53317	84.22807		Kamalamma Cheruvu						
+4848866549	lake	18.53394	84.23093		Kamalamma Cheruvu						
+4848838673	lake	18.48250	84.25280		Kamba Cheruvu						
+4852036677	lake	18.55446	84.05165		Kambala Cheruvu						
+4851994005	lake	18.59057	84.35239		Kameswara Panthulu Cheruvu						
+4848896029	lake	18.59554	84.31460		Kaminaidu Cheruvu						
+4929245321	lake	18.66015	84.30788		Kamsali Vani Cheruvu						
+4934088325	lake	18.68532	84.22196		Kamu Cheruvu						
+4851946645	lake	18.73308	84.09911		Kanapala Cheruvu						
+4851969325	lake	18.64325	84.11342		Kanapala Cheruvu						
+4851969437	lake	18.60700	84.17648		Kanapala Cheruvu						
+4934088245	lake	18.64982	84.25623		Kanapala Cheruvu						
+4934088281	lake	18.65939	84.22432		Kanapala Cheruvu						
+4943095001	lake	18.64654	84.02607		Kanapala Cheruvu						
+4943095025	lake	18.65240	84.04532		Kanapala Cheruvu						
+5018477853	lake	18.62572	84.07444		Kanapala Cheruvu						
+5018537665	lake	18.74759	84.03722		Kanapala Cheruvu						
+5018537813	lake	18.75940	84.02991		Kanapala Cheruvu						
+5393010821	lake	18.62938	84.23603		Kanapala Cheruvu						
+4943088869	lake	18.76694	84.33956		Kanchupanda Cheruvu						
+4851898225	lake	18.72742	84.42228		Kandi Banda						
+4848882877	lake	18.58472	84.20618		Kandika Cheruvu						
+4848896285	lake	18.63576	84.34667		Kandika Cheruvu						
+5393010813	lake	18.63308	84.21861		Kandra Banda						
+4851898449	lake	18.72316	84.37575		Kanni Baddu Cheruvu						
+4851923517	lake	18.72740	84.23330		Kantragadda Cheruvu						
+4852037029	lake	18.69617	84.07388		Karanam Cheruvu						
+5393010793	lake	18.65372	84.23444		Kari Banda						
+3114667737	lake	18.56289	84.20704		Kari Cheruvu						
+4848747821	lake	18.49491	84.14791		Kari Cheruvu						
+4848799145	lake	18.43901	84.05216		Kari Cheruvu						
+4848799149	lake	18.43808	84.05021		Kari Cheruvu						
+4848838593	lake	18.46300	84.21969		Kari Cheruvu						
+4848866485	lake	18.52038	84.18085		Kari Cheruvu						
+4848896129	lake	18.63246	84.28533		Kari Cheruvu						
+4851821673	lake	18.91908	84.56366		Kari Cheruvu						
+4851851317	lake	18.93682	84.58993		Kari Cheruvu						
+4851851321	lake	18.93910	84.59519		Kari Cheruvu						
+4851946585	lake	18.74871	84.18733		Kari Cheruvu						
+4905570185	lake	18.84582	84.50239		Kari Cheruvu						
+5227469241	lake	18.63335	84.26420		Kari Cheruvu						
+5393010553	lake	18.68788	84.26603		Kari Cheruvu						
+5393010557	lake	18.68666	84.26368		Kari Cheruvu						
+5393010637	lake	18.66432	84.22497		Kari Cheruvu						
+4851898345	lake	18.72015	84.36396		Kari Sagaram						
+4848896281	lake	18.63819	84.36010		Karri Vani Cheruvu						
+4851993913	lake	18.57688	84.26255		Karrivani Cheruvu						
+4857036597	lake	18.45118	84.02158		Karrivani Tank						
+4848838669	lake	18.47812	84.24170		Karsi banda						
+4848747933	lake	18.51204	84.06675		Karu kolla Banda						
+4857033613	lake	18.42355	84.04247		Karuvu Karra						
+4857023937	lake	18.52021	84.09419		Katra Gedda Cheruvu						
+4848866109	lake	18.48271	84.15256		Kelli Vani Cheruvu						
+4852077449	lake	18.54121	84.01085		Keta Cheruvu						
+4851851353	lake	18.93312	84.60402		Khari Cheruvu						
+4848733393	lake	18.45435	84.12894		Kinjarapu Cheruvu						
+4942256201	lake	18.91682	84.45045		Kodi Cheruvu						
+4857036593	lake	18.44916	84.02484		Kolla Tank						
+4848747741	lake	18.43119	84.05827		Kollivani Cheruvu						
+4848775297	lake	18.52750	84.05484		Komati Cheruvu						
+4848838389	lake	18.47988	84.13374		Komati Cheruvu						
+4848838393	lake	18.47904	84.13347		Komati Cheruvu						
+4848909757	lake	18.64208	84.33229		Komati Cheruvu						
+4851969261	lake	18.65042	84.11239		Komati Cheruvu						
+4852036641	lake	18.54698	84.06578		Komati Cheruvu						
+4852036645	lake	18.54491	84.06588		Komati Cheruvu						
+4857033357	lake	18.49546	84.02299		Komati Cheruvu						
+4857033361	lake	18.49537	84.02101		Komati Cheruvu						
+4926915933	lake	18.54200	84.10781		Komati Cheruvu						
+5393010629	lake	18.67012	84.23497		Komati Punu						
+4857033349	lake	18.50060	84.02562		Kona Dalayya Cheruvu						
+4852037077	lake	18.68916	84.06923		Konda Gedda						
+4857036609	lake	18.45935	84.02715		Kondakarra Tank/Ramanna Koneru						
+4900522997	lake	18.45830	84.08165		Koneru Cheruvu						
+4851851333	lake	18.93663	84.59635		Konkada Cheruvu						
+4851851337	lake	18.93698	84.60010		Konkada Cheruvu						
+4851851341	lake	18.93734	84.60188		Konkada Cheruvu						
+4848896225	lake	18.61141	84.34574		Konkkira Banda						
+4851821513	lake	18.89155	84.55375		Korlam Pedda Cheruvu						
+4851923589	lake	18.76466	84.24097		Kotari Cheruvu						
+4848896321	lake	18.64358	84.34805		Kotha Banda						
+4848913909	lake	18.69056	84.34394		Kotha Banda						
+4848733501	lake	18.46865	84.20463		Kotha Cheruvu						
+4848747965	lake	18.49940	84.04293		Kotha Cheruvu						
+4848775229	lake	18.53236	84.07564		Kotha Cheruvu						
+4848775233	lake	18.53138	84.07518		Kotha Cheruvu						
+4848882681	lake	18.56217	84.24459		Kotha Cheruvu						
+4848882825	lake	18.57273	84.26115		Kotha Cheruvu						
+4848882969	lake	18.58903	84.23729		Kotha Cheruvu						
+4848896017	lake	18.58333	84.29503		Kotha Cheruvu						
+4848896021	lake	18.58618	84.29533		Kotha Cheruvu						
+4848909677	lake	18.67508	84.37847		Kotha Cheruvu						
+4848909729	lake	18.64959	84.35349		Kotha Cheruvu						
+4848909737	lake	18.64634	84.35299		Kotha Cheruvu						
+4848909825	lake	18.65140	84.32925		Kotha Cheruvu						
+4848909977	lake	18.68554	84.31842		Kotha Cheruvu						
+4848909981	lake	18.68528	84.31697		Kotha Cheruvu						
+4848914009	lake	18.71660	84.36251		Kotha Cheruvu						
+4851923453	lake	18.72675	84.28493		Kotha Cheruvu						
+4851969421	lake	18.60496	84.15160		Kotha Cheruvu						
+4851993869	lake	18.58293	84.25027		Kotha Cheruvu						
+4851993973	lake	18.60608	84.28506		Kotha Cheruvu						
+4851994109	lake	18.69857	84.35789		Kotha Cheruvu						
+4852017081	lake	18.68593	84.28297		Kotha Cheruvu						
+4852077373	lake	18.53486	84.06022		Kotha Cheruvu						
+4905666741	lake	18.97952	84.57528		Kotha Cheruvu						
+4905666745	lake	18.98001	84.57831		Kotha Cheruvu						
+4942358905	lake	18.79757	84.52898		Kotha Cheruvu						
+5393010761	lake	18.65687	84.24686		Kotha Cheruvu						
+4848882829	lake	18.57025	84.25714		Kotha Cheruvu-1						
+4848733397	lake	18.45790	84.12445		Kotta Cheruvu						
+4848747865	lake	18.49122	84.11142		Kotta Cheruvu						
+4848799045	lake	18.47201	84.07878		Kotta Cheruvu						
+4848815897	lake	18.44862	84.13744		Kotta Cheruvu						
+4848838421	lake	18.44025	84.15985		Kotta Cheruvu						
+4848866273	lake	18.51112	84.21595		Kotta Cheruvu						
+4848909713	lake	18.66499	84.36989		Kotta Cheruvu						
+4851923217	lake	18.71072	84.44752		Kotta Cheruvu						
+4851969173	lake	18.68900	84.09582		Kotta Cheruvu						
+4851969345	lake	18.64412	84.10716		Kotta Cheruvu						
+4851994009	lake	18.59414	84.36115		Kotta Cheruvu						
+4857023865	lake	18.54783	84.10493		Kotta Cheruvu						
+4905711785	lake	18.50229	84.09230		Kotta Cheruvu						
+4926915909	lake	18.53588	84.10766		Kotta Cheruvu						
+5128360501	lake	18.46361	84.10842		Kotta Cheruvu						
+4851969185	lake	18.68361	84.08726		Kotta Cheruvu (Vura Cheruvu)						
+4848747805	lake	18.50031	84.13497		Kotta Koneru						
+4851821873	lake	18.90068	84.53335		Kotta tank						
+4851923245	lake	18.70251	84.44494		Kotturu Cheruvu						
+4851880493	lake	18.97433	84.55560		Koyedi Cheruvu						
+5018500081	lake	18.56672	84.15127		Koyyala Vani Cheruvu						
+3169223585	lake	18.61547	84.14586		Krishna Sagaram						
+4848815937	lake	18.47690	84.20075		Krishna Sagaram						
+4848838429	lake	18.44479	84.16648		Krishna Sagaram						
+4934070545	lake	18.62043	84.15414		Krishna Sagaram						
+5018500109	lake	18.55162	84.16051		Krishnudu Cheruvu						
+4851880701	lake	18.92583	84.53994		Kullala Batti						
+4852077561	lake	18.58420	84.02408		Kumbi Sagaram						
+4848896209	lake	18.61865	84.32967		Kummari Banda						
+4848748001	lake	18.51594	84.07526		Kunavani Cheruvu						
+5216876277	lake	18.65360	84.34767		Kunchi Banda						
+4848775269	lake	18.53186	84.06066		Kuramanna Cheruvu						
+4851993865	lake	18.59177	84.23379		Kurma Banda						
+4848747729	lake	18.43231	84.06276		Kurma Gundam						
+5361116829	lake	18.63631	84.07177		Kurmanna Cheruvu						
+4848815921	lake	18.46564	84.17973		Kusa Banda						
+4848866149	lake	18.50413	84.19330		Lachayya Cheruvu						
+4851898153	lake	18.72441	84.43742		Lahari Cheruvu						
+4851923221	lake	18.71412	84.44822		Lahari Cheruvu						
+4848866269	lake	18.52083	84.21842		Lakki Banda						
+4848747837	lake	18.52893	84.16360		Lakshmana Cheruvu						
+4848838729	lake	18.49228	84.22495		Lakshmana Cheruvu						
+4848838733	lake	18.49319	84.22450		Lakshmana Cheruvu						
+4848838709	lake	18.50017	84.21181		Lakshmi Sagaram						
+4848866101	lake	18.48761	84.15616		Lakshmi Sagaram						
+4848882665	lake	18.55094	84.24017		Lakshmi Sagaram						
+4848909993	lake	18.69231	84.33233		Lakshmi Sagaram						
+4848910017	lake	18.69890	84.33733		Lakshmi Sagaram						
+4857023941	lake	18.51676	84.10169		Lakshminarayana Cheruvu						
+4851821885	lake	18.91682	84.55585		Landa Cheruvu						
+4848838605	lake	18.46288	84.22828		Lankavani Cheruvu						
+4852077481	lake	18.54136	84.02430		Latchinaidu Cheruvu						
+4848838433	lake	18.43893	84.16473		Laxmana Cheruvu						
+4857036569	lake	18.42132	84.01784		Laxmana tank						
+4851923229	lake	18.71101	84.44187		Laxmandu Cheruvu						
+4851923233	lake	18.70745	84.44258		Laxmandu Cheruvu						
+4848866457	lake	18.53346	84.19585		Laxmi Sagaram						
+4848882649	lake	18.54661	84.24596		Lingaraju Cheruvu						
+4851969309	lake	18.63471	84.12438		Lingu Cheruvu						
+4848866369	lake	18.51857	84.11731		Lotla banda						
+4857033637	lake	18.43979	84.03608		MALLAMMA CHERUVU						
+4857033641	lake	18.43634	84.03637		MALLAMMA CHERUVU						
+4848913981	lake	18.70562	84.37337		Maddala Cheruvu						
+4851923649	lake	18.77458	84.24617		Maddivani Cheruvu						
+5018537685	lake	18.77045	84.07138		Maddivani Cheruvu						
+4087563601	lake	18.81477	84.23622		Mahadeipur Road Pond						
+4848896085	lake	18.61473	84.32119		Majjika Banda						
+4852017229	lake	18.67485	84.28150		Maki Naidu Cheruvu						
+4848733497	lake	18.45638	84.21068		Mala Banda						
+4848866341	lake	18.51480	84.16418		Mala Banda						
+4848866345	lake	18.51326	84.16460		Mala Banda						
+4934070517	lake	18.61915	84.16089		Malagavani Cheruvu						
+4852077289	lake	18.49338	84.05989		Mamidi Banda						
+4852077293	lake	18.49152	84.06061		Mamidi Banda						
+4848733381	lake	18.44023	84.11864		Mamidi Cheruvu						
+4848775441	lake	18.52886	84.03417		Mamidi Valasa Patha Cheruvu						
+4905546517	lake	18.39193	84.01143		Manchinilla cheruvu						
+4851993961	lake	18.60862	84.28049		Manga Banda						
+4852017117	lake	18.66701	84.30961		Mangali Banda						
+4905666721	lake	18.98447	84.58237		Mangali Banda						
+4848909861	lake	18.66727	84.31231		Mangali Cheruvu						
+4851821597	lake	18.92083	84.53745		Maniloni Banda						
+4956048349	lake	18.49676	84.15580		Maredu Cheruvu						
+4848815925	lake	18.45915	84.18101		Marri Banda						
+4852077285	lake	18.49424	84.06513		Marri Banda						
+4848896265	lake	18.62328	84.34411		Marri Cheruvu						
+4851969293	lake	18.65799	84.12003		Marri Cheruvu						
+4851993817	lake	18.61181	84.21098		Marri Cheruvu						
+4851993821	lake	18.61254	84.21125		Marri Cheruvu						
+5392987317	lake	18.73424	84.27859		Marri Gedda Cheruvu						
+4851946717	lake	18.71124	84.08536		Marrikarra Cheruvu						
+4857033569	lake	18.40231	84.02108		Meegala banda						
+4852077181	lake	18.71342	84.06380		Mettu Banda						
+4848882837	lake	18.57065	84.26709		Midi Banda						
+4848747813	lake	18.51174	84.13103		Minapala Cheruvu						
+4848896221	lake	18.61278	84.34874		Mogili Cheruvu						
+4848775377	lake	18.53990	84.06875		Mondapapayya Cheruvu						
+4848747753	lake	18.46244	84.10122		Mothika Banda						
+4848896161	lake	18.62989	84.32226		Mothika Banda						
+4848882685	lake	18.56860	84.24932		Mothiyalajola Cheruvu						
+4852036681	lake	18.55674	84.05061		Muddudhora Cheruvu						
+4851851665	lake	18.96498	84.57215		Mukunda Sagaram						
+4851946637	lake	18.73339	84.16899		Mukunda Sagaram						
+4857033373	lake	18.49426	84.01615		Munu Kotu Kannayya Cheruvu						
+4848775449	lake	18.52436	84.03353		Munu Kotu Ramayya Cheruvu						
+4852036725	lake	18.56921	84.06029		Murari Cheruvu						
+4942255921	lake	18.84418	84.49343		Muripindi Cheruvu						
+4942255925	lake	18.84423	84.49476		Muripindi Cheruvu						
+4848866301	lake	18.51534	84.19158		Musali Cheruvu						
+4848733409	lake	18.46196	84.13797		Musidi Banda						
+4848910013	lake	18.69726	84.33814		Musidi Banda						
+4848882597	lake	18.56023	84.19297		Musidi Cheruvu						
+4848882601	lake	18.55914	84.18742		Musidi Cheruvu						
+5361085757	lake	18.68863	84.02441		Naidi Cheruvu						
+4848896053	lake	18.57542	84.29679		Naidu Cheruvu						
+4852017129	lake	18.68072	84.30688		Naidu Cheruvu						
+4848747701	lake	18.40218	84.03997		Naidu Tank						
+4857036605	lake	18.45852	84.02483		Naidu Tank						
+4851851545	lake	18.98925	84.56687		Naikani Cheruvu						
+4848747925	lake	18.51166	84.07977		Nalla Cheruvu						
+4848909833	lake	18.65700	84.32339		Nalla Cheruvu						
+4848913885	lake	18.68403	84.34118		Nalla Cheruvu						
+4851821653	lake	18.90456	84.56079		Nalla Cheruvu						
+4851821657	lake	18.90915	84.56046		Nalla Cheruvu						
+4851898349	lake	18.72036	84.35475		Nalla Cheruvu						
+4851946461	lake	18.75340	84.08944		Nalla Cheruvu						
+4851946501	lake	18.74722	84.13193		Nalla Cheruvu						
+4851969205	lake	18.67589	84.10012		Nalla Cheruvu						
+4857023801	lake	18.57792	84.15960		Nalla Cheruvu						
+4934088289	lake	18.65824	84.22748		Nalla Cheruvu						
+5018477861	lake	18.63320	84.07903		Nalla Cheruvu						
+5018477865	lake	18.63211	84.07924		Nalla Cheruvu						
+5018477869	lake	18.62998	84.07831		Nalla Cheruvu						
+5018477873	lake	18.62913	84.07809		Nalla Cheruvu						
+5227469237	lake	18.63440	84.26172		Nalla Cheruvu						
+4852077421	lake	18.51894	84.02139		Namanna Dalenna Dharma Cheruvu						
+4851993937	lake	18.59873	84.27009		Nandana Cheruvu						
+4848909741	lake	18.63980	84.34131		Narappa Cheruvu						
+4852036797	lake	18.57489	84.07107		Narasimhuni Cheruvu						
+4942358865	lake	18.82963	84.50627		Narayan Tank						
+4857033369	lake	18.50117	84.01602		Narayana Cheruvu						
+4851821753	lake	18.95725	84.54459		Narayana Sagaram						
+5393010593	lake	18.68492	84.26221		Narayana Sagaram						
+4848799141	lake	18.43746	84.05538		Narayanakarra						
+5407058249	lake	18.76048	84.04404		Nayudu Cheruvu						
+5404385261	lake	18.76762	84.05464		Neela Sagaram						
+5227522121	lake	18.93459	84.58210		Neelakanta Sagaram						
+4851923553	lake	18.75700	84.22718		Nelam Naidu Cheruvu						
+4851946597	lake	18.74134	84.19663		Nemali Cheruvu						
+5407058245	lake	18.75882	84.03999		Neradi Cheruvu						
+4851822661	lake	18.92734	84.58162		Nerambadi Cheruvu						
+4851822665	lake	18.92728	84.58434		Nerambadi Cheruvu						
+4848866397	lake	18.52132	84.17758		Nerellu Cheruvu						
+4848838533	lake	18.43721	84.20121		Nukallamma Cheruvu						
+4848775489	lake	18.51516	84.04242		Nune Cheruvu						
+4848775509	lake	18.51114	84.04095		Nune Cheruvu						
+4848866469	lake	18.52131	84.19163		Padmanabha Banda						
+4848909689	lake	18.67470	84.39295		Pagadala Cheruvu						
+5392987205	lake	18.71330	84.29764		Pagadala Cheruvu						
+5392987209	lake	18.71545	84.28856		Pagadala Cheruvu						
+4848747937	lake	18.51183	84.06520		Pagoti Cheruvu						
+4857033573	lake	18.41535	84.03887		Paidigundam Tank						
+4857033577	lake	18.41441	84.03951		Paidigundam Tank						
+4852036865	lake	18.60193	84.05265		Pailathni Cheruvu						
+4851898429	lake	18.72625	84.36687		Pala Cheruvu						
+4851898433	lake	18.72663	84.36810		Pala Cheruvu						
+4852017125	lake	18.67735	84.30924		Pala Cheruvu						
+3873760177	lake	18.84693	84.45942		Palasa Vari cheruvu						
+4848747897	lake	18.50251	84.09972		Palle Vani Cheruvu						
+4852077369	lake	18.52884	84.05970		Pallivani Cheruvu						
+4900954137	lake	18.44941	84.06502		Pallivani Tank						
+4852077365	lake	18.51309	84.06048		Pangavani Cheruvu						
+4851993857	lake	18.59333	84.23898		Pantala Cheruvu						
+4852077569	lake	18.58562	84.02149		Papayya Cheruvu						
+5393015529	lake	18.73354	84.37770		Papayya Cheruvu						
+4848747913	lake	18.49454	84.08492		Papudu Cheruvu						
+4848866529	lake	18.55285	84.21017		Parri Cheruvu						
+4852036773	lake	18.57058	84.08626		Pata Cheruvu						
+4851946661	lake	18.73011	84.11581		Patapadu Cheruvu						
+4848733389	lake	18.44867	84.12226		Patha Cheruvu						
+4848775397	lake	18.54882	84.06160		Patha Cheruvu						
+4848882833	lake	18.57003	84.26471		Patha Cheruvu						
+4851946549	lake	18.74831	84.14537		Patha Cheruvu						
+4851993925	lake	18.57656	84.27044		Patha Cheruvu						
+4857023965	lake	18.51951	84.09899		Patha Cheruvu						
+4860054593	lake	18.84113	84.37539		Patha Cheruvu						
+4848747809	lake	18.50420	84.13476		Patha Koneru						
+4851898141	lake	18.74478	84.44654		Pathruni Cheruvu						
+4848747801	lake	18.49529	84.13271		Patruni Bandha Cheruvu						
+4851969381	lake	18.62569	84.10708		Patruni Cheruvu						
+4851851429	lake	18.92844	84.55621		Pedda Banda						
+2414295901	lake	18.46572	84.13950		Pedda Cheruvu						
+3104289381	lake	18.87656	84.48608		Pedda Cheruvu						
+4848747773	lake	18.48584	84.11170		Pedda Cheruvu						
+4848747833	lake	18.52058	84.16601		Pedda Cheruvu						
+4848747973	lake	18.49571	84.05591		Pedda Cheruvu						
+4848775369	lake	18.53809	84.06514		Pedda Cheruvu						
+4848775609	lake	18.46228	84.04018		Pedda Cheruvu						
+4848775613	lake	18.46046	84.03548		Pedda Cheruvu						
+4848775617	lake	18.46030	84.03645		Pedda Cheruvu						
+4848775621	lake	18.46205	84.03704		Pedda Cheruvu						
+4848775625	lake	18.47354	84.05052		Pedda Cheruvu						
+4848775629	lake	18.47602	84.04839		Pedda Cheruvu						
+4848775633	lake	18.47568	84.05030		Pedda Cheruvu						
+4848799001	lake	18.47796	84.05256		Pedda Cheruvu						
+4848838453	lake	18.43355	84.15748		Pedda Cheruvu						
+4848838621	lake	18.46968	84.23882		Pedda Cheruvu						
+4848838741	lake	18.48879	84.23911		Pedda Cheruvu						
+4848882585	lake	18.55404	84.20423		Pedda Cheruvu						
+4848882653	lake	18.54783	84.24585		Pedda Cheruvu						
+4848882749	lake	18.56316	84.22641		Pedda Cheruvu						
+4848882753	lake	18.55841	84.21326		Pedda Cheruvu						
+4848882793	lake	18.57543	84.24291		Pedda Cheruvu						
+4848909945	lake	18.67907	84.34434		Pedda Cheruvu						
+4848914001	lake	18.71634	84.36946		Pedda Cheruvu						
+4851898337	lake	18.72010	84.36943		Pedda Cheruvu						
+4851923437	lake	18.73052	84.28668		Pedda Cheruvu						
+4852017349	lake	18.63570	84.26412		Pedda Cheruvu						
+4852036705	lake	18.56882	84.05555		Pedda Cheruvu						
+4852036885	lake	18.63378	84.03729		Pedda Cheruvu						
+4852037045	lake	18.70574	84.04774		Pedda Cheruvu						
+4852077505	lake	18.55233	84.02821		Pedda Cheruvu						
+4857023777	lake	18.59048	84.15362		Pedda Cheruvu						
+4857023873	lake	18.55128	84.11391		Pedda Cheruvu						
+4857033381	lake	18.50324	84.00363		Pedda Cheruvu						
+4857033653	lake	18.44187	84.03283		Pedda Cheruvu						
+4857033665	lake	18.44056	84.02899		Pedda Cheruvu						
+4926461041	lake	18.63806	84.01986		Pedda Cheruvu						
+4934070357	lake	18.55038	84.23123		Pedda Cheruvu						
+4934088385	lake	18.71689	84.21794		Pedda Cheruvu						
+4943094981	lake	18.60759	84.06079		Pedda Cheruvu						
+5018477709	lake	18.59035	84.07815		Pedda Cheruvu						
+5018537645	lake	18.64123	84.00309		Pedda Cheruvu						
+5128360457	lake	18.48429	84.11356		Pedda Cheruvu						
+5137224641	lake	18.55890	84.14310		Pedda Cheruvu						
+5137224645	lake	18.55541	84.13635		Pedda Cheruvu						
+5216876261	lake	18.65549	84.33743		Pedda Cheruvu						
+5361116833	lake	18.63421	84.06889		Pedda Cheruvu						
+5361116837	lake	18.63357	84.07221		Pedda Cheruvu						
+5393010509	lake	18.69398	84.29902		Pedda Cheruvu						
+5393010513	lake	18.69417	84.29791		Pedda Cheruvu						
+5393010609	lake	18.68513	84.26632		Pedda Cheruvu						
+5404385205	lake	18.79740	84.05540		Pedda Cheruvu						
+5407058257	lake	18.76241	84.05461		Pedda Cheruvu						
+4857023841	lake	18.54875	84.12402		Pedda Cheruvu 2						
+5393015517	lake	18.73164	84.37178		Pedda Jabbanda Cheruvu						
+5393015521	lake	18.73153	84.37260		Pedda Jabbanda Cheruvu						
+4848815905	lake	18.46949	84.14311		Pedda Jola Cheruvu						
+4851898285	lake	18.71927	84.37489		Pedda Kari Cheruvu						
+4851898289	lake	18.71824	84.37454		Pedda Kari Cheruvu						
+4848747785	lake	18.48368	84.13176		Pedda Karra Cheruvu						
+4848733453	lake	18.43159	84.17803		Pedda Koduru Cheruvu						
+4848913977	lake	18.70740	84.37326		Pedda Regadi Cheruvu						
+3169058837	lake	18.74397	84.18433		Peddinaidu Cheruvu						
+4848866381	lake	18.51988	84.14565		Penta Cheruvu						
+4852037049	lake	18.70197	84.05885		Peri Naidu Cheruvu						
+4848747765	lake	18.48202	84.11316		Peta Bhuktha Cheruvu						
+4848747769	lake	18.48498	84.10952		Peta Bhuktha Cheruvu						
+4934070381	lake	18.54323	84.23363		Pettala Cheruvu						
+4851851417	lake	18.93169	84.56727		Peyyala Banda						
+4848913989	lake	18.70972	84.37013		Pina Cheruvu						
+4852036817	lake	18.56150	84.05573		Pinna Cheruvu						
+4848882889	lake	18.57389	84.20018		Poda Banda						
+5137224669	lake	18.57250	84.19437		Poda Banda						
+4851898269	lake	18.72103	84.40448		Poli Naidu Cheruvu						
+4851898273	lake	18.72067	84.40802		Poli Naidu Cheruvu						
+4848775289	lake	18.52655	84.05964		Pondaravani Cheruvu						
+4848775293	lake	18.52636	84.05581		Pondaravani Cheruvu						
+4905570209	lake	18.83720	84.50994		Porugattu Tank(Poddumamidi Tank)						
+4905570213	lake	18.84000	84.50580		Pothuguddutank						
+4851994093	lake	18.69822	84.36402		Pothula Gundam Cheruvu						
+4851994097	lake	18.69658	84.36476		Pothula Gundam Cheruvu						
+4857033377	lake	18.49925	84.00725		Pudicala Banda						
+4848882709	lake	18.56651	84.24259		Pudivani Cheruvu						
+4934070465	lake	18.57075	84.17196		Puli Banda Voora Cheruvu						
+4848747853	lake	18.49948	84.11414		Puli Cheruvu						
+4851946581	lake	18.75259	84.18135		Puli Cheruvu						
+4848866449	lake	18.53243	84.17123		Puligai Cheruvu						
+4857023953	lake	18.51468	84.09183		Pullayya Pantulu Cheruvu						
+4926916037	lake	18.52663	84.12141		Punu Cheruvu						
+4857023781	lake	18.59238	84.13874		Puri Banda						
+4851923521	lake	18.73726	84.23144		Pustelavani cheruvu						
+4848909913	lake	18.67156	84.33708		Pusthili Cheruvu						
+4857036685	lake	18.48777	84.01437		Puthivani Cheruvu						
+4848747881	lake	18.50955	84.11165		Putta Banda						
+4848866325	lake	18.51556	84.18647		Putta banda						
+4848815881	lake	18.44170	84.13942		Putti Vani Cheruvu						
+4848882669	lake	18.55131	84.24215		Racha Banda						
+4848882741	lake	18.55859	84.23697		Racha Banda						
+4848896249	lake	18.62459	84.34896		Raghu Cheruvu						
+4851923497	lake	18.72237	84.25487		Raghunatha Cheruvu						
+4857033681	lake	18.42609	84.01700		Raikarra Tank						
+4851851461	lake	18.96274	84.60978		Rajula Cheruvu						
+4848882941	lake	18.57373	84.22984		Ralla Banda						
+4848815737	lake	18.43906	84.11294		Ralla Cheruvu						
+4848838573	lake	18.44076	84.20552		Ralla Cheruvu						
+4848866497	lake	18.53736	84.21727		Ralla Cheruvu						
+4848909841	lake	18.65883	84.31484		Ralla Cheruvu						
+4851851313	lake	18.93602	84.58863		Ralla Cheruvu						
+4851898409	lake	18.72838	84.35526		Ralla Cheruvu						
+4851946521	lake	18.74942	84.13816		Ralla Cheruvu						
+4851946525	lake	18.74917	84.13835		Ralla Cheruvu						
+4851969361	lake	18.63694	84.09795		Ralla Cheruvu						
+5227529141	lake	18.72269	84.44648		Ralla Cheruvu						
+4848747877	lake	18.50292	84.12274		Rama Sagaram						
+4848815713	lake	18.45157	84.11213		Rama Sagaram						
+4848866105	lake	18.48654	84.16205		Rama Sagaram						
+4848882713	lake	18.56725	84.23777		Rama Sagaram						
+4848896049	lake	18.58221	84.28440		Rama Sagaram						
+4852036833	lake	18.58117	84.06102		Rama Sagaram						
+4857023853	lake	18.54575	84.11084		Rama Sagaram						
+4905666701	lake	18.94412	84.58046		Rama Sagaram						
+4848747893	lake	18.50625	84.10947		Ramanna Cheruvu						
+4848815829	lake	18.42627	84.12243		Ramanna Cheruvu						
+4851993969	lake	18.60885	84.28498		Ramanna Cheruvu						
+5393010745	lake	18.64205	84.23267		Rathala Banda						
+4848799077	lake	18.46207	84.06530		Ravipadu Cheruvu						
+4848882801	lake	18.57346	84.24461		Ravivalasa Shivalayam Koneru						
+5407058273	lake	18.76505	84.05509		Rayi Karra Cheruvu						
+4848775221	lake	18.53086	84.07957		Reddi Ramanna Cheruvu						
+4848799129	lake	18.44714	84.06040		Reddipatavani Tank						
+4848866137	lake	18.49657	84.18267		Rokkam Dora Cheruvu						
+5018537705	lake	18.76017	84.04883		Routhupuram Pedda Cheruvu						
+5404385253	lake	18.77003	84.04882		Routhupuram Pedda Cheruvu						
+4848747885	lake	18.51197	84.10564		Sadhu(Sondi)vani Cheruvu						
+4852017145	lake	18.63918	84.26375		Sama Banda						
+4848775473	lake	18.51712	84.05182		Sambudi Cheruvu						
+4848747789	lake	18.48739	84.12799		Sanapala Naidu Cheruvu						
+4848747793	lake	18.48615	84.13045		Sanapala Naidu Cheruvu						
+4848748005	lake	18.51591	84.08177		Sanganna Cheruvu						
+4848896093	lake	18.61430	84.31189		Sanku Banda						
+5361040749	lake	18.41561	84.04774		Santha Cheruvu						
+2978253025	lake	18.56696	84.13856		Santha Koneru						
+4851898185	lake	18.72665	84.44855		Saradhi Cheruvu						
+3873758681	lake	18.84797	84.46446		Sari vari Cheruvu						
+4848909837	lake	18.65605	84.31511		Sariya Cheruvu						
+4848866117	lake	18.50474	84.14486		Sasthrula Cheruvu						
+4857023793	lake	18.57795	84.16361		Savara Banda						
+4848866145	lake	18.50326	84.19669		Savarodu Cheruvu						
+4851946681	lake	18.72139	84.07914		Seetha Laxmana Sagaram						
+4851946685	lake	18.72071	84.07788		Seetha Laxmana Sagaram						
+4848747905	lake	18.49413	84.09334		Seetha Sagaram						
+4848775237	lake	18.53351	84.07787		Seetha Sagaram						
+4851898137	lake	18.73761	84.43840		Seetha Sagaram						
+2414295905	lake	18.46941	84.12524		Seethappa Cheruvu						
+2414295909	lake	18.46914	84.12464		Seethappa Cheruvu						
+4852017253	lake	18.65053	84.29481		Seethavilasam Cheruvu						
+4848733509	lake	18.47031	84.21995		Simhachalam Cheruvu						
+5377971053	lake	18.42898	84.02927		Singarapukarra						
+5377971057	lake	18.43208	84.03041		Singarapukarra						
+4848866321	lake	18.51103	84.19263		Singarayya Cheruvu						
+5018477741	lake	18.59693	84.12254		Singiri Banda						
+4851946737	lake	18.70200	84.08949		Sita Gaai						
+4852077333	lake	18.49750	84.06652		Sita Sagaram						
+4851994069	lake	18.69903	84.37119		Sivaram Punu Cheruvu						
+4848747761	lake	18.48861	84.12146		Somanna Cheruvu						
+4851993965	lake	18.61080	84.28469		Somanna Cheruvu						
+4902325521	lake	18.46200	84.09633		Somula Vani Cheruvu						
+4902325525	lake	18.46046	84.09852		Somula Vani Cheruvu						
+4926915917	lake	18.52543	84.10436		Sondi Cheruvu						
+4848866293	lake	18.51864	84.19861		Sondivani Cheruvu						
+4851898297	lake	18.71253	84.38174		Sundemma Banda						
+5202575193	lake	18.95568	84.65529		Sunkari Cheruvu						
+4857033553	lake	18.41386	84.01853		Susaram Cheruvu						
+5393010757	lake	18.64389	84.23841		Swami Cheruvu						
+4852017093	lake	18.66980	84.27113		Swamy Cheruvu						
+5407058225	lake	18.75531	84.03416		Tadi cheruvu						
+4848747697	lake	18.40366	84.03130		Tall cheruvu						
+4848747721	lake	18.43130	84.06612		Tamara Banda						
+4848733485	lake	18.47258	84.18846		Tamara Cheruvu						
+4848815689	lake	18.45199	84.14142		Tamara Cheruvu						
+4852036913	lake	18.66152	84.03649		Tamara Cheruvu						
+4926915925	lake	18.53647	84.11575		Telukali Vali Cheruvu						
+4848747797	lake	18.49452	84.13675		Thamanna Cheruvu						
+4848909753	lake	18.63956	84.33673		Thamminaidu Cheruvu						
+4848866417	lake	18.52496	84.17015		Thati Banda						
+4851946457	lake	18.74027	84.07877		Thati Cheruvu						
+4848895989	lake	18.57375	84.27813		Thaviti Cheruvu						
+4851821585	lake	18.92375	84.54285		Thelakala Cheruvu						
+4851821601	lake	18.92211	84.53850		Thelakala Cheruvu						
+4848866505	lake	18.54650	84.21862		Thimma Sagaram						
+4848866509	lake	18.54688	84.21978		Thimma Sagaram						
+4851880741	lake	18.78244	84.45572		Thimmaluru Cheruvu						
+4857033325	lake	18.49512	84.03488		Thimmayya Cheruvu						
+4857033329	lake	18.49495	84.03848		Thimmayya Cheruvu						
+4848775497	lake	18.51105	84.03661		Thota Gundam Cheruvu						
+4848910109	lake	18.70901	84.32989		Thummala Cheruvu						
+4848866133	lake	18.49175	84.17657		Tiri Bandha						
+4851946589	lake	18.74446	84.19169		Tiyyala Cheruvu						
+4848815849	lake	18.43318	84.12365		Tulasi Karra Cheruvu						
+4852077497	lake	18.54986	84.02593		Tulasikarra Cheruvu						
+4932973545	lake	18.47903	84.07588		Tumbayya Cheruvu						
+4848775541	lake	18.49471	84.03917		Tumma Cheruvu						
+4848775241	lake	18.53600	84.07386		Tummala Cheruvu						
+4852036657	lake	18.55614	84.06461		Tummala Cheruvu						
+4848866265	lake	18.52048	84.22383		Turaka Banda						
+4848866277	lake	18.52611	84.21094		Turaka Banda						
+4851821797	lake	18.93577	84.54613		Ummadi Banda						
+4848866473	lake	18.51925	84.19369		Upendra Sagaram						
+5018477925	lake	18.66255	84.07002		Ura Cheruvu						
+5018477929	lake	18.66261	84.07142		Ura Cheruvu						
+5398340665	lake	18.52493	84.00568		Ura Cheruvu						
+4851880589	lake	18.93667	84.51115		Uriti Cheruvu						
+4851880665	lake	18.92936	84.49322		Uriti Cheruvu						
+4848747949	lake	18.50397	84.06166		Vaddi Banda						
+4848747953	lake	18.50454	84.05616		Vaddi Banda						
+4852017173	lake	18.65263	84.27724		Vaddi Cheruvu						
+4851880645	lake	18.93641	84.50394		Vallabharao Gari Bariki Banda						
+4848909917	lake	18.67340	84.34352		Vallada Cheruvu						
+4851946729	lake	18.70546	84.08960		Vallakalla Cheruvu						
+4851946733	lake	18.70407	84.09203		Vallakalla Cheruvu						
+4848838601	lake	18.46543	84.22556		Vankalavani Cheruvu						
+4860054597	lake	18.84355	84.36454		Varahalu Cheruvu						
+4851880833	lake	18.76630	84.45878		Vasanala Banda						
+4905570145	lake	18.82102	84.48398		Vasanala Banda						
+4851821677	lake	18.94151	84.55597		Vedhulla Cheruvu						
+4852077509	lake	18.55473	84.02195		Vedulla Cheruvu						
+4938441837	lake	18.29888	84.00314		Veerappa tank						
+5227469209	lake	18.62699	84.26196		Velagala Cheruvu						
+4851994049	lake	18.60510	84.35565		Vella Cheruvu						
+4848838773	lake	18.48175	84.22871		Venkalli Vani Cheruvu						
+4857033605	lake	18.42580	84.03726		Venkamma Karra						
+4848866093	lake	18.50137	84.14381		Venkanna Cheruvu						
+4848747901	lake	18.49448	84.10173		Venkata Sagaram						
+4851969389	lake	18.62441	84.12820		Venkata Sagaram						
+4851994021	lake	18.62136	84.35029		Venkata Sagaram						
+4857023737	lake	18.59106	84.13333		Venkata Sagaram						
+4848747921	lake	18.50873	84.08329		Venkata Sagram						
+4857033649	lake	18.43577	84.03850		Venkunaidu Tank						
+5393010617	lake	18.68077	84.25271		Vepa Banda						
+4851946709	lake	18.71205	84.08309		Vepa Karra Cheruvu						
+4848882813	lake	18.57862	84.25457		Vepakari Cheruvu						
+5018477785	lake	18.60764	84.10776		Vepalakarra Cheruvu						
+5018477821	lake	18.61564	84.09072		Vepalakarra Cheruvu						
+5018477833	lake	18.61335	84.08423		Voora /Vepalakarra cheruvu						
+4848909673	lake	18.67393	84.37525		Voora Cheruvu						
+4848909793	lake	18.64432	84.32759		Voora Cheruvu						
+4848909797	lake	18.64495	84.32862		Voora Cheruvu						
+4848909957	lake	18.67971	84.33197		Voora Cheruvu						
+4848910005	lake	18.69278	84.33854		Voora Cheruvu						
+4848913893	lake	18.68747	84.34228		Voora Cheruvu						
+4848913901	lake	18.68969	84.33969		Voora Cheruvu						
+4851923465	lake	18.72454	84.27771		Voora Cheruvu						
+4851923473	lake	18.73059	84.26711		Voora Cheruvu						
+4851969153	lake	18.70380	84.09715		Voora Cheruvu						
+4851969285	lake	18.64427	84.12579		Voora Cheruvu						
+4851969377	lake	18.62519	84.11154		Voora Cheruvu						
+4851993941	lake	18.60342	84.28374		Voora Cheruvu						
+4851994101	lake	18.69441	84.36592		Voora Cheruvu						
+4852017037	lake	18.68340	84.33253		Voora Cheruvu						
+4852017077	lake	18.68811	84.28738		Voora Cheruvu						
+4852036997	lake	18.70541	84.04274		Voora Cheruvu						
+4857023745	lake	18.58954	84.14299		Voora Cheruvu						
+4857023773	lake	18.58701	84.15396		Voora Cheruvu						
+4934088285	lake	18.66224	84.22656		Voora Cheruvu						
+4943095021	lake	18.65149	84.04659		Voora Cheruvu						
+5018477777	lake	18.60781	84.10384		Voora Cheruvu						
+5018477781	lake	18.60808	84.10279		Voora Cheruvu						
+5392987185	lake	18.72284	84.30671		Voora Cheruvu						
+5393010529	lake	18.70682	84.28723		Voora Cheruvu						
+4934088265	lake	18.65840	84.23812		Voora Cheruvu-I						
+4905569909	lake	18.63337	84.24378		Voora Cheruvu-II						
+4857033633	lake	18.43180	84.04251		Vummadakarra						
+4848733309	lake	18.42440	84.11181		Vura Cheruvu						
+4851821773	lake	18.94743	84.53318		Vura Cheruvu						
+4851969193	lake	18.67977	84.09020		Vura Cheruvu						
+4852036813	lake	18.56697	84.07466		Vura Cheruvu						
+4852036985	lake	18.69798	84.02833		Vura Cheruvu						
+4852077185	lake	18.71476	84.06603		Vura Cheruvu						
+4905666717	lake	18.98497	84.57973		Vura Cheruvu						
+4942400569	lake	18.73743	84.12083		Vura Cheruvu						
+5018477685	lake	18.57450	84.10014		Vura Cheruvu						
+5407058221	lake	18.75438	84.03719		Vura Cheruvu						
+4934088413	lake	18.72891	84.21948		Vura Cheruvu/Kuddaba Cheruvu						
+4852077321	lake	18.48973	84.06605		Vusirikajola Cheruvu						
+4852077325	lake	18.49201	84.06884		Vusirikajola Cheruvu						
+4848799057	lake	18.46735	84.07986		Yadla Vani Cheruvu						
+4851880737	lake	18.78592	84.45486		Yapoddu cheruvu						
+5393010533	lake	18.70736	84.29024		Yarrappa Cheruvu						
+3114667709	lake	18.53844	84.20702		Yerra Banda						
+4848866413	lake	18.52777	84.17810		Yerra Banda						
+4848882957	lake	18.58878	84.21153		Yerra Banda						
+5393010625	lake	18.67700	84.24604		Yerra Banda						
+3141210081	lake	18.56440	84.13829		Yerra Cheruvu						
+4848747841	lake	18.53859	84.18974		Yerra Cheruvu						
+4848866141	lake	18.49612	84.19827		Yerra Cheruvu						
+4851923237	lake	18.70451	84.44784		Yerra Cheruvu						
+4851923601	lake	18.75870	84.24692		Yerra Cheruvu						
+4851923629	lake	18.76020	84.23416		Yerra Cheruvu						
+4851946465	lake	18.75325	84.09458		Yerra Cheruvu						
+4851994113	lake	18.70159	84.34064		Yerra Cheruvu						
+4857023797	lake	18.57668	84.16876		Yerra Cheruvu						
+4905711769	lake	18.50151	84.08733		Yerra Cheruvu						
+4905711773	lake	18.50149	84.08863		Yerra Cheruvu						
+4926915989	lake	18.52905	84.13269		Yerra Cheruvu						
+4929249897	lake	18.63547	84.25468		Yerra Cheruvu						
+5361116813	lake	18.64101	84.09285		Yerra Cheruvu						
+5393010677	lake	18.66853	84.21554		Yerra Cheruvu						
+4848747889	lake	18.50981	84.10283		Yerra Cheruvu 1						
+4857023949	lake	18.51187	84.09843		Yerra Cheruvu 2						
+4905546877	lake	18.73785	84.17615		Yerra Cheruvu-2						
+4851880861	lake	18.77243	84.41559		Yerra Cheruvu/Peroli Cheruvu						
+1583624997	lake	18.86867	84.56002		Yerra cheruvu						
+4852036697	lake	18.56594	84.06039		Yippilinaidu Cheruvu						
+5018477845	lake	18.61680	84.06581		Yithala Karra Cheruvu						
+2417299533	lake	18.44329	84.12892		lotus flower lake						
+4857033585	lake	18.41931	84.03272		mangamma Tank						
+44922311052	shelter	18.47894	84.12163		Passengers Waiting Shelter						
+21962842216	village	18.52020	84.06467		Abbayipeta						
+21962842688	village	18.68056	84.20544		Addavada						
+45881619408	village	18.79319	84.42856		Adivi Kotturu						
+45889706076	village	18.60955	84.05696		Agatapuram						
+21944365852	village	18.77755	84.04553		Aguva Savarabonthu						
+21944384240	village	18.72295	84.32349		Akarlagokarlapalli						
+21949288716	village	18.52966	84.26920		Akasa Lakkuvaram			Q12991020	te:ఆకాశ లక్కవరం		
+21949288880	village	18.58373	84.21331		Akkavaram			Q15687899	te:అక్కవరం (టెక్కలి)		
+21962842248	village	18.51734	84.12748		Akkayyavalasa			Q15687887	te:అక్కయ్యవలస		
+24680625364	village	18.57665	84.01497		Akkivalasa			Q12989982	te:అక్కివలస		
+46673795308	village	18.49910	84.00214		Akkivalasa						
+13705863976	village	18.75143	84.48714		Akkupalli			Q15687967	te:అక్కుపల్లి		
+21949289368	village	18.65102	84.29218		Akula Nandigam						
+21949288640	village	18.50168	84.18730		Akula Sathivanipeta						
+21954732792	village	18.30130	84.05698		Algudi						
+21940831628	village	18.82458	84.48757		Allimeraka			Q12990829	te:అల్లిమెరక		
+45490807100	village	18.82221	84.48277		Allimeraka Colony						
+28980697612	village	18.80595	84.37831		Allukhola			Q15689252			
+45889501312	village	18.57613	84.05485		Aludu						
+21940829240	village	18.74236	84.36308		Amalakudia			Q15688930			
+21949289640	village	18.63965	84.39644		Amalapdu			Q15688933	te:అమలపాడు		
+21954732740	village	18.33636	84.01606		Ambalavalasa			Q19803637	te:అంబల్లవలస		
+21954733340	village	18.39940	84.11301		Ambirupeta			Q12989936	te:అంబీరుపేట		
+21940831620	village	18.84887	84.52701		Ambugam			Q15687803	te:అంబుగాం		
+21940661976	village	18.93925	84.60823		Ammavaruputtugu			Q12990581	te:అమ్మవారిపుట్టుగ		
+21954733292	village	18.36454	84.12053		Ampalam			Q15687683	te:అంపలం		
+22058797356	village	18.42771	84.02006		Ampalam			Q12989900	te:అంపలాం		
+21940662092	village	18.99326	84.58928		Ampuram						
+21962690388	village	18.68638	84.13976		Ampuram						
+21954732796	village	18.29248	84.05068		Amudalapeta						
+44565906600	village	18.78055	84.51713		Anakapalli						
+21949288192	village	18.50614	84.08334		Anandapuram			Q15689821	te:ఆనందపురం (కోటబొమ్మాళి)		
+45083269540	village	18.69354	84.36659		Anandapuram			Q12991139	te:ఆనందపురం (నందిగం)		
+21944384148	village	18.70626	84.15356		Anantagiri						
+45083391312	village	18.72918	84.37753		Anantagiri			Q12990222	te:అనంతగిరి (వజ్రపుకొత్తూరు)		
+43423569644	village	18.87468	84.53554		Anantapuram			Q15688632	te:అనంతపురం (సోంపేట)		
+21944365928	village	18.75034	84.11392		Angarasingi			Q15687194	te:అంగరసింగి		
+21949290488	village	18.64765	84.39931		Angolupeta						
+45889501196	village	18.53887	84.06052		Anguru			Q15687237	te:అంగూరు (సారవకోట)		
+21944384088	village	18.72458	84.15537		Anjaneyapuram						
+21944365892	village	18.75572	84.05442		Annantagiri						
+21944384224	village	18.71364	84.25225		Annapuram			Q15688808	te:అన్నాపురం		
+21962842444	village	18.61314	84.07961		Annupuram			Q12990392	te:అన్నుపురం (సారవకోట)		
+21962842416	village	18.61568	84.00468		Antakapalli			Q12989851	te:అంతకపల్లి (హీరమండలం)		
+21949288624	village	18.51718	84.21595		Antalavaram			Q15687353	te:అంట్లవరం		
+21940829276	village	18.72836	84.42425		Antaraguda						
+21944365908	village	18.75853	84.10931		Antharaba			Q15687425			
+21954732576	village	18.31572	84.00708		Appajipeta						
+21954732788	village	18.32225	84.06788		Arangipeta						
+21940662004	village	18.99263	84.57476		Arava Sariyapalli						
+21949288812	village	18.57401	84.22575		Arikivalasa			Q15689078	te:అరికివలస		
+21962842440	village	18.62576	84.05423		Arli						
+27036265080	village	18.91963	84.31344		Arsilingi						
+21954732664	village	18.35565	84.02451		Arvaripeta						
+21944384112	village	18.74599	84.22656		Astinapuram			Q15689100	te:అర్చనపురం		
+21949289344	village	18.61649	84.25810		Ayodyapuram			Q12990621	te:అయోధ్యాపురం		
+21940662112	village	18.98273	84.65098		B.Gonapaputtuga						
+45881621100	village	18.82138	84.51313		B.Jagannadhapuram						
+13705863980	village	18.74270	84.47861		Baatupuram			Q13003884	te:బాటుపురం		
+21954732816	village	18.29993	84.08374		Bachipeta						
+21949289572	village	18.63763	84.31730		Badabanda			Q13003660	te:బడబండ		
+21944384280	village	18.72178	84.31941		Badagam			Q13003653	te:బడగం		
+21962690376	village	18.66526	84.12804		Baddumarri						
+21962842120	village	18.56799	84.10754		Badhrachalam						
+21940660992	village	18.97942	84.47621		Badupuram						
+21944384336	village	18.77681	84.25963		Bagada			Q13003863	te:బాగాడ		
+21949288164	village	18.44412	84.11371		Bagirathipuram						
+21949289608	village	18.66168	84.41485		Bailavanipeta						
+13705863984	village	18.74874	84.48464		Baipalli			Q16342076	te:బైపల్లి		
+21944365932	village	18.74258	84.11221		Bairagipeta						
+21962842712	village	18.67338	84.25190		Bairiboddapadu						
+21940660904	village	18.87200	84.48032		Bairisarangapuram			Q13004330	te:బైరిసారంగపురం		
+21949288556	village	18.49675	84.25565		Bajarotota						
+57003979696	village	18.96963	84.48377		Bakuda						
+21940658880	village	18.87805	84.50452		Balajipuram			Q16316438	te:బాలాజీపురం		
+21962842548	village	18.61565	84.15111		Balaramapuram						
+21940661008	village	18.97479	84.46581		Balarampuram						
+21962842252	village	18.54027	84.14616		Balarampuram						
+46040014576	village	18.49495	84.17520		Balarampuram Kotha						
+22058797360	village	18.42919	84.00087		Balesama			Q13003957	te:బాలసీమ		
+21940831636	village	18.84824	84.49841		Baligam			Q13003767	te:బలిగాం		
+57003979704	village	18.97968	84.45600		Balyavada Village						
+49998993888	village	18.79366	84.05855		Bama Kinga						
+21940658656	village	18.88593	84.42890		Banapuram						
+21944384296	village	18.76869	84.25360		Banapuram						
+21944384144	village	18.70694	84.21405		Bandapalli			Q16315064	te:బండపల్లి (మెళియాపుట్టి)		
+15953268920	village	18.32276	84.12627		Bandaruvanipeta						
+21962842436	village	18.58739	84.08113		Bangadupeta						
+21944384180	village	18.73098	84.26497		Baniyavuru			Q16317878	te:బెనియావూరు		
+21944384432	village	18.78965	84.31057		Banjar						
+21940661944	village	18.93782	84.50624		Banjari						
+48410991656	village	18.97103	84.60224		Banjari Narayanapuram						
+21944384320	village	18.75650	84.19800		Banjaru						
+45881621096	village	18.82064	84.50868		Banjarukesupuram			Q13003556	te:బంజరుకేసుపురం		
+21949288260	village	18.50167	84.16628		Banjarupeta						
+21949289424	village	18.62121	84.31473		Banjarupeta						
+21949289616	village	18.68654	84.32304		Banjarupeta						
+27068598068	village	18.62420	84.33561		Banjarupeta			Q13003559	te:బంజీరుపేట		
+21944384124	village	18.74177	84.19281		Banjeeru						
+21940658568	village	18.86256	84.39479		Banjeru						
+45881618416	village	18.86621	84.40506		Banotuta						
+21940829208	village	18.75797	84.37590		Bantukotturu			Q13003563			
+21949289340	village	18.60131	84.26236		Banunnuvada			Q13004437	te:బొన్నువాడ		
+45478111540	village	18.45173	84.15271		Bapannapeta						
+21940831524	village	18.81886	84.38601		Bapanuru						
+21949288348	village	18.46099	84.16288		Barjipadu						
+21949289548	village	18.63458	84.34323		Barnigam			Q13004758	te:భరణిగాం		
+45881621592	village	18.77000	84.51860		Barrivanipeta						
+15948235100	village	18.88239	84.58294		Baruva			Q4865928	en:Baruva		
+46040105744	village	18.88988	84.57783		Baruva Junction						
+21940658552	village	18.85944	84.37249		Basava Colony						
+22058797440	village	18.46312	84.03466		Basivada			Q16315850	te:బసివాడ		
+21954733336	village	18.41550	84.10134		Basivalasa						
+22058797364	village	18.42865	84.00655		Basivalasa			Q13003835	te:బసివలస		
+21940831708	village	18.85908	84.57980		Battigalluru						
+21940662136	village	18.98541	84.69156		Battivanipalem						
+21940829252	village	18.72524	84.40218		Battupudu			Q16315292	te:బత్తుపాడు		
+45881618972	village	18.84830	84.43236		Batupuram						
+21962842328	village	18.56136	84.14980		Bavajipeta						
+22022935756	village	18.48807	84.01704		Bavajipeta						
+21949288320	village	18.48558	84.14173		Beddipeta						
+45880698804	village	18.98968	84.67459		Beijjiputtuga			Q16317841	te:బెజ్జిపుట్టుగ		
+21962842544	village	18.60991	84.10291		Bejji			Q13004270			
+46490392024	village	18.66993	84.29132		Bejjipalle			Q16317835	te:బెజ్జిపల్లి		
+21962842676	village	18.66405	84.20806		Bekdakalayya						
+21949288420	village	18.41796	84.15799		Belamara			Q13004283	te:బెలమరపోలవలస		
+21962842724	village	18.67698	84.24289		Bellakola			Q13004288	te:బెల్లుకోల		
+21940658800	village	18.91062	84.43678		Bellipadra						
+21940658812	village	18.91112	84.48802		Bellipattiya			Q16317960	te:బెల్లుపటియా		
+13705863988	village	18.70994	84.40484		Bendi			Q16317818	te:బెండి		
+21940660972	village	18.93242	84.58831		Benkili			Q16317785			
+49998991932	village	18.84196	84.02142		Bennangurha						
+21940661904	village	18.92121	84.54695		Besi Ramachandrapuram			Q16318122	te:బేసిరామచంద్రపురం		
+21944384236	village	18.76107	84.29138		Bettlapadu						
+24680625372	village	18.57263	84.00873		Bhadri			Q13004747	te:భద్రి		
+45721351268	village	18.58317	84.22228		Bhaghavanupuram			Q16315224	te:బఘవానుపురం		
+21949289436	village	18.60937	84.32003		Bhagirathipeta						
+21954732744	village	18.33063	84.04364		Bhairavanipeta						
+21940658688	village	18.88796	84.41119		Bhalyasahi						
+21944384436	village	18.78931	84.30214		Bharanikota						
+21962842728	village	18.69619	84.25428		Bharatapuram			Q16342380	te:భర్తపురం		
+21949278472	village	18.57121	84.35245		Bhavanapadu			Q4901516			
+21944384460	village	18.78321	84.32406		Bhavanapuram						
+21940831384	village	18.80418	84.54599		Bhetalapuram			Q16318066	te:బేతాళపురం		
+21962842616	village	18.64974	84.17917		Bhimpuram						
+21940658596	village	18.85560	84.37749		Bhodabanda			Q16311599	te:బోగబండ		
+21940662032	village	18.98725	84.55185		Bhogabeni			Q13005079	te:భోగబెని		
+21940658860	village	18.94073	84.47994		Bhogapuram						
+45490807564	village	18.84024	84.49593		Binnala Madanapuram						
+47668552848	village	18.93383	84.45916		Biribadiya						
+21949288300	village	18.48624	84.13284		Birlangi						
+21949288440	village	18.43616	84.16320		Boddam			Q13004406	te:బొద్దం		
+21940831320	village	18.77813	84.47031		Boddapadu			Q16342197			
+22058794288	village	18.55264	84.00302		Boddapadu			Q16342195	te:బొడ్డపాడు (జలుమూరు మండలం)		
+45031527084	village	18.41376	84.04919		Boddavalasa						
+45880701100	village	18.80445	84.50629		Bodduluru						
+22077980056	village	18.69923	84.06249		Bogadala						
+21962842520	village	18.65832	84.11769		Bommika						
+21962842412	village	18.64677	84.03277		Bonthu			Q13004351			
+21962690460	village	18.57873	84.20418		Boppayyipuram			Q16309350	te:బొప్పాయిపురం		
+46673795412	village	18.50816	84.01155		Boravani Peta						
+21949288864	village	18.60354	84.20074		Borigipeta						
+21954729212	village	18.40337	84.04231		Borigivalasa			Q16310587	te:బొరిగివలస		
+21940662108	village	18.98366	84.66696		Borivanka			Q25565086	te:బొరివంక		
+21949288508	village	18.47802	84.21221		Borubhadra			Q16313490	te:బోరుభద్ర (సంతబొమ్మాళి)		
+22077980048	village	18.71364	84.06732		Borubhadra			Q16313457	te:బోరుభద్ర (పాతపట్నం)		
+45178329764	village	18.68795	84.34715		Borubhadra			Q16342277	te:బోరుభద్ర (నందిగం)		
+21962842140	village	18.53781	84.13332		Borumajjipalem						
+21962690428	village	18.58828	84.13553		Boyilupadu						
+45889590104	village	18.77949	84.13030		Brahmana Sitapur						
+21940829204	village	18.74592	84.38465		Brahmanatarla			Q16314333			
+21949288700	village	18.56312	84.24212		Brundavanam			Q13004245	te:బృందావనం (సంతబొమ్మాళి)		
+21940658704	village	18.87951	84.41716		Budambo						
+21940658696	village	18.87911	84.41460		Budambo Colony						
+21940658828	village	18.93781	84.45576		Budarasingi			Q4984075			
+982592508	village	18.54381	84.01033		Budithi			Q13004114	te:బుడితి		
+21962842092	village	18.57464	84.10516		Budithi						
+46673795488	village	18.51932	84.01920		Budithipeta						
+21944384344	village	18.76496	84.21840		Budra Ramachandrapuram						
+21940662028	village	18.98679	84.56819		Buradapadu						
+21940661952	village	18.94010	84.56636		Buragam			Q13004143	te:బురగం		
+27036640804	village	18.97114	84.35367		Burakhat						
+15951590776	village	18.34640	84.00978		Buravalli			Q25564932	te:బూరవల్లి		
+21949289460	village	18.60660	84.30948		Burgam			Q16317632	te:బూరగం		
+21944365880	village	18.73261	84.06877		Burugam			Q13004144	te:బూరగాం		
+21962842492	village	18.61448	84.04162		Burujuvada						
+21940658564	village	18.87095	84.38505		Burusai						
+21940658584	village	18.86963	84.39921		Burusai						
+27036640808	village	18.98869	84.35675		Burusunda						
+45880698696	village	18.98080	84.64088		Chakaliputtugu						
+21962842352	village	18.56666	84.20277		Chakipalli			Q12996634	te:చాకిపల్లి (టెక్కలి)		
+21962842344	village	18.55349	84.18508		Chalamayyapeta						
+21954729204	village	18.40250	84.06065		Challabanda						
+21949288092	village	18.57823	84.21335		Challapeta						
+21954733324	village	18.39797	84.10777		Challayavalasa			Q15700049	te:చల్లయ్యవలస		
+21940831560	village	18.85655	84.43824		Chandrapuram			Q15701339	te:ఛత్రపురం		
+21962842560	village	18.59283	84.12095		Chandrayyapeta						
+52323513120	village	18.76425	84.11597		Changudi						
+43422766716	village	18.77096	84.18526		Chapara			Q15700123			
+21962690440	village	18.58901	84.14345		Charandasupuram			Q12996680	te:చరణదాసుపురం		
+21962842136	village	18.54895	84.13693		Chaudary Kotturu						
+45445058196	village	18.43318	84.10991		Chavithipeta Colony						
+21962842428	village	18.63853	84.01646		Chaviti						
+21949288144	village	18.43461	84.11226		Chavitipeta						
+21940658840	village	18.90738	84.45291		Cheepi			Q12997218	te:చీపి		
+22022935772	village	18.51171	84.01037		Chennayyavalasa			Q15701012	te:చెన్నయవలస		
+21940660960	village	18.89435	84.60189		Chepala Gollagandi						
+21949288492	village	18.46643	84.23694		Cheruvugattupeta						
+21949288696	village	18.56289	84.22839		Chetlathandra						
+54635085296	village	18.99122	84.63950		Chevitiputtugu						
+21944384228	village	18.74263	84.26789		Chidigi						
+21944384212	village	18.73280	84.24195		Chidipalem						
+21954733388	village	18.41278	84.07607		Chidivalasa			Q15700861	te:చీడివలస (పోలాకి)		
+22058797388	village	18.44605	84.00344		Chikkavalasa			Q12996810	te:చిక్కాలవలస		
+21940658592	village	18.86955	84.41396		Chikkidigam						
+21949288660	village	18.55535	84.22282		Chillapeta						
+46673792480	village	18.48821	84.26647		China Maruvada						
+21940831568	village	18.86804	84.44466		Chinaa Brahmapuram						
+49998993684	village	18.79773	84.05258		Chinakinga						
+21940829168	village	18.78271	84.37382		Chinanchala			Q15700483			
+13705863992	village	18.72390	84.46280		Chinawanka			Q12996974	te:చినవంక		
+45881620776	village	18.83305	84.51112		Chinna Ambagam						
+21940831624	village	18.83410	84.51867		Chinna Ambagam Bodduluru						
+45880367196	village	18.93932	84.61560		Chinna Amudalaputtugu						
+21940829264	village	18.73857	84.41386		Chinna Badam						
+29439731904	village	18.80887	84.51276		Chinna Bahadapalle						
+54634788676	village	18.95818	84.63833		Chinna Balliputtugu						
+44279119536	village	18.45500	84.09712		Chinna Bammidi			Q15700665	te:చిన్నబమ్మిడి		
+45880700768	village	18.79504	84.52203		Chinna Bidimi						
+45881621136	village	18.81409	84.51583		Chinna Bodduluru						
+21940662048	village	18.97627	84.55434		Chinna Bonamali						
+21940831712	village	18.82724	84.55574		Chinna Dunnuru						
+21944384532	village	18.85654	84.35686		Chinna Gaturu						
+45880699764	village	18.76277	84.47534		Chinna Guduru						
+21962690416	village	18.61797	84.09201		Chinna Gujjivada						
+21940831404	village	18.80042	84.48312		Chinna Gurudespuram						
+21944384504	village	18.81255	84.34026		Chinna Hamsa						
+21949288328	village	18.46232	84.14236		Chinna Harichandrapuram						
+21940662104	village	18.99164	84.69579		Chinna Karravanipalem						
+21940831660	village	18.82326	84.50319		Chinna Kesupuram						
+45881621092	village	18.81978	84.50542		Chinna Kesupuram						
+21962842368	village	18.63938	84.04056		Chinna Kittalapadu						
+21944384496	village	18.79739	84.33477		Chinna Kodukoligam						
+45478111328	village	18.42540	84.16738		Chinna Koduru						
+21940660996	village	18.99075	84.46421		Chinna Kosta						
+21949288852	village	18.58031	84.18092		Chinna Lakshmipuram						
+21962842684	village	18.66502	84.23342		Chinna Lakshmipuram			Q12997075	te:చిన్నలక్ష్మీపురం		
+21949289624	village	18.68493	84.31383		Chinna Lavunipalle			Q12997076	te:చిన్నలావునిపల్లి		
+22077980068	village	18.70977	84.08474		Chinna Logidi						
+54066789536	village	18.85064	84.54111		Chinna Loharibanda						
+21940831456	village	18.78585	84.47600		Chinna Makanapalli						
+21962690344	village	18.66216	84.06808		Chinna Mallipuram			Q15700673	te:చిన్నమల్లిపురం		
+21949278480	village	18.58429	84.33001		Chinna Marripadu						
+46673795540	village	18.52164	84.02643		Chinna Namanapeta						
+45881620844	village	18.83068	84.50623		Chinna Narayanapuram						
+21940831420	village	18.79179	84.47477		Chinna Nelavati						
+54633691104	village	18.34061	84.10381		Chinna Pallipeta						
+45178329616	village	18.65619	84.41374		Chinna Palllivooru						
+45880699140	village	18.75559	84.45544		Chinna Rajam						
+21949289520	village	18.63253	84.37694		Chinna Rama Krishna Puram						
+21962842512	village	18.64729	84.12827		Chinna Ramayyapeta						
+21940658660	village	18.88274	84.40468		Chinna Rangamottia						
+21949289468	village	18.60341	84.28502		Chinna Rekhapalli						
+45880619756	village	18.98216	84.62279		Chinna Srirampuram						
+21940831644	village	18.83925	84.49086		Chinna Subhadrapuram						
+21940831444	village	18.80362	84.47355		Chinna Sumadevi						
+54066782316	village	18.80903	84.48332		Chinna Suvarnapuram						
+21949278464	village	18.66159	84.27979		Chinna Tamarapalli						
+21954732812	village	18.30715	84.09790		Chinna Tonagi						
+21949288240	village	18.48085	84.07233		Chinna Tubayyapeta						
+21954732772	village	18.31808	84.04660		Chinna Tulugu						
+21954732800	village	18.30811	84.05226		Chinna Upparavanipeta						
+21954732696	village	18.37552	84.05923		Chinna Valasala						
+21954732592	village	18.27384	84.03761		Chinna Vatsavalasa						
+45445186344	village	18.44140	84.12803		Chinna Venkatapuram						
+49885354788	village	18.64436	84.18116		Chinnabheempuram						
+22058797320	village	18.47040	84.05596		Chinnadugam			Q15700510	te:చినదుగం		
+49885155436	village	18.73047	84.29820		Chinnaguruvuru						
+22058797436	village	18.44634	84.03362		Chinnakoragam						
+13705863996	village	18.68799	84.44356		Chinnakotturu						
+21944365940	village	18.73081	84.11373		Chinnapadmapuram			Q15700516			
+21940658548	village	18.85518	84.36299		Chinnapalli						
+21954733304	village	18.36116	84.11189		Chinnapavanipeta						
+45449716884	village	18.42939	84.08933		Chinnapeta						
+21949289360	village	18.64612	84.25615		Chinnarli Gokarapalli						
+21962690456	village	18.57733	84.16506		Chinnasana			Q12997080	te:చిన్నసాన		
+21949288676	village	18.55753	84.21415		Chinnatungam			Q12996999	te:చిన్న తుంగం		
+21949288808	village	18.58608	84.22454		Chintalagara			Q15700265	te:చింతలగర		
+21949288168	village	18.45900	84.06449		Chintuvanipeta						
+21954733364	village	18.40681	84.10904		Chintuvanipeta						
+21944384256	village	18.73987	84.30455		Chipurapalli			Q12997219	te:చీపురుపల్లి (మెళియాపుట్టి)		
+21949289556	village	18.59631	84.35191		Chipurapalli						
+21962842664	village	18.65927	84.21575		Chiruthullapalli						
+45772067724	village	18.36675	84.11236		Chitapana Peta						
+49998993576	village	18.82242	84.05603		Chitrakar Laxmipur						
+21949288396	village	18.44306	84.12012		Chittivalasa			Q15700388	te:చిట్టివలస (కోటబొమ్మాళి)		
+54634487204	village	18.44502	84.13752		Chittivalasa						
+21962842488	village	18.59341	84.06677		Chodasamudram			Q12997473			
+45478112592	village	18.49151	84.25874		Chokkaravanipeta						
+21944384448	village	18.76679	84.34132		Chompapuram			Q12997492	te:చొంపపురం		
+45880366204	village	18.91616	84.45906		Chompapuram						
+21962842300	village	18.54854	84.16317		Chuttugundam						
+46673792476	village	18.48914	84.26891		D Maruvada						
+21940658600	village	18.87989	84.37698		Dabarasingi						
+21940831596	village	18.85628	84.49216		Dabaru			Q12999582			
+21944384160	village	18.72587	84.16276		Dabaru			Q12999585	te:దబరు (మెళియాపుట్టి)		
+21944384368	village	18.75547	84.20058		Dabbaguda			Q12999591	te:దబ్బగూడ		
+49885354752	village	18.64697	84.19624		Dabbaguddi						
+21949289508	village	18.61180	84.34752		Dabbalapadu			Q12999599	te:దబ్బలపాడు (వజ్రపుకొత్తూరు)		
+47668553040	village	18.95049	84.43258		Dabuthali						
+21940662024	village	18.99348	84.54934		Daleswaram			Q12999636	te:దళేశ్వరం		
+22022935732	village	18.49514	84.04030		Dallappapeta						
+21962842648	village	18.64817	84.22759		Damara			Q12999690	te:దామర		
+21949288832	village	18.57731	84.25578		Damodarapuram						
+21940831504	village	18.80697	84.42173		Danagora						
+21949288400	village	18.40429	84.15652		Dandu Lakshmipuram			Q15703877	te:దండులక్ష్మీపురం		
+21949288664	village	18.54912	84.23400		Dandugopalpuram			Q5215748	te:దండుగోపాలపురం		
+29320529504	village	18.56354	84.11903		Dantha			Q12999527	te:దంత		
+21962842148	village	18.50886	84.07099		Darivada			Q12999618	te:దరివాడ		
+21944365936	village	18.74939	84.11696		Dasaradhapuram			Q12999717	te:దాశరధిపురం		
+21949288644	village	18.49616	84.20793		Dasaripeta						
+21944365912	village	18.73178	84.10269		Dasupuram			Q15704164	te:దాసుపురం (పాతపట్నం)		
+22077979976	village	18.67532	84.03809		Dasupuram						
+45882247280	village	18.74257	84.31446		Dasupuram						
+45785081388	village	18.65264	84.17885		Deppivooru						
+21940831340	village	18.76214	84.50219		Deppuru						
+21949289536	village	18.63112	84.34167		Devada			Q13000039			
+982578300	village	18.38109	84.01402		Devadi			Q15704480	te:దేవాది		
+21949289440	village	18.62188	84.27709		Devalabhadra			Q15704470	te:దేవలభద్ర		
+21944366028	village	18.77673	84.13161		Deviti						
+21962690360	village	18.67712	84.09056		Devulada						
+21949289512	village	18.59180	84.36117		Devunaitada			Q12999961	te:దేవునల్తాడ		
+21949289636	village	18.69533	84.33645		Devupuram			Q15704522	te:దేవుపురం (నందిగం)		
+28977047952	village	18.84946	84.45115		Devupuram			Q13000081	te:దేవుపురం (మందస)		
+54723064332	village	18.78540	84.14414		Dhamunigan						
+22077980040	village	18.70729	84.03604		Dhanupuram						
+22077979980	village	18.66605	84.03911		Dharmalakshmipuram			Q13000308	te:ధర్మలక్ష్మీపురం		
+21949288836	village	18.59217	84.23982		Dharmanelapuram						
+21940831332	village	18.76087	84.45416		Dharmapuram						
+45880364868	village	18.83613	84.53583		Dharmapuram						
+21940831556	village	18.86097	84.44888		Dhimiriya						
+45889652256	village	18.60333	84.37424		Dibbavani Peta						
+21944365848	village	18.77415	84.04714		Diguva Savarabonthu						
+21949289476	village	18.62048	84.29469		Dimilada			Q12999788	te:దిమిలాడ		
+21944384216	village	18.72019	84.26763		Dimmidijola			Q12999791	te:దిమ్మిదిజోల		
+21944384168	village	18.72823	84.19209		Dinabandapuram			Q12999817	te:దీనబంధుపురం (మెళియాపుట్టి)		
+21949289412	village	18.58621	84.26592		Dinabandapuram						
+21944384172	village	18.72103	84.26094		Dinabandupuram			Q12999815	te:దీనబంధుపురం (నందిగం)		
+21954732712	village	18.37882	84.07356		Dirghasi			Q12999827	te:దీర్ఘసి		
+21949288476	village	18.44376	84.18761		Dokikamannapeta						
+13705864000	village	18.72039	84.45970		Dokulapadu			Q13000195	te:దోకులపాడు		
+48411528568	village	18.71505	84.46534		Dokulapadu Colony						
+21954732844	village	18.35175	84.09420		Dola			Q12998353	te:డోల		
+49998991188	village	18.81261	84.00285		Dongalagurha						
+27174974800	village	18.99900	84.63491		Dongaputtugu						
+54635085324	village	18.99489	84.63496		Dongaputtugu						
+21940831736	village	18.85947	84.57776		Donkaluru						
+21954732828	village	18.34843	84.07343		Dubbuvanipeta						
+22058797340	village	18.41892	84.01500		Dukulapdu						
+45880363924	village	18.84117	84.55519		Dummuvalluru						
+21949288224	village	18.48812	84.11249		Duppalapadu			Q12999882	te:దుప్పలపాడు		
+21944366040	village	18.75882	84.14893		Durbalapuram			Q15704354	te:దుర్బలపురం (మెళియాపుట్టి)		
+53913590440	village	18.75136	84.09472		Durgamma Colony						
+21949288648	village	18.52488	84.17935		Durgammapeta						
+21954733360	village	18.41062	84.11977		Duvvavalasa						
+21962842540	village	18.64035	84.11780		Dwarakapuram						
+46673795416	village	18.50484	84.01311		Echcherlavanipeta						
+21954729196	village	18.38636	84.05407		Edulavalasa			Q15690937	te:ఈదులవలస (పోలాకి)		
+22058797456	village	18.46554	84.02421		Edulavalasa			Q28403268			
+45881619688	village	18.76793	84.38530		Edurapalle			Q15690922	te:ఎదురపల్లి		
+21962842356	village	18.63346	84.03230		Eguva Kurudingi						
+57020523928	village	18.67863	84.40368		Erravanipeta						
+21940831312	village	18.75907	84.49599		Gadivuru ( Mandasa Gaduru )						
+21944384348	village	18.78557	84.18999		Gajapathinagaram						
+21954732716	village	18.35369	84.06088		Gajapathinagaram			Q12995219			
+13705864004	village	18.70144	84.42582		Galli						
+27036263876	village	18.87767	84.26560		Gandahati						
+21949289288	village	18.59743	84.19246		Gandharupeta						
+27036264040	village	18.88984	84.32507		Gangabada						
+44167885668	village	18.52063	84.06150		Gangadharapeta						
+45881619812	village	18.79808	84.35500		Gangannapeta						
+21944384304	village	18.78900	84.21472		Gangarajupuram			Q12995094	te:గంగరాజపురం		
+21949288512	village	18.48245	84.18013		Gangavaram			Q12995093	te:గంగరాం		
+21954733380	village	18.39060	84.10444		Gangivalasa			Q12995147	te:గంగివలస		
+21949288188	village	18.50275	84.11759		Gangupeta						
+21962842320	village	18.56296	84.16561		Gangupeta						
+21940829172	village	18.77787	84.38147		Ganguvada			Q15697294			
+21962690368	village	18.66753	84.10811		Ganguvada			Q5521275			
+43423569640	village	18.78917	84.54367		Ganguvada						
+49885233836	village	18.71416	84.30134		Ganiyapeta						
+45772067204	village	18.37854	84.10261		Ganta Peta						
+982576864	village	18.33123	84.05323		Gara			Q11109818	te:గార		
+28588155396	village	18.83120	84.27074		Garabandha						
+45880699448	village	18.73340	84.44594		Garampadu						
+21940831324	village	18.76076	84.46628		Garudabhadra			Q15697825	te:గరుడభద్ర		
+45721310568	village	18.73453	84.39922		Garudakhandi			Q12995391			
+21962842424	village	18.63899	84.05497		Gatalapeta						
+27068598076	village	18.76911	84.35725		Gatavalasa						
+21949288124	village	18.45107	84.07795		Gatlapadu						
+21944384536	village	18.85521	84.35296		Gaturu						
+21954733348	village	18.41608	84.08477		Gavarammapeta						
+21940662000	village	18.98900	84.57540		Geddalapadu						
+21949288564	village	18.47718	84.25466		Geddalapdu						
+45490639580	village	18.72731	84.19691		Geddalapoluru						
+21940831500	village	18.81100	84.43535		Geddavidhi						
+45449716260	village	18.44736	84.06137		Geddayapeta						
+45880366764	village	18.89931	84.55529		Genakapadu		Brahmana Korlam				
+21940661012	village	18.99000	84.48838		Ghatigam						
+49998994644	village	18.78858	84.05879		Gobindpur						
+21949288524	village	18.48850	84.22781		Godalam			Q15699370	te:గోదలం		
+21940829236	village	18.79032	84.36515		Godavaripuram						
+21944384132	village	18.71029	84.16040		Godda			Q12995994	te:గొద్ద (మెళియాపుట్టి)		
+21940831700	village	18.83054	84.56321		Godduru						
+21940661948	village	18.94450	84.53248		Gokarnapuram			Q12996144	te:గోకర్ణపురం (కంచిలి)		
+22022935740	village	18.49147	84.03090		Goliyaputi			Q12996054	te:గొలియపుట్టి		
+54058539704	village	18.75619	84.23103		Gollabanjiru						
+21940660948	village	18.90368	84.60604		Gollagandi			Q15699254	te:గొల్లగండి		
+21954732700	village	18.37532	84.08207		Gollalavalasa			Q15699301	te:గొల్లలవలస (పోలాకి)		
+45880364992	village	18.83214	84.54926		Gollapalem			Q15699287	te:గొల్లపాలెం (మందస)		
+21949288248	village	18.50561	84.10903		Gollapeta						
+21954732632	village	18.27775	84.02617		Gollapeta						
+21962690380	village	18.67515	84.12503		Gollapeta						
+21962842096	village	18.57422	84.09104		Gollapeta						
+21962842452	village	18.63967	84.05283		Gollapeta						
+22058797424	village	18.45149	84.05228		Gollapeta						
+54634788644	village	18.95981	84.63254		Gollaputtugu						
+45880699412	village	18.73422	84.45976		Gollasaradhi						
+21949288408	village	18.40575	84.17620		Gollavanipeta						
+21949289376	village	18.64415	84.26721		Gollavaru						
+45880366208	village	18.86621	84.56693		Gollavooru			Q12996128	te:గొల్లవూరు		
+21944384528	village	18.80890	84.34778		Golornapuram			Q15699324	te:గోకర్ణపురం (మెళియాపుట్టి)		
+21962690348	village	18.67472	84.08158		Gondilova						
+45880699444	village	18.73315	84.44580		Gopaladoravuru			Q12996232			
+21954732660	village	18.35760	84.02701		Gopalapenta			Q15699430	te:గోపాలపెంట		
+21940660936	village	18.88210	84.51815		Gopalapuram						
+21940829280	village	18.73395	84.40385		Gopalapuram			Q15699419	te:గోపాలపురం (పలాస)		
+21944365876	village	18.75686	84.08267		Gopalapuram		H Gopalapuram	Q15699422	te:గోపాలపురం (పాతపట్నం)		
+21949289312	village	18.63276	84.21659		Gopalapuram						
+21962690404	village	18.67315	84.12729		Gopalapuram						
+21962842088	village	18.55111	84.10467		Gopalapuram						
+24680625368	village	18.58275	84.02566		Gopalapuram			Q12996245			
+21940658684	village	18.87946	84.38584		Gopalsahi						
+21949289664	village	18.65010	84.37915		Gopinadhapuram			Q12991780	te:ఉద్దనం గోపీనాధపురం		
+24680625376	village	18.56476	84.00998		Gopinadhapuram						
+21940831468	village	18.80526	84.43978		Gopituvidhi						
+21944384512	village	18.82348	84.35454		Goppili			Q5584323			
+21954732860	village	18.33643	84.09826		Gorlavanipeta						
+21962842392	village	18.59626	84.05506		Gorrebanda			Q15699221	te:గొర్రెబంద		
+21954732612	village	18.29716	84.02141		Gorrilavanipeta						
+21954733368	village	18.41485	84.11556		Gotalavalasa			Q12995227	te:గాతలవలస		
+22058797336	village	18.42223	84.03378		Gottipalle			Q15699131	te:గొట్టిపల్లి (నరసన్నపేట)		
+21962842620	village	18.66932	84.18291		Gottipalli						
+21949288216	village	18.47676	84.08958		Govarammapeta						
+21962842496	village	18.62483	84.07682		Govardhanapuram			Q12996310	te:గోవర్ధనపురం		
+21940831472	village	18.81368	84.40267		Govindapuram						
+21949288504	village	18.49113	84.20287		Govindapuram			Q15699577	te:గోవిందపురం (సంతబొమ్మాళి)		
+21954732852	village	18.35185	84.09871		Govindapuram						
+21940660988	village	18.96819	84.47572		Gowduguranti			Q15699616			
+45881619872	village	18.79582	84.35436		Guddibhadra						
+47668552916	village	18.94455	84.43572		Guddikola						
+46673792356	village	18.49211	84.26151		Guddimeeda peta						
+21949289316	village	18.63461	84.24424		Gudem			Q12995876	te:గూడెం (టెక్కలి)		
+21940831428	village	18.81217	84.49222		Gudibhadra						
+21962690452	village	18.58029	84.15857		Gudivada			Q15698515	te:గుడివాడ (కోటబొమ్మాళి మండలం)		
+22058797468	village	18.46760	84.01965		Guggili			Q12995642	te:గుగ్గిలి		
+13705864008	village	18.71492	84.43560		Gullalapadu			Q12996114	te:గొల్లలపాడు		
+24680625360	village	18.57888	84.01466		Gummapadu			Q12995753	te:గుమ్మపాడు		
+22058797464	village	18.46415	84.01935		Gundivalasa			Q12995594	te:గుండువలస		
+56104367820	village	18.39634	84.02573		Gundivillipeta						
+21949288272	village	18.50345	84.14312		Gunjilova			Q12995546	te:గుంజిలొవ		
+21940831352	village	18.75739	84.50484		Gunupalli						
+21940831348	village	18.75718	84.50731		Gunupalli Colony						
+21949288424	village	18.41249	84.18435		Guppidipeta						
+22077980064	village	18.69514	84.06987		Gurandi			Q12995768	te:గురండి (పాతపట్నం)		
+28588155400	village	18.81816	84.22025		Gurandi						
+46040356040	village	18.48498	84.15973		Gurivillipeta						
+45880701224	village	18.80537	84.49078		Gurudasupuram			Q12995794			
+54635085812	village	18.97449	84.64586		Gusiriputtugu						
+21949288720	village	18.52468	84.26108		Guvvalavanipeta						
+21940658788	village	18.95231	84.48433		Hamsamara						
+21940831564	village	18.85798	84.42513		Hamsarali			Q25561973	te:హంసరాలి		
+21949288496	village	18.45834	84.20425		Hanumanthapuram						
+21949288772	village	18.54615	84.27211		Hanumanthnaidupeta						
+27036263900	village	18.87897	84.29589		Harichandrapur						
+56104902004	village	18.47519	84.11506		Harichandrapuram Junction ( Pedda Harichandrapuram Junction )						
+21949289584	village	18.68065	84.35573		Haridaspuram			Q13012070	te:హరిదాసుపురం		
+21962842516	village	18.64961	84.11032		Haridwaram			Q16341644			
+45083423344	village	18.50035	84.06867		Harikrishnampeta						
+15948235104	village	18.84643	84.50429		Haripuram			Q15223042			
+21962842592	village	18.62490	84.16948		Haripuram						
+21944384208	village	18.70630	84.28502		Harshabada			Q16341685	te:హర్షబాడ		
+22022935752	village	18.49381	84.02254		Hasinapuram						
+27036263884	village	18.88250	84.28030		Hatibado						
+27036263888	village	18.88374	84.28485		Hatibado						
+21940831532	village	18.81212	84.42279		Himmagiri						
+21944384268	village	18.74226	84.29075		Hirapuram						
+13705864012	village	18.65518	84.43102		Hukumpeta						
+21940660928	village	18.90619	84.54854		Hukumpeta						
+21954732776	village	18.32530	84.07813		Hukumpeta						
+21962842708	village	18.68713	84.28475		Hukumpeta			Q13012167	te:హుకుంపేట (నందిగం)		
+21940660888	village	18.90356	84.47798		Hunnali			Q13012221	te:హొన్నాలి		
+21940662128	village	18.97148	84.68277		Iduvanipalem						
+46121761864	village	18.44408	84.15913		Ilapandipeta						
+21940660968	village	18.92057	84.62757		Isakalapalem						
+21940661920	village	18.94269	84.52993		J Narayanapuram						
+21949288152	village	18.43740	84.08082		Jaduru			Q12997907	te:జాదూరు		
+49885153384	village	18.72887	84.33812		Jadyada						
+21940658804	village	18.92951	84.48376		Jaganadhapuram						
+21940831492	village	18.79588	84.38607		Jaganadhapuram						
+21944365868	village	18.74629	84.03978		Jaganadhapuram						
+21949288672	village	18.54194	84.22375		Jaganadhapuram						
+21949288768	village	18.55645	84.29243		Jaganadhapuram						
+21949289432	village	18.62262	84.30344		Jaganadhapuram						
+21962842224	village	18.54396	84.10927		Jaganadhapuram						
+21962842388	village	18.61789	84.04279		Jaganadhapuram						
+21962842568	village	18.60663	84.13592		Jaganadhapuram						
+21962842660	village	18.67520	84.22523		Jaganadhapuram						
+22022935744	village	18.49605	84.03013		Jaganadhapuram						
+21944384352	village	18.78144	84.20239		Jaganathapuram						
+21949288484	village	18.44004	84.21068		Jagannadhapuram						
+45784933980	village	18.61169	84.14786		Jagannadhapuram						
+21940662124	village	18.99569	84.67719		Jagathi			Q15701487	te:జగతి (గ్రామం)		
+21940660884	village	18.90680	84.50149		Jagatikesupuram			Q12997636	te:జగతికేసపురం		
+21962842480	village	18.60783	84.04769		Jaggayyapeta						
+53913651224	village	18.78392	84.11415		Jajpur						
+21944384120	village	18.74343	84.18685		Jalaka Lingupuram						
+21940661884	village	18.95723	84.54581		Jalantrakota			Q12997929	te:జాలంత్రకోట		
+21949289428	village	18.61499	84.28299		Jallapalli						
+21954732640	village	18.28626	84.01305		Jallapeta						
+21954732760	village	18.32020	84.04281		Jallu Valasa			Q12997843	te:జల్లువలస		
+982587440	village	18.51098	84.03868		Jalumuru			Q3428318			
+21962690480	village	18.56626	84.09032		Jamachakram			Q15701646	te:జమచక్రం		
+49885353864	village	18.69121	84.26046		Jammipeta						
+22058797428	village	18.43531	84.05352		Jammu			Q15701683	te:జమ్ము (నరసన్నపేట)		
+49590709544	village	18.42823	84.05301		Jammu Colony						
+21949289488	village	18.58415	84.29802		Janadapeta						
+21944384544	village	18.86421	84.34368		Janasai						
+21944384312	village	18.78860	84.20750		Jangalapadu						
+21954732836	village	18.34488	84.07152		Jannam			Q15702128	te:జొన్నం		
+21940658836	village	18.92634	84.46100		Jannapuram						
+54635085496	village	18.99783	84.62838		Janniputtugu						
+21944384152	village	18.69527	84.22064		Janturu						
+21940661916	village	18.93047	84.50944		Jarabanda						
+21962690432	village	18.58542	84.12127		Jarali			Q12997806	te:జరాళి		
+21949288316	village	18.50163	84.13288		Jarjangi			Q15701726	en:Jarjangi		
+47521998884	village	18.49981	84.12926		Jarjangi New Colony						
+21944384476	village	18.76554	84.33489		Jarribhadra			Q12997816	te:జర్రిభద్ర		
+45784931556	village	18.59812	84.24368		Jayakrishnapuram						
+21962842668	village	18.66790	84.23425		Jayapuram			Q15701708			
+21962842612	village	18.62901	84.17912		Jeedipeta						
+54066801968	village	18.90775	84.54152		Jeediputtuga						
+21944384288	village	18.75984	84.23083		Jhadupalli			Q12997903	te:జాడుపల్లి		
+21949288176	village	18.42759	84.07194		Jilleduvalasa			Q15701931	te:జిల్లేడువలస (పోలాకి)		
+35838221404	village	18.86139	84.46101		Jillunda			Q15702019	te:జుల్లుండ		
+54066908228	village	18.93076	84.58600		Jinkibhadra						
+21940658672	village	18.89601	84.42288		Jirabanjiri						
+21949289592	village	18.64757	84.40419		Jittuvanipeta						
+22077980120	village	18.72142	84.01401		Jiulledupeta						
+21962842324	village	18.56298	84.18073		Jiyannapeta			Q12997949	te:జియ్యన్నపేట		
+21944384372	village	18.75795	84.20837		Joduru			Q12998140	te:జోడూరు (మెళియాపుట్టి)		
+21949278448	village	18.40160	84.17151		Jogammapeta						
+29410320840	village	18.52893	84.06089		Jonanki			Q12998139	te:జోనంకి		
+21949288656	village	18.50670	84.20450		Jonnalapdu			Q15702132	te:జొన్నలపాడు		
+46121990816	village	18.44182	84.15282		Jonnayyapeta						
+21940831528	village	18.79234	84.41700		Kaijola			Q15693083	te:కైజోల (పలాస)		
+21962842736	village	18.69346	84.28286		Kaijola			Q15693082			
+21962842236	village	18.52131	84.09060		Kailasapuram						
+27036639608	village	18.93950	84.32208		Kainpur						
+21949288604	village	18.50700	84.22556		Kakarapalli			Q12993165	te:కాకరపల్లి (సంతబొమ్మాళి)		
+21949288372	village	18.44922	84.14661		Kakinadapeta						
+47668389016	village	18.95151	84.45654		Kalandinagaram						
+21940661900	village	18.93385	84.52531		Kaligavidhi						
+45880367024	village	18.93296	84.61311		Kalinga Kuttumu						
+982577464	village	18.34150	84.12107		Kalingapatnam		Calingapatnam	Q6352885	en:Kalingapatnam		
+54634788712	village	18.95929	84.67299		Kalingapatnam						
+21962842132	village	18.54685	84.12384		Kamalanandapuram						
+21944384260	village	18.74509	84.33744		Kamalapuram						
+22058797444	village	18.45220	84.02825		Kambakaya			Q15691571	te:కంబకాయ		
+21949289604	village	18.63809	84.40735		Kambalaraidupeta						
+45772068196	village	18.36843	84.13949		Kambalavanipeta						
+21940829220	village	18.76523	84.39160		Kambirigam						
+21962842172	village	18.50948	84.10614		Kameswarapuram						
+21940661888	village	18.97091	84.55468		Kamma Banjari						
+21954733352	village	18.41113	84.10833		Kammaravanipeta						
+21949288516	village	18.48744	84.18972		Kanakatirtham						
+21940661892	village	18.97670	84.57896		Kanchili			Q3428258			
+21949288872	village	18.58892	84.17319		Kandipeta						
+21962842308	village	18.54090	84.16300		Kannelevalasa			Q15691811	te:కన్నెవలస		
+27036640792	village	18.94368	84.34255		Kantagan						
+21944384524	village	18.82627	84.36498		Kantragada						
+21949289336	village	18.62044	84.26119		Kantragadda						
+21962842348	village	18.56965	84.19747		Kanusula Kotturu			Q15693650	te:కొనుసులకొత్తూరు		
+49998993708	village	18.80123	84.05015		Kanyapeta						
+21949289656	village	18.68788	84.30387		Kapu Temburu			Q12999148	te:తెంబూరు (నందిగం)		
+21949288460	village	18.43456	84.19536		Kapu Umilada						
+29089856900	village	18.54377	84.18773		Kapugodayyalavalasa			Q15692315	te:కాపుగోడెయవలస		
+21954733344	village	18.40647	84.09361		Karada Lachchaiahpeta						
+21962842576	village	18.60502	84.13663		Karadasingi						
+21944384456	village	18.78205	84.34598		Karajada			Q12992889	te:కరజాడ (మెళియాపుట్టి)		
+46673792520	village	18.51533	84.29497		Karavaku Sunnapalli						
+21940658680	village	18.89595	84.42545		Karegam						
+21940831576	village	18.83434	84.45199		Karepalli			Q15691933	te:కరపల్లి		
+21940658560	village	18.86680	84.37976		Karibanda						
+21949288464	village	18.46185	84.23265		Karipeta						
+21944384176	village	18.73079	84.25700		Karjada						
+21962842720	village	18.66656	84.27333		Karlapudi			Q12993351	te:కార్లపూడి		
+21940660924	village	18.89040	84.52742		Karthalipalem			Q15691978			
+22022935748	village	18.48307	84.02095		Karvanja			Q12992899	te:కరవంజ		
+13705864020	village	18.68507	84.43759		Kasinagaram						
+21949288764	village	18.53746	84.27530		Kasinaidupeta						
+21940831496	village	18.78965	84.43036		Kasingipuram						
+21949288680	village	18.55430	84.24299		Kasipuram			Q12993419	te:కాశీపురం (సంతబొమ్మాళి)		
+21962842504	village	18.64270	84.10760		Kasipuram						
+21949288252	village	18.50930	84.12396		Kasturipadu			Q12993128	te:కస్తూరిపాడు		
+21940662076	village	18.98810	84.60559		Kattivaram			Q12992679	te:కత్తివరం		
+21940829188	village	18.71040	84.38177		Kaviti Agraharam			Q15692164	te:కవిటి (నందిగం)		
+21940829216	village	18.76530	84.38824		Kedaripuram			Q12993977	te:కేదారిపురం (పలాస)		
+21962690316	village	18.57323	84.06062		Kelavalasa						
+46673795572	village	18.52771	84.02604		Kellavanipeta						
+27036265292	village	18.91315	84.33841		Kerandi						
+45889630508	village	18.75810	84.35228		Kesipuram						
+21944384204	village	18.70877	84.26414		Khallada			Q12994996	te:ఖల్లాడ		
+21940658604	village	18.90035	84.38016		Khumbogam						
+21962842084	village	18.57351	84.10114		Kidimi						
+13705864024	village	18.70266	84.44789		Kidisingi			Q12993469	te:కిడిసింగి		
+21954732668	village	18.37385	84.04524		Killam			Q15692531	te:కిల్లాం		
+21949288404	village	18.41891	84.16898		Killibutchannapeta						
+21954733372	village	18.38851	84.07635		Kinjiripeta						
+21962690276	village	18.55652	84.02807		Kinneravada			Q15692503	te:కిన్నెరవాడ		
+54634788536	village	18.95814	84.63143		Kintaliputtuga						
+21962842656	village	18.65658	84.22917		Kishlapadu						
+21962842264	village	18.52492	84.13794		Kistupuram			Q12993536	te:కిస్టుపురం		
+45721310616	village	18.74353	84.41360		Kistupuram			Q12993524	te:కిష్టుపురం		
+43366950552	village	18.50256	84.12751		Kobbarichetla Peta						
+47521998988	village	18.50283	84.12345		Kobbarichetlapeta Colony						
+21940831448	village	18.79983	84.48079		Kobbarichetluru						
+21962690288	village	18.57439	84.03639		Kodaddapanasa						
+21962690340	village	18.65851	84.08010		Koikonda						
+21940658556	village	18.86969	84.40455		Koitasai						
+21940661980	village	18.93818	84.61829		Kokkiliputtuga			Q12994233	te:కొక్కిలిపుట్టుగ		
+54634686144	village	18.94974	84.62246		Kokkiliputtuga						
+22077980132	village	18.71122	84.00761		Kollata			Q15692100	te:కల్లట		
+21949288544	village	18.48634	84.24327		Kollipadu			Q15694724	te:కొల్లిపాడు (సంతబొమ్మాళి)		
+57020523924	village	18.68016	84.39089		Kollipadu						
+21954732688	village	18.36795	84.06700		Kollivalasa			Q12994656			
+21962842652	village	18.67210	84.22349		Kollivalasa						
+15953268928	village	18.28909	84.08200		Komaravanipeta						
+21949289496	village	18.60893	84.36288		Komarlatada			Q15693875	te:కొమర్లతడ		
+21954729172	village	18.39368	84.01253		Komarthi			Q6428170	te:కోమర్తి		
+21949289396	village	18.64137	84.28098		Komaturu			Q12994829	te:కోమటూరు		
+21962842588	village	18.62268	84.10828		Kommu Sariyapalli			Q15694104	te:కొమ్ము సరియాపల్లి		
+46673795544	village	18.51934	84.02501		Kona Simhadripeta						
+21962690312	village	18.56547	84.07703		Konam						
+21962690396	village	18.67087	84.14938		Konangi			Q15695481	te:కోనంగి		
+21962690352	village	18.67543	84.08844		Konchadapeta						
+21949289400	village	18.63534	84.26792		Konda Bheempuram			Q12994110	te:కొండభీంపురం		
+21954733356	village	18.41714	84.10566		Kondakothapeta			Q15693139			
+21954733320	village	18.39215	84.09191		Kondalakkivalasa			Q15693204	te:కొండలక్కివలస		
+21962690384	village	18.67606	84.12668		Kondalapeta						
+21940831584	village	18.83227	84.44120		Kondalogam			Q15693213	te:కొండలోగం		
+21940658588	village	18.87175	84.38155		Kondamasingi						
+21962842628	village	18.65013	84.17144		Kondandapuram						
+45880700552	village	18.79100	84.49541		Kondapalli						
+21949289588	village	18.69827	84.33048		Kondatemburu			Q12994087	te:కొండతెంబురు		
+21949289576	village	18.67368	84.40488		Kondavuru			Q12994137	te:కొండవూరు		
+21949289464	village	18.59374	84.28476		Kondigapadu						
+21940829232	village	18.78137	84.36231		Konduru						
+54634686212	village	18.94863	84.62668		Konnaiputtuga						
+21962690400	village	18.68202	84.12269		Konnayyapeta						
+21949289660	village	18.66440	84.34907		Kontivuru			Q12992671	te:కణితివూరు		
+22077979968	village	18.67786	84.02984		Kopiriguda						
+21949288204	village	18.49122	84.10578		Koppalapeta						
+21940658852	village	18.91614	84.46216		Koradabadi						
+54635085292	village	18.99279	84.65212		Koraiputtugu						
+21940658780	village	18.94356	84.49278		Koranjibadra						
+54635085712	village	18.99802	84.62316		Korikana Puttugu						
+21940660932	village	18.90158	84.55054		Korlam			Q12994622	te:కొర్లం (సోంపేట)		
+21954732808	village	18.30286	84.07210		Korlam			Q25564950	te:కొర్లాం (గార)		
+15953268924	village	18.30883	84.07201		Korni			Q15694345	te:కొర్ని		
+21940661896	village	18.92822	84.50639		Korrayipeta						
+15104689428	village	18.72577	84.05793		Korsavada			Q15694264	te:కొరసవాడ		
+21944366056	village	18.78058	84.16042		Kosamala			Q12994680	te:కొసమల		
+49590354656	village	18.74998	84.08582		Kota Guddi Colony						
+982592832	village	18.51915	84.16228		Kotabommali			Q3422591			
+21949288688	village	18.54639	84.24047		Kotapadu			Q12994708	te:కోటపాడు (సంతబొమ్మాళి)		
+21954729184	village	18.40048	84.00275		Kotaropalli						
+45880700788	village	18.79640	84.52858		Kotha Bhimidi						
+21940662020	village	18.98241	84.55148		Kotha Bhogabeni						
+45721310156	village	18.71843	84.35032		Kothagraharam			Q15693390	te:కొత్త అగ్రహారం		
+45880363540	village	18.84111	84.49319		Kothakamalapuram			Q12994313	te:కొత్తకమలాపురం		
+21949289504	village	18.60746	84.37381		Kothapeta						
+43423543996	village	18.51794	84.14471		Kothapeta			Q12994413	te:కొత్తపేట (కోటబొమ్మాళి మండలం)		
+21949289380	village	18.63569	84.32084		Kotipalle			Q15695151			
+21940660984	village	18.98537	84.48106		Kotta Badupuram						
+21944366052	village	18.77358	84.15368		Kotta Kerendi						
+21940831728	village	18.84944	84.54569		Kotta Laharibonda						
+21949288736	village	18.52570	84.30495		Kotta Lingudu						
+21944384220	village	18.72543	84.24498		Kotta Maradikota						
+54634788524	village	18.96710	84.60392		Kotta Narayanapuram						
+5976112284	village	18.56432	84.29837		Kotta Naupada			Q15696696	te:ఖస్ప నౌపాద		
+21954732848	village	18.35771	84.11336		Kotta Pallipeta Colony						
+21940831724	village	18.83381	84.56077		Kotta Pitali						
+54635085800	village	18.97932	84.65127		Kotta Waraka						
+21954732652	village	18.29294	84.04740		Kotta Yelamapeta						
+21954732656	village	18.29813	84.03689		Kottalampeta						
+21940662132	village	18.99268	84.69735		Kottapalem						
+21940660940	village	18.87934	84.52571		Kottapalli			Q15693468	te:కొత్తపల్లి (మందస మండలం)		
+21962842100	village	18.58190	84.13521		Kottapalli			Q12994348	te:కొత్తపల్లి (కోటబొమ్మాళి మండలం)		
+21949278476	village	18.56728	84.35057		Kottapeta						
+21954732684	village	18.37652	84.09861		Kottapeta						
+21954732752	village	18.33045	84.03867		Kottapeta						
+21962842384	village	18.64239	84.04899		Kottapeta						
+21954733284	village	18.38608	84.15170		Kottarevu						
+49998992976	village	18.80786	84.04155		Kottasiddamanugu						
+21940831408	village	18.79788	84.47775		Kotturu						
+21940831488	village	18.79024	84.41394		Kotturu						
+21944365904	village	18.75720	84.10434		Kotturu						
+21944366068	village	18.71387	84.21925		Kotturu			Q12994730			
+21949288668	village	18.54519	84.23663		Kotturu						
+21949289628	village	18.67226	84.36532		Kotturu						
+21962690324	village	18.58231	84.03920		Kotturu			Q15693592			
+21962842636	village	18.64734	84.19125		Kotturu						
+29262208616	village	18.37490	84.14542		Koviripeta						
+21954732756	village	18.31037	84.04229		Koyyavanipeta						
+21940831516	village	18.80158	84.43474		Koyyudu Vidhi						
+21949288088	village	18.56873	84.21409		Krishnachandrapuram						
+21940658864	village	18.92745	84.46536		Krishnapuram						
+21954732676	village	18.36727	84.04038		Kuchivanipeta						
+22058797404	village	18.44382	84.00723		Kudam			Q15692694	te:కుద్దాం		
+21944384140	village	18.72718	84.21813		Kuddabha			Q12997270	te:చుద్దబ		
+21949288196	village	18.48163	84.11645		Kujjipeta						
+21940831544	village	18.84712	84.38172		Kukinapeta			Q15693097	te:కొంకాడపుట్టి		
+21940660980	village	18.99773	84.44215		Kuladi						
+21949288208	village	18.48804	84.11607		Kumbalapadu						
+21940658608	village	18.88143	84.37513		Kumbharikuttu						
+45881618696	village	18.85602	84.43312		Kumbigam						
+21962690304	village	18.57984	84.05846		Kummaragunta			Q15692766	te:కుమ్మరిగుంట (సారవకోట)		
+45838688964	village	18.32228	84.04966		Kummaripeta						
+21962842164	village	18.52083	84.06782		Kuna Lakshminaidupeta						
+22022935724	village	18.49786	84.02640		Kundallayyapeta						
+21940831656	village	18.84295	84.48201		KuntiKota			Q12993581	te:కుంతికోట		
+21949290484	village	18.69200	84.38583		Kurmadanandapuram						
+45689280448	village	18.61779	84.00089		Kurmagramamu						
+21954732824	village	18.29121	84.07891		Kurmampeta						
+21962690444	village	18.58886	84.15626		Kurmanadhapuram			Q12993833	te:కూర్మనాధపురం (సారవకోట)		
+21962842208	village	18.53181	84.10856		Kurmanadhapuram						
+45721086540	village	18.61817	84.25375		Kurmanadhapuram						
+21949288756	village	18.55473	84.28920		Kurmanandapuram			Q15692883	te:కూర్మనాధపురం (సంతబొమ్మాళి)		
+21962842448	village	18.63440	84.06727		Kurmanapeta						
+21940658796	village	18.94594	84.44016		Kurudalu						
+21962842460	village	18.63233	84.03993		Kurudingi			Q15692789	te:కురిడింగి		
+21962842104	village	18.55498	84.14350		Kurudu			Q12993733	te:కురుడు		
+27045087744	village	18.83783	84.41732		Kusumala			Q12993789	te:కుసుమల		
+21954729208	village	18.40322	84.06410		Kusumapolavalasa			Q12993784	te:కుసుంపోలవలస		
+21940662120	village	18.96705	84.64502		Kusumpuram			Q12993790			
+45880366960	village	18.93065	84.61175		Kuttuma			Q15692667	te:కుట్టుమ		
+45889630124	village	18.81431	84.32217		Labanyagada						
+21962690356	village	18.68501	84.09924		Labara			Q13008745			
+45721086512	village	18.62709	84.25513		Lachchannapeta						
+27036639600	village	18.91542	84.33313		Lakda						
+21949288284	village	18.48466	84.16939		Lakhamdiddi			Q13008565	te:లక్కండిద్ది		
+21949289404	village	18.62807	84.29256		Lakhididasupuram			Q16316534	te:లక్కిదాసపురం		
+21954729168	village	18.40350	84.02299		Lakhimpeta						
+21940660956	village	18.91632	84.57164		Lakkavaram			Q13008575	te:లక్కవరం (సోంపేట)		
+21949288548	village	18.48321	84.24826		Lakkivalasa			Q16316538	te:లక్కివలస		
+21940831400	village	18.79580	84.54717		Lakshmipuram						
+21944365888	village	18.75316	84.05041		Lakshmipuram						
+21944384500	village	18.79397	84.34935		Lakshmipuram						
+21949288100	village	18.53572	84.19168		Lakshmipuram						
+21949289296	village	18.60358	84.18453		Lakshmipuram						
+21962842556	village	18.61435	84.13311		Lakshmipuram						
+45490638608	village	18.55123	84.00737		Lakshmipuram						
+21949288620	village	18.52314	84.18366		Landapeta						
+27036263908	village	18.89964	84.31543		Latigan Lati						
+27036263904	village	18.88087	84.30651		Lavapugam						
+46652115244	village	18.49401	84.08956		Laxminarayanapuram						
+21940831284	village	18.74480	84.39417		Laxmipuram			Q6505290	te:లక్ష్మీపురం (పలాస)		
+21949288848	village	18.58908	84.19477		Lilapuram						
+21962842192	village	18.52322	84.08764		Lingalapadu						
+21949278468	village	18.64437	84.36287		Lingalapdu						
+21962690424	village	18.60419	84.15776		Lingalavalasa			Q16317600	te:లింగాలవలస (టెక్కలి)		
+22058797308	village	18.49542	84.06057		Lingalavalasa			Q13008888	te:లింగాలవలస (జలుమూరు)		
+21949288728	village	18.52870	84.31024		Lingudu						
+21940658668	village	18.89738	84.42928		Lodapitta						
+21940831512	village	18.79740	84.38977		Loddabhadra			Q13008961			
+21940831588	village	18.82982	84.44876		Logam						
+21940831744	village	18.83947	84.54286		Loharibanda			Q13008996	te:లోహారిబండ		
+48410992104	village	18.95909	84.61879		Londaputtuga						
+54635085544	village	18.99684	84.63221		Lottiputtugu						
+54635085596	village	18.99450	84.64210		Lottiputtugu						
+54635085816	village	18.97445	84.64786		Luttuputtugu						
+21949288488	village	18.43803	84.20997		M Kothuru						
+21954732720	village	18.35886	84.04753		Mabagam			Q16343121	te:మబగాం		
+21949288732	village	18.51908	84.30116		Machchalli Sunnapalli						
+46673792576	village	18.48880	84.25124		Machchilisam						
+27036640800	village	18.96616	84.34940		Madaba						
+21940831612	village	18.86201	84.51060		Madanapuram						
+21962842124	village	18.57833	84.12393		Madanapuram						
+21962842704	village	18.69778	84.26979		Madanapuram			Q13005388	te:మదనాపురం (నందిగం)		
+21949289364	village	18.65069	84.28518		Maddilodipeta						
+45889652196	village	18.63781	84.37534		Madevanipeta						
+21940661928	village	18.95052	84.54518		Madhupuram						
+28977047564	village	18.84843	84.46135		Madhya			Q13005486	te:మధ్య		
+21949289612	village	18.68799	84.35886		Madigapuram			Q13006105	te:మాదిగపురం		
+54635085436	village	18.99571	84.62999		Madiyaraputtugu						
+21949288456	village	18.42189	84.17927		Magatapadu						
+21954732616	village	18.28438	84.00771		Maguvanipeta						
+21940829256	village	18.72650	84.40996		Mahadevapuram			Q16315172	te:మహాదేవిపురం (వజ్రపుకొత్తూరు)		
+21949288140	village	18.46324	84.11216		Mahadevapuram						
+21949288796	village	18.57063	84.22247		Mahadevapuram						
+21940831520	village	18.81120	84.39242		Mahadevipuram						
+28977048296	village	18.85015	84.44654		Mahadevpuram						
+21962842456	village	18.64953	84.04795		Mahasingi			Q13005952	te:మహాసింగి		
+54634788528	village	18.95468	84.62231		Majjiputtugu						
+21940831452	village	18.78502	84.48303		Makanapalli						
+21944384468	village	18.78216	84.32023		Makannapalle						
+21940661932	village	18.91939	84.51253		Makannapuram			Q16342851	te:మక్కనపురం		
+21940831652	village	18.82414	84.47878		Makarajola			Q13005271	te:మకరజోల		
+21940662056	village	18.99469	84.60918		Makarampuram			Q13005272	te:మకరంపురం		
+21949278456	village	18.42542	84.07542		Makivalasa			Q13005279			
+21944366048	village	18.75585	84.14291		Makkanapalli			Q16342841	te:మకనపల్లి (మెళియాపుట్టి)		
+21954732672	village	18.37490	84.02588		Makkivalasa			Q13006004	te:మాకివలస		
+21962690336	village	18.56948	84.04705		Makkivalasa						
+22077980128	village	18.74127	84.03084		Makkivalasa			Q13005277	te:మాకివలస (పాతపట్నం)		
+21949288596	village	18.49606	84.18695		Mala Narasapuram						
+21949288520	village	18.47070	84.23219		Malagam			Q13005679	te:మలగం		
+21940661004	village	18.98120	84.48443		Malagovindapuram			Q13005751			
+21949289384	village	18.62939	84.31198		Malapalle						
+21954732728	village	18.36362	84.06645		Malapeta						
+21944384508	village	18.81825	84.33913		Maljadapata Colony						
+21944384184	village	18.70769	84.27087		Mallividu			Q16343340	te:మల్లివీడు (నందిగం)		
+22077980028	village	18.69826	84.02038		Maluva						
+49885353868	village	18.68887	84.26884		Mamidipalle						
+21940831304	village	18.77277	84.47288		Mamidipalli						
+21940831704	village	18.86107	84.55292		Mamidipalli			Q13006192	te:మామిడిపల్లి (సోంపేట)		
+22058797372	village	18.44747	84.00832		Mamidivalasa			Q13006201	te:మామిడివలస (నరసన్నపేట)		
+21949288280	village	18.49443	84.15545		Mamidivani Peta						
+21962842268	village	18.53066	84.16385		Manchalapeta						
+13705864028	village	18.66492	84.43800		Manchineellapeta						
+21940661964	village	18.94421	84.60542		Mandapalli			Q13005184	te:మండపల్లి (కంచిలి)		
+9651288180	village	18.86897	84.46326		Mandasa			Q13005203	en:Mandasa		
+21962842144	village	18.52636	84.12271		Mani Nageswarapuram						
+21949289564	village	18.65216	84.34641		Manigam			Q16342928	te:మణిగాం		
+21940661984	village	18.95220	84.63143		Manikyapuram			Q29025833			
+21954732692	village	18.36740	84.07122		Manivanipeta						
+28980743384	village	18.79388	84.37607		Maradarajapuram			Q13005588			
+21944384192	village	18.72131	84.24100		Maradikota			Q13005596	te:మరిదికోట		
+21949289672	village	18.67589	84.38078		Marlapadu			Q13005667	te:మర్లపాడు (నందిగం)		
+21940831316	village	18.77014	84.46799		Marripadu						
+21940831360	village	18.82499	84.54790		Marripadu			Q13005637			
+21944384164	village	18.75104	84.18142		Marripadu			Q31498185	te:మర్రిపాడు - సి		
+21949289500	village	18.58610	84.33999		Marripadu			Q13005638	te:మర్రిపాడు (సంతబొమ్మాళి)		
+21962842604	village	18.62915	84.16888		Marripadu						
+45889630532	village	18.76000	84.34909		Marripadu K			Q12993915	te:కె.మర్రిపాడు		
+21949288560	village	18.49119	84.26789		Maruvada		Machchilisam	Q16343162			
+21962690464	village	18.54950	84.11735		Masahebpeta			Q16316725	te:మాసాహెబ్‌పేట (కోటబొమ్మాళి)		
+15953093704	village	18.25700	84.00991		Matchelesam						
+45880365944	village	18.89262	84.45570		Megamala						
+21949288576	village	18.49973	84.26285		Meghavaram			Q16343749	te:మేఘవరం (సంతబొమ్మాళి)		
+21949288876	village	18.60333	84.19320		Meghavaram			Q13006900	te:మేఘవరం (టెక్కలి)		
+21944384360	village	18.77185	84.17277		Meliyaputti		Meliaputti	Q3418905			
+21962842288	village	18.53976	84.15331		Mendapeta						
+49999002476	village	18.82408	84.01846		Metakaturu						
+21962842584	village	18.61501	84.14244		Mettapeta						
+21954733308	village	18.37351	84.11647		Mettupeta						
+21962842508	village	18.65847	84.10741		Mettupeta						
+21940831344	village	18.76018	84.50694		Metturu			Q16343713	te:మెట్టూరు		
+45880699200	village	18.74530	84.45968		Milagarampadu						
+45889590264	village	18.81709	84.00588		Minigam						
+21949288428	village	18.43889	84.17019		Miriyapallipeta						
+22077979984	village	18.66108	84.04445		Modilikotturu						
+21949289332	village	18.60508	84.25147		Moduguvalasa			Q16343896	te:మొదుగువలస (టెక్కలి)		
+21954732596	village	18.28351	84.07716		Mogadalapadu						
+21954733376	village	18.38235	84.10738		Mogavallipeta						
+21940831292	village	18.78363	84.42435		Mogilapadu						
+45880364800	village	18.82974	84.55461		Mogilipadu						
+49885233852	village	18.71581	84.30626		Mogilipadu						
+21940658856	village	18.93696	84.44911		Mohulapada						
+21949289568	village	18.64708	84.35094		Mojjuwada						
+21962842644	village	18.66791	84.21769		Mokhalingapuram			Q13006496			
+29415555844	village	18.66935	84.20765		Mokhalingapuram						
+21949289392	village	18.63540	84.29308		Mondraivalasa			Q13007024	te:మొండ్రాయవలస		
+21940658868	village	18.92088	84.45576		Mordamikha						
+22058797328	village	18.47764	84.03241		Mottavanipeta						
+21954732624	village	18.28054	84.01755		Muddadapeta						
+21962842528	village	18.64026	84.09966		Mugupuram						
+21944384444	village	18.77374	84.34333		Muktapur			Q16317418	te:ముక్తాపురం (మెళియాపుట్టి)		
+21940660920	village	18.87792	84.51969		Mukundapuram			Q16317341			
+21940662084	village	18.99560	84.60340		Mukundapuram						
+21944366080	village	18.73692	84.17876		Mukundapuram						
+49885233840	village	18.70833	84.29943		Mukundapuram						
+21949288268	village	18.48569	84.16424		Mulapeta						
+21949288744	village	18.53806	84.32620		Mulapeta						
+21940658872	village	18.88813	84.50131		Mulipadu			Q13006740			
+54058539684	village	18.74722	84.24684		Muluru						
+21954729200	village	18.40556	84.06692		Munasabupeta						
+21940662116	village	18.99318	84.66864		Muniputtugu						
+27174975748	village	18.99787	84.65204		Muniputtugu						
+21962690412	village	18.61263	84.09666		Munjetipeta						
+21954732708	village	18.38103	84.06396		Muppidi						
+45882123832	village	18.75051	84.33986		Murukuntibadra			Q13006700	te:మురుకుంటిభద్ర		
+21962690408	village	18.67792	84.15877		Mutyalapeta						
+21949288752	village	18.53992	84.27305		Nadabupeta						
+21940831684	village	18.85584	84.57834		Nadumuru						
+13705864032	village	18.71177	84.42825		Nagarampalli			Q13000475	te:నగరంపల్లి		
+21940831676	village	18.82990	84.49278		Nagarapalli						
+21954732636	village	18.28065	84.03035		Nagarlapeta						
+21954732868	village	18.33426	84.11426		Nagarlapeta						
+54633710024	village	18.25499	84.00123		Nagireddipeta						
+21949288652	village	18.52685	84.21666		Nagiripenta						
+21954732784	village	18.31469	84.09006		Nakkapeta						
+45881621188	village	18.81213	84.51386		Nalla Bodduluru						
+21949289328	village	18.61097	84.25804		Nambalapeta						
+21944384248	village	18.75530	84.29560		Nandavakotturu						
+982600720	village	18.65426	84.30504		Nandigam			Q11108312			
+21962842692	village	18.67812	84.21957		Naraharipuram						
+45880698920	village	18.98712	84.59534		Narasanna Mukundapuram						
+46040411928	village	18.50955	84.18114		Narasapuram			Q13000561	te:నరసపురం (సంతబొమ్మాళి)		
+35838221400	village	18.85124	84.44369		Narasinga Puram			Q15705099	te:నరసింగపురం		
+22058797448	village	18.44016	84.02506		Narasingapalle			Q13000599	te:నరిసింగపల్లి		
+21949288128	village	18.46017	84.08481		Narasingapalli			Q13000600	te:నరిసింగుపల్లి		
+21962842672	village	18.66271	84.22537		Narasingapalli			Q13000582	te:నరసింగపల్లి (టెక్కలి)		
+21940658808	village	18.91691	84.44168		Narayanapuram						
+21940829244	village	18.75475	84.36608		Narayanapuram						
+21940831288	village	18.78186	84.42633		Narayanapuram						
+21940831648	village	18.82832	84.50922		Narayanapuram			Q13001017	te:నారాయణపురం (మందస మండలం)		
+21949289596	village	18.65747	84.33565		Narayanapuram						
+21962842468	village	18.63697	84.06079		Narayanapuram						
+47659752164	village	18.55192	84.17225		Narayanapuram						
+21949289668	village	18.64173	84.40269		Narayanaraopeta						
+22058797312	village	18.47936	84.06309		Narayanavalasa			Q13001004	te:నారాయణవలస (కోటబొమ్మాళి)		
+22058797352	village	18.43031	84.03624		Narayanavalasa			Q15705510	te:నారాయణవలస (నరసన్నపేట)		
+54634487608	village	18.47891	84.07398		Narayanavalasa						
+21949289652	village	18.65578	84.33218		Narendrapuram			Q13000609	te:నరేంద్రపురం (నందిగం)		
+21949289388	village	18.63086	84.27462		Narsipuram			Q16315232	te:నర్సీపురం (నందిగం)		
+45880619860	village	18.98466	84.63928		Nartuputtugu						
+21962842716	village	18.68359	84.27638		Naugam			Q15705986	te:నౌగాం		
+21949288792	village	18.57762	84.28459		Naupada			Q6981307			
+21940658824	village	18.92036	84.45921		Navaguda						
+21962842180	village	18.53815	84.11711		Neelampeta						
+54633710020	village	18.25739	84.00513		Neelapupeta						
+21944384156	village	18.69652	84.16175		Nelabonthu			Q15705851	te:నెలబొంతు		
+21940829268	village	18.74690	84.43281		Nilapuram						
+49885353876	village	18.68343	84.25399		Nilapuram						
+21940829212	village	18.75777	84.36166		Nilibhadra						
+21949288356	village	18.45293	84.12353		Nimmada			Q13001177			
+45490639536	village	18.45733	84.11604		Nimmada Colony						
+45462524684	village	18.45805	84.09954		Nimmada Junction						
+21962842472	village	18.59189	84.03778		Nimmalapdu						
+21954732588	village	18.30191	84.02374		Nizamabad			Q13001104	te:నిజామాబాదు (గార మండలం)		
+21940831720	village	18.82965	84.55931		Nolluru						
+21949288296	village	18.47914	84.15620		Nookapeta						
+22077980036	village	18.70133	84.03175		Nowthala			Q15705987	te:నౌతల		
+21949289320	village	18.62642	84.20736		Nuguddi						
+44950679224	village	18.88790	84.55832		Nukaluru						
+54067048216	village	18.88056	84.40648		Nuvagam						
+13705864036	village	18.67801	84.43816		Nuvvalarevu						
+21940658612	village	18.89108	84.36119		Ohya						
+44299970408	village	18.94548	84.65807		Onturu						
+45880698924	village	18.99171	84.59286		Oriya Narayana Puram						
+48410992552	village	18.96757	84.61218		Oriya Narayanapuram						
+21944384324	village	18.76239	84.24139		Padamapuram						
+49590480112	village	18.76814	84.43065		Padmanabhapuram						
+27036263880	village	18.87371	84.28212		Padmapur						
+21940658832	village	18.92080	84.44920		Padmapuram						
+45880698916	village	18.98301	84.59251		Padmatula			Q13001624	te:పద్మతుల		
+22022935760	village	18.49171	84.00498		Pagodu						
+44566204704	village	18.52758	84.15842		Pakivalasa			Q16316282	te:పాకివలస		
+21949288776	village	18.55176	84.28647		Palanaidupeta						
+21940660952	village	18.92454	84.57878		Palasapuram			Q16315625	te:పలాసపురం		
+21949288500	village	18.47253	84.18991		Palatalagam			Q16317141	te:పాలతలగం		
+21940660944	village	18.88752	84.54318		Palavalasa			Q13002072	te:పాలవలస (సోంపేట)		
+21949288412	village	18.41981	84.14907		Palavalasa						
+21949289680	village	18.66296	84.31522		Palavalasa						
+21940661908	village	18.92948	84.52806		Palli Sasanam						
+21954732856	village	18.35365	84.11002		Pallipeta						
+13705864044	village	18.73006	84.45899		Pallisaradhi			Q16315819			
+13705864048	village	18.65480	84.41910		Pallivooru			Q16315815	te:పల్లివూరు సంగరువానిపేట		
+21949288588	village	18.50420	84.18303		Pandigunta						
+45880365172	village	18.83899	84.56199		Pandriyalluru						
+21944384092	village	18.71994	84.14971		Pangadevelli						
+21949288592	village	18.50063	84.19802		Pangajaggupeta						
+45083423092	village	18.51204	84.06055		Pangapeta						
+45771916400	village	18.47765	84.10159		Pantulapeta						
+21954729220	village	18.40437	84.04748		Papinaidupeta						
+21940829200	village	18.75757	84.39381		Parasambha						
+21944384264	village	18.75253	84.28895		Parasurampuram			Q15706362	te:పరశురాంపురం (మెళియాపుట్టి)		
+21940658572	village	18.86208	84.37743		Paringasai						
+54635085300	village	18.99191	84.63475		Parriputtuga						
+45880619668	village	18.98781	84.63074		Parriputtugu						
+21962842296	village	18.57341	84.18426		Parusurampuram			Q15706361	te:పరశురాంపురం (టెక్కలి)		
+21954732584	village	18.25880	84.01288		Parvathivanipeta						
+21954729176	village	18.39943	84.00555		Pasulavanipeta						
+21949288120	village	18.43310	84.08654		Pata Jaduru						
+21940829248	village	18.73565	84.39764		Pata Jagadevupuram						
+21949288784	village	18.57529	84.28944		Pata Naupada						
+45880365044	village	18.83523	84.56293		Pata Pitali						
+21949288116	village	18.46808	84.07144		Pata Ravipadu			Q13008195	te:రావిపాడు (జలుమూరు)		
+21940658792	village	18.95596	84.44501		Patakota						
+21949289648	village	18.65727	84.40859		Patareyyipadu						
+21954731800	village	18.36702	84.00791		Patayyavalasa			Q13003063	te:పొతయ్యవలస		
+21949288540	village	18.50281	84.28277		Patha Meghavaram						
+21949289516	village	18.62950	84.36160		Pathatekkali			Q16316393	te:పాత టెక్కలి		
+24333364832	village	18.81564	84.14915		Patikota						
+21949289644	village	18.66429	84.34414		Patinodipeta						
+21949289484	village	18.61172	84.32091		Patna Agraham						
+21940660908	village	18.90085	84.50245		Patrakonda						
+21940831740	village	18.86630	84.55323		Patrapuram						
+21940829184	village	18.71529	84.36309		Patrunivalasa			Q16316598	te:పాత్రునివలస (నందిగం)		
+45141956008	village	18.92179	84.49136		Pattangi						
+45880365424	village	18.82553	84.45114		Pattulogam						
+21962842196	village	18.52631	84.11288		Pattupuram			Q13001560	te:పట్టుపురం		
+43422766724	village	18.76837	84.20022		Pattupuram						
+22077979964	village	18.66498	84.02771		Patturu						
+21944384492	village	18.79863	84.36350		Pedanchala			Q16308467			
+21944384116	village	18.73528	84.16077		Pedda			Q13001588	te:పడ్డ		
+45880367116	village	18.93829	84.61452		Pedda Aamudala puttuga						
+21954733312	village	18.37610	84.14070		Pedda Akkivaram						
+21940831380	village	18.80370	84.52120		Pedda Bahadapalli			Q16341813	te:బహడపల్లి		
+21940661960	village	18.96358	84.64481		Pedda Balliputtugu						
+44277238532	village	18.46595	84.09859		Pedda Bammidi			Q16339759	te:పెద్దబమ్మిడి		
+21940829192	village	18.71454	84.36780		Pedda Banapuram			Q16339763	te:పెద్దబానపురం		
+21940831388	village	18.79167	84.52507		Pedda Bidimi						
+21940829196	village	18.69554	84.40317		Pedda Boddapadu			Q16313659	te:పెద్దబొడ్డపాడు		
+21940662012	village	18.97916	84.55557		Pedda Bonamali			Q13004438	te:బొనమలి		
+21940831364	village	18.82348	84.55424		Pedda Dunnuru			Q15704306	te:దున్నవూరు (మందస)		
+21962842524	village	18.62708	84.09944		Pedda Gujjuvada						
+21944384328	village	18.77880	84.25492		Pedda Gummada						
+21944384276	village	18.72824	84.28801		Pedda Guruvuru			Q16312396	te:పెద్దగురువూరు		
+21949288336	village	18.46866	84.13216		Pedda Harichandrapuram						
+21962842640	village	18.65455	84.20357		Pedda Kadari			Q13002732	te:పెద్దకెదరి		
+22058797432	village	18.44015	84.03761		Pedda Karagam			Q12992888	te:కరగాం		
+21940662140	village	18.97804	84.68639		Pedda Karravanipalem						
+21944384480	village	18.79473	84.33355		Pedda Kodukoligam			Q15693376	te:కొడుకోలిగాం		
+21949288444	village	18.43041	84.17983		Pedda Koduru			Q15695331	te:కోడూరు (పోలాకి)		
+21949288436	village	18.41934	84.19190		Pedda Koiripeta						
+21940660976	village	18.99425	84.45775		Pedda Kosta						
+21944384284	village	18.78177	84.21730		Pedda Lakshmipuram						
+21962842420	village	18.63408	84.08009		Pedda Lamba			Q16310803	te:పెదలంబ		
+47667916140	village	18.83647	84.52853		Pedda Limbugam			Q13008901	te:లింబుగాం		
+22077980052	village	18.70598	84.08740		Pedda Logidi						
+21954732876	village	18.33297	84.12159		Pedda Machchilisam						
+21940831424	village	18.78736	84.47493		Pedda Makanapalli						
+21962842532	village	18.65278	84.09102		Pedda Mallipuram			Q16313774	te:పెద్దమల్లిపురం		
+21940661988	village	18.94229	84.60965		Pedda Mondapalli						
+21949290496	village	18.65632	84.38457		Pedda Muraharipuram			Q16313823	te:పెద్దమురహరిపురం		
+21940831412	village	18.79463	84.48037		Pedda Nilavati			Q13001247	te:నీలావతి (పలాస)		
+21944366032	village	18.76101	84.16147		Pedda Padmapuram			Q13002761	te:పెద్దపద్మాపురం		
+54633691100	village	18.34247	84.11524		Pedda Pallipeta						
+21940831328	village	18.75102	84.46436		Pedda Rajam			Q13007779	te:రాజాం (వజ్రపుకొత్తూరు)		
+21949289444	village	18.59286	84.29294		Pedda Rokallapalli			Q13002800	te:పెద్దరోకల్లపల్లి		
+45882248288	village	18.72815	84.03125		Pedda Seedhi			Q16340231	te:సీది		
+21940662072	village	18.97992	84.62244		Pedda Srirampuram						
+21940831436	village	18.80917	84.47736		Pedda Sumadevi						
+21949289356	village	18.65134	84.27592		Pedda Tamarapalli			Q13002753	te:పెద్దతామరపల్లి		
+21954732768	village	18.30516	84.04381		Pedda Tulugu						
+21949288180	village	18.47506	84.07634		Pedda Tumbayyapeta						
+21962842340	village	18.55760	84.20515		Pedda Tungam			Q16339658	te:పెద తుంగం		
+21954732764	village	18.31268	84.04821		Pedda Upparapeta						
+22058797324	village	18.47702	84.04606		Peddadugam			Q13002754	te:పెద్దదుగం		
+21944384520	village	18.82682	84.35059		Peddahamsa						
+21949289600	village	18.68041	84.32512		Peddalavunipalle			Q13002803	te:పెద్దలావునిపల్లి		
+21944384196	village	18.74480	84.28424		Peddamadi						
+45882247284	village	18.74231	84.29672		Peddamadi			Q16313714	te:పెద్దమడి (మెళియాపుట్టి)		
+21962690448	village	18.57779	84.18231		Peddasana			Q13002819	te:పెద్దసాన		
+46673793952	village	18.42683	84.00880		Peddavooru						
+45721310208	village	18.71755	84.35497		Peddinaidupeta			Q13002833	te:పెద్దినాయుడుపేట		
+21962690328	village	18.57409	84.07436		Pedmapuram						
+47668389020	village	18.94834	84.45190		Pedongo						
+21962690372	village	18.67949	84.11313		Peduru						
+21962690392	village	18.68364	84.14723		Penguvada						
+21949289620	village	18.64979	84.31051		Pentayuru			Q13002519	te:పెంటవూరు		
+21940831296	village	18.77395	84.44619		Pentibhadra						
+47816778916	village	18.28410	84.06722		Perlavanipeta						
+21940829260	village	18.73939	84.42747		Pesarapadu			Q19672796			
+21949288220	village	18.48076	84.09396		Petapadu						
+21940831572	village	18.86500	84.42723		Pettuva						
+21940831672	village	18.84921	84.47172		Pidi Mandasa			Q13002166	te:పిడిమండ్స		
+21940658816	village	18.92577	84.47103		Pilli Budraosingi						
+21940660892	village	18.89564	84.49074		Pimpadiya						
+21949288432	village	18.43027	84.17013		Pinnintipeta						
+21949278460	village	18.42530	84.09406		Piruvada			Q13002242	te:పీరువాడ		
+21940831604	village	18.86709	84.48453		Pitaholi			Q13002147	te:పిటతోలి		
+21949289372	village	18.63911	84.25621		Pittalasaria			Q16317628	te:పిట్టలసరియ		
+21949288580	village	18.47663	84.24884		Pittavanipeta						
+43366950556	village	18.49003	84.12587		Podugupadu						
+15960015164	village	18.37266	84.10304		Polaki			Q3426168			
+21949288860	village	18.59726	84.17651		Polavaram			Q13003266	te:పోలవరం (టెక్కలి)		
+21962842732	village	18.66966	84.29730		Polavaram						
+21949289544	village	18.61201	84.35577		Pollada			Q13003137	te:పొల్లాడ		
+21940658844	village	18.91560	84.44570		Ponkala						
+45880366028	village	18.91613	84.44977		Ponkota						
+45449716228	village	18.45049	84.06569		Ponnanapeta						
+21962842256	village	18.53715	84.15156		Ponnavanipeta						
+54066782312	village	18.81988	84.49661		Poojanagar						
+21962842408	village	18.62548	84.04088		Poppangi			Q16340454	te:పొప్పంగి		
+45880699736	village	18.75985	84.45695		Potayya Peta						
+21949288712	village	18.54350	84.27013		Pothunaidupeta			Q13003215	te:పోతునాయుడుపేట		
+21962842696	village	18.66657	84.28479		Potuluru			Q13003239	te:పోతులూరు (నందిగం)		
+54634788532	village	18.95724	84.62733		Pradhana Puttuga						
+57292324324	village	18.95946	84.64285		Pradhanaputtuga						
+21944365900	village	18.73486	84.07934		Praharajapalem			Q13003388			
+21949288452	village	18.43906	84.17470		Prakasraopeta						
+21949278452	village	18.42256	84.14063		Priya Agraharam			Q7246454			
+21940831608	village	18.86084	84.48984		Puchchapadu			Q16318051	te:పుచ్చపాడు		
+21954732724	village	18.35048	84.06051		Pudivanipeta						
+21944366076	village	18.75329	84.22380		Pulasara			Q13002333	te:పులసార		
+21962842280	village	18.56933	84.16879		Pulibanda						
+21940661940	village	18.93827	84.52473		Purana Sasanam			Q16317900	te:ససనం (కంచిలి)		
+21940829224	village	18.73707	84.36996		Purnabhadra						
+21962842376	village	18.61727	84.06770		Purushotkara						
+54634788520	village	18.98107	84.58535		Purushottapuram						
+21954732736	village	18.33696	84.02252		Pusarlapadu						
+21940658664	village	18.90923	84.42264		Putturu						
+49885353872	village	18.68354	84.26325		Radhajana Boddapadu						
+21940660900	village	18.87931	84.47560		Radhakrishnapuram			Q13007866	te:రాధాకృష్ణపురం		
+21940658692	village	18.90100	84.42900		Raghunadhapuram						
+21940831592	village	18.81973	84.45414		Raghunadhapuram						
+21949289304	village	18.61975	84.21949		Raghunadhapuram						
+21940831372	village	18.80218	84.52359		Raghurampuram						
+46121990852	village	18.45427	84.15642		Rahimanpuram			Q16344192	te:రహిమానుపురం		
+45889630488	village	18.76355	84.33579		Raiguddi						
+13705864052	village	18.78037	84.41597		Rajagopalapuram						
+21940831508	village	18.78745	84.38983		Rajagopalapuram			Q16344300			
+21940831716	village	18.85762	84.56479		Rajam			Q13007730			
+45880699084	village	18.75970	84.44753		Rajam Colony						
+21940831680	village	18.85098	84.48406		Rajapuram						
+21944384084	village	18.74689	84.21540		Rajapuram						
+21949288376	village	18.46324	84.12104		Rajapuram						
+21949288416	village	18.41395	84.17043		Rajapuram			Q16344314	te:రాజపురం (పోలాకి)		
+21949288740	village	18.52236	84.29949		Rajapuram						
+45721310620	village	18.74304	84.41108		Rajapuram						
+21954729224	village	18.35720	84.13603		Rajarampuram						
+21949288160	village	18.42691	84.11097		Rallagoddayalavalasa						
+21954729192	village	18.38944	84.06469		Rallapadu			Q13008168	te:రాళ్ళపాడు, శ్రీకాకుళం జిల్లా		
+21962842476	village	18.60282	84.03629		Ralvada						
+21940831300	village	18.76490	84.43877		Ramachandrapuram						
+21949289540	village	18.62746	84.34566		Ramachandrapuram						
+21962690472	village	18.56670	84.10232		Ramachandrapuram						
+21962842500	village	18.63588	84.10552		Ramachandrapuram						
+29410320848	village	18.53233	84.04837		Ramachandrapuram						
+29410320852	village	18.52792	84.04369		Ramachandrapuram						
+45490639992	village	18.70576	84.21854		Ramachandrapuram			Q16344486			
+46673782368	village	18.52719	84.01243		Ramachandrapuram						
+44008776704	village	18.44103	84.12427		Ramaihvalasa			Q13007992	te:రామయ్యవలస (పోలాకి)		
+21940661912	village	18.93949	84.49978		Ramakrishnapuram						
+21949288788	village	18.57622	84.27311		Ramakrishnapuram						
+21949288868	village	18.60745	84.20420		Ramakrishnapuram						
+21949289416	village	18.60284	84.27072		Ramakrishnapuram						
+45881619284	village	18.80188	84.45593		Ramakrishnapuram						
+21949288288	village	18.47958	84.13711		Ramakrishnapuram ( Godavaripeta )						
+21962842312	village	18.56728	84.15766		Ramamurthipeta						
+21949289456	village	18.60555	84.29570		Ramanagaram						
+21940831392	village	18.79185	84.54420		Ramapuram						
+21962842680	village	18.65824	84.23611		Ramapuram						
+21940831464	village	18.81284	84.43748		Ramarayi						
+45880366856	village	18.91537	84.62462		Ramayyapatnam						
+21962842276	village	18.55417	84.15784		Ramayyapeta						
+21962690436	village	18.57899	84.14533		Ramesvaram						
+21949289448	village	18.60144	84.31940		Rameswaram						
+22058797316	village	18.48858	84.05329		Rana			Q16344439	te:రానా		
+54058539612	village	18.74632	84.27155		Rangadughati						
+45880365324	village	18.83295	84.48858		Ranganadhapuram			Q16344024			
+21962842580	village	18.59982	84.12182		Rangapuram			Q13007437	te:రంగాపురం (టెక్కలి)		
+21940831416	village	18.81211	84.48548		Rangoi						
+21940831688	village	18.85635	84.53520		Ranigam						
+29439377372	village	18.70886	84.11437		Rankini						
+21940831368	village	18.81775	84.54495		Ratti			Q13007515	te:రట్టి		
+21944366060	village	18.76498	84.14231		Rattini						
+22077980060	village	18.69241	84.07836		Rattipeta						
+21944365856	village	18.75656	84.04897		Rautupuram			Q16316350	te:రౌతుపురం (పాతపట్నం)		
+45445187000	village	18.45205	84.05970		Ravadapeta						
+21949288256	village	18.47498	84.16415		Ravipadu						
+21949288800	village	18.57961	84.24611		Ravivalasa			Q7296786	te:రావివలస (టెక్కలి)		
+21954729216	village	18.38688	84.03575		Ravulavalasa			Q13008222	te:రావులవలస		
+28588155404	village	18.97186	84.15864		Rayagada						
+45881619072	village	18.84024	84.43112		Rayakullu						
+22058797348	village	18.41938	84.03082		Reddikipeta						
+21949288184	village	18.49085	84.09387		Regulapadu			Q16344858	te:రేగులపాడు (కోటబొమ్మాళి)		
+21949288392	village	18.46153	84.17026		Regupadu						
+21954732680	village	18.37626	84.10125		Renkupeta						
+21944384516	village	18.81261	84.36896		Rentikota			Q13008290			
+45889629960	village	18.81831	84.36232		Rentikota new colony						
+21954733296	village	18.36178	84.13055		Revu Ampalam						
+21949289472	village	18.59496	84.27852		Reyyipeta						
+21944384108	village	18.70567	84.14861		Rimpi			Q16316151	te:రొంపి		
+21940829272	village	18.73837	84.44204		Rittapadu			Q13008247	te:రిట్టపాడు		
+21944365860	village	18.74201	84.04763		Rompivalasa			Q19672805			
+27068598064	village	18.61877	84.33128		Routhupuram			Q16316346			
+45478111760	village	18.45291	84.21229		Runku Hanumanthupuram			Q16344018	te:రుంకు హనుమంతుపురం		
+21940660964	village	18.93322	84.62229		Rushikudda						
+54633710352	village	18.33134	84.07598		S D Naidupeta						
+54067048220	village	18.89169	84.40419		Sabakota						
+21954732644	village	18.27400	84.01182		Sagidipeta						
+21949289524	village	18.61864	84.33891		Sailada						
+21949289532	village	18.62013	84.37035		Sainuru			Q13011827	te:సైనూరు		
+21954732840	village	18.35085	84.09101		Sakallapeta						
+21944384488	village	18.79929	84.33863		Sakipuram						
+21944384540	village	18.85233	84.35961		Salettti						
+21954732748	village	18.33540	84.03723		Salihundam			Q7404521	te:శాలిహుండం		
+45880619664	village	18.99200	84.61777		Salina Puttugu						
+21949288344	village	18.46552	84.12816		Salipeta						
+21940662064	village	18.99674	84.61101		Sallalaputtugu						
+21940662096	village	18.98419	84.58326		Samantha Ramachandrapuram			Q16318130	te:సామంత రామచంద్రాపురం		
+21949289408	village	18.60628	84.26862		Sampapuram						
+45889629656	village	18.82093	84.04289		Sana Poluru (  Poluru )						
+54066801972	village	18.90644	84.53632		Sandhi Kotthuru						
+21940831540	village	18.84329	84.37664		Sandhigam			Q13010928	te:సంధిగాం		
+21949288584	village	18.50908	84.28860		Sandipeta			Q16316574	te:సంధిపేట		
+46121990848	village	18.44228	84.14628		Sangamayyapeta						
+21944384104	village	18.73241	84.15229		Sanipalem						
+21962842160	village	18.53275	84.08077		Santalaballu						
+21954732704	village	18.37919	84.08478		Santalakshmipuram			Q13010909	te:సంతలక్ష్మీపురం		
+56966431864	village	18.91918	84.48624		Santathota						
+21949288104	village	18.53586	84.20725		Santhabommali			Q3423980			
+21944365864	village	18.75202	84.02358		Santhapuram						
+53913517924	village	18.75414	84.09445		Santhi Nagar						
+45880700688	village	18.77906	84.51294		Santhosh Nagar						
+21949290500	village	18.70209	84.33825		Santosha Puram						
+21944384472	village	18.77742	84.32228		Santoshpuram						
+21962842600	village	18.62284	84.17433		Sanyasipeta						
+21949289308	village	18.62902	84.23721		Sanyasipuram						
+52323513116	village	18.75595	84.13052		Sarali						
+21962842464	village	18.59177	84.05254		Saravakota			Q7423402			
+21940661924	village	18.92121	84.52762		Sardapuram						
+21962690476	village	18.56573	84.13536		Sariapalle ( Kurmannapeta )						
+21949288308	village	18.49275	84.13970		Sariya Boddapadu			Q16317518	te:సరియాబొడ్డపాడు		
+45721310304	village	18.72465	84.39378		Sariyapalle			Q13011088	te:సరియలపల్లి		
+21962842572	village	18.62035	84.11950		Sariyapalli						
+21962842624	village	18.65537	84.17222		Sariyapalli						
+21940831432	village	18.80131	84.49976		Saryapalli			Q13011085	te:సరియపల్లి (మందస)		
+44302626084	village	18.63595	84.27345		Sasanam			Q13010434	te:శాసనం (టెక్కలి)		
+21954732580	village	18.31306	84.01295		Sathivada			Q16316895	te:సతివాడ (గార)		
+21949289284	village	18.61204	84.17621		Sativada						
+21962690296	village	18.56525	84.06975		Satram						
+21954733288	village	18.39600	84.14766		Satyaraopeta						
+22058797332	village	18.41101	84.02536		Satyavaram			Q16317066	te:సత్యవరం (నరసన్నపేట)		
+49998999252	village	18.81570	84.02611		Sauraguda						
+49885233856	village	18.71891	84.31719		Savara Badagam						
+21962842608	village	18.61894	84.16217		Savara Banjurupeta						
+45882247184	village	18.74654	84.30929		Savara Cheepurupalli						
+21944384464	village	18.76846	84.32417		Savara Jaribhadra						
+21944384332	village	18.75571	84.24579		Savara Jhadupalli			Q13011154	te:సవరజాదుపల్లి		
+21940658580	village	18.85473	84.39822		Savara Konkadaputti						
+49885155336	village	18.72394	84.29717		Savara Lingupuram						
+21940831580	village	18.84344	84.46410		Savara Madhya			Q16317817	te:సవరమధ్య		
+21944384364	village	18.77108	84.25957		Savara Puram						
+21940831552	village	18.84631	84.38832		Savara Sandhigam						
+21944365924	village	18.73338	84.12202		Savara Tiddimi						
+21962842152	village	18.54360	84.06643		Savaraddapanasa						
+21944384484	village	18.79719	84.32778		Savarakoligam						
+22077980044	village	18.68764	84.01544		Savaramaluva						
+21949288616	village	18.50800	84.19650		Savarapeta						
+21962690320	village	18.55016	84.07454		Savarapeta						
+45882247160	village	18.74248	84.33090		Savarapeta						
+21944384252	village	18.71200	84.29118		Savararama Krishnapuram						
+49885155236	village	18.72190	84.27575		Savararampuram						
+49998992776	village	18.81366	84.03055		Savarasiddamadugu						
+21962842396	village	18.65121	84.02276		Savari Bontu			Q16317813	te:సవరబొంతు		
+21949288536	village	18.47786	84.25089		Segidi Lakkivalasa						
+21949288704	village	18.53392	84.26862		Shairapuvanipeta						
+21954732648	village	18.29924	84.04104		Shekalipeta						
+21944384316	village	18.77103	84.21558		Shekarapuram						
+21949288084	village	18.57687	84.32152		Shelagapeta						
+45880619820	village	18.98515	84.63541		Shemallaputtugu						
+54066758472	village	18.81275	84.55313		Shigalaputtugu						
+49590354652	village	18.74615	84.08885		Shivashankar Colony						
+49998993216	village	18.81081	84.05328		Siddhamadanga						
+21949288472	village	18.43927	84.20193		Siddibehara Kothuru			Q16339781	te:సిద్ధిబెహరకోటూరు		
+21940660896	village	18.88241	84.48286		Siddigam			Q16339751	te:సిద్దిగాం		
+45889629500	village	18.81650	84.04483		Sidhamadanga						
+21962842372	village	18.64429	84.00198		Sidhi						
+45490805600	village	18.81263	84.55319		Sigalaputtuga						
+21954732832	village	18.33843	84.10139		Silagam						
+21940831460	village	18.80219	84.45492		Simhachalampeta						
+21962690468	village	18.54644	84.11236		Simhadripuram			Q13011380	te:సింహాద్రిపురం (కోటబొమ్మాళి)		
+54634487604	village	18.51376	84.09556		Simharipuram						
+21962842204	village	18.51237	84.10010		Sindripeta						
+21962690420	village	18.59461	84.08750		Singavalasa						
+45889629496	village	18.82128	84.03191		Singipuram						
+21949289480	village	18.58790	84.29825		Singumahantipeta						
+21940658700	village	18.89490	84.39618		Singupuram			Q16339585	te:సింగుపురం (మందస)		
+21962690364	village	18.68632	84.08428		Singupuram						
+21962842700	village	18.68782	84.29042		Singupuram			Q13011366	te:సింగుపురం (నందిగం)		
+21940661936	village	18.93651	84.49541		Sinkuli			Q16340276	te:సుంకిడి (సోంపేట)		
+21954732804	village	18.29596	84.07645		Sipavanipeta						
+21949288552	village	18.47722	84.23982		Sipuram			Q16340239	te:సీపురం		
+21944384128	village	18.74319	84.15153		Siriakandi			Q16339900	te:సిరియకండి		
+21940831696	village	18.84506	84.56411		Sirimamidi			Q16339894	te:సిరిమామిడి		
+21940831480	village	18.80152	84.41902		Siripuram						
+56966431868	village	18.92168	84.48789		Siripuram						
+21940662016	village	18.99962	84.57418		Sirthali			Q13011479			
+21949288748	village	18.56813	84.30795		Sitanagaram						
+21949289492	village	18.60105	84.29518		Sitanagaram						
+21949288632	village	18.52410	84.17733		Sitannapeta						
+21949288840	village	18.59845	84.21289		Sitapuram						
+21944365884	village	18.72619	84.07539		Sitarampalli						
+21962842200	village	18.52129	84.09390		Sitarampuram						
+21962842400	village	18.61076	84.05194		Sitavanipeta						
+21962842184	village	18.52783	84.10208		Sittammapeta						
+21949289452	village	18.62375	84.32272		Sivarampuram			Q16347105	te:శివరాంపురం (నందిగం)		
+21962690280	village	18.55124	84.06472		Sivarampuram			Q13010470	te:శివరాంపురం (సారవకోట)		
+21962842316	village	18.54581	84.19980		Sivarampuram						
+45771915496	village	18.44558	84.07049		Sivarampuram						
+46652201020	village	18.71815	84.06229		Sivarampuram						
+22077979696	village	18.74491	84.00321		Soda			Q16341146	te:సోద		
+21944365872	village	18.76060	84.06533		Sokapalle						
+21962842212	village	18.53184	84.12101		Somanadhapuram						
+21949289324	village	18.61824	84.25571		Sommayyavalasa			Q16341200	te:సోమయ్యవలస		
+21940658876	village	18.88137	84.49826		Sondipudi			Q13011832	te:సొండిపూడి		
+21949289352	village	18.65375	84.25058		Sontunuru			Q16341057	te:సొంటినూరు		
+21962842596	village	18.61864	84.15517		Sorligam						
+21949288212	village	18.50141	84.08501		Sowdam			Q13011924	te:సౌడాం		
+21949288304	village	18.48246	84.13696		Sri Jaganadhapuram			Q13010645	te:శ్రీజగన్నాధ పురం		
+15945646340	village	18.27104	84.00484		Sri Kurmam		Srīkūrmam	Q14476026	te:శ్రీకూర్మం		
+49998991612	village	18.83773	84.02010		Sribishnupur						
+21949288532	village	18.47802	84.19903		Srikrishnapuram						
+21949288244	village	18.50160	84.08918		Srinivasapuram						
+21962842332	village	18.53994	84.17523		Sripuram ( Chipurlapadu  )			Q12997224	te:చీపుర్లపాడు		
+45880700736	village	18.78962	84.51667		Sriram Nagar						
+21954729180	village	18.39693	84.02389		Srirampuram						
+45880366504	village	18.88942	84.48500		Srirampuram			Q13010717			
+21949288824	village	18.57942	84.25709		Srirangam			Q16315744	te:శ్రీరంగం (శ్రీకాకుళం జిల్లా)		
+49998994640	village	18.78399	84.05887		Stuvartupeta						
+21949289348	village	18.64731	84.29454		Subbammapeta						
+21949288148	village	18.44805	84.09245		Subbaraopeta						
+21949289676	village	18.66947	84.31544		Subhadrapuram			Q16340543	te:సుభద్రపురం		
+21962842336	village	18.57392	84.14959		Subhadrapuram						
+29410320844	village	18.53602	84.02905		Subramanyapuram			Q13011661	te:సుబ్రమణ్యపురం		
+54634686148	village	18.95160	84.62102		Sudiputtugu						
+54634686208	village	18.94723	84.62564		Sudiputtugu						
+21949288708	village	18.52574	84.26506		Suguvanipeta						
+21949289420	village	18.61197	84.26590		Sukhadevapeta						
+21944365916	village	18.73944	84.13420		Sundarada			Q16340306	te:సుందరాడ (మెళియాపుట్టి)		
+22058797368	village	18.46147	84.00034		Sundarapuram						
+21940831476	village	18.78769	84.40415		Sunnada			Q16340440			
+45478112656	village	18.49317	84.26285		Suradavanipeta						
+21944384356	village	18.77445	84.23336		Surjini			Q16340640			
+48411462460	village	18.60268	84.35938		Suryamanipuram						
+21949288364	village	18.46098	84.12735		Suryanarayanapuram						
+21962842232	village	18.51138	84.08722		Suryanarayapuram						
+21954733316	village	18.40400	84.12431		Susaram			Q13011712	te:సుసరాం		
+45880701128	village	18.81382	84.50018		Suvarnapuram			Q13011709	te:సువర్ణపురం (మందస)		
+21949289300	village	18.59243	84.21284		Syamasundarapuram			Q13010588	te:శ్యామసుందరాపురం		
+21949288780	village	18.58565	84.27393		Talagam			Q15702588	te:తలగం (టెక్కలి)		
+21940661000	village	18.97677	84.47116		Talaguranti						
+27036265076	village	18.91088	84.31019		Talamunda						
+21954732864	village	18.36067	84.07054		Talasamudram			Q12998502	te:తలసముద్రం		
+21940661956	village	18.95217	84.61828		Talatampara			Q7678958			
+21962842176	village	18.52875	84.09094		Talatariya			Q15702592	te:తలతారియా		
+21949288684	village	18.54762	84.21712		Talivalasa			Q12998677	te:తాళ్లవలస (సంతబొమ్మాళి)		
+21940831600	village	18.85899	84.52389		Tallabhadra			Q12998697	te:తాళ్ళభద్ర		
+21940831308	village	18.75433	84.43314		Tallapadra						
+21940831548	village	18.82816	84.38283		Tallapadra						
+22058797460	village	18.47052	84.01470		Tallavalasa			Q12998702	te:తాళ్ళవలస (జలుమూరు)		
+21949289552	village	18.62325	84.36129		Tamadapeta						
+45889652152	village	18.61772	84.36848		Tamadapeta						
+21944384188	village	18.72537	84.25318		Tamalapuram			Q12998447	te:తమలాపురం		
+22077980124	village	18.72937	84.02716		Tamara			Q15702759	te:తామర (గ్రామం)		
+21949288136	village	18.43114	84.06026		Tamarapalle			Q12998643	te:తామరాపల్లి (నరసన్నపేట)		
+22022935736	village	18.49322	84.03571		Tammayyapeta						
+22077980032	village	18.70635	84.04366		Tampa			Q12998390	te:తంప		
+21954732880	village	18.33807	84.11120		Tanashibpeta						
+22058797344	village	18.41971	84.00757		Tandelavanipeta						
+21954732628	village	18.28041	84.02685		Tandipeta						
+45881619104	village	18.83501	84.42627		Tangalaputtu						
+21944384452	village	18.77585	84.33161		Tangini						
+21954732732	village	18.32596	84.03470		Tangulapadu						
+21940831484	village	18.80374	84.40431		Tarlakota			Q12998490			
+21962690308	village	18.55667	84.04816		Tarli						
+21962842292	village	18.55876	84.18495		Tarli Boddapadu						
+21962842284	village	18.54628	84.17920		Tarlipeta			Q15702586	te:తర్లిపేట		
+21962842108	village	18.55402	84.10033		Tatiparthi			Q15702675	te:తాటిపర్తి (కోటబొమ్మాళి)		
+22058797452	village	18.45751	84.04903		Tekkalipadu			Q15702252	te:టెక్కలిపాడు		
+21944384232	village	18.73871	84.33198		Tekkalipatnam			Q15702251			
+21940831376	village	18.78505	84.53859		Telgaga Ganguvada						
+21949288828	village	18.57368	84.26452		Teli Nilapuram			Q15703523	te:తెలినీలాపురం		
+21949288600	village	18.51942	84.21733		Teligipeta						
+46121991048	village	18.43539	84.13875		Tellavanipeta						
+21962842536	village	18.62928	84.12554		Temburu			Q7698040			
+21949288572	village	18.49402	84.25863		Tenkuru						
+21940831536	village	18.82967	84.41568		Tentidigam						
+13705864056	village	18.71011	84.44587		Thadivada			Q12998603			
+57020523920	village	18.68351	84.39030		Thotapalle						
+45881621548	village	18.76031	84.51134		Thoturu						
+21944365920	village	18.73839	84.11809		Tiddimi			Q12998721	te:తిడ్డిమి		
+21949288200	village	18.47935	84.08063		Tilaru			Q7802062			
+54634487612	village	18.47188	84.07207		Tilaru R.S						
+21949288844	village	18.59324	84.20734		Tirlangi			Q15703051	te:తిర్లంగి		
+27036640788	village	18.93871	84.36003		Titiranga						
+21962690284	village	18.55723	84.03177		Togiri			Q12999370	te:తొగిరి		
+21949288804	village	18.59541	84.23192		Tolusurupalli			Q12999386	te:తొలుసూరుపల్లి		
+21954732820	village	18.30821	84.09108		Tonagi			Q12999439	te:తోణంగి		
+21949288636	village	18.49690	84.17827		Totada						
+21954733332	village	18.38788	84.08056		Totada						
+21940831692	village	18.84257	84.56922		Totavuru						
+21940658576	village	18.86601	84.40000		Tubburu			Q12999006	te:తుబ్బూరు		
+21940658820	village	18.92577	84.45784		Tulasingam						
+21949288380	village	18.43685	84.12471		Tulasipeta						
+27036639604	village	18.93633	84.31381		Tumbagan						
+57020716812	village	18.67856	84.39797		Tumbhavanipeta						
+54058539608	village	18.74059	84.27469		Tumukonda Rama Chandrapuram						
+54635085252	village	18.99565	84.64557		Tunganaputtugu						
+45880698844	village	18.99119	84.67299		Tupakiveedhi						
+21940660916	village	18.87212	84.55582		Turaka Sasanam			Q15703273	te:తురకసాసనం		
+21949289632	village	18.70822	84.34252		Turkalakota			Q12999054	te:తురకలకోట		
+21940658848	village	18.91326	84.45235		Udayachandrapuram						
+21949288468	village	18.45867	84.22276		Udayapuram						
+21949289560	village	18.62421	84.37716		Uddana Ramakrishnapuram			Q12991779	te:ఉద్దనం రామకృష్ణపురం		
+57020523916	village	18.68235	84.38499		Uddanam Kurmanadhapuram						
+21949288352	village	18.46327	84.17635		Uddandapalem			Q12991789	te:ఉద్ధండపాలెం		
+21962842156	village	18.52149	84.07355		Udigalapadu						
+21940831440	village	18.80899	84.49756		Ugranipeta						
+21949288448	village	18.42659	84.19956		Umilada			Q15690677			
+21940829180	village	18.72941	84.35918		Undrakudiya			Q15690510	te:ఉండ్రుకుడియ		
+55255153788	village	18.44117	84.19317		Unkilivanipeta						
+46121761836	village	18.44387	84.19726		Uppadapeta						
+45880366248	village	18.86253	84.57228		Uppalam			Q15690625	te:ఉప్పలాం		
+21949288332	village	18.45361	84.15299		Upparipeta						
+45880366532	village	18.89389	84.48631		Upparipeta						
+29226823384	village	18.37758	84.11755		Urjam			Q12991893	te:ఉర్జం		
+21944384300	village	18.79240	84.21391		Uttaraselli						
+21944384308	village	18.79090	84.21681		Uttaraselli						
+21962842360	village	18.60826	84.06755		Vaba						
+21949288628	village	18.49933	84.20749		Vaddevada						
+21962690292	village	18.56365	84.05392		Vaddinavalasa						
+21949288692	village	18.54176	84.23575		Vadditandra			Q13009168	te:వద్దితాండ్ర		
+13705864060	village	18.69386	84.44161		Vajrapukotturu			Q3424052			
+45721351556	village	18.60316	84.22134		Valiasagaram						
+21949289528	village	18.63764	84.35082		Vallabharayapadu ( Vallabharaidupeta )			Q13009301	te:వల్లభరాయపాడు		
+21949288856	village	18.58900	84.18122		Vallapuram						
+21949288528	village	18.48912	84.19507		Vallevalasa						
+22022935720	village	18.48322	84.01616		Valusoda			Q16310213	te:వెలుసోడ		
+21949288324	village	18.44667	84.18095		Vanavishnupuram			Q16345297	te:వనవిష్ణుపురం		
+21962690332	village	18.57826	84.03778		Vandanavalasa						
+21949288156	village	18.45018	84.08716		Vandrada			Q13009047	te:వండ్రాడ		
+21962842564	village	18.60794	84.11638		Vandrayi			Q13009043	te:వాండ్ర		
+21962842632	village	18.63875	84.17750		Vangara						
+46673793084	village	18.34168	84.05123		Vanitha Mandalam			Q13009204	te:వనితమండలం		
+21940831356	village	18.76571	84.50988		Vankuluru						
+21949288108	village	18.53392	84.17642		Varahallammapeta						
+54635085808	village	18.97652	84.65372		Varakha						
+21944366044	village	18.77654	84.15572		Vasandhara			Q13009344	te:వసంధర		
+21940831668	village	18.84177	84.47127		Vasudevapuram						
+21962842228	village	18.51243	84.08564		Vasudevapuram						
+21954732600	village	18.28291	84.05661		Vatsavalasa			Q13009153	te:వత్సవలస		
+21954733384	village	18.38125	84.09599		Veddulavalasa						
+43422672068	village	18.67920	84.16853		Veerannapeta						
+45771917012	village	18.41233	84.11358		Veerayyapeta						
+21949288820	village	18.58639	84.26209		Vemulada			Q16313145	te:వేములడ		
+22077979972	village	18.65781	84.03390		Venkammapeta						
+21949288264	village	18.49628	84.14481		Venkannapeta						
+45178329692	village	18.68955	84.34217		Venkannapeta						
+46673795548	village	18.51983	84.02299		Venkatabada						
+21940829176	village	18.72713	84.37800		Venkatapuram			Q13009849	te:వెంకటాపురం (వజ్రపుకొత్తూరు)		
+21944384100	village	18.69853	84.21585		Venkatapuram			Q16346553	te:వెంకటపురం (మెళియాపుట్టి)		
+21944384272	village	18.71858	84.29746		Venkatapuram						
+21949288612	village	18.52903	84.20877		Venkatapuram						
+21949289292	village	18.61017	84.21264		Venkatapuram						
+21962690300	village	18.55085	84.05658		Venkatapuram			Q13009832	te:వెంకటాపురం (జలుమూరు)		
+21962842240	village	18.51714	84.11292		Venkatapuram						
+21962842552	village	18.62254	84.12834		Venkatapuram						
+21949288368	village	18.43789	84.13809		Venkataratnampeta						
+21940831616	village	18.86460	84.50224		Venkatavaradarajapuram			Q13009816			
+21949289580	village	18.64477	84.32614		Venugopalapuram			Q16311958	te:వేణుగోపాలపురం (నందిగం)		
+49590354648	village	18.75111	84.09080		Vidyanagar						
+21940658784	village	18.94478	84.48206		Vikrampuram			Q16345878			
+45721351328	village	18.58425	84.20806		Vikrampuram			Q16345873	te:విక్రంపురం (టెక్కలి)		
+6743393900	village	18.47831	84.12843		Vinjampadu						
+21940829228	village	18.73241	84.36523		Virabhadrapuram						
+21940831640	village	18.83824	84.49888		Virabhadrapuram			Q16346342	te:వీరభద్ర		
+21949288724	village	18.53243	84.31330		Vishnuchakra						
+21944384244	village	18.71381	84.33252		Vissampalle			Q13009659			
+21962842168	village	18.51853	84.10275		Visvanadhapuram			Q16346205	te:విశ్వనాధపురం (కోటబొమ్మాళి)		
+21949288816	village	18.58370	84.25867		Viswanadhapuram						
+21954733328	village	18.41161	84.08881		Vodhipadu						
+21954732780	village	18.32563	84.09125		Vomaravalli			Q25564931	te:వమరవల్లి		
+21949288096	village	18.52695	84.17420		Vudikalapadu						
+21949288360	village	18.44583	84.12928		Vudikalapadu						
+21949288232	village	18.49568	84.07151		Vusirikojula						
+21940660912	village	18.87929	84.59227		Wodapalem						
+44980016816	village	18.49853	84.19873		Yaarakannapeta						
+21949288760	village	18.54709	84.28152		Yamalapeta			Q13007387	te:యేమలపేట		
+46673792580	village	18.49611	84.25301		Yampallivanipeta						
+21954729188	village	18.39728	84.00340		Yarabadu			Q16313137	te:యారబాడు		
+21949288608	village	18.51965	84.19017		Yarnagulapeta						
+21944384200	village	18.71049	84.24895		Yarramanugudu						
+21962842188	village	18.54215	84.08276		Yarrannapeta						
+45689300076	village	18.61126	84.03875		Yeguva Burujuvada						
+45785079508	village	18.70244	84.20789		Yeguva Jadupalli						
+54066774732	village	18.85402	84.57751		Yekuvuru						
+21949288276	village	18.48915	84.15418		Yelamanchili			Q16314381	te:యెలమంచిలి		
+21940661972	village	18.96010	84.64324		Yelamanchiputtugu						
+21954732620	village	18.29368	84.00741		Yellapeta						
+21944366072	village	18.70247	84.15869		Yellayyapuram						
+21944384096	village	18.70055	84.16039		Yellayyapuram						
+21949288132	village	18.46151	84.07295		YenetiKotturu						
+21962842116	village	18.56829	84.14471		Yerakayyapeta						
+21954732604	village	18.27540	84.04484		Yerragudu						
+21940831732	village	18.83882	84.56812		Yerramukkam						
+21949288228	village	18.47297	84.10915		Yetturallapadu			Q13007298	te:యెత్తురాల్లపాడు		
+45772068080	village	18.37026	84.13661		parapathivanipeta						

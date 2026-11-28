@@ -1,0 +1,379 @@
+osm_id	kind	lat	lon	ele_m	name	name_en	alt_names	wikidata	wikipedia	prominence_m	range
+27541737180	peak	20.14301	85.09624	322	Nayagarh mountain range						
+27541736824	peak	20.12217	85.09045	320	Nayagarh mountain rage						
+1839100113	fort	20.48703	85.86612		Barabati Fort			Q3635691			
+52523670612	fort	20.48374	85.86781		Barabati Fort Gate						
+1526834517	fort	20.46476	85.07032		Narasighapur Palace						
+46841807820	fort	20.95672	85.23773		Talcher Palace						
+49123168988	cave	20.26318	85.78633		Ganesh Gumpha						
+49123031980	cave	20.26303	85.78558		Hathi Kumbha						
+49123324800	cave	20.26267	85.78608		Rani Gumpha						
+1474276381	cave	20.40929	85.18408		Rushidhar Gumpha						
+1337459025	lake	20.39864	85.17717		Amunha Pokhari						
+2470650697	lake	20.14600	85.51427		BADA POKHORI						
+2473251033	lake	20.14597	85.51952		BADAJHARA						
+2473189669	lake	20.17558	85.62631		Bada Nala						
+1846082145	lake	20.52412	85.63470		Bada Phokari						
+1335760517	lake	20.40251	85.18739		Bada Pokhari						
+1335318245	lake	20.40906	85.19282		Bajapur Saana Bandha						
+6096222557	lake	20.66607	85.33196		Balia Bandha						
+1335324041	lake	20.40181	85.19165		Brahmuni Gadia Pokhari						
+2474313597	lake	20.14744	85.50944		CHOTARA  POKHORI						
+1337458997	lake	20.40384	85.17482		Chauka Pokhari						
+2438297585	lake	20.72063	85.82133		Dam damani						
+947265597	lake	20.23815	85.83553		Devi Padahara Pond		Sahasralinga Pond				
+2476844441	lake	20.20706	85.51294		FASHING POINT						
+773445497	lake	20.86627	85.15690		Flyash						
+773445501	lake	20.87802	85.15741		Flyash						
+2473189729	lake	20.16673	85.62539		Gada Pond						
+2298723841	lake	20.41734	85.34329		Gandhi Chhaka Pokhari						
+309426145	lake	20.46850	85.86632		Ganga Mandir Pokhari						
+1337459001	lake	20.40121	85.17987		Godi Pokhari						
+2479731489	lake	20.18654	85.62750		Godi Pokhori						
+2476844465	lake	20.20842	85.50631		HOTKESWAR POND						
+1531410909	lake	20.46146	85.07790		Hanumantia Pond						
+309427841	lake	20.47528	85.85294		Haragadia Pokhari						
+1956886249	lake	20.46546	85.88022		Haripur Pokhari						
+2298723849	lake	20.41611	85.34707		High School Pokhari						
+1335319393	lake	20.40851	85.19333		Jabaka						
+6096237561	lake	20.67115	85.33591		Jaradasuni Bandha						
+4488034389	lake	20.65101	85.59273		Jaunli Pond						
+1404612233	lake	20.41037	85.17990		Jharaghadia Pokhari						
+2483113665	lake	20.23310	85.80842		Jharapokhari						
+6096245045	lake	20.66827	85.33524		Kadambadar Pond						
+1524802153	lake	20.42081	85.19737		Kaiphulia Pokhari						
+6096233029	lake	20.67373	85.32757		Kaitha Bandha						
+1157322061	lake	20.40150	85.82573		Kanjia Lake						
+6288116585	lake	20.28310	85.25589		Kendupalli Bandha						
+6288116577	lake	20.28402	85.25446		Kendupalli Pond						
+6288116581	lake	20.28414	85.25576		Kendupalli Pond 2						
+1337459009	lake	20.40054	85.17515		Kumbhara Pokhari						
+1956889197	lake	20.46980	85.85907		Laxminarayan Pond						
+5401482829	lake	20.30032	85.80573		Lily Pond						
+1337459017	lake	20.40173	85.17211		Mahadev Pokhari						
+5909354369	lake	20.82883	85.53223		Mahuli Pond						
+5315937393	lake	20.25396	85.83520		Mausima Temple Pond						
+2470650709	lake	20.14276	85.51814		NIANMUHA POND						
+3899826397	lake	20.21768	85.84319		Nakhi pokhari(pond)						
+1337459005	lake	20.40295	85.17305		Nega Pokhari						
+1337459013	lake	20.40085	85.17639		Nelia Pokhari						
+1337459021	lake	20.40093	85.17270		Nelia Pokhari						
+6096230013	lake	20.67154	85.32767		Nembuli Bandha						
+1524809257	lake	20.41410	85.19400		Nua Pokhari						
+1524808557	lake	20.40868	85.17349		Nua Tamara Pokhari						
+6096308657	lake	20.67049	85.33202		Nua bandha						
+6096310269	lake	20.66986	85.32780		Padhan Bandha						
+1335788053	lake	20.40692	85.18657		Panchayat Pokhari						
+923708469	lake	20.23924	85.83315		Papanashini Pond						
+6096307489	lake	20.67478	85.33022		Parikheta Bandha						
+1291857237	lake	20.46784	85.87383		Peyton Sahi Pokhari						
+1956885281	lake	20.46384	85.87855		Pithapur Shiva Mandir Pokhari						
+1335787121	lake	20.40456	85.18785		Pokhari						
+2471382389	lake	20.16416	85.62284		RANI POND						
+1956845481	lake	20.46656	85.87753		Rausapatna Pond						
+1335321873	lake	20.40615	85.19487		Saana Bandha						
+1956886253	lake	20.46622	85.88257		Saanta Sahi Bada Pokhari						
+2521087501	lake	20.14327	85.51833		Sar Chuaa						
+1335320501	lake	20.40789	85.19497		Saradei Pokhari						
+1524676517	lake	20.42626	85.18385		Siaria Kata						
+309428045	lake	20.47730	85.85502		Sidheswar Sahi Pond						
+6096151557	lake	20.14474	85.75330		Somnath Temple Pond						
+2298723845	lake	20.41665	85.33874		Sunamanhi Bandha						
+1524676365	lake	20.42968	85.19555		Sundi Bandha						
+1524809157	lake	20.41234	85.19575		Swargadwar Sahi Pokhari						
+3988946777	lake	20.30269	85.84243		Talapadeswari Pokhari						
+1524808185	lake	20.40671	85.16838		Tamara Pokhari						
+1335786085	lake	20.40648	85.18514		Tota Pokhari						
+2472232565	lake	20.18195	85.62726		UPAR SAHI POND						
+4127866333	lake	20.56000	85.76245		jani na						
+2178886337	lake	20.45929	85.91310		mahanndi pond						
+2473189665	lake	20.17453	85.63024		pond 1						
+2480525093	lake	20.14151	85.52829		temple pond						
+5935472013	lake	20.84586	85.53692		ଚୌଧୁରୀ କଟା						
+17304472512	viewpoint	20.85657	85.92853		Bartanda						
+12327782312	viewpoint	20.64787	85.59793		Kings Palace						
+6093725333	shelter	20.25872	85.78906		Mo Bus Stop						
+23455660980	village	20.14380	85.50940		ANTAAPALI SAHI						
+15369821700	village	20.45502	85.15000		Adheigundi						
+12266158608	village	20.86951	85.71254		Adipura						
+12266280824	village	20.80047	85.57569		Aghiragoda						
+15441314104	village	20.46588	85.11303		Alara						
+12266280744	village	20.82306	85.59131		Ambabola						
+12280161104	village	20.81537	85.54062		Analabereni						
+15441251348	village	20.48179	85.10674		Arakhabadi						
+12266158624	village	20.87507	85.68293		Arakhpal						
+15369490040	village	20.41751	85.20625		Atanda						
+23455660988	village	20.13874	85.51105		BAZAAR SAHI						
+23485252608	village	20.13726	85.52725		BIDYAPATI NAGAR						
+12266280732	village	20.91548	85.63263		Bada Suanlo						
+15441386484	village	20.49664	85.07817		Badabhuin						
+15393791344	village	20.49741	85.15904		Badabhuin 1						
+15393791484	village	20.49391	85.15641		Badabhuin 2						
+15441247116	village	20.47910	85.08621		Badhia						
+15369800232	village	20.44550	85.14050		Bagdharia						
+23553498648	village	20.22007	85.50036		Baghamari						
+15393789040	village	20.48071	85.15851		Bahali						
+15393789316	village	20.47873	85.16348		Bahali Part						
+28588829412	village	20.34819	85.37941		Baidyeswar						
+12266280764	village	20.92204	85.59324		Baisingha						
+12280161136	village	20.78740	85.59243		Baisingha						
+27116383808	village	20.11778	85.61195		Bajapur						
+15369842708	village	20.46040	85.17263		Bakoda						
+40672713224	village	20.90700	85.87268		Balibo						
+12266280784	village	20.91835	85.60470		Baligorada						
+15369044864	village	20.41051	85.21893		Balijhari						
+45594875968	village	20.27306	85.91134		Balikanthia						
+28593439820	village	20.70486	85.31317		Balimi						
+12251356872	village	20.84253	85.64729		Balipada						
+28599337216	village	20.20486	85.96313		Balipatna						
+15441151828	village	20.49158	85.01533		Balisahi						
+7564027176	village	20.96050	85.82361		Bambilo						
+12327782292	village	20.64281	85.57116		Banamaliprasad						
+15441323604	village	20.46180	85.12250		Bandhahuda						
+15369636696	village	20.39680	85.14567		Baneswarnasi						
+15624145364	village	20.37846	85.53037		Banki			Q2563333	en:Banki, Odisha		
+12266158568	village	20.87441	85.65230		Bankual						
+28593439836	village	20.74066	85.06718		Bantala						
+12285936632	village	20.71845	85.54563		Barada						
+12266280832	village	20.81008	85.58255		Barakoli						
+28599494324	village	20.41681	85.83087		Barang						
+12266280812	village	20.79323	85.58431		Baruan						
+15369547848	village	20.40974	85.20953		Baselihata						
+15393889148	village	20.43244	85.12676		Baunspada						
+12266158572	village	20.86850	85.68257		Bedhapal						
+28599337220	village	20.28060	85.90455		Benupur						
+12285748772	village	20.91108	85.52628		Bhagirathipur						
+12266280728	village	20.81752	85.61781		Bhairipur						
+45594875924	village	20.26838	85.92864		Bhingarapur						
+15441777216	village	20.56876	85.02026		Bhurukund						
+15376491252	village	20.44686	85.19788		Binchanabati						
+28588719368	village	20.17223	85.27335		Bolagad						
+10027941796	village	20.82957	85.62134		Bolua						
+11740239388	village	20.05594	85.78079		Brahman Taraboi						
+12266280776	village	20.82215	85.61163		Brundabanpur						
+46474190840	village	20.15045	85.75199		Budhapada						
+12266280736	village	20.81544	85.61717		Budhibil						
+23455661000	village	20.13575	85.50949		CHADHEIBANDHA						
+13662952936	village	20.40502	85.18088		Champatotha						
+13669348840	village	20.43447	85.15925		Champeswar						
+15369561764	village	20.42971	85.16052		Champeswar Gopal Sahi						
+28599494328	village	20.36694	85.76724		Chandaka						
+15369611924	village	20.42400	85.15308		Chasabarabati						
+12266280808	village	20.83174	85.59738		Chitakata						
+23455660968	village	20.14652	85.51201		DALEI SAHI						
+23505871920	village	20.14218	85.59896		Daleiput						
+15369880152	village	20.44578	85.21282		Dasarathipur						
+28588829408	village	20.06278	85.74829		Delanga						
+12266280760	village	20.85314	85.61234		Deulasahi						
+15440844328	village	20.42591	85.09082		Dhanipura						
+27945301608	village	20.18921	85.84400		Dhauli			Q3498218			
+12266158584	village	20.84674	85.67804		Dighi						
+15440940784	village	20.45295	85.03700		Dimira						
+982769036	village	20.98859	85.98896		Duburi						
+15376484776	village	20.42866	85.19021		Dumal Borei						
+15369792844	village	20.43707	85.13378		Durgaprasad						
+15369661368	village	20.41162	85.12466		Ekadal						
+15440843848	village	20.43891	85.09650		Fullapada						
+23553498604	village	20.11907	85.45668		Gadamantira						
+15393785220	village	20.46784	85.16364		Gamilo-Purukutia						
+15393889180	village	20.42477	85.12009		Ganagana						
+16627988952	village	20.38105	85.85649		Gandarpur						
+28584641528	village	20.76354	85.80078		Gandia						
+11818431308	village	20.20737	85.67350		Gangapada						
+982753864	village	20.40292	85.04263		Gania						
+23455660992	village	20.13937	85.51393		Ganpati Nagar						
+12285936636	village	20.72025	85.56117		Gengutia						
+15441214780	village	20.48175	85.04035		Ghantapada						
+15440903704	village	20.42740	85.08018		Ghoradia						
+12266158592	village	20.85347	85.70451		Gobindpur						
+12266280724	village	20.81913	85.61332		Godasahi						
+15369843004	village	20.45669	85.18622		Godibandha						
+15369632284	village	20.40511	85.15004		Gopalapur						
+13669319460	village	20.42723	85.16439		Gopalpur						
+12266158564	village	20.83908	85.66420		Goradia						
+6748073288	village	20.77289	85.40599		GudiacateniChak						
+23553498392	village	20.16440	85.54686		Gudum						
+6748073312	village	20.56426	85.80523		Gurudijhatia						
+15441232592	village	20.47496	85.06110		Gurujanga						
+15393892096	village	20.45029	85.10945		Harichandanpur Sasan						
+13659028284	village	20.40532	85.19352		Haripur						
+25207142996	village	20.88411	85.95368		Hatibari						
+15441329368	village	20.47470	85.13032		Hatibasini						
+9764714728	village	20.60892	85.19919		Hindol						
+28593439840	village	20.87308	85.03136		Industrial						
+19115394200	village	20.13744	85.15149		Itamati						
+12266158588	village	20.89722	85.63695		Jagannathpur						
+28599494320	village	20.49143	85.93845		Jagatpur						
+15441289544	village	20.47818	85.12175		Jagya Padia Lembo						
+15369675464	village	20.43163	85.13893		Jalakeli						
+12266158600	village	20.87756	85.64809		Jalia						
+12266280840	village	20.79744	85.56764		Jamujhara						
+12266158640	village	20.89253	85.71014		Jamunakot						
+15376491352	village	20.44190	85.22211		Janipadar						
+11818431312	village	20.03446	85.51941		Jankia			Q15727880			
+6746613892	village	20.20858	85.69294		Janla						
+11818431316	village	20.22006	85.71551		Janla						
+6398117588	village	20.41056	85.60663		Jata Mundia						
+15440870800	village	20.43577	85.08668		Jayamangal						
+15393783960	village	20.47858	85.15015		Jemadeipur						
+15441244928	village	20.47848	85.06713		Jemadeipur						
+12266158628	village	20.86521	85.69977		Jineilo						
+12251356880	village	20.86139	85.67473		Jiral						
+9083080940	village	20.93212	85.56039		Jiridamali						
+14397784272	village	20.78540	85.72388		Joranda						
+23494292032	village	20.13618	85.55354		KAIPADAR						
+15369530688	village	20.41035	85.20552		Kaanarpur						
+15440935136	village	20.44285	85.06720		Kakudia						
+15376491140	village	20.43869	85.21140		Kalamatia						
+16627988956	village	20.37329	85.86389		Kalyanpur						
+12285748812	village	20.75535	85.55616		Kamagora						
+15393886776	village	20.44555	85.12215		Kamaladeipur 1						
+15393883628	village	20.44695	85.11639		Kamaladeipur 2						
+15441154940	village	20.50008	85.01905		Kanagudi						
+15369590624	village	20.42579	85.17241		Kandhabereni						
+12266280772	village	20.88951	85.61011		Kangeilo						
+13669340796	village	20.41104	85.16690		Kanjiapada						
+40676642120	village	20.92572	85.86190		Kankhai						
+13669238272	village	20.40389	85.17441		Kanpur						
+15369604896	village	20.39710	85.17767		Kanpur Sanei Sahi						
+15440938232	village	20.43689	85.09189		Kanta Bania						
+15441323088	village	20.45672	85.11272		Kantaikoli						
+12266280828	village	20.83260	85.59410		Kantajharia						
+15369807520	village	20.44422	85.14988		Karilo						
+32527165284	village	20.85935	85.33860		Katabahal						
+15440938092	village	20.46861	85.02110		Kathakhunt						
+15440938016	village	20.46423	85.02025		Kathakhunt Nua Shahi						
+15393904636	village	20.45335	85.10112		Kendupalli						
+15393788528	village	20.48183	85.15142		Khajuria						
+15440989440	village	20.47099	85.03009		Khalisahi						
+15441157176	village	20.47831	85.02829		Khalisahi Part						
+37531794900	village	20.56365	85.77737		Khamar Nuagan						
+15376491888	village	20.45060	85.22487		Kharod						
+11740244508	village	20.06321	85.78615		Khelaur						
+23455661004	village	20.13900	85.51611		Khetra Nagar						
+12266280844	village	20.89099	85.59453		Khokasa						
+15440937864	village	20.46816	85.03408		Kokalaba						
+12285604528	village	20.88702	85.61636		Koriapal						
+32508202132	village	20.84275	85.38550		Kumusi						
+6398117600	village	20.12862	85.58765		Kuradhamal						
+15369553712	village	20.41532	85.21534		Kuranja						
+23455660984	village	20.14229	85.50787		LAXMI NAGAR						
+15393886908	village	20.43589	85.11649		Lehenga						
+15441202268	village	20.47434	85.11753		Lembo						
+15394836500	village	20.46764	85.07669		Madheipada						
+15393889112	village	20.43337	85.11980		Madhupur						
+9764714732	village	20.69482	85.18017		Mahidharpur						
+12266280804	village	20.89510	85.54170		Mahulpal						
+12266280752	village	20.92885	85.57367		Malapura						
+11818431324	village	20.07679	85.56244		Malipada						
+15376489096	village	20.42549	85.22897		Mallati						
+15440824556	village	20.43088	85.08126		Mandatotha						
+36043857588	village	20.13578	85.86255		Manga						
+6747709360	village	20.05090	85.83387		Mangalpur						
+40672663672	village	20.96012	85.86912		Mangalpur						
+13669281908	village	20.40418	85.17951		Manpur						
+12266158620	village	20.89341	85.64446		Mantiri						
+12266158636	village	20.86799	85.71469		Marthapur						
+12266158576	village	20.90091	85.68048		Mathakaragola						
+6748073320	village	20.80633	85.32293		Motanga						
+12266280740	village	20.89185	85.57925		Motta						
+28593439824	village	20.80350	85.30583		Motunga						
+40676558172	village	20.88200	85.89862		Murdanga						
+23455443316	village	20.14065	85.51849		NUAA SAHI						
+28602959272	village	20.39373	85.82543		Nandankanan						
+6748073308	village	20.69638	85.57853		Newkeseria						
+47253675716	village	20.50859	85.73974		Nidhipur						
+28603503156	village	20.79788	85.99282		Nihalprasad						
+15393897656	village	20.44213	85.10735		Nilakanthapur						
+15441225896	village	20.46990	85.06125		Nimasahi						
+11839767796	village	20.53548	85.95518		Nirgundi						
+15441188200	village	20.46668	85.06776		Nizigarh Balisahi						
+15440796424	village	20.42458	85.09880		Nua Berhampura						
+15440843844	village	20.41752	85.11388		Nua Berhampura						
+13669314384	village	20.40869	85.17620		Nua Tamara						
+15441147720	village	20.48654	85.00629		Nuagaon						
+12266280796	village	20.80753	85.57762		Nuapalli						
+12266280748	village	20.91709	85.61493		Nuapani						
+15440942316	village	20.44894	85.05390		Nuapatana						
+15393892100	village	20.44750	85.10624		Nukhapada						
+11740241680	village	20.05046	85.77823		Odataraboi						
+28602864612	village	20.23991	85.99031		Olatapur						
+15394825184	village	20.46539	85.07416		Ostanarayanipur						
+23464105512	village	20.15922	85.59869		PALLATOTAPADA						
+23464105508	village	20.16838	85.59573		PANABARAJ						
+15369629592	village	20.40125	85.14779		Padamala						
+15369666416	village	20.42863	85.13176		Paikabarabati						
+15441289580	village	20.48037	85.12276		Pana Sahi Lembo						
+15393758524	village	20.49327	85.13941		Panchagochhia						
+12266280788	village	20.78707	85.55479		Pandua						
+32527165272	village	20.81746	85.37688		Panigengutia						
+15441238344	village	20.47097	85.07483		Parbati Pur Sasana						
+15393865104	village	20.44124	85.10888		Patanda						
+32527165280	village	20.85143	85.33203		Patarapada						
+15393791504	village	20.49334	85.14819		Patrabhag						
+12266280792	village	20.89520	85.60459		Pimpala						
+23505298112	village	20.19705	85.65589		Pitapali						
+15442449308	village	20.46125	85.08086		Pitha Khai						
+15369835172	village	20.44722	85.15634		Pithakhai						
+15440930456	village	20.43203	85.09453		Puruna Berhampura						
+15369625516	village	20.40239	85.15631		Puruna Kanjiapada						
+12266280800	village	20.81098	85.58773		Radangi Sasan						
+37531792448	village	20.56362	85.76152		Radhakishorepur						
+47113128904	village	20.53930	85.73982		Radhashyampur						
+12251201884	village	20.82803	85.61792		Ragadipada						
+6746651972	village	20.25076	85.78260		Rajiv Nagar						
+15440704824	village	20.37939	85.11149		Rajkiari						
+6746613900	village	20.01874	85.52370		Rameshwar						
+12285936624	village	20.71094	85.56361		Ranapasi						
+15441250424	village	20.48566	85.10150		Ranasinghpur						
+15393788500	village	20.47297	85.14412		Rangadaba						
+12292934136	village	20.83146	85.63124		Rankia (New)						
+12292934132	village	20.83289	85.63530		Rankia (Old)						
+12251356896	village	20.84602	85.63507		Rankia Colony						
+15441288992	village	20.46829	85.10405		Rasha						
+28593439816	village	20.63045	85.31330		Rasol						
+15369565856	village	20.40659	85.22386		Ratapat						
+15369584768	village	20.41083	85.22830		Ratapat Part						
+12266280816	village	20.91520	85.54470		Rekula (New)						
+12266280836	village	20.92138	85.54193		Rekula (Old)						
+32526550852	village	20.80647	85.37426		Renthapat						
+32508435312	village	20.84724	85.36731		Ria						
+32527165276	village	20.82048	85.33899		Roda						
+13658968408	village	20.40677	85.18931		Rusipada						
+23464105324	village	20.17060	85.59006		SAI NAGAR						
+23455660976	village	20.14484	85.50823		SC/ST SAHI						
+23455660972	village	20.14582	85.51059		SCHOOL SAHI						
+23464105328	village	20.16786	85.58773		SRIKHETRA NAGAR						
+15393783928	village	20.46578	85.14273		Sagar						
+12266158604	village	20.85390	85.64886		Samantarapur						
+15440779536	village	20.42782	85.08683		Samantarapur						
+12266158632	village	20.88768	85.65639		Sana Brahmapur						
+54427205268	village	20.79889	85.08192		Saradhapur						
+28588719372	village	20.03119	85.08644		Sarankul						
+12251356900	village	20.84550	85.65923		Sardeipur						
+12266280756	village	20.89448	85.55595		Saruali						
+12266158612	village	20.87307	85.67074		Sasapashi						
+49197245592	village	20.24832	85.77187		Shreekhetra Vihar						
+50377926020	village	20.63817	85.62008		Shyama Charanpur						
+15369590588	village	20.41955	85.18445		Siaria						
+15440716112	village	20.39421	85.11592		Sidhamula						
+12280161112	village	20.76348	85.59470		Sogar						
+13669341460	village	20.42114	85.16732		Solabandha						
+15441125644	village	20.47257	85.00915		Subalaya						
+28603503152	village	20.96873	85.91437		Sukinda						
+12266280780	village	20.88479	85.62077		Suniamaru						
+15376481400	village	20.42927	85.20621		Tagilo						
+23455660960	village	20.14815	85.51211		Talla Sahii						
+28599494332	village	20.23836	85.74615		Tamando						
+13669294188	village	20.40475	85.16892		Tamara						
+12266280848	village	20.83336	85.60699		Tangara						
+6746811280	village	20.56220	85.98990		Tangi						
+6747709348	village	20.01481	85.80623		Teisipur						
+15440935328	village	20.44887	85.07472		Thengapalli						
+15369838572	village	20.45630	85.15787		Trilochanpur						
+6398117624	village	20.30438	85.52104		Tulashipur						
+28593439812	village	20.79181	85.47398		Tumusingha						
+23455660996	village	20.14341	85.51168		UPAR SAHI						
+6747709332	village	20.19334	85.86108		Uttara						
+28603099164	village	20.20401	85.85657		Uttara						
+23455660964	village	20.14753	85.51013		ବଣିଆ ସାହି	Bania Sahii					

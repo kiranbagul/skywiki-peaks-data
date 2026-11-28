@@ -1,0 +1,101 @@
+osm_id	kind	lat	lon	ele_m	name	name_en	alt_names	wikidata	wikipedia	prominence_m	range
+3864119917	fort	18.86720	72.93649	305	Dronagiri fort						
+33588243520	peak	18.53827	72.90717	275	korlai						
+28802450240	peak	18.96635	72.93697	173	Gharapuri						
+33588366224	peak	18.29946	72.96502	0	Janjira (Jarira-E-Mehrub)						
+33588401012	peak	18.70459	72.81276	0	Khanderi						
+33588424468	peak	18.70716	72.84223	0	Underi						
+26508845640	peak	18.96103	72.92877		Cannon hill						
+1709297109	fort	18.94108	72.83852		Bombay Fort Wall Remnant						
+36794918508	fort	18.64827	72.86918		Hirakot Old Fort						
+79194821	fort	18.30093	72.96403		Janjira Fort		Murud-Janjira	Q301996	en:Murud-Janjira		
+2634238773	fort	18.69948	72.85673		Khubladha Fort						
+1119870145	fort	18.54099	72.90663		Korlai Fort			Q6432353			
+1119867249	fort	18.63506	72.86459		Kulaba Fort			Q3824083			
+79194237	fort	18.32216	72.93251		Padmadurga		Kasa Fort	Q7123842	en:Padmadurg		
+36787994644	fort	18.69657	72.91930		Ramdarane Fort						
+2634253993	fort	18.54652	72.93078		Revdanda Fort			Q24909257			
+36787994648	fort	18.65282	72.95922		Sagargad Fort						
+4658524521	fort	18.31441	72.95989		Samrajgad						
+1119869033	fort	18.63775	72.86541		Sarjetkot fort						
+2634234325	fort	18.70560	72.84165		Underi Fort						
+1125020549	fort	18.70295	72.81404		खांदेरी किल्ला	Khanderi Fort		Q3827817	en:Khanderi		
+50172370108	pass	18.69138	72.92354		Karle Khind						
+8509410264	cave	18.96272	72.93170		Cave 3			Q649384	en:Elephanta Caves		
+56475239672	cave	18.96250	72.93146		Cave 4						
+8509410260	cave	18.96305	72.93190		Elephanta Caves			Q649384	en:Elephanta Caves		
+25171917532	cave	18.96352	72.93132		Elephanta Caves			Q649384	en:Elephanta Caves		
+154872817	lake	18.94502	72.79382		Banganga Tank			Q4855094	en:Banganga Tank		
+2904584873	lake	18.94915	72.83249		Juma Masjid Pond						
+5099960405	lake	18.77462	72.86917		Kal Bhairav Tale						
+5847977181	lake	18.76296	72.87314		Khambale Tale						
+4498745281	lake	18.72873	72.87072		Kihim Talav						
+5099960421	lake	18.76953	72.87396		Siddheshwar Tale						
+4133758921	lake	18.77933	72.87208		TalainLake						
+641073897	lake	18.66055	72.87201		Varsoli Lake						
+1062484121	lake	18.30069	72.96508		Water Tank						
+1062484181	lake	18.29928	72.96581		Water Tank						
+11367306644	viewpoint	18.96080	72.92889		Bombay Skyline viewpoint						
+54309669112	viewpoint	18.95652	72.80604		Echo Point						
+21521188228	viewpoint	18.96372	72.80389		Mount Blanc View Gallery						
+6176147457	shelter	18.94394	72.83454		Mahatma Phule Market						
+6176147473	shelter	18.94100	72.83494		Mumbai C.S.M.T.						
+6176147501	shelter	18.94109	72.83493		Mumbai C.S.M.T.						
+6176147573	shelter	18.94092	72.83495		Mumbai C.S.M.T.						
+43326082980	village	18.22389	72.94767		Adagaon						
+21360080512	village	18.28076	72.99237		Agardanda						
+9225805104	village	18.62806	72.89200		Akshi						
+54445808444	village	18.76823	72.87081		Awas						
+43685036584	village	18.13883	72.98420		Bharadkhol						
+29088528408	village	18.55158	72.99983		Borghar						
+982596400	village	18.56760	72.93310		Chaul						
+7893594180	village	18.72809	72.88156		Chondhi						
+54445808440	village	18.78733	72.88313		Dhokavade						
+4760672500	village	18.26643	72.96967		Dighi						
+9765325320	village	18.16899	72.99018		Diveagar			Q5283881	en:Diveagar		
+43631389572	village	18.23799	72.98491		Harvit						
+54445808436	village	18.75376	72.88909		Jhirad						
+2515730120	village	18.84829	72.94750		Karanja						
+43631392856	village	18.25027	72.96364		Karlas						
+9160382488	village	18.66942	72.90063		Karle						
+43685216584	village	18.14889	72.99684		Karle						
+9765239260	village	18.44617	72.90556		Kashid						
+13727343904	village	18.32175	72.98312		Khar Amboli						
+54445808432	village	18.72869	72.86759		Kihim						
+29055774632	village	18.43586	72.98940		Kokban						
+2493630084	village	18.91526	72.82951		Koli Nagar						
+9765229660	village	18.52576	72.91668		Korlai						
+4774026832	village	18.24087	72.97280		Kudgaon						
+9225805108	village	18.64159	72.89444		Kurul						
+2515729956	village	18.80300	72.88074		Mandawa		Mandwa				
+9765287872	village	18.37526	72.93669		Mazgaon						
+15967598984	village	18.35305	72.92233		More						
+982598304	village	18.60966	72.90267		Nagaon						
+43630302852	village	18.27318	72.94849		Nanavali						
+9765244668	village	18.38829	72.92770		Nandgaon						
+9225805112	village	18.62997	72.90816		Navedar Beli						
+54444393844	village	18.70621	72.86218		Navgaon						
+29055769908	village	18.80887	72.93279		Navkhar						
+2515629492	village	18.96365	72.96634		Nhava						
+52281663672	village	18.96383	72.98447		Nhava Khadi						
+9160382500	village	18.69483	72.96824		Pali						
+43326082976	village	18.22138	72.95289		Pastheali						
+9160382512	village	18.68784	72.98492		Pezari						
+9160382516	village	18.68531	72.99312		Poinad						
+9765304388	village	18.30361	72.97022		Rajapuri						
+982595732	village	18.55429	72.92613		Revadanda						
+54445704000	village	18.79062	72.93061		Rewas						
+9160382520	village	18.67876	72.92020		Sagav						
+54445703996	village	18.78871	72.92012		Saral						
+45150205388	village	18.36708	72.93339		Sarane Nandgaon						
+43326082984	village	18.25428	72.94484		Sarve						
+54445703992	village	18.78525	72.86596		Sasawane						
+2515629268	village	18.94248	72.95889		Sheva						
+39938802392	village	18.42631	72.95083		Supegaon						
+9160382528	village	18.67529	72.91784		Talavli						
+5460477116	village	18.69615	72.85667		Thal						
+9160382532	village	18.69483	72.95874		Tinvira						
+13727343144	village	18.32267	72.99065		Undargaon						
+9765323712	village	18.20159	72.97983		Velas						
+9160382540	village	18.66061	72.88562		Veshvi						
+45170277380	village	18.34736	72.94226		Vihour						

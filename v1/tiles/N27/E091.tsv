@@ -1,0 +1,385 @@
+osm_id	kind	lat	lon	ele_m	name	name_en	alt_names	wikidata	wikipedia	prominence_m	range
+35784874808	peak	27.97429	91.48854	6100	仁布起岗日						
+35785314868	peak	27.90960	91.59277	5800	上多白日						
+32190572560	peak	27.97587	91.24152	5352	斯比岗日						
+28948993864	peak	27.85181	91.57186	5200	章勒山	Tsang Le					
+35785814144	peak	27.85912	91.61123	5100	白林拉则						Lower Himalayan Range
+35950420508	peak	27.81167	91.58003	5000	勒荣						
+28937219860	peak	27.80654	91.64247	4900	章多 Tsangdhar	Tsangdhar					
+35781422020	peak	27.99207	91.21530	4800	松布拉						
+48407112364	peak	27.97500	91.06052	4680	则久岗	Zêjug Kang					
+26900863304	peak	27.93775	91.07407	4311	仁青崩巴	Rinchen Bumpa					
+32189997004	peak	27.85015	91.01120	4260	莎日						
+36020197684	peak	27.60844	91.58461	3860	折不拉						
+32190572468	peak	27.89710	91.11083	3600	色公拉山						
+32189997012	peak	27.85887	91.09888	2850	古如堆						
+51176379612	peak	27.97458	91.17675		俄东拉则						
+52963170520	peak	27.84112	91.68563		吉布当						Lower Himalayan Range
+52612653612	peak	27.80145	91.65008		吉普						
+37158708276	peak	27.80042	91.79263		太宗山（沙昌多果山）		塘中多果				
+25198111572	peak	27.95300	91.75392		姐巴下拉						Lower Himalayan Range
+52612547200	peak	27.81804	91.68235		底						
+30898923096	peak	27.78810	91.82889		昌多果山 - Tokpo Shiri						
+52593660260	peak	27.83981	91.57217		普波						Lower Himalayan Range
+26900862320	peak	27.87698	91.04590		杰莎拖拉						
+39009443692	peak	27.80640	91.71670		澳液						
+39009443704	peak	27.93186	91.85771		秋布日						Lower Himalayan Range
+52593595572	peak	27.80816	91.64994		绒不丢						
+52963170504	peak	27.89355	91.63973		色坰朗						
+1857295229	fort	27.82363	91.11216		Dungkar Choeje Nagtshang						
+3877980941	fort	27.66496	91.18698		Lhuentse Dzong			Q6538577			
+4465798385	fort	27.01816	91.40013		Pemagatshel New Dzong						Himalayas
+12004669056	pass	27.28342	91.30230		Kori la						
+5852373720	pass	27.75708	91.78288		Longro La		Langro La;Lungro La				
+16716943164	pass	27.33056	91.89658		Nyuksang la						
+30828767268	pass	27.87811	91.62140		夏拉山口 ཤེར་འཇུན་ལ།	Sherjun La					
+30533538048	saddle	27.76773	91.66025	5638	Dhola Pass		多拉				
+5868364540	saddle	27.91759	91.54818	4600	麦拉山口 - Me La	Mela Pass					
+26900863308	saddle	27.96634	91.06248	4571	则久岗拉	Zêjug Kang La					
+30857855288	saddle	27.71903	91.91947	4570	亭孜拉山口 - Tingzi La	Tingzi La					
+24602687652	saddle	27.72226	91.89173	4500	邦拉山口	Bum La Pass	Bom La;Bum La	Q16849017	en:Bum La Pass		
+41158458564	saddle	27.68983	91.87662	4410	Tongpen La						
+48407112360	saddle	27.99287	91.06696	4290	亭拉	Ting La					
+41158458560	saddle	27.64942	91.86009	4125	拉古拉						
+53021671584	saddle	27.77192	91.65187		Garbo La						
+30828874460	saddle	27.71775	91.63237		Molum La						
+39715645800	saddle	27.78023	91.81521		Sulu La						
+51176379616	saddle	27.94836	91.07388		乔仁拉松拉						
+5868363500	saddle	27.90095	91.59896		卓玛拉						
+35997612044	saddle	27.78375	91.63777		吉拉	Gyi La					
+5868300352	saddle	27.47151	91.89477		宁桑拉						
+39715645796	saddle	27.79618	91.76708		宗山台山口						
+52609670792	saddle	27.66788	91.83265		岗山口						
+52609670788	saddle	27.67489	91.85758		帮岗丁		米山口				
+51202434020	saddle	27.76170	91.84644		扎木林山口						
+40972167052	saddle	27.73187	91.86795		打章拉 - Kharsang La						
+52612547192	saddle	27.84413	91.65768		打马拉						Lower Himalayan Range
+39009588936	saddle	27.79590	91.72226		拉丁拉						
+36993645288	saddle	27.82193	91.69533		拉则拉山口		拉兹拉山口				
+56634909724	saddle	27.83447	91.54545		日吉拉						
+35785814048	saddle	27.85767	91.57376		朗当山口						
+52612653616	saddle	27.68172	91.88223		格西山口						
+52593595532	saddle	27.83725	91.61395		洞冬拉 Dongdong La	Dongdong La					Lower Himalayan Range
+52597654300	saddle	27.60075	91.57662		玛果拉	Mirgola					
+52593660256	saddle	27.83478	91.57749		白林拉						Lower Himalayan Range
+56622293824	saddle	27.82026	91.56652		翁东拉						Lower Himalayan Range
+39242483656	saddle	27.94827	91.08438		通东拉						
+52963170512	saddle	27.85574	91.64057		郎当拉						Lower Himalayan Range
+35785269968	saddle	27.89722	91.56486		雅鲁拉		雅如拉				
+36993645284	saddle	27.84274	91.68146		雍错拉/拥错山口						Lower Himalayan Range
+52588687972	saddle	27.68406	91.95152		龙桑拉						
+4464171677	ridge	27.07810	91.36566		Yili Ngangrey						Himalayas
+1187785969	lake	27.72186	91.82306	3700	Sangestar Tso		Shonga Tser Lake				
+901869405	lake	27.85218	91.58344		Habra Tso						Lower Himalayan Range
+1899771233	lake	27.47133	91.99821		Jangpuensum						
+2360577229	lake	27.75925	91.64949		Oma Tso						
+1203967173	lake	27.64034	91.85673		Peng Teng Tso Lake						
+4464635225	lake	27.02081	91.34652		Tashi Jamtsho Tsho						Himalayas
+3491053033	lake	27.97814	91.27866		Terda Lhatsho						
+2804453777	lake	27.99566	91.07045		亭拉错						
+1488299269	lake	27.83873	91.60969		克节朗错 Jerjang Tso	Jerjang Tso	Tser Jang Tso;Tser Jong Tso/Kejileang Lake;Namka Tso		zh:克节郎错		Lower Himalayan Range
+2804453829	lake	27.96550	91.07538		则久夏错						
+2804453837	lake	27.96394	91.05258		则久罗错						
+2862336833	lake	27.95457	91.05594		古日仁错	Murbala Tsho	Murbala Tso				
+2804388009	lake	27.99883	91.26229		古甲贡错						
+3455220085	lake	27.95031	91.08361		强白桑错						
+3455220089	lake	27.95807	91.08249		日则档错						
+2804388017	lake	27.99508	91.24165		杰错						
+2803427641	lake	27.87566	91.01319		泽丹玉姆错						
+2808503081	lake	27.94258	91.05428		碟淌吉错						
+983502813	lake	27.88579	91.61926		美热藏布						
+1488299293	lake	27.83290	91.55706		色章错				zh:色章错		
+2802438929	lake	27.98908	91.03240		错忙切错						
+2342022977	lake	27.91351	91.57834		雅鲁拉错	Yalula					
+1368391820	village	27.72048	91.71440	2700	Lumpo						
+18381363472	village	27.41661	91.86308	1797	Jyonkhar						
+56647206376	village	27.56400	91.95453		Ajidong						
+41256225396	village	27.00478	91.55834		Amshing						Himalayas
+53797115972	village	27.58032	91.89328		Aodong						
+37695142624	village	27.37053	91.18331		Baanjar						
+52743616036	village	27.53866	91.69288		Baghar						
+56548105732	village	27.12172	91.52108		Bainang woong						
+40845181408	village	27.04074	91.40994		Bainangko Village						Himalayas
+25471132904	village	27.48086	91.60305		Bakpa						
+36956516324	village	27.55697	91.51402		Baney						
+53797115960	village	27.58403	91.88344		Bangde						
+41256225404	village	27.00084	91.56787		Bargoenpa						Himalayas
+56548105728	village	27.11769	91.52310		Barkadung						
+34194486320	village	27.02848	91.41924		Bartseri Village						Himalayas
+36956611872	village	27.62618	91.50049		Bayling						
+53797115956	village	27.58891	91.87919		Beghar						
+43457015052	village	27.49911	91.73523		Benig						
+36955933712	village	27.66703	91.45052		Betsamang						
+46559649368	village	27.65746	91.47107		Betsamang						
+37664134472	village	27.09258	91.25237		Bilam						
+36956516328	village	27.59961	91.50980		Bimkhar						
+52623245920	village	27.50544	91.65759		Blaiteng		布累廷				
+36060609848	village	27.04853	91.42382		Bolypam						Himalayas
+57248261212	village	27.55986	91.86882		Bomba						
+1368391616	village	27.57980	91.88004		Bomdir						
+52623481052	village	27.56290	91.99643		Bomja						
+40828392896	village	27.03359	91.40224		Borangchilo Village						Himalayas
+35962849872	village	27.42529	91.59197		Bowong						
+41208303504	village	27.62265	91.96320		Broxer						
+56647206364	village	27.54187	91.77590		Buikung		Bukiong				
+53668857328	village	27.74472	91.69403		Bulaisen						
+52623245928	village	27.51385	91.64707		Buri						
+40845181436	village	27.04237	91.42269		Canadang Village						Himalayas
+41158354460	village	27.55793	91.92206		Chakzam		Chaksam				
+44828769924	village	27.58688	91.23824		Chalam Pok						
+19389397716	village	27.30494	91.24122		Chali						
+41258976608	village	27.04141	91.59427		Changshing Ri						Himalayas
+24920380612	village	27.27368	91.24694		Changshingpeg						
+24921400144	village	27.33953	91.54671		Chazam						
+52623241144	village	27.54027	91.65981		Chelengdung						
+36961682732	village	27.47665	91.66404		Chhema						
+46578903252	village	27.47971	91.62183		Chhemkhar						
+46658075020	village	27.03498	91.29418		Chhimoong						Himalayas
+33080579400	village	27.86636	91.11762		Chhusa						
+28996743076	village	27.57574	91.19249		Damchogang						
+41253530732	village	27.01663	91.57603		Denche						Himalayas
+41256225384	village	27.01150	91.56793		Denche Khoyar						Himalayas
+36060598848	village	27.02252	91.40401		Denchi Village						Himalayas
+42236030328	village	27.05309	91.98257		Deptsang						Himalayas
+36055308744	village	27.04061	91.40479		Dhomkhar Village						Himalayas
+36961385132	village	27.49976	91.55857		Domtshang						
+38871253036	village	27.41985	91.58187		Domtshang						
+52629410988	village	27.50650	91.66108		Dongmareng						
+37711706572	village	27.32059	91.48213		Dongshoom						
+21637322324	village	27.48252	91.69176		Doogti						
+38871253032	village	27.41684	91.58163		Doongmaen						
+37728665404	village	27.26081	91.38170		Doongsingma						
+52636965116	village	27.53605	91.67392		Dormeleng						
+33080579404	village	27.86090	91.11694		Drabling						
+44828769920	village	27.57482	91.22701		Dragong						
+46578903288	village	27.47879	91.59135		Draktsa						
+37698690000	village	27.33693	91.22082		Drengling						
+44828769960	village	27.60596	91.19678		Dromasho						
+28358380600	village	27.50693	91.65301		Dudunghar						
+24921400124	village	27.43585	91.57357		Duksum		Doksum				
+20697621260	village	27.09655	91.96350		Dungmanma						Himalayas
+46559649360	village	27.65832	91.45602		Dungzam						
+53668857344	village	27.68060	91.70518		Duola						
+52623481032	village	27.56124	91.85233		Famla						
+44828769932	village	27.59046	91.23835		Gampa Pok						
+36956611864	village	27.52007	91.49815		Gangkhar						
+37702292452	village	27.33867	91.34515		Gangmoong						
+37721724304	village	27.30462	91.41659		Gashari						
+53797115968	village	27.57927	91.88611		Geibi						
+1368392064	village	27.57980	91.68915		Gispu						
+42272333864	village	27.17345	91.25193		Goilri Zor						
+41253431584	village	27.02554	91.53890		Gomchhen Serbu Phu						Himalayas
+37711745436	village	27.34468	91.47954		Gomchhu						
+33303481568	village	27.05086	91.39051		Gomchu Village						Himalayas
+43537972692	village	27.55772	91.94762		Gomkelleng						
+46651068708	village	27.12587	91.96858		Gonong						Himalayas
+1368391936	village	27.69733	91.71425		Gorsam						
+21636800988	village	27.53604	91.87677		Gyandong						
+57248261208	village	27.55704	91.87132		Gyangkhar						
+40845181412	village	27.04193	91.41267		Gyelpodrangsa village						Himalayas
+56548105744	village	27.12082	91.52533		Haplam						
+10119338416	village	27.77671	91.71018		Hatung La						
+52623245936	village	27.51330	91.72212		Hoongla						
+37698690004	village	27.32963	91.21969		Horong						
+56548105748	village	27.11703	91.52496		Jab						Himalayas
+44828769928	village	27.58812	91.23356		Jalang						
+52623481036	village	27.57410	91.84984		Jamkhar						
+21636774372	village	27.59423	91.97424		Jangda						
+33080579380	village	27.83013	91.09833		Jasabi						
+41258979148	village	27.03564	91.58937		Jazung						Himalayas
+43457015096	village	27.48946	91.72798		Kaben						
+41253531344	village	27.02466	91.58468		Kagtongzor						Himalayas
+37664134468	village	27.08966	91.26756		Kaikhar						
+44828769964	village	27.60492	91.18652		Kamdar						
+41208245012	village	27.62763	91.95914		Kanchi Mor						
+34209729956	village	27.04178	91.39865		Kangkaring Village						Himalayas
+37711706560	village	27.35653	91.44595		Khalong						
+36961385136	village	27.45158	91.57610		Khamdang						
+21636800916	village	27.54833	91.89827		Khangkar		Gongkhar				
+17546088368	village	27.00767	91.40827		Khar Village						Himalayas
+52623185824	village	27.69185	91.74631		Kharman						
+56647206384	village	27.57689	91.97425		Kharsa						
+52743616032	village	27.53227	91.68881		Kharteng						
+43457480092	village	27.50832	91.74433		Kharung						
+46559649444	village	27.66072	91.49111		Khawlang						
+37706398756	village	27.35272	91.41229		Khebishing						
+52623185828	village	27.70035	91.72608		Khelengteng						
+40845181404	village	27.04611	91.42808		Kheri Gonpa Village						Himalayas
+21636800932	village	27.54201	91.86514		Khet						
+46578903264	village	27.48150	91.60878		Khinyel						
+34193595024	village	27.02330	91.41277		Khothakpa Village						Himalayas
+41256225388	village	27.00695	91.57004		Khoyar						Himalayas
+41256225400	village	27.00138	91.56231		Khoyar Pangthang						Himalayas
+53797115976	village	27.57320	91.89056		Khrimu		赤木				
+22511777476	village	27.26035	91.26345		Kilikhar						
+52623481048	village	27.57312	91.90284		Kitpi						
+37664076860	village	27.07380	91.28844		Kognala						
+12004830352	village	27.29163	91.25458		Konbar						
+44828769968	village	27.60514	91.18949		Kusumphe						
+37684283880	village	27.22858	91.26524		Labtsa						
+44828769944	village	27.59618	91.24017		Laidha						
+44828769976	village	27.59787	91.18752		Langabi						
+36961385128	village	27.50348	91.54334		Lengkhar						
+1368391640	village	27.57431	91.92875		Lhou		拉乌				
+17546087112	village	27.02346	91.40591		Lower Gypsum						Himalayas
+56548105740	village	27.12151	91.52291		Luu Ree						
+41256225392	village	27.00792	91.56616		Luzor						Himalayas
+34209446816	village	27.04307	91.39030		Maan Village						Himalayas
+46578903268	village	27.48566	91.60243		Maeldung						
+37664076848	village	27.08331	91.24031		Maentsang						
+46568698500	village	27.48815	91.64028		Manam						
+41159640020	village	27.59172	91.85959		Mandreling		Mandrelling				
+1368394300	village	27.54345	91.72771		Mangnam						
+52743616024	village	27.53823	91.64967		Marmey						
+39142933616	village	27.01715	91.25650		Mathangri						Himalayas
+36961682736	village	27.47166	91.66844		Melongkhar						
+56647206372	village	27.56282	91.96707		Mirba						
+52789210052	village	27.54681	91.90761		Momai						
+37664076856	village	27.06742	91.25698		Moodoongkharzor						
+37664076840	village	27.08613	91.23056		Moogtangkhar						
+56548105756	village	27.11285	91.52780		Moshi Thung						Himalayas
+21636774980	village	27.54593	91.92535		Mukto			Q110517159			
+52623241140	village	27.58006	91.66276		Muktur		穆苛夏错				
+44828769952	village	27.62103	91.20139		Murmur						
+46578903272	village	27.49007	91.60097		Murshindama						
+37711706556	village	27.32987	91.47236		Na-Rang						
+33080579408	village	27.88385	91.14148		Nagling		Naling				
+41218272240	village	27.75111	91.13793		Naling						
+52623481056	village	27.55063	91.97682		Namazing						
+17546073016	village	27.03817	91.40140		Nangkor Village						Himalayas
+36944101056	village	27.78348	91.07342		Ney						
+28919885996	village	27.59970	91.16764		Neybee Village						
+36955933916	village	27.64379	91.46405		Ngalimang						
+37664134476	village	27.11707	91.26376		Ngamphoog						
+44828797340	village	27.62187	91.24533		Ngangla						
+37706469400	village	27.31689	91.32521		Ngatshang						
+33080579384	village	27.82741	91.07150		Nya Lhakhang						
+37706469396	village	27.30347	91.35047		Nyingala						
+44828797332	village	27.63176	91.24223		Nyingdhulin						
+41253431588	village	27.02528	91.54464		Otoka						Himalayas
+46578903276	village	27.48742	91.59804		Pajab						
+52623241148	village	27.53461	91.65955		Pamdung						
+37711706552	village	27.31804	91.47024		Pangkhang						
+36955933716	village	27.73662	91.42416		Pangkhar						
+37664076844	village	27.09109	91.24035		Pangthang						
+37711706568	village	27.32327	91.47220		Pangthang						
+40845181524	village	27.03306	91.43586		Pangthangdaza Village						Himalayas
+44828769956	village	27.60663	91.20210		Phagidun						
+46559829108	village	27.67555	91.51909		Phanbu						
+52623245932	village	27.51255	91.69496		Phomang						
+6548124256	village	27.40701	91.76042		Phongmey						
+22374814300	village	27.26036	91.23623		Phosorong						
+44828769936	village	27.59114	91.22895		Phrangcha						
+41259198224	village	27.06895	91.57621		Phugapangthang						Himalayas
+41259198232	village	27.06876	91.56504		Phugshing						Himalayas
+36961682744	village	27.43982	91.59942		Phugyang						
+37750989172	village	27.26617	91.20708		Pirbi						
+36956611868	village	27.48628	91.52098		Rabti						
+18381368864	village	27.36294	91.72488		Radi						
+52623245924	village	27.51470	91.65497		Ramyang						
+42272333856	village	27.19946	91.21454		Rapeythang						
+46651018692	village	27.13265	91.98735		Rashuthang						Himalayas
+40930324752	village	27.00256	91.39755		Regi						Himalayas
+37684460952	village	27.15545	91.21169		Resa						
+10125395608	village	27.61411	91.98723		Rho		拉乌错				
+18524605568	village	27.96379	91.35984		Roelmateng						
+36961682724	village	27.44975	91.65162		Rolam						
+37684460960	village	27.28065	91.12354		Saling						
+56463033552	village	27.34609	91.19753		Samtengang						
+52991956960	village	27.53201	91.67399		Sanghar						
+37664134480	village	27.12227	91.24824		Sangkama						
+18381363476	village	27.39892	91.79761		Sayphu						
+53797115980	village	27.57765	91.79882		Sazhe		沙折错				
+52743616044	village	27.52119	91.69191		Sazo						
+3619522504	village	27.36246	91.03167		Sengor		Seng-Gor	Q7450598			
+1368391356	village	27.56819	91.86404		Senu						
+37721724312	village	27.32518	91.43682		Serkhan						
+36961385140	village	27.48220	91.56087		Serpang						
+46651068488	village	27.12641	91.97050		Serzhong						Himalayas
+37721724308	village	27.31324	91.41876		Shadang						
+36961385144	village	27.47353	91.55973		Shalli						
+37722096312	village	27.31486	91.45020		Shaphangma						
+46559829100	village	27.66836	91.50340		Shawdung						
+46578903256	village	27.48443	91.62212		Shengdang						
+37702292456	village	27.35952	91.37569		Shiling						
+46953442064	village	27.35792	91.37468		Shilling						
+52623185832	village	27.74166	91.73185		Shoktsen						
+40845181396	village	27.05045	91.43625		Shomarthung Village						Himalayas
+44788366276	village	27.77354	91.16130		Showa						
+39018537812	village	27.03620	91.39855		Shumar Primary School						Himalayas
+34209729864	village	27.04566	91.39785		Shumar Village Farm Road						Himalayas
+41159640016	village	27.58914	91.85980		Shyo						
+52631392284	village	27.57445	91.94648		Shyro						
+52623481040	village	27.60568	91.86921		Singsore Ani Gompa		勺羌夏乌错				
+52623193584	village	27.64665	91.72303		Sirdi						
+52629575280	village	27.73178	91.71364		Socktsen						
+45591886048	village	27.60447	91.64788		Surbin		旭本				
+37698690012	village	27.39808	91.21014		Tagkhambi						
+12004956108	village	27.29494	91.26754		Takchu						
+39913903452	village	27.72021	91.79878		Taktsang		打章				
+46559829104	village	27.67348	91.50748		Tangligo						
+44828769972	village	27.59443	91.19348		Tangmachhu						
+36955933720	village	27.75696	91.42407		Taphel						
+33080579388	village	27.83108	91.06652		Tergang						
+40999766520	village	27.08269	91.46770		Terphu Village						Himalayas
+46559829096	village	27.66085	91.50398		Teru						
+46568693772	village	27.49244	91.64490		Thangdung						
+56548105736	village	27.11946	91.52348		Thangkha						
+22511689024	village	27.28242	91.28332		Themnangbi						
+52631235304	village	27.67423	91.70392		Thiksi		替喜，荷立迈，荷拉顶				
+57248261204	village	27.56036	91.82623		Thongleng		同林错，童林错，通林错				
+37698689996	village	27.37349	91.22753		Thoomling						
+37684460956	village	27.29057	91.15477		Thridangbi						
+47093034484	village	27.54441	91.77379		Thrillam						
+41218272236	village	27.75003	91.13966		Thrima						
+37711706564	village	27.33911	91.45664		Thrinangphu						
+56548105752	village	27.11828	91.52402		Thungkha Zor						
+41259198348	village	27.05781	91.55778		Thungkhar						Himalayas
+30828874464	village	27.75206	91.42494		Tobrang-Makang						
+44828769948	village	27.60153	91.25251		Togling						
+46578903284	village	27.48089	91.59359		Tokshing						
+44828797336	village	27.62494	91.24276		Toktogang						
+37698690008	village	27.33708	91.22987		Tomazhong						
+37664076852	village	27.06489	91.23774		Tselam						
+52623481044	village	27.59308	91.89670		Tseretse		夏布错，夏日错				
+56647206368	village	27.57238	91.93523		Tsewkhar						
+36955933912	village	27.62213	91.48458		Tshaling						
+46651018688	village	27.13300	91.99504		Tshothang						Himalayas
+17546088364	village	27.02430	91.40849		Upper Gypsum						Himalayas
+1368391528	village	27.58108	91.87110		Urgeling						
+52743616020	village	27.54412	91.65733		User						
+33080579376	village	27.82039	91.07602		Uygenphu						
+37721724300	village	27.29161	91.45218		Waichur						
+33080579412	village	27.87782	91.11898		Wamdrang						
+19735788176	village	27.13699	91.57125		Wamrong						
+44828769940	village	27.60129	91.23330		Wangzhing						
+39689630848	village	27.86695	91.13050		Wawei		Wawey				
+19411942032	village	27.22651	91.24582		Woob		Drepoong				
+56647206380	village	27.56737	91.97619		Xiongbaze						
+37664076864	village	27.07703	91.27988		Ya-Ragla						
+53797115984	village	27.54954	91.69935		Yabab						
+24920380584	village	27.28773	91.37176		Yadi						
+36961682740	village	27.45027	91.61430		Yalang						
+37706398752	village	27.32402	91.39717		Yangban						
+37728665412	village	27.27627	91.33855		Yangrapoongshing						
+46559649364	village	27.65356	91.45444		Yateng Yulapeng						
+41259198228	village	27.06357	91.57416		Yemkhar						Himalayas
+36961682728	village	27.47083	91.65677		Yerphel						
+37728665408	village	27.24973	91.36885		Yetong						
+28996743080	village	27.55272	91.18892		Yomey						
+33761322240	village	27.30738	91.16319		Yongkola						
+18989042428	village	27.26239	91.51444		Yongphulla						
+35839926100	village	27.62981	91.22244		Youngma						
+37721724296	village	27.30057	91.43646		Zangkhar						
+46559649372	village	27.65355	91.46767		Zangphu Goenpa						
+44828797344	village	27.61420	91.25025		Zham						
+10119337244	village	27.75911	91.69870		Zirkhim		Sirkhim				
+37684283884	village	27.21389	91.28473		Zunglen						
+18381362552	village	27.39337	91.60623		བར་མཚམས་	Bartsham		Q4865801	en:Bartsham Gewog		
+53370017092	village	27.73046	91.71228		乃林芒						
+33080579392	village	27.86983	91.09865		仁青崩巴寺	Rinchen Bumpa					
+22321451296	village	27.81810	91.75063		勒村	Le	勒;Lei;Lai	Q14292396			
+36710115304	village	27.97095	91.01692		德玛龙村	Demalong	德玛隆，德马隆，德马龙	Q114839174			
+51176379608	village	27.98921	91.01225		曲杰龙村	Qujielong	曲杰龙				
+52788032128	village	27.84232	91.12227		松卡尔						
+39689630852	village	27.87884	91.12424		达嘎切	Dagaqie					

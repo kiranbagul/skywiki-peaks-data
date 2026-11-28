@@ -1,0 +1,93 @@
+osm_id	kind	lat	lon	ele_m	name	name_en	alt_names	wikidata	wikipedia	prominence_m	range
+38421564656	peak	21.64824	86.35893	1178	Meghasani hill						
+44698097932	peak	21.51835	86.57992	193	Sinduramundi Hill						
+38431141184	peak	21.53762	86.43277	152	Samibrukhya Hill						
+56975347604	peak	21.92657	86.57291		Final destination						
+38419849508	peak	21.51339	86.57704		Luipa Hill station						
+38419842280	peak	21.50351	86.55041		Mayura Huda						
+38421558700	peak	21.48577	86.54280		Tangaria Hill						
+4350537369	fort	21.80626	86.71697		Haripurgarh			Q111937978	en:Haripur Gada		
+38419849408	fort	21.51198	86.52747		Kaptipada Palace				en:Kaptipada Estate		
+56975366404	hill	21.92535	86.57461		Break camp						
+56975337204	hill	21.93195	86.57292		Start						
+44582167896	waterfall	21.70543	86.44490		Debakunda		Devkund				
+39437919128	waterfall	21.93806	86.40392		Joranda Falls			Q6276257	en:Joranda Falls		
+2403293777	lake	21.80858	86.59306		Arikula Dam						
+5556951737	lake	21.55819	86.65422		Balunga Gadia Village Pond						
+5558471413	lake	21.54810	86.66163		Bana Pokhri						
+5563448317	lake	21.55945	86.65313		Bhandagaon school pond						
+1980640781	lake	21.49160	86.94041		Brindaban Pond						
+5053993309	lake	21.70548	86.44530		Debakunda		Devkund	Q5267602	en:Debakunda		
+1768726157	lake	21.49684	86.93997		Mirza Pokhari						
+5206049293	lake	21.35375	86.70373		PANDA POKHARI						
+1343897657	lake	21.50735	86.90588		Rameshwar Temple Pond						
+4425934765	lake	21.92932	86.77438		Rani Bandha						
+38419842232	lake	21.51352	86.56036		Rani Bandha						
+2421956353	lake	21.43680	86.59723		Riccia water reservoir						
+5571602861	lake	21.44052	86.58590		Riccia water reservoir						
+22971185280	lake	21.44540	86.46371		Sunei Dam						
+5561907989	lake	21.55952	86.64523		Talagadi pond						
+5565256141	lake	21.57259	86.66410		pond2						
+5566546481	lake	21.55494	86.64445		pond3						
+5566546425	lake	21.53473	86.65201		pond4						
+5566546421	lake	21.53472	86.65312		pond5						
+5208839881	lake	21.37670	86.71951		santaragadia						
+5561978477	lake	21.54679	86.63375		village pond						
+52759217656	viewpoint	21.42692	86.73380		Ghuru Ghura Waterfall						
+52759217664	viewpoint	21.41855	86.72337		Panchalingeswar Hill View						
+28603675156	village	21.20812	86.38258		Agarpada						
+51683224572	village	21.53313	86.66895		Analapal						
+9685851468	village	21.21435	86.12319		Anandpur						
+51490974668	village	21.59226	86.66953		Ankurpur						
+51779237272	village	21.91852	86.29651		Aski						
+18791743556	village	21.34099	86.76525		Bahanaga						
+28604480968	village	21.64937	86.91280		Baisinga						
+51779237256	village	21.87106	86.38654		Balarampur						
+51452352012	village	21.55612	86.65652		Balunga Gadia						
+28603675160	village	21.11781	86.32173		Bant						
+8275072076	village	21.94943	86.35454		Barehipani						
+28604564408	village	21.72765	86.74041		Barsahi						
+51490974676	village	21.59478	86.66834		Bawriora						
+28603783692	village	21.53402	86.65388		Berhampur						
+51525375168	village	21.54650	86.66117		Bhaudia						
+51683224576	village	21.52946	86.66580		Chandinipur						
+51525375176	village	21.53632	86.65401		Dharampur						
+51485521588	village	21.57316	86.63240		Dimagadia						
+28585033864	village	21.21468	86.11146		Ghasipura						
+51779237260	village	21.86562	86.24901		Gurguria						
+51779237276	village	21.94414	86.32802		Haldia						
+6747664944	village	21.20718	86.64213		Jamujhadi						
+3619947076	village	21.96922	86.08369		Joshipur						
+9723578104	village	21.51520	86.52888		Kaptipada						
+28603688284	village	21.28196	86.46382		Khaira						
+6747860804	village	21.45554	86.87937		Khannagar						
+6747860760	village	21.38727	86.82315		Khantapada						
+28604564404	village	21.71342	86.62570		Khunta						
+45355975740	village	21.27132	86.41775		Kupari						
+28603839872	village	21.42211	86.16523		Mahuldiha						
+51779237248	village	21.87273	86.43380		Makabari						
+6747664852	village	21.20666	86.61475		Markona						
+28604480984	village	21.85238	86.98571		Muruda						
+51779237252	village	21.89260	86.38631		Naana						
+11839074576	village	21.02821	86.45621		Nalanga						
+28603675164	village	21.14535	86.26156		Nandipada						
+51683224564	village	21.53820	86.69629		Naranpur						
+9723578108	village	21.46157	86.76701		Nilagiri						
+28603733320	village	21.32684	86.50605		Oupada						
+52759217660	village	21.42786	86.72891		Panchulingeswar						
+51683112792	village	21.49941	86.70219		Phulagadia						
+51683224568	village	21.51369	86.70009		Phulagadia						
+5429228584	village	21.94041	86.57798		Pithabata						
+51455274404	village	21.56353	86.64881		Pudamanadi						
+51525375172	village	21.54603	86.63928		Punasia						
+51485521404	village	21.57961	86.57774		Raidandia						
+51525375164	village	21.53558	86.65376		Raj Berhampur						
+6747818192	village	21.13162	86.53235		Rambhila						
+28603503144	village	21.11857	86.13753		Sainkul						
+28603839876	village	21.43991	86.34303		Sharata						
+28603675152	village	21.16861	86.57704		Similia						
+982776316	village	21.28172	86.68770		Soro						
+28603688288	village	21.21954	86.33112		Soso						
+51490975036	village	21.56820	86.67711		Tentulia						
+27336238340	village	21.52531	86.14972		Thakurmunda						
+9723578112	village	21.57939	86.56433		Udala						

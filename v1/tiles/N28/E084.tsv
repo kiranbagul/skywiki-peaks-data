@@ -1,0 +1,615 @@
+osm_id	kind	lat	lon	ele_m	name	name_en	alt_names	wikidata	wikipedia	prominence_m	range
+2260639796	peak	28.54998	84.55973	8163	मनास्लु	Manaslu	Pung Gyen;Kutang	Q170070	en:Manaslu	3092	Lower Himalayan Range
+31488241708	peak	28.55461	84.56238	7992	Manaslu East Pinnacle						Lower Himalayan Range
+14353895140	peak	28.53497	84.12182	7937	अन्नपूर्णा II	Annapurna II		Q449534		2467	Lower Himalayan Range
+7126978120	peak	28.43773	84.63670	7893	Himachuli			Q1145646		1653	Lower Himalayan Range
+4315061320	peak	28.50393	84.56725	7871	Ngadi Chuli			Q1754634	en:Ngadi Chuli	1121	Lower Himalayan Range
+11865884816	peak	28.53689	84.08356	7525	अन्नपूर्णा IV	Annapurna IV		Q20757620			Lower Himalayan Range
+14345348880	peak	28.73633	84.41780	7140	Nimjung			Q6991183		1920	
+14345348988	peak	28.77233	84.42180	7126	Himlung		喜姆隆				
+14477871836	peak	28.55509	84.94372	7100	Chamar			Q5069463		2007	
+45523673596	peak	28.52888	84.52332	7069	Thulagi Chuli			Q20757646			Lower Himalayan Range
+11869543472	peak	28.73493	84.36694	7038	Gyaji Kang			Q19946258			
+45568386272	peak	28.86498	84.37524	7035	热德纳峰	Ratna Chuli		Q20191208			
+14350684608	peak	28.58392	84.54914	6994	Manaslu North						
+11740717060	peak	28.48951	84.18861	6983	Lamjung Himal			Q20190988	en:Lamjung Himal		
+14345486336	peak	28.65816	84.30089	6981	Kang Guru		Kangri Himal				
+14312871544	peak	28.89656	84.26007	6900	卢古拉康日						
+14312871444	peak	28.88899	84.12688	6759	Khumjungar			Q20190930	de:Khumjungar Himal		
+14345495220	peak	28.68751	84.32503	6704	Chombi						
+44290673452	peak	28.46145	84.68694	6693	Rani peak						Lower Himalayan Range
+7126930512	peak	28.37623	84.67681	6672	Bhauda Himal						Lower Himalayan Range
+19061842884	peak	28.87363	84.15988	6650	Chhiv Himal			Q20190813	de:Chhiv Himal		
+14476739092	peak	28.62959	84.68230	6620	Pangpoche I				en:Pangpoche	1622	
+2909794528	peak	28.73682	84.03510	6584	Chulu						Lower Himalayan Range
+52637776868	peak	28.81410	84.43050	6566	Phu Khang North						
+52637776864	peak	28.83067	84.40083	6524	Phungi						
+14312811876	peak	28.80060	84.01680	6500	Purpung Himal						
+14353890540	peak	28.72510	84.05216	6429	Chulu East						Lower Himalayan Range
+49453410528	peak	28.78365	84.39713	6421	Karma Himal						
+5471265436	peak	28.74541	84.02283	6419	Chulu West						Lower Himalayan Range
+52637776892	peak	28.83516	84.16992	6393	Amotsang						
+14357502032	peak	28.84451	84.34436	6374	Nagoru Lake Peak						
+22448770804	peak	28.81332	84.22694	6372	Pokarkang						
+14312871488	peak	28.89308	84.22616	6361	普丽古蒂塞尔						
+36805636172	peak	28.63640	84.69466	6335	桑木多雪山 साम्डो ही माल	Samdo Himal	桑木多康日				
+19052577520	peak	28.88500	84.17191	6328	Saribung Peak						
+14347250348	peak	28.62799	84.54353	6249	Larkya Peak						
+10565944544	peak	28.61386	84.75404	6235	古当康日东峰		色吾拉雪山				
+31488241712	peak	28.60694	84.58782	6211	Naike Peak						
+52763535880	peak	28.59404	84.90098	6191	堆尊康日						
+52637776876	peak	28.85556	84.20747	6188	Sahasar						
+57136365492	peak	28.63065	84.71647	6186	卡羊康日	Khayang Peak					
+44290455308	peak	28.63342	84.71342	6168	木夺岗日						
+14357502040	peak	28.84727	84.30203	6165	Nagoru Central						
+14357502028	peak	28.84151	84.30813	6145	Nagoru East						
+14357502036	peak	28.84553	84.32676	6145	Nagoru Far East						
+22448770880	peak	28.78490	84.03219	6111	Jinjang		Genjang				
+14353890548	peak	28.64865	84.18809	6091	Pisang Peak		Jong Ri	Q18388748			Lower Himalayan Range
+52637776860	peak	28.85210	84.29655	6075	Nagoru West						
+14353890544	peak	28.73083	84.08545	6038	Chulu Far East						
+14482840952	peak	28.41146	84.99432	6008	Tewa Himal						
+36805636176	peak	28.58237	84.86903	5996	查尊康日						
+22448773412	peak	28.84086	84.15363	5975	Amatsan Himal						
+44290400384	peak	28.73515	84.57162	5973	甲拉康	Gyala Peak					
+14209516696	peak	28.84439	84.05100	5935	Teri Himal						
+14477871884	peak	28.57041	84.85712	5880	拉不尊康日	Lapchung					
+14477871900	peak	28.58744	84.97142	5590	巴马康日	Pama Kangri					
+44290466584	peak	28.68077	84.67261	5543	大沙康日 Tasa Peak	Tasa Peak					
+49453410444	peak	28.76809	84.36555	5408	Himnadi Chuli						
+36805636148	peak	28.67143	84.70451	5382	查安觉	Chhaamjo					
+7130189676	peak	28.67034	84.64645	5177	Samdo Peak						
+49440808844	peak	28.78108	84.26746	4746	Gurusangbo						
+14361261060	peak	28.42731	84.32811	4331	Sundar						
+14007017564	peak	28.30848	84.14846	3050	Kurpu Danda						
+10549841676	peak	28.06243	84.52663	1418	Liglig						
+49453410364	peak	28.77897	84.30815		4806						
+49453410440	peak	28.76881	84.36759		5405						
+52637776888	peak	28.82490	84.18916		6142						
+14345349012	peak	28.78014	84.40540		Ana Peak						
+45102695212	peak	28.41786	84.18677		Kori						
+56029360576	peak	28.76245	84.33481		Rock Point						
+45102695224	peak	28.42687	84.20407		Thulek						
+45102695316	peak	28.40906	84.21299		Tiuche						
+52763535876	peak	28.61720	84.74144		古当康日西峰						
+57136365488	peak	28.63400	84.70685		哈央拉塘嘎						
+57136365496	peak	28.64047	84.72088		哈央拉日孜						
+14346954964	peak	28.74149	84.52424		哈姜常						
+57136365460	peak	28.71810	84.66695		坡拉孜						
+57136365464	peak	28.71181	84.67074		坡拉索						
+57123608728	peak	28.62954	84.98754		多吉日						
+57136365484	peak	28.71582	84.68018		子日岗贝						
+52763535864	peak	28.72514	84.64470		学罗康						
+57136365456	peak	28.72066	84.66189		察氏木						
+57136365448	peak	28.71773	84.64742		察氏木岗日						
+52763535856	peak	28.73245	84.63010		尼亚辛雪山						
+57123608732	peak	28.57571	84.86014		康扎西巴桑						
+14209517224	peak	28.89562	84.22482		康波杰						
+55923170692	peak	28.71417	84.68331		彭顶拉						
+57136365472	peak	28.69740	84.67021		拉刚孜						
+57136365452	peak	28.71913	84.66085		拉岗康						
+8477343540	peak	28.71587	84.65045		拉青山						
+52763535872	peak	28.69429	84.66592		拉青雪山						
+57136365480	peak	28.69614	84.67742		日同日孜						
+57123608724	peak	28.65280	84.98609		曲嘎孜日						Himalayas
+14352146168	peak	28.76510	84.45295		杰奥						
+8477343292	peak	28.67931	84.68757		比日那琼						
+10565943648	peak	28.62951	84.76982		洛玉常阿萨						
+8477343912	peak	28.75776	84.45774		白丽康日						
+52763535860	peak	28.72842	84.64027		石木康日						
+55923170688	peak	28.73513	84.60935		石木扎热						
+57136365444	peak	28.74437	84.53787		若布萨日						
+52763535868	peak	28.69997	84.65789		莫友尔雪山						
+52763514668	peak	28.97604	84.24112		达莫德尔康日						
+57136365476	peak	28.69141	84.67506		邦来母						
+8477343484	peak	28.68979	84.66899		邦来母日孜						
+5321410416	fort	28.00422	84.62906		Dhuni Pati						
+36804516340	pass	28.89057	84.24465	6147	卢古拉 Lugula Bhanjyang	Lugula Bhanjyang					
+14080947216	pass	28.82703	84.04651	5566	Ter La		Teri Bhanjyang				
+11865894096	pass	28.73458	84.59944	5375	格牙山口 ग्याला भञ्ज्याङ	Gyala Bhanjyang	甲拉				
+36804516336	pass	28.99156	84.24043	5328	大布惹戈扎拉						
+5329845648	pass	28.68836	84.12414	5306	Kang La						Lower Himalayan Range
+4186409820	pass	28.66392	84.52031	5106	लार्क्या ला	Larkya La	Larke Pass	Q11752878	en:Larkya La		
+36805636168	pass	28.66707	84.70283	5102	哈央拉						
+36805636140	pass	28.67165	84.69664	5098	拉穷山口 लाज्युङ्ग भञ्ज्याङ्ग	Lajyung Pass	拉琼山口;Lachong pass;Lajung pass;Lajung La				
+7126455160	pass	28.35866	84.72703	4720	Rupina-La						Lower Himalayan Range
+7129627600	pass	28.00411	84.62926	1380	Ghorka Darbar Pass						
+47753372904	pass	28.15777	84.95888		Managi Bhaniyan						
+13910547212	pass	28.48617	84.30094		Pass						Lower Himalayan Range
+13941512144	pass	28.43249	84.31977		Pass						
+21031612316	pass	28.34327	84.02850		Pass						
+24612872740	pass	28.18737	84.78846		Pass						
+45102693792	pass	28.39239	84.21041		Pass						
+45102694764	pass	28.30885	84.14727		Pass						
+46432201232	pass	28.28637	84.30323		Pass						
+49255317072	pass	28.41545	84.05738		Pass						
+49255317076	pass	28.39779	84.06041		Pass						
+49255317080	pass	28.37564	84.06574		Pass						
+49255317084	pass	28.35976	84.05161		Pass						
+49255317088	pass	28.34099	84.02423		Pass						
+49255317092	pass	28.32904	84.02108		Pass						
+49255317096	pass	28.32108	84.01107		Pass						
+49255317100	pass	28.31050	84.01608		Pass						
+49255413984	pass	28.29941	84.02377		Pass						
+49255443900	pass	28.41292	84.15820		Pass						
+49255443904	pass	28.42386	84.18929		Pass						
+49255443908	pass	28.40620	84.29704		Pass						
+49255443920	pass	28.40407	84.34569		Pass						
+49255443924	pass	28.31742	84.35375		Pass						
+49255443928	pass	28.32770	84.35483		Pass						
+49255443932	pass	28.33413	84.36127		Pass						
+49255443936	pass	28.34048	84.36419		Pass						
+49255443940	pass	28.35538	84.36150		Pass						
+49255443944	pass	28.38154	84.35041		Pass						
+49255443948	pass	28.47126	84.28011		Pass						Lower Himalayan Range
+49255443956	pass	28.43111	84.24735		Pass						
+49255443960	pass	28.41886	84.23587		Pass						
+49255443964	pass	28.36656	84.21709		Pass						
+49255443968	pass	28.34959	84.20865		Pass						
+49255443976	pass	28.33833	84.18159		Pass						
+49255443980	pass	28.29176	84.12356		Pass						
+49255443988	pass	28.38699	84.02421		Pass						
+49255664412	pass	28.26506	84.68682		Pass						
+49255664416	pass	28.33212	84.66703		Pass						Lower Himalayan Range
+49255664420	pass	28.32476	84.66439		Pass						
+49255664424	pass	28.32584	84.64509		Pass						
+49255664428	pass	28.28210	84.59430		Pass						
+49255664432	pass	28.26041	84.58127		Pass						
+49255664436	pass	28.37048	84.57825		Pass						Lower Himalayan Range
+49255664440	pass	28.34656	84.54677		Pass						
+49255664444	pass	28.32380	84.52791		Pass						
+49255664448	pass	28.30620	84.46868		Pass						
+49255664452	pass	28.29740	84.45506		Pass						
+49255664456	pass	28.29046	84.44937		Pass						
+49255664460	pass	28.28109	84.43696		Pass						
+49255664464	pass	28.28464	84.41112		Pass						
+49255664468	pass	28.27645	84.39755		Pass						
+49255664472	pass	28.27519	84.37959		Pass						
+49255664476	pass	28.41284	84.46967		Pass						Lower Himalayan Range
+49255664480	pass	28.40420	84.46231		Pass						Lower Himalayan Range
+49255664484	pass	28.38383	84.45100		Pass						
+49255664488	pass	28.36542	84.44656		Pass						
+49255664492	pass	28.35472	84.43693		Pass						
+49255664496	pass	28.34678	84.42900		Pass						
+49255664500	pass	28.33895	84.42169		Pass						
+49255664504	pass	28.39108	84.24876		Pass						
+49255664508	pass	28.37939	84.25627		Pass						
+49255664512	pass	28.35306	84.28119		Pass						
+49255664516	pass	28.33119	84.28390		Pass						
+49255664520	pass	28.31054	84.29788		Pass						
+49255664524	pass	28.31433	84.28722		Pass						
+49255664528	pass	28.33196	84.22031		Pass						
+49255664532	pass	28.31891	84.21643		Pass						
+49255664536	pass	28.31048	84.22124		Pass						
+49255737176	pass	28.14937	84.75411		Pass						
+49255737180	pass	28.12582	84.78005		Pass						
+49255737184	pass	28.13907	84.77646		Pass						
+49255737188	pass	28.14872	84.77867		Pass						
+49255737192	pass	28.15603	84.79970		Pass						
+49255737196	pass	28.16405	84.79843		Pass						
+49255737200	pass	28.17856	84.78805		Pass						
+49255745604	pass	28.25294	84.77323		Pass						
+49255745608	pass	28.30287	84.75420		Pass						Lower Himalayan Range
+49255745612	pass	28.27969	84.76093		Pass						
+49255995140	pass	28.10577	84.90307		Pass						
+49255995144	pass	28.10270	84.91626		Pass						
+49255995148	pass	28.12619	84.92887		Pass						
+49255995152	pass	28.12640	84.95652		Pass						
+31488241720	saddle	28.57312	84.54932	7100	North Col						
+19370591196	saddle	28.88986	84.17512	6042	Saribung La						
+31488241716	saddle	28.58897	84.57007	5600	Naike Col						
+55705094584	saddle	28.66387	84.52031	5160	Larkya Pass Sign (5160 meters)						
+33690032620	saddle	28.70771	84.65049	4998	拉青山口 लाजिङ्ग भञ्ज्याङ	Lajyung Bhanjyang	拉青拉 Lajing La				
+8477343264	saddle	28.67873	84.68157		大沙普						
+52763475544	saddle	28.88006	84.67013		屋拉/恶拉						Himalayas
+52763475540	saddle	28.92290	84.60994		扎赞拉/查真拉						Himalayas
+55923170696	saddle	28.61686	84.75007		色吾拉						
+3389414853	ridge	28.13864	84.57715		Chepe						
+666895013	glacier	28.38806	84.69753		Bhauda Himal Glacier						Lower Himalayan Range
+372269593	glacier	28.57418	84.50624		Changli Glacier						Lower Himalayan Range
+1411548521	glacier	28.70948	84.51085		Fukang Glacier						
+44051026	glacier	28.43925	84.71507		Himal Chuli Glacier						Himalayas
+372269601	glacier	28.48020	84.61106		Lanjam Glacier						Lower Himalayan Range
+372269581	glacier	28.56294	84.55540		Manaslu Glacier						
+361058373	glacier	28.73102	84.48882		Ponkar Glacier						
+44213254	glacier	28.53341	84.61349		Punggen Glacier						Himalayas
+372269585	glacier	28.69077	84.39103		Suti Glacier						
+44240518	glacier	28.51902	84.53129		Thulagi Glacier			Q64144860			Himalayas
+1311894365	glacier	28.61701	84.97205		巴马冰川	Pama glacier					
+21823416536	cave	28.24729	84.00426		Birendra Cave						
+45343397480	cave	28.65410	84.10878		Guru Padna Sanbhawa Cave						Lower Himalayan Range
+40617627596	cave	28.61074	84.46786		Milarepa Cave						
+37627853328	cave	28.18163	84.19143		इन्द्रगुफा						
+12491036100	spring	28.27936	84.30835		Kuwa						
+22136341228	spring	28.21307	84.09052		Kuwa						
+1620468213	spring	28.21394	84.07431		water tap						
+49430898340	waterfall	28.29130	84.37699		Bhulbhule waterfall						
+14465995592	waterfall	28.08838	84.91483		Ganga Jamuna			Q1554659	en:Ganga Jamuna		
+45660608292	waterfall	28.04445	84.09838		Ghumaure घुमौरे झरना						
+40423372492	waterfall	28.19228	84.87239		Nyauli Waterfall						
+31168274520	waterfall	28.20251	84.08714		Royal Twins Waterfall and Canyoning		syankhudi jharna				
+55483645612	waterfall	28.59786	84.44003		Small waterfall						Lower Himalayan Range
+31168274516	waterfall	28.20288	84.08745		Synakhudi Jharna						
+647638173	lake	28.67857	84.06130	4625	Kicho Tal (Ice Lake)						Lower Himalayan Range
+761483413	lake	28.21097	84.00828		Bhadrakali Machhapokhari						
+986738797	lake	28.59708	84.62609		Birendra Tal	Birendra Lake					
+1362158097	lake	28.12722	84.41640		Campus Fish Pond						
+1380663465	lake	28.07183	84.37344		Chundi Multiprupose Agriculture form						
+1811252905	lake	28.07168	84.37337		Chundi Multipurpose Farm						
+649654401	lake	28.60320	84.17320		Dhikur Pokhari						Lower Himalayan Range
+974053905	lake	28.48611	84.48944		Dona Lake						Lower Himalayan Range
+2083870445	lake	28.45433	84.25285		Dudh Pokhari Lake						
+1313250209	lake	28.02336	84.72519		Fish Farming						
+1313250229	lake	28.02324	84.72510		Fish Farming						
+1313250253	lake	28.02331	84.72484		Fish Farming						
+1313250653	lake	28.02323	84.72489		Fish Farming						
+5708246145	lake	28.49751	84.25339		Kajin Sara			Q67913916	en:Kajin Sara Lake		Lower Himalayan Range
+1664388197	lake	28.50575	84.79831		Kal Tal						
+1769734869	lake	28.22043	84.01325		Kamal pokhari						
+1193768953	lake	28.44601	84.11549		Kapuche Glacier Lake						
+5174867117	lake	28.12883	84.03348		Kyaure Padhero						
+1411548501	lake	28.66729	84.47348		Ponkar lake						
+1811252925	lake	28.07350	84.36862		Pure Drinking water pond						
+5149377453	lake	28.64520	84.06556		Small lake						Lower Himalayan Range
+4867553773	lake	28.40811	84.21800		Tiuche Lake						
+1368147497	lake	28.06123	84.48270		Well						
+1411548497	lake	28.65405	84.45913		namlyo lake						
+1368176725	lake	28.06228	84.47965		water reservoir						
+1818591889	lake	28.22107	84.01205		कमलपोखरी ताल	Kamal Pokhari Lake					
+1213885081	lake	28.19386	84.05265		खास्टे ताल	Khaste Lake					
+1225385785	lake	28.19105	84.04371		गुँदे ताल	Gude Lake					
+409210177	lake	28.18070	84.07180		दिपाङ ताल	Dipang Lake					
+1225379741	lake	28.19219	84.05027		निउरेनी ताल	Niureni lake					
+408513041	lake	28.16676	84.11216		बेगनास ताल	Begnas Tal		Q3451677			
+500803513	lake	28.17732	84.08177		मैदी ताल	Maidi Lake					
+1370509869	lake	28.14728	84.10543		रुपा ताल	Rupa Lake	Rupakot Tal				
+18936503284	viewpoint	28.27652	84.00891		Armala Kot						
+1941251153	viewpoint	28.16659	84.11684		Begnas Rupa View Tower						
+27336305668	viewpoint	28.35711	84.10502		Chili Khyolmai Tower						
+43383316060	viewpoint	28.18008	84.07192		Dipang Lake						
+12494084556	viewpoint	28.22876	84.38292		Gauthali Dadha						
+37627342984	viewpoint	28.15762	84.14516		Hatti Maita View Point						
+28084271700	viewpoint	28.57358	84.69477		Hill-top viewpoint towards Manaslu						
+32166842084	viewpoint	28.12578	84.04766		HudiKot						
+22136341212	viewpoint	28.20989	84.08071		Kalika View Poiint Rest						
+37627342976	viewpoint	28.11068	84.15283		Kalika View Point						
+55483645608	viewpoint	28.66980	84.57789		Kern (4967 m)						
+55483644808	viewpoint	28.67291	84.57767		Kern (end of grass, start of stones, 5042 m)						
+12494778468	viewpoint	28.21195	84.37851		Kokaale Dada						
+40617753864	viewpoint	28.66415	84.57986		Larke Pass Viewpoint						
+27647739540	viewpoint	28.66396	84.52031		Larkya Pass Sign (5160 meters)						
+37627342988	viewpoint	28.15885	84.18203		Maajhakot View Tower						
+51207136004	viewpoint	28.37995	84.39668		Mipra						
+51207136404	viewpoint	28.37821	84.39626		Mipra						
+40617748388	viewpoint	28.65603	84.59870		Mt. Manaslu View						
+1690312801	viewpoint	28.23955	84.01055		Pokhara Dharahara						
+37627342992	viewpoint	28.15793	84.21262		Sahid Park						
+57054961604	viewpoint	28.55004	84.89285		Serang Gompa						
+37627342996	viewpoint	28.10429	84.21484		Shahid Smarak Park						
+51207136804	viewpoint	28.35931	84.39025		Sildhunga						
+53146798804	viewpoint	28.64236	84.12594		Stone						Lower Himalayan Range
+37627342968	viewpoint	28.18758	84.16564		Syaklunkot View Tower						
+37627342980	viewpoint	28.15738	84.15424		Thaple Danda View Point						
+37627342972	viewpoint	28.18661	84.16653		View Point Picnic Spot						
+55483642808	viewpoint	28.52185	84.84007		Viewpoint						
+12495174324	viewpoint	28.30905	84.26464		Village View Area						
+20606759296	viewpoint	28.43373	84.39337		Waterfall view						Lower Himalayan Range
+53116933604	viewpoint	28.43365	84.39356		Waterfall view						Lower Himalayan Range
+32257031940	viewpoint	28.08616	84.12612		खर्ववारी गाउँ	Kharbari Village - Sunrise View Point					
+50511469208	viewpoint	28.25595	84.00000		भलम view point	Bhalam View Point					
+974068457	shelter	28.65937	84.58404	4475	Pace Hotel						
+12494973172	shelter	28.19972	84.40029		Bus Waiting						
+45102695348	shelter	28.33803	84.18148		Choro Dharmashala						
+4186380172	shelter	28.54482	84.38086		Hotel Tilche						Lower Himalayan Range
+57091037204	shelter	28.18500	84.97543		House - good condition - maybe locked						
+22070768252	shelter	28.14272	84.07246		Khudi Dahar Pratikshalaya						
+53130349604	shelter	28.52621	84.31001		Laliguras hotel & restaurant						Lower Himalayan Range
+52700588004	shelter	28.59205	84.41859		New Himalayan cottage						Lower Himalayan Range
+12491036108	shelter	28.30546	84.27506		Pati/Pauwaa						
+12491036112	shelter	28.30555	84.27506		Pati/Pauwaa						
+22433653252	shelter	28.18666	84.00383		Pratikshalaya						
+22433653264	shelter	28.18211	84.00354		Pratikshalaya						
+12487704676	shelter	28.22840	84.37999		Pratikshyalaya						
+42295292000	shelter	28.19083	84.00062		Pratikshyalaya						
+57080280404	shelter	28.22580	84.89116		Roof - half walls						
+54578080752	shelter	28.69711	84.05041		Seasonal Open roof Shelter made of Stone						Lower Himalayan Range
+40617758572	shelter	28.65731	84.61018		Small Hut						
+45102695328	shelter	28.35138	84.20249		Tapren Dharmashala						
+2321974045	shelter	28.14063	84.02350		Temple Taharo						
+4315061696	village	28.58467	84.64404	3530	सामागाउ‌‍‍‍	Samagaon	Sāma	Q3415196			
+1180209716	village	28.61636	84.15303	3300	Upper Pisang						Lower Himalayan Range
+1180209748	village	28.61543	84.14748	3250	Lower Pisang	Lower pisang					Lower Himalayan Range
+7129897992	village	28.57405	84.70199	3170	Lho						
+3417329060	village	28.60235	84.17942	3060	Dhikur Pokhari						Lower Himalayan Range
+7126903196	village	28.56131	84.73827	2940	Lhi		Lidanda				
+1180209752	village	28.57282	84.19035	2850	Bhratang						Lower Himalayan Range
+1180209760	village	28.55666	84.22646	2720	Thaleku						Lower Himalayan Range
+1180209768	village	28.55073	84.24235	2670	Chame			Q2299059	en:Chame Rural Municipality		Lower Himalayan Range
+1180178564	village	28.54828	84.28841	2560	Thanchok						Lower Himalayan Range
+1180178588	village	28.53306	84.32502	2300	Danagyu						Lower Himalayan Range
+7126751696	village	28.44353	84.89369	2300	Nyak						Lower Himalayan Range
+4315065004	village	28.54519	84.38119	2260	Tilche						Lower Himalayan Range
+1180178612	village	28.53349	84.33958	2160	Bagarchhāp		Bagarchap	Q4841450			Lower Himalayan Range
+13546321376	village	28.20291	84.74451	1905	Barpak			Q4863075	en:Barpak		
+3433055668	village	28.52720	84.35413	1900	Thoche		Thonje	Q7795973			Lower Himalayan Range
+1180178620	village	28.51900	84.35838	1860	Dharapani						Lower Himalayan Range
+1180178720	village	28.50627	84.35904	1850	Karte						Lower Himalayan Range
+52990562804	village	28.46235	84.88331	1750	Pewa						
+1180090388	village	28.46862	84.37373	1700	Tal						Lower Himalayan Range
+3433055648	village	28.44615	84.37839	1680	Sattale						Lower Himalayan Range
+1174588024	village	28.34307	84.40630	1310	Bahundanda			Q3417380	en:Bahundanda		
+1180090456	village	28.41303	84.40649	1300	Jagat			Q6122206	en:Jagat		
+1180081292	village	28.38727	84.40205	1160	Syange						
+6471960508	village	28.06925	84.54374	1100	Amppipal			Q4748539	en:Amppipal		
+45966680156	village	28.06452	84.11174	1000	Ratmata						
+3410164404	village	28.30940	84.39966	930	Nadi Bazar						
+1174568720	village	28.29031	84.37160	840	Bhulbhule			Q3414180	en:Bhulbhule		
+1174485956	village	28.28098	84.35762	790	Khudi						
+14012819968	village	28.16700	84.70523	780	Baluwa						
+45659347556	village	28.04475	84.11729	637	Jamdi जाम्दी		जाम्दी				
+7129780312	village	28.04368	84.62883	480	Naya Sagu						
+19641999376	village	28.06118	84.51836		Aanppipal						
+19579051836	village	28.06805	84.81932		Aaru Chanuate			Q3421680	en:Aaru Chanuate		
+22326705444	village	28.15976	84.10667		Adhikari Tol	Pachabhaiya					
+7927849380	village	28.21872	84.04172		Arba						
+9645529732	village	28.09735	84.83561		Arkhet Bazar		Arukhet				
+19578798612	village	28.08288	84.82074		Aruarbang						
+19579033596	village	28.09673	84.82002		Aruarbang						
+19605500076	village	28.10556	84.79104		Aruarbang						
+14033401220	village	28.06150	84.77594		Arupokhari						
+19657948412	village	28.02008	84.69812		Asrang						
+12494008008	village	28.23728	84.33133		Baglungpani						
+19657847372	village	28.02979	84.72624		Baguwa			Q3415597	en:Baguwa		
+12494380180	village	28.23135	84.38782		Bajakhet						
+51530642036	village	28.25233	84.37060		Belauti Besauni						
+13936366328	village	28.24235	84.15653		Bhachok			Q4900498	en:Bhachok		
+12494778472	village	28.20406	84.39493		Bhakunde						
+19380311652	village	28.55482	84.75618		Bhaniam						
+12494972528	village	28.14834	84.43986		Bhotewodar			Q4902059	en:Bhotewodar		
+1180212940	village	28.65720	84.03986		Bhraga	Braka					Lower Himalayan Range
+20626213552	village	28.30932	84.26423		Bhujung						
+13976758372	village	28.50828	84.86247		Bihi		Bi	Q3413197	en:Bihi		
+12490326036	village	28.23061	84.35044		Bimda Besi						
+12490326040	village	28.23137	84.35851		Bimda Village						
+13919640460	village	28.37106	84.12905		Bākhri Kharka						
+23359584516	village	28.43787	84.38913		Chamje						Lower Himalayan Range
+19612684176	village	28.04294	84.54043		Chapa Bhanjyang						
+6744613608	village	28.05594	84.47756		Chepe Ghat						
+19612779648	village	28.07271	84.58943		Chhoprak						
+12494972520	village	28.18033	84.38022		Chisapaani						
+23354315572	village	28.40910	84.89465		Chisopani						Lower Himalayan Range
+7927849412	village	28.22431	84.07700		Chitepani						
+19614436388	village	28.43939	84.91212		Chumchet						
+12880200136	village	28.47398	84.96269		Chumling						
+27612982004	village	28.70287	84.25830		Chyako						
+47129709796	village	28.19760	84.26351		Daduwa						
+28685740680	village	28.35629	84.10459		Dalit Basti						
+46965035976	village	28.47941	84.86726		Deng						
+47285062784	village	28.47907	84.86704		Deng						
+7927849496	village	28.22154	84.08260		Deumani						
+33273872472	village	28.16921	84.33483		Dhakalthok Village						
+1078254700	village	28.07615	84.99237		Dharna						
+13920135172	village	28.16508	84.90379		Dharot						
+19657710108	village	28.00536	84.80619		Dhawa						
+4315064368	village	28.29547	84.90585		Dobhan		Dovan				Lower Himalayan Range
+17428691864	village	28.18637	84.63539		Dtar						
+12490326044	village	28.22669	84.36628		Duethok						
+45519791256	village	28.01063	84.08957		Eklethar						
+13936490020	village	28.00665	84.65552		Finam			Q3411267	en:Phinam		
+12494973008	village	28.19719	84.40396		Gairi						
+31609103004	village	28.35621	84.10545		Gairithar						
+19612646072	village	28.04842	84.61523		Gakhu						
+46660619864	village	28.05291	84.06212		Ganapati						
+10334225848	village	28.21038	84.36630		Gaunshahar						
+12494043284	village	28.27703	84.30940		Ghalegau	Ghale Gaon					
+10132277520	village	28.25089	84.30853		Ghaleshing						
+13398126256	village	28.29055	84.30328		Ghanpokhara Village		Ghanpokhara				
+4315064916	village	28.53123	84.82572		Ghap						
+24115989916	village	28.52950	84.83275		Ghap						
+41254230624	village	28.07302	84.05999		Gharee						
+23354402948	village	28.38587	84.89176		Ghatte Khola						Lower Himalayan Range
+4186389964	village	28.38186	84.40292		Ghermu						
+3432045420	village	28.53809	84.33599		Ghimlung						Lower Himalayan Range
+4315064068	village	28.56839	84.40323		Gho						Lower Himalayan Range
+19614026108	village	28.20765	84.71659		Ghyachok			Q5557758			
+3417328300	village	28.64180	84.13727		Ghyaru			Q590514	en:Ghyaru		Lower Himalayan Range
+28043119800	village	28.22480	84.18787		Gorje						
+19380360060	village	28.57346	84.40867		Gowa						Lower Himalayan Range
+24134781336	village	28.57256	84.40800		Gowa						Lower Himalayan Range
+14267520296	village	28.19990	84.82366		Gumda						
+19656105820	village	28.19404	84.82243		Gumda						
+42220716368	village	28.51643	84.86649		Gyayoul		Gyayul				
+19647795728	village	28.08446	84.52021		Harmhi						
+40617758576	village	28.66181	84.48676		High Camp						
+45102695220	village	28.42413	84.11390		Hugu Goth						
+1180212920	village	28.63822	84.09048		Humde						Lower Himalayan Range
+13995231420	village	28.18182	84.59307		Ilam Pokhari						
+4315063992	village	28.35141	84.89586		Jagat						Lower Himalayan Range
+13941131164	village	28.34674	84.89779		Jagat Bagar						Lower Himalayan Range
+19613624476	village	28.11280	84.65454		Jaubari						
+13920960644	village	28.11993	84.71145		Jiwādanda						
+13999105516	village	28.23375	84.06400		Kalika Tham						
+16251335488	village	28.21406	84.07447		Kalikasthan						
+12490326060	village	28.24598	84.31537		Kapur Gaun						
+47129709800	village	28.19693	84.22909		Karapu						
+13919640480	village	28.20297	84.19595		Karelung						
+19648941504	village	28.18744	84.89516		Kashigaun						
+7487705828	village	28.15954	84.22143		Kharputar	Karputar					
+23327595152	village	28.33679	84.07844		Khilang						
+19346999084	village	28.25440	84.88314		Khorlabesi						Lower Himalayan Range
+1180178848	village	28.49931	84.36125		Khorte						Lower Himalayan Range
+1070718216	village	28.03119	84.96671		Kintang Phedi						
+7927849552	village	28.20554	84.11622		Kiwarigaun						
+53685233424	village	28.47359	84.97103		Konzer (2280 m)						
+50902798464	village	28.55223	84.25928		Koto						Lower Himalayan Range
+13920956724	village	28.13028	84.34339		Kunchha			Q3419371	en:Kunchha		
+5337400116	village	28.54306	84.29586		Kurung						Lower Himalayan Range
+27612982000	village	28.71710	84.26209		Kyang						
+13920093112	village	28.21190	84.86018		Labsibot						
+5192566212	village	28.33415	84.40359		Lampata						
+13546647008	village	28.21915	84.80140		Laprak						
+19656085704	village	28.21630	84.80226		Laprak						
+19656143644	village	28.19547	84.85785		Lapu						
+9645529736	village	28.17743	84.87967		Lapu Besi						
+49565411952	village	28.65896	84.58428		Larke Phedi - Dharmasala						
+3432045452	village	28.54337	84.30207		Lata Marang						Lower Himalayan Range
+47129709792	village	28.16641	84.24660		Laxmi Bazar						
+7923806004	village	28.19484	84.15844		Lipeany						
+19372206396	village	28.44213	84.91851		Lokpha						
+55627762360	village	28.53552	84.82341		Lower Chhak						
+14159784476	village	28.02449	84.51637		Luitel Bhaniyan						
+4315063108	village	28.22931	84.87377		Machhakhola						
+5466763244	village	28.21241	84.09177		Madothan						
+10015354012	village	28.23710	84.37237		Manange Chautara						
+13913677072	village	28.19487	84.72738		Mandre						
+5329794796	village	28.65543	84.23730		Meta						Lower Himalayan Range
+13936508644	village	28.26958	84.18729		Mijuredada			Q6845490	en:Mijuredanda		
+13936508720	village	28.12996	84.47633		Mohoriyakot			Q3422103	en:Mohoriyakot		
+19586189092	village	28.13460	84.65954		Muchhok						
+13920953452	village	28.10312	84.55065		Munge						
+1180212928	village	28.64922	84.05347		Mungii						Lower Himalayan Range
+5329845532	village	28.68108	84.19863		Naar		Nar	Q679263	en:Nar, Nepal		Lower Himalayan Range
+12491036104	village	28.28499	84.30390		Naayun (Nayan)						
+18377811968	village	28.51203	84.36072		Nache						Lower Himalayan Range
+10132302212	village	28.25192	84.30694		Namgyu						
+46965045244	village	28.54506	84.76788		Namrung						
+12494778504	village	28.19021	84.39077		Naruwal Magar Village						
+3432045436	village	28.53682	84.33651		Nasku						Lower Himalayan Range
+45292409392	village	28.42789	84.39335		Naskuche						Lower Himalayan Range
+10132315660	village	28.24995	84.29724		Nayagaun						
+20694111660	village	28.31465	84.40189		Ngadi Khola						
+6969983304	village	28.30236	84.39374		Ngadi Lamjung						
+53226024108	village	28.64902	84.10125		Ngawal						Lower Himalayan Range
+45102695216	village	28.42223	84.14629		Nuta						
+19380311628	village	28.44158	84.90016		Nyak Phedi						
+11098899892	village	28.52895	84.34744		Odar						Lower Himalayan Range
+19228447760	village	28.20082	84.15636		Ojha Gaun						
+19641464868	village	28.02506	84.51720		Palungtar						
+19666119604	village	28.06268	84.75119		Panchkhuwa Deurali						
+19605837004	village	28.07085	84.71438		Pandrung						
+23031179896	village	28.08947	84.54311		Parajuli Gaun						
+19330563168	village	28.34942	84.09595		Parche						
+21316956028	village	28.27344	84.22458		Pasgaun			Q3418655	en:Pasagaun		
+12494972892	village	28.11275	84.43095		Paudi Bazar						
+24076374468	village	28.46267	84.88244		Pewa						
+4186407852	village	28.39332	84.89662		Philim						Lower Himalayan Range
+27612981996	village	28.77298	84.27275		Phugaon		Phu				
+10132307132	village	28.23907	84.30026		Pondri						
+37456838728	village	28.52120	84.83384		Prok						
+12490326072	village	28.24386	84.34736		Puma						
+45292398032	village	28.42517	84.39437		Puran Jagat						Lower Himalayan Range
+39221201140	village	28.28993	84.00018		Rahul Danda						
+21060806084	village	28.13242	84.49251		Rainaskot						
+7927849560	village	28.20242	84.14517		Ramche						
+6969983312	village	28.21773	84.38375		Ranikuwa						
+24342261152	village	28.10600	84.41674		Riepe Village	Riepe					
+24076650892	village	28.46776	84.97286		Ripchet						
+23354402944	village	28.38849	84.89099		Saglet						Lower Himalayan Range
+13936441476	village	28.24884	84.13126		Saimarang	Warchowk		Q3423119	en:Saimarang		
+13546940020	village	28.36010	84.88839		Salleri						Lower Himalayan Range
+12579791088	village	28.12137	84.24557		Samibhanjyang			Q3419051	en:Samibhanjyang		
+47362163504	village	28.22343	84.38259		Sarki Gaun						
+16984349560	village	28.13121	84.09575		Satmuhane						
+7927849596	village	28.21140	84.10441		SaureBhanjyang						
+19597026228	village	28.17134	84.72036		Saurpani						
+19613127880	village	28.12696	84.71881		Saurpani						
+12494380108	village	28.22557	84.37875		Sera Faat						
+19380360012	village	28.57419	84.67260		Shyala						
+7487705824	village	28.17717	84.26871		Shyauli Bazaar			Q2280488			
+45966709128	village	28.05095	84.09220		Sikhre						
+19271837108	village	28.35796	84.10499		Sikles						
+14002342176	village	28.32762	84.37502		Sikrung						
+19613996172	village	28.17709	84.66861		Simjung						
+13546647012	village	28.22415	84.83802		Singhla						
+13920030660	village	28.38093	84.88910		Sirdibas						Lower Himalayan Range
+19605417684	village	28.10061	84.66129		Srinathkot						
+19613435660	village	28.09623	84.63991		Srinathkot						
+12494972576	village	28.12807	84.41113		Sundar Bazar		Bartār				
+19380360040	village	28.59224	84.41904		Surki Khola						Lower Himalayan Range
+19597730860	village	28.11059	84.72625		Swanra						
+45519791252	village	28.01665	84.09194		Syauli Bajar						
+19605005304	village	28.09665	84.67949		Ta.ma.la. Bot						
+3432045428	village	28.54006	84.33760		Tachai						Lower Himalayan Range
+19606627748	village	28.06462	84.66232		Takukot			Q7299796	en:Takukot		
+13912891136	village	28.39683	84.41168		Tallo Chipla						
+13912891140	village	28.39832	84.41219		Tallo Chipla						
+13920947108	village	28.04176	84.35134		Tanahun						
+56735378752	village	28.67138	84.01364		Tangki						Lower Himalayan Range
+17952302516	village	28.33022	84.10961		Tanting						
+19657917244	village	28.03097	84.70364		Taple						
+4315063744	village	28.27569	84.89851		Tatopani						Lower Himalayan Range
+13918397500	village	28.20636	84.73320		Thailidada						
+43988499192	village	28.28729	84.07159		Thak						
+19647909448	village	28.10515	84.55144		Thalajung						
+31609050892	village	28.35856	84.10597		Thaprang Thar						
+20654142408	village	28.25804	84.10189		Thumakodada	Yangjakot		Q3425517			
+19656192128	village	28.10008	84.83664		Thumi						
+20654201188	village	28.21240	84.14741		Thumsikot						
+1180178576	village	28.52711	84.30492		Timang						Lower Himalayan Range
+10132316428	village	28.24929	84.29155		Toljung						
+3390617836	village	28.03431	84.46227		Turture						
+13921626816	village	28.37078	84.39499		Tāgring						
+13920056468	village	28.47586	84.97401		Tānju						
+6969983308	village	28.17679	84.43117		Udipur			Q3424883	en:Udipur		
+13912988472	village	28.41166	84.41525		Uppalo Chipla						
+13912988476	village	28.41371	84.41528		Uppalo Chipla						
+19614597856	village	28.53544	84.82676		Upper Chhak						
+14267540072	village	28.20539	84.84964		Yamgaun						
+14112388872	village	28.01872	84.55139		kharpani						
+31610127376	village	28.35665	84.10369		kuithar						
+14112409124	village	28.01951	84.54062		pauroti bhandar						
+6969983332	village	28.13600	84.43305		siudibar						
+1070767980	village	28.04623	84.81238		Ārughāt Bāzār						
+20653357032	village	28.26987	84.03662		अतिघर	Aatighar					
+13980172012	village	28.07823	84.85051		अमिथी	Amithi					
+20653357036	village	28.27660	84.01166		अर्मलाकोट	Armalakot					
+13980172016	village	28.05269	84.88514		ओदार गाउँ	Odar gau					
+14466391420	village	28.04908	84.91243		कात्तिके	Kattike					
+13983537688	village	28.11976	84.98183		किचेट	Kichet					
+15457033784	village	28.09643	84.96979		कोङलाङ	Konglang					
+1078243284	village	28.02282	84.90335		कोरथोक	Korthok					
+19613980916	village	28.19639	84.64655		खरिबोट	Kharibot					
+13906657288	village	28.17945	84.99464		खाडिङ	Khading					
+52942147728	village	28.06323	84.92115		गङ्गाजमुना	Gangajamuna					
+15457033792	village	28.10177	84.99930		चामताङ	Chamtang					
+1076412892	village	28.01661	84.91659		छापथोक	Chhapthok					
+14466391444	village	28.04793	84.90436		टाल्लो कालेरी	Tallo Kalleri					
+18126461540	village	28.21947	84.03771		ठाटीमुनी	Thatimuni					
+7927849688	village	28.21261	84.08492		ठुलोकोट	Thulokot					
+14466377200	village	28.08193	84.90698		ठूला गाउँ	Thula Gau					
+1078243276	village	28.02495	84.88987		डेगव	Degav					
+15457020716	village	28.08636	84.96815		तवाल	Tawal					
+13918627680	village	28.10851	84.99466		ताजिम्राङ	Tajimarang					
+14466391452	village	28.06472	84.91974		तिङ्खण्डे	Tinkhande					
+33273872476	village	28.17201	84.33391		तुर्लुंगकोट गाउँ						
+52942147724	village	28.00859	84.82355		त्रिपुरासुन्दरी	Tripura Sundari					
+13979639748	village	28.06880	84.90582		दाङसिङ	Dangsing					
+14466391416	village	28.07203	84.90621		देउराली	Deurali					
+15457020720	village	28.08664	84.96146		धुसेनी	Dhuseni					
+8064312004	village	28.21025	84.05829		नरेशपुर	Nareshpur					
+45850079676	village	28.03440	84.09806		नौबिसे						
+15457020732	village	28.08602	84.98739		पुरुङ	Purung					
+1070715120	village	28.02047	84.92778		बगुवा बेसी	Baguwabesi					
+15457020728	village	28.07550	84.97919		बर्रे	Barre					
+13963382608	village	28.10103	84.86321		बसेरी	Baseri		Q4866726	en:Baseri		
+14466391408	village	28.04693	84.91392		बस्नेत टोल	Basnet Tol					
+1076412880	village	28.04401	84.83600		बिर्ता	Birta					
+1078243280	village	28.03015	84.89672		बेलुङ	Belung					
+19613829884	village	28.15540	84.64816		भचेच्क बजार	Bhachchek					
+14466377180	village	28.08553	84.89821		भरकेली	Bharkeli					
+13979639752	village	28.08583	84.89726		मझुवा	Majhuwa					
+1174480732	village	28.66611	84.02312		मनाङ	Manang	Manangbhot	Q735686	en:Manang		Lower Himalayan Range
+14466391424	village	28.03899	84.90504		महा भिर	Maha Bhir					
+13979639756	village	28.08887	84.87706		म्याङ्साइरे	Mangsire					
+14466391432	village	28.05298	84.89814		म्याथ्लो कालेरी	Mathlo Kalleri					
+14645403532	village	28.08967	84.95024		लडाप	Ladap					
+19263230736	village	28.18579	84.64243		लामिडाँडा	Lamidanda					
+4315062864	village	28.65788	84.62454		लोक बजार	Larke Bazar	Lārkya				
+1076412884	village	28.04282	84.82235		शिङ्गाटार	Shingatar					
+22394576516	village	28.21889	84.03827		शिद्धार्थ टोल	Siddartha Tol					
+19613033028	village	28.16207	84.70366		शिमजुनग						
+13920966144	village	28.09451	84.23117		शिशाघाट						
+1076412888	village	28.02549	84.86474		सल्यानकोट	Salyankot	Kaste	Q3414660	en:Salyankot		
+7336996568	village	28.65087	84.63414		साम्दो	Samdo	Samdo RI				
+14466391436	village	28.06575	84.91528		सार्की टोल	Sarki Tol					
+15457020724	village	28.08246	84.98021		सोक्थली	Sokthali					

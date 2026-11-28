@@ -1,0 +1,1457 @@
+osm_id	kind	lat	lon	ele_m	name	name_en	alt_names	wikidata	wikipedia	prominence_m	range
+18774504336	peak	25.45861	78.56018		Jar Pahad						
+35572075920	fort	25.57314	78.81141		Chirgaon Fort						
+18844896744	fort	25.46255	78.65139		Digara Fort						
+3220886249	fort	25.48250	78.90005		Garh Kundar fort						
+16635665964	fort	25.45732	78.57548		Jhansi Fort			Q12429726	en:Jhansi Fort		
+5457297165	fort	25.45924	78.57727		Jhansi Fort Grounds						
+2623608381	fort	25.46080	78.14406		Karera Fort						
+50535721812	fort	25.45820	78.57567		Panch Mahal						
+2008510401	fort	25.84612	78.90401		Samthar Fort						
+2326224893	fort	25.03944	78.43646		Talbehat Fort						
+4711741573	fort	25.35397	78.64829		Teen Dasi Mahal						
+2624188441	fort	25.67071	78.45103		Veer Singh Palace						
+1906589569	lake	25.68711	78.43745		Ashnai Lake						
+2018667041	lake	25.58912	78.46400		Balancing Reservoir						
+2016499293	lake	25.45923	78.13786		Foota Tal Lake						
+1906602909	lake	25.66428	78.47440		Karan Sagar						
+3845512917	lake	25.56939	78.81048		Talabpura Pond						
+53557025608	viewpoint	25.34809	78.65591		Jamuni Sangam						
+22010170084	viewpoint	25.34742	78.63970		Water Viewpoint						
+38178885428	village	25.47671	78.33855		Abas						
+48040899528	village	25.02196	78.67556		Acharra Kahs						
+38161560016	village	25.01035	78.23581		Achhroni						
+38181022824	village	25.77433	78.04520		Adampur						
+38174592672	village	25.17855	78.07880		Agara						
+38182952204	village	25.60618	78.43795		Agora						
+38161643192	village	25.06854	78.06247		Ahar Banpur						
+38186999856	village	25.90409	78.64975		Ahroni						
+38186999964	village	25.90959	78.73923		Ahrora						
+38188686820	village	25.91806	78.42882		Ajaigarh						
+38183786788	village	25.78820	78.69155		Ajitpura						
+38188687040	village	25.91806	78.20165		Akbai (Antri)						
+38188686852	village	25.97039	78.32351		Akbai Badi						
+38161643016	village	25.07605	78.08379		Akhara						
+47913718424	village	25.78428	78.54311		Akola						
+47898358528	village	25.98059	78.68396		Alampur						
+38178885424	village	25.48636	78.34318		Algi						
+38189261720	village	25.98422	78.89759		Amaha						
+38174592708	village	25.16579	78.03718		Amarpur Dewara						
+38161560056	village	25.07546	78.27885		Amarpur Lalan						
+38187313900	village	25.88725	78.58655		Amawali						
+18457450744	village	25.55173	78.49539		Ambabai						
+38178855248	village	25.49840	78.31550		Ambari						
+38187313916	village	25.92623	78.59533		Anandpur						
+38178855068	village	25.54513	78.08655		Andar						
+38189261736	village	25.95542	78.87632		Andhiyan No2						
+38182952296	village	25.67824	78.21873		Andora						
+38187313732	village	25.93620	78.48560		Andora						
+38178043232	village	25.22133	78.07473		Ankkheda						
+38187313964	village	25.96927	78.68784		Ansuli						
+38317794664	village	25.09012	78.86217		AntPura						
+38317794040	village	25.05344	78.85594		Aparwal						
+38188686980	village	25.90704	78.31724		Arru						
+38188686928	village	25.89017	78.40011		Arusi						
+38317793168	village	25.38762	78.85009		Asati Khas						
+38183129796	village	25.64520	78.60304		Aser						
+38178185252	village	25.29488	78.00752		Aspur						
+38317791644	village	25.24317	78.86483		Astari						
+38183823604	village	25.61479	78.70643		Astot						
+38179953532	village	25.55713	78.26808		Ata						
+48023199632	village	25.24699	78.70764		Atarra						
+48025738172	village	25.16511	78.68882		Ba,roli						
+38188686796	village	25.94732	78.46489		Babu Pur						
+38178885456	village	25.43343	78.35825		Bachhauni						
+38317790876	village	25.18665	78.79837		Bachhaura						
+47915856168	village	25.63189	78.79982		Bachhondna						
+38178043192	village	25.18848	78.17088		Bachron						
+38187029280	village	25.90205	78.86776		Bad Kachhari						
+38189261732	village	25.97660	78.85870		Badagaon No2						
+38183129908	village	25.75410	78.61143		Badanpur						
+38178042984	village	25.31676	78.26167		Badarkha						
+38178885468	village	25.44785	78.32709		Badarkha						
+38178043168	village	25.24522	78.15921		Badarwas						
+38186999848	village	25.91698	78.61486		Badehari						
+34674328756	village	25.20046	78.49328		Badena						
+38178043228	village	25.23538	78.08687		Badera						
+38182951672	village	25.79371	78.40852		Badera						
+38188686812	village	25.92416	78.39084		Badera Bazrug						
+38183786792	village	25.76851	78.69612		Badera Haveli						
+38199917856	village	25.96514	78.12217		Badera Jhil						
+38188686816	village	25.92587	78.39284		Badera Khurd						
+38187029340	village	25.83319	78.80691		Badera Sopan						
+38180606000	village	25.74675	78.23101		Badgor						
+38199917800	village	25.97878	78.17365		Badki Saray						
+38161643196	village	25.08288	78.05717		Badli						
+38182952228	village	25.68543	78.37453		Badonikhurd						
+38182778052	village	25.80248	78.35280		Badonkalan						
+38178855188	village	25.38746	78.14032		Badora						
+48013869880	village	25.33706	78.59637		Bagan						
+38187029292	village	25.87614	78.86531		Bagdehi						
+38180511696	village	25.50337	78.15706		Bagedhari Abbal						
+38178885436	village	25.50646	78.37003		Bagedhari Sani						
+38186999832	village	25.93439	78.65123		Baghanpura						
+38317791968	village	25.46188	78.78116		Baghat						
+38161643176	village	25.03500	78.06087		Baghauli						
+34668359044	village	25.16228	78.47571		Baghaura						
+38174592668	village	25.15505	78.06891		Baghawara Medeka						
+38183786764	village	25.78772	78.75352		Bagpura						
+38189261672	village	25.99188	78.91458		Bagpura						
+47932145620	village	25.42323	78.24475		Bagroda						
+38186999884	village	25.82547	78.66990		Bagurdan (Proj)						
+38186999880	village	25.82253	78.66983		Bagurdan (Siddha)						
+38181022780	village	25.82748	78.15125		Bagwai						
+38182951888	village	25.70456	78.54049		Bahadurpur						
+47914341760	village	25.84214	78.86181		Bahadurpur						
+48040871624	village	25.02835	78.73562		Bahadurpur Khas						
+38180716560	village	25.63309	78.10348		Bahagawan						
+38187313764	village	25.85675	78.56576		Bahera						
+38317791012	village	25.31108	78.87884		Bahera						
+34668359072	village	25.18749	78.43730		Baijpur						
+38187313696	village	25.97892	78.55877		Baina						
+48023889176	village	25.18256	78.61035		Baisali						
+38178885512	village	25.37567	78.28450		Baisora Kalan						
+38187000000	village	25.97456	78.74873		Baisora Kalan						
+38178042988	village	25.35453	78.31465		Baisua						
+47899628024	village	25.87786	78.49800		Bajera						
+38183823460	village	25.69634	78.78158		Bajija Para						
+38182952196	village	25.62382	78.44777		Bajni						
+48040871736	village	25.08876	78.64891		Bajranggarh						
+47898413892	village	25.93192	78.89413		Bamanpura						
+38161642988	village	25.03113	78.22575		Bamaur Achhroni						
+38178855208	village	25.37995	78.21884		Bamhari						
+38317791452	village	25.03879	78.81030		Bamhori Khas						
+38179953552	village	25.52253	78.22267		Bamhroli						
+38174513572	village	25.21814	78.20697		Bamna						
+38180605924	village	25.73941	78.00503		Bamor						
+38182951744	village	25.76602	78.37756		Bamrol						
+38180605964	village	25.73999	78.14060		Bamroul						
+38174592492	village	25.15264	78.23186		Banda Kalan						
+38187313788	village	25.87373	78.52204		Bandapara						
+48040871696	village	25.03934	78.74240		Bandha						
+48013869488	village	25.33795	78.54686		Banga Khas						
+38178855088	village	25.49576	78.10118		Bangwan						
+47911267048	village	25.79561	78.04150		Bania Tor						
+38180606040	village	25.71291	78.10764		Baniyani						
+38317791208	village	25.20877	78.87486		Banjaripura Bhata						
+38182778060	village	25.78625	78.44481		Banoli						
+38174592660	village	25.13324	78.08222		Banota						
+38178855064	village	25.55137	78.08078		Bansgarh						
+34668359268	village	25.49178	78.40706		Banwas						
+38174592688	village	25.17288	78.02548		Banyani						
+38317793640	village	25.47143	78.79807		Baparoli						
+38187313688	village	25.99672	78.57426		Barabuzurg						
+982937580	village	25.47690	78.70970		Baragaon						
+38188686932	village	25.90585	78.40659		Baragawan						
+38183786796	village	25.76708	78.70127		Barana						
+38188687144	village	25.81498	78.23813		Baraua						
+38181022788	village	25.82693	78.12385		Baraya						
+38183786760	village	25.79811	78.79849		Barcholi						
+48040871616	village	25.03691	78.71528		Barera						
+48047349164	village	25.01632	78.73923		Barethi Khas						
+38182951748	village	25.73985	78.37237		Bargaon						
+38187313704	village	25.94022	78.56718		Barguwan						
+48029636012	village	25.13001	78.73196		Barho Buzurg						
+38317792184	village	25.21863	78.85922		Barhokhurd						
+38317794652	village	25.12588	78.87570		Bari						
+38187313708	village	25.93852	78.54557		Bariya						
+38186999952	village	25.89386	78.73189		Barka						
+38180459256	village	25.46864	78.24117		Barkua						
+48040871740	village	25.08631	78.67575		Baro Ka Khirk						
+38180606048	village	25.69901	78.08355		Baroda						
+38178855260	village	25.52821	78.31879		Barodi						
+38188687016	village	25.89299	78.27053		Barol						
+49577412812	village	25.13243	78.48951		Baroma Belar						
+34668359048	village	25.15055	78.45693		Barora						
+38188686968	village	25.86569	78.30675		Barotha						
+38182951684	village	25.76842	78.45629		Baroy						
+38182952260	village	25.59784	78.18056		Barsodi						
+47886168324	village	25.99225	78.83452		Barthara						
+38179953592	village	25.59908	78.09882		Baruwa						
+38317794476	village	25.30305	78.82109		Barwaha						
+34668359120	village	25.14991	78.40904		Basai						
+38187313956	village	25.95839	78.68378		Basith						
+48047349376	village	25.01187	78.71213		Basnera						
+34676760988	village	25.43542	78.68929		Basoda						
+38180605968	village	25.79042	78.14670		Basondi						
+19826090348	village	25.71302	78.68960		Baswaha						
+34676760928	village	25.34077	78.74077		Baswan						
+38199917820	village	25.92293	78.17539		Baupura Kalan						
+47898176196	village	25.92241	78.18884		Baupura Khurd						
+38183786808	village	25.68935	78.72511		Bedhari						
+30123951952	village	25.45998	78.77013		Beejour						
+48023889468	village	25.19560	78.69202		Beer Sagar Khas						
+38182778064	village	25.80244	78.43149		Behruka						
+38188686948	village	25.87734	78.41672		Belgadha						
+47888076516	village	25.98004	78.81618		Belma						
+38183823592	village	25.65247	78.73461		Benda						
+38181022772	village	25.84161	78.17908		Benheri						
+48025738208	village	25.18059	78.64788		Ber						
+38183786800	village	25.76737	78.73067		Berachh						
+38179953568	village	25.56927	78.16489		Berkheda						
+38188687172	village	25.83599	78.28977		Berkheda						
+38199917828	village	25.89328	78.12562		Berkheda						
+38199350408	village	25.99927	78.04425		Berni						
+47889280832	village	25.99508	78.05861		Berni						
+38188686868	village	25.95696	78.24725		Beru						
+38317794756	village	25.16383	78.90048		Bhadarra Udaypura						
+38199350436	village	25.93497	78.08387		Bhadeshwar						
+38183823628	village	25.62020	78.59909		Bhadevara						
+38187313784	village	25.88268	78.53273		Bhadol						
+38187313844	village	25.84072	78.42161		Bhadona						
+38186999992	village	25.96850	78.73343		Bhadraua						
+38182951764	village	25.71614	78.34720		Bhadumra						
+38182952176	village	25.57709	78.44262		Bhagour						
+38317794812	village	25.15885	78.94971		Bhagwant Singh Ka Khirak						
+48014420940	village	25.32866	78.72142		Bhagwantpur						
+38174592588	village	25.19069	78.12150		Bhagwari						
+48027938780	village	25.14880	78.61869		Bhailasi						
+38182952280	village	25.69460	78.18085		Bhainsa						
+47899186056	village	25.89067	78.84864		Bhaintpura						
+38186999864	village	25.89025	78.63900		Bhalka						
+38317792404	village	25.28553	78.96054		Bhamora Khas						
+38181022764	village	25.85233	78.16757		Bhangarh						
+38178043204	village	25.20230	78.13316		Bharatpur						
+38183823468	village	25.68905	78.78279		Bharroli						
+38187313808	village	25.85772	78.49560		Bharroli						
+38188686724	village	25.97429	78.40059		Bharroli						
+38187313840	village	25.85679	78.41475		Bharsula						
+38179953480	village	25.63837	78.24510		Bhasada Kalan						
+38182952200	village	25.60983	78.44420		Bhattaghat						
+38178471272	village	25.29090	78.06576		Bhauran						
+38182951884	village	25.68659	78.50888		Bhawanipura						
+38178471268	village	25.28855	78.06198		Bhayawan						
+48014420696	village	25.31974	78.69219		Bhelsa						
+38199917816	village	25.93721	78.17296		Bhengana						
+38188687156	village	25.81111	78.28289		Bhensnari						
+49577251200	village	25.16141	78.54348		Bhesanwara Khurd						
+38174592484	village	25.18422	78.24553		Bhitargawan						
+38186999944	village	25.87973	78.70254		Bhitari						
+38182951752	village	25.74351	78.35050		Bhiti						
+18566574396	village	25.33771	78.93613		Bhitora						
+38183129968	village	25.71668	78.56023		Bhitora						
+34676760980	village	25.40638	78.67447		Bhojpura						
+38161643184	village	25.05559	78.06177		Bhondari						
+38178043020	village	25.32154	78.09761		Bhonti						
+48025738244	village	25.16501	78.71299		Bhopalpura						
+38199917864	village	25.97442	78.13234		Bhori						
+38186999984	village	25.97319	78.71726		Bhowabuzurg						
+38188868924	village	25.99610	78.73251		Bhowakhurd						
+38183129872	village	25.76538	78.63535		Bhoy						
+38174592704	village	25.16469	78.02297		Bhurbra						
+38182951896	village	25.67310	78.51037		Bidaniya						
+38186999988	village	25.97213	78.72268		Bidora						
+34676750284	village	25.41083	78.77927		Bihanpura						
+49577251196	village	25.14122	78.54924		Biharipur						
+38188687152	village	25.78979	78.26843		Bijak Pur						
+38182952172	village	25.52842	78.39481		Bijayour						
+38174592508	village	25.13323	78.27513		Bijaypur						
+38178043212	village	25.22877	78.11186		Bijaypur						
+38317795304	village	25.04229	78.97209		Bijrotha						
+38183129784	village	25.70332	78.59932		Bikar						
+47920349724	village	25.68968	78.29471		Bilahari Khurd						
+38187313728	village	25.93802	78.49701		Bilaspur						
+38187029288	village	25.88197	78.87488		Bilheti						
+38178885280	village	25.56366	78.30338		Biloni						
+38178042980	village	25.29996	78.25755		Bilrai						
+48021452564	village	25.31441	78.75673		Bilt						
+48023889492	village	25.21205	78.73073		Bindrapura						
+38187029276	village	25.90720	78.86185		Bindwa						
+38187313692	village	25.98389	78.56488		Binori						
+38317790956	village	25.38941	78.86627		Binwar						
+38178043036	village	25.30844	78.20603		Birauli						
+49577251180	village	25.12040	78.56938		Birdha						
+38199350448	village	25.89340	78.08670		Birgawan						
+47888696672	village	25.97705	78.35533		Birmarana						
+48029635912	village	25.12908	78.77892		Birona Khet						
+48029635904	village	25.18477	78.77695		Birora Pahad Bhata						
+38317794276	village	25.15064	78.79174		Birora Pahad Khas						
+38317790768	village	25.15988	78.79460		Birora Pahad North						
+38174592624	village	25.15904	78.14991		Birpur						
+38179953528	village	25.55458	78.25929		Birpur						
+38187029328	village	25.84702	78.78253		Bisal Pura						
+38317793240	village	25.18881	78.84251		Bitar						
+38317793644	village	25.36105	78.94272		Bmhori Sheetal						
+38187000004	village	25.96840	78.75369		Bodar						
+38188686688	village	25.99427	78.26789		Bona						
+48025738192	village	25.16439	78.64203		Bondera						
+49577251168	village	25.09543	78.58639		Bosaira						
+48029636000	village	25.09816	78.73868		Buderra						
+38182951712	village	25.74486	78.46451		Budheda						
+38178471288	village	25.24543	78.01585		Budhon Karera						
+38179953536	village	25.53737	78.27149		Budibhew						
+38183129912	village	25.74841	78.60374		Buhara						
+38178885308	village	25.64031	78.28359		Buzurg						
+48021452552	village	25.32765	78.79996		Byata Jangal						
+38317790904	village	25.42585	78.95104		Chachawali						
+38188686904	village	25.92551	78.33102		Chak Braipur						
+38198884180	village	25.98826	78.02427		Chak Hukamgarh						
+38188686900	village	25.93024	78.33119		Chak Islampur						
+38199917872	village	25.98105	78.15166		Chak Khurapur						
+38188686860	village	25.97664	78.27373		Chak Madhapura						
+38188686912	village	25.90121	78.38533		Chak Nibhera						
+38188686704	village	25.98171	78.33501		Chak Phikok Sakha						
+38199917768	village	25.98224	78.21626		Chak Puri						
+38199917860	village	25.99012	78.13828		Chak Shankarpur						
+38199350364	village	25.99122	78.11895		Chak Sitalpur						
+38317793068	village	25.14840	78.98944		Chakakhilisyawani						
+34674328800	village	25.29259	78.52229		Chakarpur						
+38161642992	village	25.06146	78.20171		Chamrauwa						
+38188687188	village	25.85079	78.38303		Chand Pur						
+38187000048	village	25.93597	78.81485		Chandani						
+48013927256	village	25.27538	78.45859		Chandawani Khas						
+47925598092	village	25.48020	78.32192		Chandawara						
+48025738256	village	25.23961	78.77867		Chandell Toriya						
+38317790816	village	25.08556	78.97649		Chandera Khas						
+38317795208	village	25.09935	78.97820		Chandera Ugad						
+38179953488	village	25.58493	78.19948		Chandora						
+48023199832	village	25.28265	78.65473		Chandrapura						
+38183786772	village	25.80310	78.76745		Chandrol						
+38178043156	village	25.26624	78.24808		Chandupahar						
+38186999980	village	25.96511	78.72301		Changpura						
+48029636240	village	25.12450	78.62587		Charariya						
+38183129896	village	25.73838	78.63091		Charbara						
+38181022748	village	25.84835	78.11811		Charkha						
+38161643064	village	25.01212	78.00335		Charkola						
+38183129856	village	25.79601	78.66925		Charrai						
+38180511680	village	25.47791	78.20583		Chauka						
+38182778028	village	25.82804	78.35769		Chauki						
+38178855216	village	25.39740	78.24818		Chausija						
+38188686952	village	25.87635	78.38526		Chetu Pada						
+38183786744	village	25.80893	78.74946		Chhachh Pura						
+38186999912	village	25.84916	78.72266		Chhan						
+38189261704	village	25.94076	78.88926		Chhan						
+38174592528	village	25.09807	78.29160		Chhapara						
+38179953508	village	25.59176	78.25499		Chhapara						
+38188686824	village	25.93379	78.42571		Chhapra						
+38178885316	village	25.65572	78.30312		Chhata						
+38178185256	village	25.28587	78.00636		Chhatapur						
+38188686728	village	25.99467	78.41338		Chhatar Pur						
+38174513568	village	25.20288	78.20051		Chhawani						
+38187313796	village	25.84849	78.52675		Chhenkuri						
+38199350424	village	25.95826	78.05612		Chhida						
+38180605996	village	25.77523	78.26071		Chhidori						
+38187313872	village	25.82653	78.52386		Chhikau						
+38188687076	village	25.89677	78.18099		Chhimak						
+38317795628	village	25.08343	78.83791		Chhipari						
+38181022760	village	25.83791	78.14741		Chhirata						
+38178043236	village	25.23610	78.05494		Chhirwaha						
+38178855036	village	25.52808	78.03621		Chhitari						
+38179953596	village	25.58687	78.08342		Chhitari						
+38178885504	village	25.36716	78.25126		Chhitipur						
+38317792940	village	25.17896	78.82131		Chikta Gulainda						
+47899628036	village	25.88840	78.49781		Chimghan						
+38180511688	village	25.46774	78.18060		Chinnod						
+38174592684	village	25.19624	78.00411		Chinnodi						
+28365529360	village	25.94716	78.10213		Chinour						
+38174592632	village	25.13147	78.16062		Chirauna						
+38179953548	village	25.51797	78.24138		Chirli						
+38182778020	village	25.74532	78.55145		Chiroli						
+38317791220	village	25.09317	78.80569		Chirpura						
+38182952164	village	25.57727	78.48302		Chirula						
+38188686692	village	25.99985	78.29583		Chiruli						
+38180716568	village	25.65033	78.13155		Chitahari						
+47901156444	village	25.89950	78.50384		Chitai						
+38188687104	village	25.87635	78.25182		Chitawani						
+38188687000	village	25.92748	78.23630		Chomo						
+38182952216	village	25.60922	78.40138		Chopra						
+38317790880	village	25.17190	78.85472		Choumo Khas						
+34668359060	village	25.17118	78.43783		Choupura						
+38317792772	village	25.33350	78.83674		Churara						
+38317795428	village	25.29654	78.87528		Churari						
+38317793892	village	25.45902	78.87873		Dabar Bhatta (Ugad)						
+38317791488	village	25.46483	78.87578		Dabar Khas						
+38178855252	village	25.50406	78.33318		Dabardehi						
+38187313892	village	25.87577	78.57433		Dabhera						
+38178885472	village	25.44810	78.30709		Dabra Dinara						
+38178855200	village	25.41030	78.19416		Dabra Karera						
+38182951732	village	25.76638	78.41221		Dabrabag						
+38180606016	village	25.72839	78.19410		Dabrasoni						
+38179953484	village	25.62806	78.27393		Dabri Panari						
+38183129800	village	25.65516	78.59995		Dabribhat						
+38189261712	village	25.95922	78.89926		Dadua						
+47911295532	village	25.77389	78.09528		Dadumar						
+47916807736	village	25.77214	78.32329		Dagra ka Kuwan						
+38182951904	village	25.62575	78.48748		Dagurai						
+38183786804	village	25.75348	78.71036		Dali Pura						
+38187000044	village	25.94171	78.80158		Dalpatpura						
+38183823584	village	25.67019	78.76721		Dalpatur						
+38317793936	village	25.06207	78.83843		Dalu Pura						
+38178885500	village	25.41580	78.28040		Damron Kalan						
+38178885496	village	25.40260	78.28364		Damron Khurd						
+38183129904	village	25.75168	78.61473		Danda						
+38178885408	village	25.59889	78.39492		Dang Karera						
+38182778044	village	25.79240	78.32405		Dangra						
+48023199636	village	25.26311	78.70329		Daretha						
+47915856608	village	25.70085	78.63973		Dariapur						
+38317793924	village	25.15936	78.97569		Dariyapura						
+48040899524	village	25.03063	78.67421		Dasara						
+38180606060	village	25.67845	78.04175		Datla						
+38199350440	village	25.91567	78.09653		Daulatpur						
+38178043044	village	25.29301	78.18416		Daviya Govind						
+38174592644	village	25.11314	78.13497		Daviya Jagan						
+38174592564	village	25.10163	78.18839		Daviya Kalan						
+38183129756	village	25.80200	78.53163		Degawangoojar						
+38179953492	village	25.57189	78.21077		Dehereta Awwal						
+47920349732	village	25.71207	78.17000		Dehreta Sani						
+34668359036	village	25.16626	78.47049		Deli						
+38187313912	village	25.90278	78.60379		Delua						
+38180605940	village	25.74803	78.07848		Deogarh						
+38183786748	village	25.80949	78.77931		Deora						
+38188687068	village	25.85926	78.17182		Deora						
+38161643036	village	25.09757	78.11215		Deori						
+38187000060	village	25.89336	78.81884		Deori Khurd						
+47902497700	village	25.88762	78.43783		Dera Gajapur						
+48029636128	village	25.09993	78.64626		Devan						
+38317791568	village	25.37673	78.81971		Devendrapura						
+38174592572	village	25.12015	78.21294		Devgarh						
+38178042976	village	25.29648	78.24393		Devgarh						
+38182778008	village	25.77197	78.56941		Devpura						
+38183823616	village	25.62601	78.68322		Devra						
+38188686696	village	25.99755	78.32192		Dewangi Chak						
+38317792780	village	25.41198	78.79152		Dewara Khera						
+38317791332	village	25.44106	78.78402		Dewari Bamnau						
+34676750296	village	25.44634	78.77983		Dewari Kalrau						
+38317793916	village	25.31273	78.86565		Dewari Nayak						
+38188686896	village	25.93665	78.35896		Dhahi						
+38181022804	village	25.80889	78.08503		Dhakad Khiriya						
+38179953512	village	25.57538	78.25954		Dhakurai						
+38180716556	village	25.62702	78.06003		Dhamdholi						
+38174592568	village	25.11498	78.22518		Dhamkan						
+18566639856	village	25.37915	78.95715		Dhamna						
+34676761040	village	25.56269	78.65044		Dhamna						
+38180716596	village	25.50459	78.20422		Dhamna						
+38186999936	village	25.87349	78.75350		Dhan Pipri						
+48040871700	village	25.04956	78.72949		Dhana						
+38183129760	village	25.80420	78.53871		Dhanoli						
+38187029336	village	25.83686	78.84160		Dhanoti						
+38317793932	village	25.29283	78.81233		Dharampura						
+38161643044	village	25.11070	78.05969		Dharmpura						
+38182778040	village	25.79805	78.34179		Dhaura						
+38317792540	village	25.50281	78.87663		Dhawa Bangra						
+38178855032	village	25.48710	78.03615		Dhawara						
+38183129792	village	25.66944	78.58482		Dhawari						
+48021452528	village	25.28925	78.70339		Dhilla						
+34676761064	village	25.38883	78.64520		Dhimarpura						
+38186999932	village	25.86393	78.76384		Dhimarpura						
+38317793852	village	25.48029	78.93198		Dhimarpura						
+38317793884	village	25.30910	78.94655		Dhimarpura (Najumari)						
+38188687096	village	25.85023	78.21568		Dhirora						
+38183129748	village	25.79031	78.50504		Dhirpura						
+38178885444	village	25.48655	78.36647		Dhobiya						
+38178043028	village	25.29022	78.13586		Dhola						
+38189261700	village	25.93377	78.88351		Dhorkha						
+38178043244	village	25.21649	78.01898		Dhorra						
+48023889452	village	25.21298	78.62394		Dhorra						
+38187000028	village	25.93097	78.77339		Dhound						
+38178042960	village	25.36060	78.15009		Dhuai						
+38178855044	village	25.54285	78.03596		Dhupghata						
+38178855024	village	25.46311	78.00443		Didawali						
+48023889396	village	25.18686	78.59494		Digwar Kalan						
+48023889260	village	25.19311	78.60952		Digwar Khurd						
+38180716572	village	25.65120	78.15936		Dihayala						
+38178855244	village	25.47090	78.32926		Dinara						
+48029636236	village	25.11016	78.62322		Dirgawan						
+38183129848	village	25.73573	78.68816		Diswar						
+38187313920	village	25.93211	78.58070		Dohar						
+38182951676	village	25.76846	78.43749		Dongarpur						
+38199917832	village	25.89538	78.11286		Doni						
+38183129888	village	25.73108	78.65633		Dubah						
+38181233692	village	25.93719	78.01997		Dubaha Tanka						
+38181233696	village	25.92240	78.00885		Dubahi						
+38174592608	village	25.17475	78.12389		Dugapur						
+38178042940	village	25.34852	78.04559		Dulhai						
+38178855076	village	25.50674	78.10857		Dumduma						
+48025738260	village	25.24759	78.77534		Dumduma						
+38178855096	village	25.46532	78.09328		Dumghana						
+38161643204	village	25.12782	78.02246		Durgapur						
+38182952208	village	25.59286	78.43201		Durgapur						
+38317791328	village	25.50214	78.89200		Durgapur						
+48025738240	village	25.17519	78.73288		Durgapur						
+38183129892	village	25.71654	78.65606		Dursara						
+38178043040	village	25.29668	78.20708		Dwarka						
+38182952240	village	25.72495	78.33591		Era						
+38317791068	village	25.03704	78.88616		Eshon						
+38188687048	village	25.90730	78.18036		Farm						
+38317408832	village	25.07109	78.94601		Fateh Ka Khirak						
+38178043208	village	25.21242	78.12517		Fatehpur						
+38180716580	village	25.60001	78.15506		Fatehpur						
+38199917776	village	25.96981	78.22176		Fatehpur						
+38187313976	village	25.93364	78.68921		Fatepur						
+38317795424	village	25.04929	78.81560		Firojpura Khas						
+38182951680	village	25.76689	78.44927		Gada						
+38181022744	village	25.85196	78.10200		Gadajar						
+48040899532	village	25.02119	78.66613		Gadaryana						
+38182951720	village	25.74700	78.43296		Gadhi						
+38181022848	village	25.78183	78.02027		Gadhota						
+38178885476	village	25.43893	78.31323		Gaduriya Sehariya						
+38180606064	village	25.68673	78.04299		Gagoni						
+38317791316	village	25.20167	78.81422		Gailwara Bhata						
+38317795272	village	25.20383	78.80240		Gailwara Khas						
+38188686936	village	25.90115	78.43041		Gajapur						
+38174592584	village	25.13930	78.20352		Gajaura						
+38182952188	village	25.59875	78.46856		Gandhari						
+38181022768	village	25.84140	78.16901		Gandhipur						
+38161643020	village	25.05573	78.08762		Ganesh Kheda						
+38187000012	village	25.98561	78.76230		Ganesh Pura						
+38178885460	village	25.43050	78.32507		Ganeshkheda						
+38178855048	village	25.52304	78.06269		Ganeshkhera						
+49577373952	village	25.06289	78.42762		Ganeshpura						
+38182952168	village	25.58863	78.48861		Gangari						
+38317791560	village	25.47630	78.89822		Ganj						
+48029635916	village	25.09407	78.78289		Garar Ka Khirk						
+38178885432	village	25.49037	78.35797		Garera						
+38174592504	village	25.14618	78.26776		Garetha						
+30123952072	village	25.47405	78.90129		Garh Kundar			Q5523217			
+38161643180	village	25.03282	78.05588		Garha						
+38199350432	village	25.94636	78.07350		Garhi Salampur						
+38317408812	village	25.03930	78.98544		Garroli						
+38317793880	village	25.25450	78.82153		Garrouli						
+38188686792	village	25.94101	78.43687		Gatari						
+48029635920	village	25.08834	78.76349		Gaurakhera						
+49577412808	village	25.15778	78.51780		Gewara						
+38188686964	village	25.88797	78.36810		Geydol Khurd						
+38188686876	village	25.96354	78.27815		Ghamad Pura						
+38182952152	village	25.59660	78.53354		Gharawa						
+38199917848	village	25.92607	78.14378		Gharsondi						
+47911295536	village	25.76751	78.06524		Ghat Khiria						
+48013807196	village	25.42228	78.69020		Ghatwaha						
+38178043164	village	25.25448	78.24926		Ghatwara						
+34676761200	village	25.57272	78.56963		Ghislani						
+38182952256	village	25.72194	78.28525		Ghughsi						
+38317791064	village	25.32370	78.95373		Ghughsi Khas						
+18705219604	village	25.38047	78.75802		Ghughuva						
+48029636020	village	25.13553	78.70893		Ghurara						
+18789926132	village	25.32470	78.97542		Ghurat						
+38317795072	village	25.40442	78.80821		Gidkhini						
+38188687084	village	25.87645	78.19075		Gobra						
+38178043008	village	25.34063	78.22369		Gochoni						
+38186999876	village	25.85584	78.64168		Godan						
+38178885304	village	25.62828	78.29000		Goghari						
+38183129744	village	25.78320	78.49354		Gohana						
+38180605956	village	25.76531	78.11833		Gohinda						
+47888334584	village	25.98789	78.43431		Gohinda						
+47888076520	village	25.99227	78.81583		Gointhri						
+38182952276	village	25.68675	78.16014		Gokanda						
+48023199668	village	25.25175	78.61440		Golpura						
+47925598096	village	25.47383	78.22360		Golta						
+38317795404	village	25.22363	78.84940		Gopalpura						
+38178885464	village	25.43973	78.32847		Gora						
+38189261728	village	25.98710	78.85493		Gora						
+38317793464	village	25.22130	78.83356		Gora Khas						
+38317791252	village	25.08080	78.92278		Gotate Khas						
+38182951920	village	25.65193	78.55145		Govindgarh						
+47916055552	village	25.68992	78.41874		Govindpur						
+38317793460	village	25.15640	78.85366		Gowa Pashchimi						
+38317793388	village	25.15268	78.84606		Gowa Poorvi						
+38183129860	village	25.78855	78.68008		Guda						
+38187000064	village	25.90759	78.82935		Gudaha						
+38174592524	village	25.11904	78.29040		Gugar						
+47958055680	village	25.11145	78.28547		Gugari						
+34676761204	village	25.57459	78.55167		Gujarra						
+34676761148	village	25.37412	78.58924		Gujarra Khurd						
+48023889400	village	25.21375	78.58528		Gulenda						
+38183129820	village	25.66707	78.63542		Gulmau						
+48040871724	village	25.07382	78.71577		Guriya Khirk						
+38317794352	village	25.37736	78.96699		Gwavali						
+38179953604	village	25.57111	78.02997		Gwolia						
+48047195596	village	25.02286	78.70948		Gyajeetpura						
+38189261680	village	25.96765	78.91947		Gyanpura						
+38178855084	village	25.50207	78.11936		Hajinagar						
+38174592520	village	25.11475	78.29618		Hamirpura						
+48040899536	village	25.01606	78.66242		Hanota						
+38186999928	village	25.85828	78.75708		Hardai						
+38188686940	village	25.84930	78.35848		Haripur						
+48040899504	village	25.08195	78.67215		Harlal Ka Pura						
+38174592664	village	25.14791	78.06780		Harpalpur						
+48013949532	village	25.29378	78.45587		Harpalpur						
+38174592556	village	25.10062	78.20210		Harsnpura						
+38186999940	village	25.87608	78.71859		Hasan Pur						
+38180606036	village	25.69655	78.10462		Hateda						
+48040899512	village	25.06704	78.68103		Hateri						
+38178885300	village	25.61978	78.30842		Hatlai						
+38178885484	village	25.41735	78.32411		Hatlav						
+38182952252	village	25.73106	78.30810		Hidora						
+38178043000	village	25.34329	78.25413		Himmatpur						
+38161560044	village	25.06323	78.22836		Himmatpur Adhrani						
+38180605988	village	25.75957	78.29817		Hinotiya						
+38174592476	village	25.19205	78.26733		Hinotiya (Asli)						
+38178042944	village	25.36677	78.08921		Hirapura						
+38161642984	village	25.02514	78.19660		Horpalpura						
+47902459344	village	25.97975	78.03519		Hukamgarh						
+38161642996	village	25.06342	78.17361		Hukumpur						
+38181022752	village	25.85931	78.12983		Ikahara						
+38182951924	village	25.65878	78.54645		Ikara						
+38187313864	village	25.81368	78.49502		Ikona						
+38180716488	village	25.69951	78.00151		Imaliya						
+38183129788	village	25.69313	78.58113		Imaliya						
+38186999916	village	25.85386	78.72792		Imaliya						
+38178885336	village	25.62491	78.36251		Imiliya						
+38179953600	village	25.59778	78.03649		Indargarh						
+47924084604	village	25.59774	78.03670		Indargarh						
+38187029312	village	25.86381	78.78735		Ingui						
+38188868936	village	25.97464	78.69361		Ingui						
+47899116612	village	25.88415	78.75931		Intarora						
+47888076500	village	25.99746	78.78049		Ishaipura						
+38186999840	village	25.92991	78.63072		Itarora						
+38188686976	village	25.88911	78.29390		Itayal						
+38199350460	village	25.88654	78.06355		Itma						
+47915856164	village	25.63320	78.79210		Jadonpur						
+38187313792	village	25.83057	78.51740		Jaitpura						
+48023199628	village	25.24789	78.71713		Jaitwara						
+38198884184	village	25.99673	78.00848		Jakha						
+38189261696	village	25.91451	78.87651		Jakholi						
+38317794616	village	25.20005	78.79677		Jalandhar						
+38178855040	village	25.55106	78.03842		Jalipur						
+48013805592	village	25.36555	78.60113		Jamuniya Bhata						
+48013805824	village	25.37242	78.60725		Jamuniya Bhata						
+38161643188	village	25.05866	78.05996		Janakpur						
+38188686808	village	25.94242	78.37754		Janakpur						
+34674328728	village	25.28929	78.49174		Jandi						
+38188686732	village	25.99889	78.41182		Jangipur						
+38174592712	village	25.15507	78.04209		Jankpur						
+38178855092	village	25.50488	78.09462		Jankpur						
+38180606032	village	25.69666	78.11874		Jarawani						
+38188687148	village	25.80791	78.24149		Jarawani						
+38174513564	village	25.20613	78.18920		Jaray						
+38178855240	village	25.46031	78.29512		Jargawan Abbai						
+38178855236	village	25.45806	78.27257		Jargawan Chak						
+38182952268	village	25.66371	78.20470		Jargawan Sani						
+38187233248	village	25.97874	78.65981		Jaroli						
+38317791288	village	25.11550	78.91583		Jaruwa						
+38187313932	village	25.94207	78.61752		Jaswantpur						
+38187313720	village	25.94726	78.51914		Jaswantpura						
+38188687136	village	25.81566	78.20301		Jatrathi						
+34668359264	village	25.47278	78.40693		Jaunariya						
+38181022812	village	25.80505	78.06458		Jaura						
+38187000020	village	25.99925	78.77206		Jauri						
+48025738180	village	25.15235	78.68533		Jawahar Pura						
+48023889172	village	25.18490	78.66387		Jera Khas						
+38945751356	village	25.12145	78.65552		Jeron						
+47932145624	village	25.50679	78.13596		Jerwa						
+38188687128	village	25.82904	78.21740		Jhadoli						
+38179953572	village	25.54442	78.16253		Jhanda						
+38199350368	village	25.99915	78.10508		Jhankari						
+49577412828	village	25.12058	78.46193		Jharar						
+38180605980	village	25.77132	78.20077		Jhau						
+49577251184	village	25.14964	78.56661		Jhawar						
+38317792432	village	25.28829	78.81062		Jhingora						
+38178885332	village	25.63895	78.36376		Jighna						
+38187313800	village	25.86347	78.52268		Jiginiya						
+34676760984	village	25.42866	78.66323		Jijora						
+38317794116	village	25.26883	78.94304		Jikhangaon						
+38182952232	village	25.67309	78.32477		Jonhar						
+38187313924	village	25.94450	78.58817		Jonia						
+34668359020	village	25.18725	78.47176		Jonupur						
+38183129852	village	25.79597	78.65031		Joura						
+48023199840	village	25.27194	78.68462		Jugalpura						
+47932145632	village	25.47235	78.04889		Jugeya						
+48014421072	village	25.32225	78.72498		Jugyai						
+38178855172	village	25.42182	78.13168		Jujhai Karera						
+38183129740	village	25.80532	78.45815		Jujharpur						
+38174592500	village	25.16546	78.28933		Jungjpur						
+48023199376	village	25.23158	78.74662		Jyar						
+38317793188	village	25.09873	78.80208		Jyoramora						
+38178043184	village	25.23462	78.23045		Kachhaua						
+38199917876	village	25.99717	78.17058		Kachhaua						
+38317790772	village	25.40121	78.85989		Kachhipura						
+38317793112	village	25.12754	78.94984		Kachhiyaguda						
+38174592728	village	25.13674	78.01969		Kadesara						
+49577412824	village	25.08654	78.44532		Kadesra Kalan						
+38179953560	village	25.56294	78.21312		Kadora Imaliya						
+38186999960	village	25.91669	78.75732		Kadura						
+38187313712	village	25.94687	78.54495		Kadura						
+38317791152	village	25.54484	78.93549		Kaithau Pahari						
+38199917812	village	25.93997	78.17077		Kaithi						
+38188686840	village	25.95438	78.39925		Kaiyarpur						
+47889280828	village	25.97791	78.06150		Kakardha						
+48029636024	village	25.11208	78.71526		Kakawani						
+48029636028	village	25.10110	78.71091		Kakawani Bhata						
+48029636032	village	25.11165	78.70654		Kakawani Khas						
+38178471280	village	25.26133	78.04559		Kakrauwa alias Thuni						
+48029636108	village	25.11244	78.68719		Kakrilla						
+38183129780	village	25.70210	78.58522		Kakrua						
+38174592480	village	25.19349	78.24982		Kali Pahadi						
+38178043176	village	25.21830	78.18528		Kali Pahadi Pichhore						
+38180716468	village	25.68516	78.03391		Kalihoda						
+38180511668	village	25.44562	78.22315		Kalipahadi						
+38182952212	village	25.57853	78.40935		Kalipahadi						
+38180716548	village	25.62264	78.02621		Kalipahadi Meda						
+38182951700	village	25.77060	78.49592		Kalipura						
+38178855168	village	25.44601	78.09380		Kalothara						
+47920349716	village	25.68321	78.27494		Kalothara						
+38317792816	village	25.31607	78.90776		Kalothra						
+38180606020	village	25.73048	78.17916		Kalyanpur						
+38183129868	village	25.78318	78.65569		Kalyanpurabujurg						
+38183823624	village	25.64721	78.61475		Kalyanpurakhurd						
+19825852388	village	25.62850	78.62804		Kamad						
+38174592496	village	25.15749	78.25360		Kamalpur						
+38178043152	village	25.27340	78.23825		Kamalpur						
+38178885296	village	25.58558	78.32689		Kamhar						
+38186999868	village	25.86880	78.66464		Kamlapuri						
+34668359280	village	25.51111	78.40876		Kamrari						
+38182951760	village	25.69742	78.33558		Kamthara						
+38188687180	village	25.85473	78.32792		Kanahapur						
+48029568640	village	25.18334	78.81059		Kanchani						
+38161643012	village	25.08720	78.12202		Kanchanpur						
+38174592700	village	25.16407	78.01074		Kanchanpur						
+38178471276	village	25.26862	78.06577		Kanchanpur						
+47958059796	village	25.14537	78.31276		Kandhari						
+38180716472	village	25.69711	78.03868		Kankar						
+48047349372	village	25.00704	78.71914		Kanti						
+38188686888	village	25.94514	78.35514		Karahi						
+48025738164	village	25.17670	78.67630		Karaki Jera						
+38180606044	village	25.70993	78.07861		Karangarh						
+38178043144	village	25.29330	78.22834		Karar Kheda						
+34668256016	village	25.55729	78.45749		Kararikhurd						
+38188686872	village	25.95077	78.26321		Kardhu						
+31594092108	village	25.45367	78.61491		Karguan Gaon						
+48008632716	village	25.45476	78.82881		Karguwan						
+38179953588	village	25.56304	78.10297		Karhi						
+38181233708	village	25.89467	78.01203		Karhiya						
+34674328724	village	25.29965	78.49358		Kari Pahari						
+38181022776	village	25.81987	78.17955		Kariyawati						
+38183129900	village	25.72360	78.62589		Karkhara						
+47924084556	village	25.63435	78.12515		Karobaha						
+38188687060	village	25.87527	78.13792		Karora						
+38180716600	village	25.50399	78.19103		Karotha						
+38186999968	village	25.91210	78.70936		Karra						
+38188686956	village	25.87556	78.37288		Karra						
+38189261688	village	25.97313	78.87229		Kasal						
+38186999872	village	25.87326	78.66295		Kashipur						
+38187313888	village	25.84758	78.58282		Katapur						
+38188686800	village	25.96160	78.47902		Kathoda						
+48025738196	village	25.17000	78.64537		Katniya Ka Khera						
+38317792236	village	25.38410	78.79081		Kena						
+38180605960	village	25.73699	78.08846		Kerua						
+48040899516	village	25.06127	78.67262		Keshawgarh						
+38182951876	village	25.72473	78.50285		Kevlari						
+48029636036	village	25.10811	78.70407		Khadari Ka Khir						
+38180605932	village	25.71700	78.04537		Khadaua						
+38187313744	village	25.91196	78.52293		Khadaua						
+38180716576	village	25.60651	78.14103		Khadicha						
+38161643056	village	25.03724	78.01070		Khadichara						
+38174592724	village	25.15030	78.00638		Khadoy						
+38180511672	village	25.46075	78.21995		Khadpura						
+38178885276	village	25.56979	78.29036		Khadrawani						
+38188687004	village	25.91745	78.24750		Khadwai						
+38183129752	village	25.80091	78.52095		Khaikheda						
+38178043196	village	25.22220	78.14953		Khainwas						
+38178855072	village	25.52090	78.08576		Khaira Kotiya						
+48029636248	village	25.12897	78.61726		Khairai						
+38199917780	village	25.95615	78.21751		Khairwaya						
+38182951936	village	25.63246	78.54988		Khaitola						
+38183129736	village	25.81554	78.43957		Khajoori						
+47898176192	village	25.93185	78.26728		Khajurhai						
+48040871728	village	25.07625	78.70796		Khakron Khas						
+34668255992	village	25.54600	78.42262		Khamera						
+38174592536	village	25.09441	78.28738		Khandi						
+982913868	village	25.02950	78.12674		Khaniadhana						
+48040871712	village	25.08125	78.73481		Khar Bamhori						
+38178885420	village	25.51611	78.35076		Kharag						
+47924084544	village	25.64290	78.04617		Khardora						
+38188687132	village	25.79621	78.16413		Khargoli Chak						
+38317794952	village	25.15039	78.93015		Kharon						
+38188686992	village	25.93593	78.24244		Khed Parasar						
+38181022816	village	25.76069	78.04267		Kheda Bhitarwar						
+38181233688	village	25.85084	78.01980		Kheda Tanka						
+38199917796	village	25.96750	78.17409		Khedi Dabariya						
+38188686924	village	25.89403	78.36629		Khedi Natawa						
+38188687072	village	25.86710	78.15742		Khedi Raimal						
+38178855192	village	25.38019	78.18255		Kherai						
+38187233252	village	25.95847	78.61662		Kherichachu						
+38187313980	village	25.94373	78.66726		Kheridevta						
+38188686844	village	25.96974	78.37393		Kheriya						
+38187313948	village	25.95516	78.67439		Kherona						
+38187313724	village	25.96100	78.51169		Kheronaghat						
+38183129972	village	25.73637	78.57540		Khireyaghoghu						
+38182952244	village	25.71352	78.30117		Khiriya						
+38187029268	village	25.91206	78.83286		Khiriya Alam						
+38186999908	village	25.84405	78.71917		Khiriya Faijulla						
+38186999892	village	25.82176	78.71923		Khiriya Gopi						
+38317791284	village	25.42856	78.88761		Khiriya Khas						
+38178855232	village	25.44913	78.26320		Khiriya Punawali						
+38183786812	village	25.68081	78.72833		Khiriya Sahab						
+38183129828	village	25.66659	78.66020		Khiriyakabir						
+38183129864	village	25.78130	78.68172		Khiriyakhodas						
+38183129816	village	25.65692	78.63531		Khiriyanai						
+38187313848	village	25.84067	78.45258		Khirka						
+48021452540	village	25.30800	78.74710		Khirka Bilt						
+38161560036	village	25.03775	78.29392		Khirkit						
+38317794964	village	25.22905	78.79574		Khiston						
+38180716588	village	25.49858	78.21068		Khoha						
+38182778032	village	25.83271	78.30679		Khoran						
+38179953544	village	25.53050	78.26587		Khudawali						
+38187000036	village	25.95440	78.80296		Khuja						
+38174592472	village	25.21391	78.22527		Khurai						
+47888076508	village	25.97157	78.78088		Khurd						
+38199917868	village	25.97101	78.15724		Khurdpar						
+38317792920	village	25.09819	78.98770		Khurrampur						
+38199917760	village	25.99493	78.21912		Kiratpura						
+38199917808	village	25.95516	78.16461		Kishanpur						
+38199350428	village	25.94850	78.07427		Kishorgarh						
+38317793996	village	25.42304	78.83608		Kishorpura						
+38188687124	village	25.83468	78.23126		Kisoli						
+38181022796	village	25.82274	78.09565		Kithoda						
+38161560024	village	25.01684	78.26119		Kiyara						
+38180459252	village	25.48014	78.24414		Kodora Lodhi						
+38178043172	village	25.23526	78.15276		Koiraya						
+38180459240	village	25.50619	78.28890		Koond						
+34668255996	village	25.53985	78.41303		Korchar						
+38188686848	village	25.96775	78.34297		Kori Ka Chak						
+38188687088	village	25.86467	78.19566		Kosha						
+48023889404	village	25.22310	78.59353		Koti						
+49577251192	village	25.16347	78.57093		Kotila						
+38178043200	village	25.22068	78.12729		Kotra						
+38174592560	village	25.11187	78.17933		Koyala						
+48029636252	village	25.13198	78.62710		Koyala						
+38183129836	village	25.67799	78.67719		Kuakheda						
+38178885508	village	25.37676	78.26694		Kuchlon						
+38317792628	village	25.47560	78.90861		Kudar						
+38187313936	village	25.96040	78.64160		Kudari						
+38180605928	village	25.73697	78.01385		Kudpar						
+38187313968	village	25.96201	78.68839		Kudra						
+38183823596	village	25.64981	78.73980		Kulariya						
+38187313716	village	25.96947	78.53744		Kulenth						
+48023198488	village	25.29172	78.77141		Kuluwa Bhata						
+38317791124	village	25.30506	78.78342		Kuluwa Khas						
+38183823600	village	25.63296	78.72753		Kumariya Raj						
+48025738176	village	25.16576	78.68666		Kumarra						
+47932145616	village	25.41707	78.23345		Kumarwa						
+38174592640	village	25.09174	78.14667		Kumharra						
+38183129880	village	25.76753	78.65102		Kumharra						
+38188686756	village	25.99687	78.51776		Kumharra						
+34676761080	village	25.40479	78.61464		Kumharra Khas						
+38182951708	village	25.74151	78.48626		Kumhedi						
+48040871620	village	25.03002	78.71759		Kumhedi Khas						
+48025738224	village	25.18811	78.68938		Kund						
+38161560060	village	25.05052	78.27634		Kundalpur						
+38178043012	village	25.32737	78.20543		Kundalpur						
+38174592516	village	25.11416	78.25911		Kundanpura						
+48021452532	village	25.29552	78.72509		Kunwarapura						
+38317793360	village	25.13457	78.86648		Kunwarpura						
+48040899540	village	25.00393	78.66652		Kunwarpura						
+38317795156	village	25.46577	78.92941		Kunwarpura Jangle						
+38317794148	village	25.46905	78.92401		Kunwarpura Khas						
+38189261724	village	25.99606	78.89093		Kunwarpura No2						
+38178885488	village	25.40233	78.32554		Kurain						
+38189261744	village	25.94847	78.83613		Kurgaon						
+38178855212	village	25.36656	78.22611		Kurrol						
+38182952236	village	25.68630	78.32544		Kurthara						
+47888076512	village	25.98108	78.79304		Kurthara						
+38183129840	village	25.67748	78.68200		Kusauli						
+38187029316	village	25.85098	78.76485		Kutauli						
+38174592636	village	25.12943	78.17077		Kutawali						
+38178855204	village	25.39568	78.20892		Kuthila Marh						
+38187313748	village	25.89213	78.57473		Kuthonda						
+38174592620	village	25.17368	78.15358		Labheda						
+48021452544	village	25.31236	78.80865		Lachhmanpura						
+38199917764	village	25.99205	78.22600		Ladhwaya						
+48023199104	village	25.26328	78.75204		Ladwari Kachhyau						
+48023889480	village	25.20853	78.71354		Ladwari Khas						
+47914341140	village	25.83252	78.85777		Lahar Haveli						
+38187313944	village	25.93860	78.64185		Laharakalan						
+38187313940	village	25.94593	78.64237		Laharawed						
+38180511676	village	25.47401	78.19947		Lahi						
+34668359100	village	25.16043	78.43689		Lakhanpur						
+48029568552	village	25.11653	78.90213		Lakhanpura						
+38188686864	village	25.96395	78.25444		Lakhiya						
+38317791024	village	25.07199	78.78366		Lakhraun						
+38187313776	village	25.86197	78.54397		Lakshamanpura						
+38182952144	village	25.61250	78.55027		Lalauwa						
+38178855052	village	25.51574	78.06488		Lalpur						
+48029636268	village	25.19673	78.63561		Lamata						
+38182952184	village	25.59009	78.46404		Lamaycha						
+47920349728	village	25.68205	78.25150		Lamkana						
+38178855080	village	25.49204	78.13135		Languri						
+38182951908	village	25.62067	78.49725		Larayta						
+48023199824	village	25.25574	78.66205		Latyar						
+34676760976	village	25.40498	78.66477		Laxmanpura						
+38179953504	village	25.59763	78.24255		Leda						
+38182951696	village	25.77043	78.48686		Letra						
+38182951692	village	25.77514	78.48180		Lidhora						
+38319862424	village	25.07285	78.86724		Lidhora						
+38183823588	village	25.66933	78.75518		Lidhora Haveli						
+38188687112	village	25.84613	78.24027		Lidhoura						
+48023199844	village	25.27573	78.69990		Lidwaha						
+38188687024	village	25.89550	78.22017		Litapura						
+38187313736	village	25.92374	78.47877		Loch						
+38181022840	village	25.76942	78.00192		Lochi						
+38183129764	village	25.81195	78.58323		Lodhipura						
+37299877460	village	25.92022	78.98770		Lohagarh						
+38182778036	village	25.83219	78.32012		Lohgarh						
+38178471284	village	25.24978	78.03316		Lokharpur						
+38180606004	village	25.73947	78.20420		Ludhari						
+48040871732	village	25.08177	78.69451		Luharguwan						
+48014514548	village	25.35752	78.90748		Luhari						
+38180605972	village	25.79052	78.15976		Machhariya						
+38180716604	village	25.52748	78.18609		Machhawali						
+38183786780	village	25.79302	78.71414		Machpura						
+38188687008	village	25.91146	78.26963		Madanpura						
+38178885268	village	25.53088	78.29092		Madguwan						
+38183786776	village	25.80109	78.73734		Madhopura						
+48029635908	village	25.16057	78.73391		Madiya						
+38945566704	village	25.29024	78.57688		Mador East						
+48013868924	village	25.30561	78.57159		Mador West						
+48023199816	village	25.25914	78.63591		Madori						
+38317792560	village	25.53086	78.89794		Madri						
+48014420412	village	25.31391	78.69017		Madwa Jugalpura						
+48025738228	village	25.19687	78.71980		Madwa Rajgarh						
+38188687184	village	25.83763	78.34323		Magrora						
+38187000016	village	25.99527	78.75358		Mahadua						
+38182951892	village	25.69615	78.52463		Maharaipura						
+38188687020	village	25.89567	78.24117		Maharaj Pur						
+48013869720	village	25.33476	78.57319		Maharajpura						
+38161560040	village	25.04881	78.24837		Mahari Kalan						
+38188868932	village	25.96843	78.70891		Maharoli						
+38182951776	village	25.71615	78.40513		Mahewa						
+38317794724	village	25.17897	78.94280		Mahewa Chakra 3						
+38317790968	village	25.19460	78.96611		Mahewa Chakra 4						
+38199350456	village	25.92117	78.05623		Mahgaon						
+38187313896	village	25.87722	78.58336		Mahonajat						
+38161643040	village	25.09673	78.07501		Mahrauli						
+38182951688	village	25.75820	78.47425		Mahua						
+48025738220	village	25.19446	78.67431		Mahua Bag						
+38181022856	village	25.79703	78.00259		Mahutha						
+38199917840	village	25.91834	78.12007		Maiga						
+38199917836	village	25.89944	78.11406		Maina						
+38183129772	village	25.80090	78.59907		Maithana Pali						
+48029636116	village	25.11794	78.67365		Majal						
+48029636244	village	25.11900	78.61816		Majara Kachhar						
+48023030436	village	25.27463	78.74213		Majhgawan						
+48013869408	village	25.32872	78.55857		Majra Bangaya						
+48023198580	village	25.27997	78.75463		Majra Makara						
+48025738184	village	25.15711	78.65696		Majra Sewlal						
+48029636112	village	25.12182	78.68215		Majra Soori						
+48021452524	village	25.28388	78.74144		Makara						
+38182951916	village	25.65357	78.52033		Makoni						
+38186999828	village	25.94109	78.65563		Malaua						
+38174592676	village	25.19077	78.06735		Malhawani						
+38183129844	village	25.73460	78.68448		Malkhanpur						
+38182951668	village	25.80213	78.41603		Malokpahadi						
+48023199640	village	25.25073	78.69129		Mandaura						
+38317795660	village	25.15273	78.86575		Manetha						
+38187029304	village	25.85393	78.84341		Mangroli						
+38174592512	village	25.12205	78.26272		Manguli						
+38317791608	village	25.11347	78.84073		Maniya						
+38178043160	village	25.25892	78.23875		Manka						
+38174592488	village	25.16391	78.21759		Manpur						
+38178042956	village	25.34077	78.06353		Manpura						
+38174592720	village	25.14934	78.02220		Manpura Myapur						
+38181022728	village	25.83944	78.05369		Maragpur						
+48029636120	village	25.10686	78.66501		Marera						
+38317794896	village	25.04236	78.84896		Marguwan						
+48021452576	village	25.34130	78.78596		Marori						
+38189261716	village	25.96665	78.90286		Marpura						
+48025738232	village	25.18749	78.71764		Marwa Rajgar						
+38181022852	village	25.80882	78.02782		Mastura						
+38188686856	village	25.99003	78.31945		Masud Pur						
+38188687120	village	25.82964	78.24315		Masud Pur						
+38178042996	village	25.33747	78.26737		Masuda						
+38181022732	village	25.85276	78.05324		Masudpur						
+38161643168	village	25.00004	78.09221		Mata						
+48040871716	village	25.08655	78.70471		Matababa Khirk						
+38178855056	village	25.52451	78.07511		Matauri						
+38187029308	village	25.87814	78.81189		Mathana Pahuj						
+38317794036	village	25.02821	78.88089		Matol						
+48047348388	village	25.00344	78.82740		Mau Ka Khirk						
+48023200048	village	25.28223	78.71584		Maujan						
+38183129776	village	25.71398	78.60206		Mawa						
+48022434616	village	25.37704	78.79562		Mazra						
+48023198392	village	25.33344	78.75505		Mazra						
+47920349736	village	25.72276	78.11958		Mianpur						
+38180606024	village	25.70937	78.14258		Mihawara						
+48025738216	village	25.18050	78.65196		Milaun						
+38188687100	village	25.85362	78.22381		Milghan						
+38183129732	village	25.82641	78.41762		Mindhaura						
+38199917792	village	25.96082	78.18066		Mohammedpur						
+38180605948	village	25.74654	78.05936		Mohangarh						
+38183129804	village	25.67126	78.59481		Mohanpur						
+18608672188	village	25.42726	78.79357		Mohanpura						
+38317795084	village	25.43713	78.81466		Mohanpura						
+48014420052	village	25.30241	78.68722		Mohanpura						
+38317408772	village	25.15255	78.95542		Mor Pariya						
+38178885516	village	25.38243	78.30223		Morkheriya						
+48014420272	village	25.30841	78.68397		Motiya						
+18594503240	village	25.36416	78.83538		Mudara						
+38174592540	village	25.08986	78.29452		Mudara						
+48029636232	village	25.10194	78.63464		Mudauni						
+38161643164	village	25.01095	78.13487		Mudiya						
+38178043032	village	25.30273	78.15182		Muhar						
+48040899520	village	25.02973	78.67945		Muhar Ka Khirk						
+38317791844	village	25.02184	78.97500		Muhara Khas						
+38161560052	village	25.05689	78.25581		Muhari						
+48025738204	village	25.17298	78.66078		Mundi						
+38180511692	village	25.49339	78.18772		Mungawali						
+47923934224	village	25.60639	78.11902		Muraini						
+38182951780	village	25.71362	78.41161		Murera						
+38187313880	village	25.84032	78.60244		Murgawan						
+38183129876	village	25.76967	78.63705		Nadai						
+38161642972	village	25.00481	78.15970		Nadanwara						
+48040871704	village	25.06353	78.75501		Nadanwara Khas						
+38186999920	village	25.84924	78.73733		Nadiya						
+49577251176	village	25.10106	78.57666		Nagalyana						
+38174592652	village	25.15002	78.12738		Nagrela						
+38181233700	village	25.90644	78.00385		Nainagarh						
+38179953580	village	25.59025	78.11801		Nainagir						
+38181022820	village	25.76453	78.04522		Najapur						
+47924084548	village	25.65275	78.08507		Naktaira						
+38317792556	village	25.30555	78.89353		Namapura						
+38178043180	village	25.24409	78.21038		Nand						
+38187313760	village	25.85895	78.55864		Nandana						
+38182951740	village	25.76132	78.38501		Nandpur						
+38179953556	village	25.53433	78.21783		Nandpur Dawarbhat						
+38179953608	village	25.58532	78.02520		Naraua						
+38182952224	village	25.66324	78.38005		Narayanpur						
+34674520108	village	25.57492	78.51821		Nareta						
+38183823632	village	25.59082	78.61372		Nargath						
+47932145628	village	25.45277	78.05357		Narhi						
+38161560032	village	25.01312	78.28317		Nariya						
+38187029332	village	25.83841	78.78098		Natarra						
+49577251172	village	25.09289	78.57406		Natthi Khera						
+38178885284	village	25.57131	78.33063		Nauner						
+38317793300	village	25.33195	78.89507		Naura						
+38178042952	village	25.33845	78.07990		Nawalpur						
+38178471340	village	25.36194	78.00012		Nawli						
+48021452556	village	25.31281	78.77493		Naya Khera						
+48025738236	village	25.17906	78.70945		Naya Khera						
+38161560008	village	25.00352	78.26740		Nayagaon						
+38174592576	village	25.13720	78.21635		Nayagaon						
+38181022792	village	25.82210	78.10294		Nayagaon						
+47913718420	village	25.79374	78.56377		Nayagaon						
+38199350420	village	25.94944	78.01507		Nayagaon Tanka						
+38178043148	village	25.28663	78.21611		Nayagoon						
+48023889488	village	25.21915	78.73435		Nayakhera						
+48021452536	village	25.30162	78.74157		Neem Khea						
+38161643008	village	25.07592	78.13416		Neemkheda						
+48023199644	village	25.25537	78.67327		Neguwan						
+38187313780	village	25.88147	78.55439		Netuapura						
+38188686916	village	25.90177	78.37593		Nibhera						
+38188686804	village	25.96837	78.44356		Nibi						
+38180459264	village	25.43103	78.20042		Nichroli						
+38182952220	village	25.63856	78.39979		Nichroli						
+38183823612	village	25.63570	78.68651		Nichroli						
+38174592544	village	25.09100	78.26860		Nidhanpura						
+47924084600	village	25.61852	78.21438		Nikaura						
+38174592592	village	25.19325	78.09683		Nimbari						
+38317794440	village	25.32200	78.89109		Nimchoni						
+38178042972	village	25.33990	78.20633		Nimghana						
+38187313952	village	25.96009	78.67920		Nimona						
+38182951900	village	25.67032	78.50523		Niraval						
+34676750304	village	25.44922	78.77416		Niwari						
+38179953576	village	25.55750	78.14661		Niwari						
+38183786816	village	25.69127	78.73534		Nobai						
+47915856176	village	25.68366	78.74600		Nobai						
+38186999836	village	25.91698	78.66870		Nogawan						
+38188687116	village	25.83628	78.24815		Non Ki Dalai						
+38188687052	village	25.89699	78.12919		Nonki Saray						
+38317794392	village	25.17990	78.98190		Nuna						
+38178885440	village	25.48729	78.38451		Nunwaha						
+38161643004	village	25.08165	78.15129		Od						
+38161560028	village	25.01288	78.27674		Pachgullo						
+48023199624	village	25.23472	78.72569		Pachhtt						
+38182778056	village	25.81067	78.39934		Pachokhara						
+38187313740	village	25.92644	78.52778		Pachokhara						
+38180605992	village	25.77938	78.26634		Pachor						
+38181022740	village	25.86393	78.08198		Pachora						
+38174592548	village	25.10381	78.26081		Padra						
+38186999860	village	25.86650	78.61872		Padri						
+38187000032	village	25.94244	78.76929		Padri Kalan						
+38189261684	village	25.97176	78.88928		Padri Khurd						
+38178043024	village	25.29642	78.12170		Pagra						
+38182952156	village	25.58897	78.50278		Pagra						
+38188686828	village	25.95210	78.42438		Pahadi						
+38317793832	village	25.20298	78.86123		Pahadi Bamsi						
+38187313700	village	25.95716	78.55383		Pahadishyam						
+38187313928	village	25.94367	78.60055		Pahdirawat						
+38178043216	village	25.23696	78.10789		Pahdrpur						
+38188687044	village	25.91658	78.16513		Paira						
+48025738200	village	25.17310	78.65299		Pajanbao						
+34668359236	village	25.47956	78.41964		Pakhra						
+38181022828	village	25.77373	78.03499		Palayachha						
+38187313832	village	25.85359	78.39299		Pali						
+38178885320	village	25.66071	78.31540		Palipamari						
+38178885412	village	25.56865	78.36363		Palothar						
+48040899508	village	25.07833	78.66726		Pancham Kheda						
+49577095192	village	25.15483	78.47459		Panchampur						
+38187000056	village	25.88359	78.79116		Pandokhar						
+48023199828	village	25.26373	78.65906		Panhari						
+38161643024	village	25.04033	78.10246		Panihara						
+38199917824	village	25.88438	78.11867		Panjabi Math						
+38174592628	village	25.14249	78.14380		Panpura						
+38178885272	village	25.54287	78.28628		Panuha						
+48023889460	village	25.22676	78.66664		Papawani Khas						
+38180606012	village	25.72230	78.20062		Papredu						
+38189261748	village	25.95412	78.83416		Para						
+48029636008	village	25.12279	78.75704		Para Khera Khas						
+48029636004	village	25.11667	78.75938		Para Khere Bhata						
+47920349740	village	25.70286	78.02513		Paragarn						
+38178855224	village	25.42607	78.26492		Paran						
+48023889472	village	25.21568	78.70588		Pararal						
+38182952148	village	25.59784	78.56973		Parasari						
+38187313816	village	25.87540	78.48631		Paraui						
+48025738212	village	25.18284	78.65398		Pardewara						
+38178043004	village	25.32766	78.22944		Pareshwar						
+8298871340	village	25.50270	78.73151		Paricha						
+38187313972	village	25.94527	78.69301		Parson Dagoojar						
+38161560020	village	25.00908	78.25233		Partappura						
+38180716592	village	25.49581	78.20931		Patalpura						
+38188686836	village	25.96813	78.41082		Patariya Pura						
+38178042968	village	25.35789	78.17341		Pataun						
+47924084552	village	25.65131	78.09206		Patehi						
+38188686988	village	25.94458	78.28703		Patha Panihar						
+48014479828	village	25.49256	78.89818		Pathanipura						
+38183786784	village	25.79881	78.70506		Pathara Narayan						
+38317792312	village	25.40959	78.93450		Patharam						
+38317794240	village	25.05842	78.98132		Pathari						
+48013813872	village	25.28212	78.54270		Pathari						
+38188687012	village	25.90411	78.27145		Patharra						
+38182951716	village	25.75198	78.44269		Pathodi						
+38182951928	village	25.64220	78.56845		Pathra						
+38161643000	village	25.06475	78.16774		Patnapura						
+47950760764	village	25.20302	78.09144		Patsera						
+49577412820	village	25.09090	78.47507		Pawa						
+38180605984	village	25.77392	78.25034		Pawaya						
+38178043240	village	25.21884	78.03477		Payaga						
+38189261708	village	25.94921	78.89383		Peepri						
+38317790980	village	25.16540	78.95985		Pegakhera						
+38183129808	village	25.67561	78.60864		Penta						
+38180606056	village	25.69315	78.06812		Phoolpur						
+38174592532	village	25.09512	78.28426		Phota						
+38182952160	village	25.60010	78.49916		Phulra						
+982963160	village	25.95710	78.39310		Pichhore						
+38174592736	village	25.13472	78.04685		Pipal Kheda Myapur						
+38187233256	village	25.95326	78.60495		Piparua						
+38187313820	village	25.87544	78.46933		Pipra						
+38317795024	village	25.40888	78.80166		Pipra						
+38178043016	village	25.33297	78.18296		Pipra Pichhore						
+38199917784	village	25.94877	78.20835		Piprau						
+38199350412	village	25.98403	78.08947		Pipraua						
+38183823608	village	25.63462	78.69884		Piprauakalan						
+38183823580	village	25.67850	78.76282		Piprauakhurd						
+38161643068	village	25.04694	78.00321		Piprauda Ubrai						
+34668358972	village	25.29381	78.44172		Pipri						
+38199917756	village	25.99986	78.21575		Pipripura						
+38174592696	village	25.16040	78.00211		Pipro						
+38178043224	village	25.22086	78.08797		Piproniya Kheda Alias D						
+38178471344	village	25.33439	78.02694		Piproniyan						
+8630066960	village	25.20805	78.74828		Pirthipur						
+38182952180	village	25.58553	78.45772		Pisnari						
+34676750240	village	25.34728	78.76468		Poha Khas						
+34676761104	village	25.57616	78.61370		Pohra						
+48014421320	village	25.33286	78.71760		Prithvipur						
+38180716564	village	25.64661	78.11140		Pulha						
+38317792848	village	25.00068	78.81304		Punol Har						
+38317795528	village	25.00068	78.82013		Punol Khas						
+34668359016	village	25.20632	78.48395		Pura						
+38161643200	village	25.10291	78.03576		Pura						
+38198884176	village	25.98139	78.02660		Pura						
+48021452548	village	25.31756	78.81194		Pura						
+38187029296	village	25.86693	78.84566		Pura Bilheti						
+38186999996	village	25.96317	78.73879		Pura Daboh						
+49577251188	village	25.15518	78.57358		Pura Khurd						
+38188686700	village	25.99558	78.33782		Pura Salaia						
+38186999972	village	25.92040	78.72007		Puranpura						
+38199917772	village	25.97548	78.21989		Puri						
+38178855228	village	25.44233	78.26164		Purwa Khiriya						
+38317795252	village	25.45897	78.79666		Putri Khera						
+38188686772	village	25.99169	78.47073		Putti						
+48013869208	village	25.32731	78.58562		Radhapur						
+38178885492	village	25.39624	78.28368		Raghagarh						
+48014420532	village	25.30943	78.69858		Ragoli						
+38174592656	village	25.13744	78.09964		Rahi						
+38181233680	village	25.83916	78.03488		Rahi						
+47958057004	village	25.13389	78.10725		Rahi						
+38182952292	village	25.69015	78.21585		Raipahadi						
+38188686944	village	25.86544	78.40367		Raipur						
+38178885288	village	25.58748	78.30810		Raipur Sani						
+38180605944	village	25.73210	78.06773		Raipur Sani						
+38178042948	village	25.35701	78.06686		Raipura						
+38182778048	village	25.77544	78.36457		Raipura						
+38189261692	village	25.93923	78.84746		Raipura						
+38317794304	village	25.27615	78.87557		Raipura Khas						
+38188868928	village	25.99747	78.72547		Raipurabuzurg						
+38188687028	village	25.89911	78.22383		Raiyawar						
+38174592596	village	25.17638	78.10629		Rajapur						
+38182951912	village	25.63565	78.51931		Rajapur						
+48023198696	village	25.27219	78.75858		Rajapur						
+47913718416	village	25.78538	78.57672		Rajaura						
+48047348796	village	25.02217	78.77300		Rajendranagar						
+38161642980	village	25.03604	78.19139		Rajnagar						
+38178043188	village	25.22696	78.23379		Rajpur						
+38178855264	village	25.51892	78.30808		Rajpur						
+48013869016	village	25.30980	78.55381		Rajpura						
+38174592600	village	25.17570	78.10106		Rakhora						
+47888076504	village	25.96875	78.77584		Rakhra						
+48021452572	village	25.32460	78.74731		Ram Nagar						
+38187313768	village	25.84278	78.54459		Ramdeva						
+38179953584	village	25.57291	78.11708		Ramgadha						
+47899628032	village	25.88803	78.49360		Ramgarha						
+38180605936	village	25.72352	78.02422		Ramjipur						
+34676761076	village	25.38591	78.61915		Ramnagar						
+38161560048	village	25.06351	78.24542		Ramnagar						
+38174592716	village	25.14575	78.03980		Ramnagar						
+38174592732	village	25.13956	78.03282		Ramnagar						
+38178855060	village	25.53088	78.11220		Ramnagar						
+38187000052	village	25.90953	78.79701		Ramner						
+38174592580	village	25.13344	78.18264		Rampur						
+38188686892	village	25.93815	78.36471		Rampur						
+38187029324	village	25.84646	78.75989		Rampura						
+38188686996	village	25.93227	78.23888		Rampura						
+48025738188	village	25.16085	78.64815		Rampura Naj Simra						
+47916055548	village	25.67853	78.39618		Ramsagar						
+38188687176	village	25.85180	78.31419		Rani Bhag						
+38317793412	village	25.07955	78.80745		Raniganj						
+38187313884	village	25.83854	78.59529		Ranipura						
+48047349380	village	25.00473	78.69831		Ranipura						
+38182778016	village	25.76355	78.56452		Raon						
+38188687140	village	25.81909	78.22590		Rarua						
+38199917852	village	25.94400	78.13416		Rarua						
+38187313908	village	25.89793	78.60707		Raruajiwan						
+38187313876	village	25.83692	78.52974		Raruarai						
+38317795708	village	25.03247	78.80500		Ratangunwan bhata						
+38317795484	village	25.02612	78.80424		Ratangunwan khas						
+34668358984	village	25.27412	78.44464		Ratauli						
+48022438288	village	25.39653	78.89479		Rauli						
+48025738252	village	25.22324	78.76387		Rautela						
+48029636124	village	25.10071	78.65794		Rautera						
+38182951756	village	25.75379	78.34451		Rawari						
+38182952192	village	25.60602	78.46202		Rawatpura						
+47916806988	village	25.69750	78.26240		Rawo						
+38182951880	village	25.71337	78.50800		Reda						
+38178855184	village	25.38802	78.13371		Rehargawan						
+38178885292	village	25.58395	78.30318		Rew						
+38182951872	village	25.71165	78.47560		Richhara						
+38183129824	village	25.65333	78.65700		Richhara						
+38182951788	village	25.70910	78.42275		Richhari						
+38181233684	village	25.83478	78.01544		Richhari Kalan						
+38186999852	village	25.91528	78.62037		Richhoura						
+38199350444	village	25.91912	78.09805		Rijhora						
+38189261740	village	25.95512	78.85422		Riniyan						
+38180606052	village	25.68168	78.07387		Rodhapur						
+38182952272	village	25.65619	78.19165		Romija						
+38187313904	village	25.89035	78.60216		Ronni						
+38317795328	village	25.06542	78.93466		Roopganj						
+38174592648	village	25.13291	78.14313		Rupnawaro						
+47901156448	village	25.89511	78.51776		Rura						
+38179953476	village	25.61959	78.24422		Sad						
+38317791224	village	25.50686	78.91457		Sadikpura						
+38187029300	village	25.85772	78.84238		Sadka						
+38183129812	village	25.66689	78.62640		Sadwara						
+38180605952	village	25.77707	78.08181		Saharan						
+38182952284	village	25.71526	78.21012		Sahida Kalan						
+38180606008	village	25.72723	78.21450		Sahida Khurd						
+38188686832	village	25.97114	78.42494		Sahona						
+38178885480	village	25.43492	78.31085		Sahriya						
+48029636016	village	25.13774	78.73067		Saidpura						
+47920349720	village	25.67530	78.27918		Saindhura						
+47899628020	village	25.89883	78.52423		Sainpura						
+38187029284	village	25.89453	78.88731		Sakatpura						
+38317793720	village	25.13129	78.82577		Sakera Bhadaran Khas						
+48023199820	village	25.25212	78.65394		Sakera Khurd						
+18595783216	village	25.35257	78.87513		Sakrar						
+38317791584	village	25.47725	78.87273		Sakuli						
+38178855220	village	25.41043	78.25310		Salaiya Damron						
+38178885404	village	25.59999	78.36591		Salaiya Pamar						
+38188686712	village	25.99747	78.34608		Salaiya Pamar						
+34676750372	village	25.61808	78.77043		Saletra						
+38183823464	village	25.68868	78.78686		Salon Bharroli						
+38186999956	village	25.89459	78.76219		Salon Bihtari						
+38174592604	village	25.16113	78.10535		Salora Asli						
+38188687168	village	25.85316	78.26797		Salwai						
+38188686908	village	25.91623	78.38346		Samagat						
+48023889484	village	25.22412	78.72881		Samariya						
+48029636104	village	25.09504	78.68027		Sameriya						
+38199917788	village	25.93824	78.20576		Samraya						
+38182951724	village	25.72978	78.39942		Samroli						
+38188686880	village	25.95440	78.30220		Samudan						
+38179953564	village	25.57038	78.19322		Samuha						
+38180605976	village	25.76567	78.18236		San Khini						
+38178855256	village	25.51169	78.32100		Sanora						
+38174592692	village	25.16633	78.00458		Sar						
+49577412816	village	25.10998	78.49204		Sarkhandi						
+34676761060	village	25.59099	78.66949		Sarsai						
+48023199672	village	25.24487	78.61469		Sarsaura						
+47902491368	village	25.85266	78.19633		Sarwa						
+38182951932	village	25.62944	78.57085		Sasantpur						
+38183129832	village	25.67383	78.66479		Sasuti						
+38178885324	village	25.65494	78.32533		Satari						
+38317793564	village	25.04900	78.92820		Satguwan Khas						
+38188687164	village	25.82404	78.27819		Satipura						
+38187029272	village	25.91338	78.83520		Saujana						
+38187233264	village	25.99039	78.62681		Seguwan						
+48023199836	village	25.28143	78.67821		Seguwan						
+47902497924	village	25.89301	78.35187		Sehrai						
+38188687080	village	25.88708	78.18223		Sehtol						
+38188687064	village	25.86979	78.14650		Sekra						
+38188686884	village	25.94641	78.32737		Sekrajagir						
+38186999888	village	25.80553	78.68524		Semaha						
+38182778024	village	25.78459	78.51139		Semai						
+38187313960	village	25.96371	78.68301		Semari						
+38188686760	village	25.99192	78.54328		Semari						
+38180459248	village	25.47491	78.25315		Semra						
+38174592612	village	25.18743	78.11184		Semri						
+38317794272	village	25.51460	78.90102		Sendari						
+38187233260	village	25.96987	78.61233		Senthri						
+47915856172	village	25.64710	78.76665		Sentol						
+38187313772	village	25.85210	78.54660		Seoni						
+38182952024	village	25.62026	78.54141		Sersa						
+48023199768	village	25.27640	78.62103		Sewari						
+38178885452	village	25.45158	78.34440		Sewdi Kalan						
+38182951772	village	25.72431	78.36913		Sewni						
+38317791824	village	25.01715	78.95244		Shahpur						
+38317790900	village	25.50504	78.85134		Shaktibheron						
+48040871708	village	25.06714	78.74781		Shankargarh						
+38181022800	village	25.82226	78.08938		Shankarpur						
+38199917844	village	25.90957	78.15026		Shekhupur						
+38178043220	village	25.22011	78.10003		Sherpur						
+38188687092	village	25.86168	78.19639		Shinhpur						
+47958059564	village	25.12016	78.23857		Shivnagar						
+38181022808	village	25.81156	78.07503		Shyampur						
+38317793516	village	25.44141	78.89615		Shyamsi						
+48040871720	village	25.06390	78.72009		Siddhganseh						
+38180606028	village	25.67242	78.10438		Sihore						
+38182952248	village	25.70678	78.29473		Sijora						
+38178885448	village	25.46659	78.38823		Sikandra						
+38186999844	village	25.92771	78.63915		Sikari						
+38183823620	village	25.64668	78.67435		Sikaua						
+38199917880	village	25.99626	78.16042		Sikroda						
+38178855028	village	25.47943	78.02606		Silanagar						
+38178855176	village	25.43684	78.11451		Silarpur						
+38188686764	village	25.97111	78.51300		Sileta						
+38181022832	village	25.77960	78.03610		Silha						
+38188686768	village	25.97666	78.51126		Sili						
+38187313852	village	25.84088	78.46208		Silori						
+38161642976	village	25.03566	78.16811		Silpura						
+38180716492	village	25.71157	78.00894		Simariya						
+38188687160	village	25.81548	78.26607		Simiriya Bhehsnari						
+38188686984	village	25.92520	78.29690		Simiriya Tal						
+48023889256	village	25.17721	78.63563		Simra Khas						
+38183786756	village	25.81687	78.79281		Simthara						
+38187313756	village	25.86442	78.57134		Simthara						
+38161643028	village	25.08161	78.10720		Sinawal Kalan						
+38161643032	village	25.08416	78.11528		Sinawal Khurd						
+38182951704	village	25.74664	78.51246		Sindhwari						
+38317791876	village	25.48664	78.91072		Sindoor Sagar						
+38179953540	village	25.54083	78.26252		Singdaua						
+38188686708	village	25.98644	78.33857		Singhpur						
+38186999896	village	25.81805	78.70764		Singhpura						
+38189261676	village	25.98386	78.93662		Singosa						
+38181022736	village	25.84598	78.06604		Sinharan						
+38182952264	village	25.60910	78.18412		Sira						
+38188686972	village	25.87189	78.30729		Sirohi						
+38182951868	village	25.71859	78.45500		Sirol						
+38174592616	village	25.19088	78.14202		Sirsa						
+38188687056	village	25.88307	78.13659		Sirsa						
+47902492504	village	25.88562	78.15672		Sirsa Sekra						
+38178855016	village	25.40277	78.04374		Sirsod						
+38178855180	village	25.38013	78.11404		Sirsona						
+38199350452	village	25.91939	78.07230		Sirsula						
+38182951728	village	25.74153	78.41515		Sitapur						
+38317794788	village	25.01925	78.94684		Sitapur						
+48013807024	village	25.42548	78.67833		Sitapur						
+38317794216	village	25.25597	78.81032		Siya Khas						
+38183786752	village	25.81886	78.77109		Softa						
+38187000040	village	25.94797	78.79101		Sohan						
+24584273308	village	25.72139	78.37918		Sonagiri			Q7560738			
+38179953644	village	25.54376	78.00679		Sonhar						
+38181022756	village	25.85443	78.13837		Sonta Khiriya						
+38317791172	village	25.23764	78.82792		Sorka						
+48014419928	village	25.30265	78.67837		Sujanpura Naj Bhelsa						
+38189261752	village	25.96557	78.82557		Sujawalpura						
+38178042992	village	25.34703	78.27437		Sujawani						
+38183129884	village	25.74772	78.66082		Sujed						
+38174592552	village	25.09852	78.22355		Sujwaha						
+38182778012	village	25.76619	78.56523		Suketa						
+38187313804	village	25.83872	78.50482		Sukhdevpura						
+48025738168	village	25.17230	78.70012		Sukhlai						
+38181022784	village	25.82197	78.13964		Sukhna Khirya						
+47915003632	village	25.76326	78.77224		Suklahari						
+38188686920	village	25.89706	78.36827		Sultanpur						
+38182951768	village	25.72323	78.35754		Sunar						
+38182952288	village	25.68878	78.19692		Sunari						
+38187313836	village	25.84134	78.39839		Sunari						
+48014421400	village	25.33666	78.71093		Sunauniya Khas						
+38180716552	village	25.63642	78.05400		Sund						
+38187313856	village	25.80447	78.49734		Sundarpura						
+38317791300	village	25.10974	78.89254		Sunrai						
+48023889456	village	25.22057	78.65280		Sunrai Khas						
+38186999904	village	25.83261	78.71696		Sunri						
+38188687032	village	25.91167	78.21328		Sunwai						
+38198884172	village	25.97295	78.03105		Surajpur						
+38187313752	village	25.88750	78.57212		Surapara						
+38317793624	village	25.14119	78.98418		Syawani Khas						
+38187313812	village	25.85785	78.47719		Syawari						
+38186999976	village	25.91604	78.72442		Syora						
+34674520100	village	25.57949	78.52600		Taga						
+48023889476	village	25.20903	78.70408		Taimpura						
+38178885312	village	25.64278	78.28758		Taka Khurd						
+38180716584	village	25.50337	78.23712		Taktaki						
+982913688	village	25.04112	78.43292		Talbehat						
+38199917804	village	25.95805	78.16887		Talpura						
+48025738248	village	25.25512	78.75934		Tangda						
+38186999924	village	25.86058	78.74339		Tantana						
+48047195704	village	25.02445	78.68894		Tapaniya Najdik						
+48023199664	village	25.23619	78.64016		Tapariya Hadaran						
+48021452568	village	25.32120	78.75457		Tapariyan						
+38183823636	village	25.58919	78.63215		Targuwan						
+48008630896	village	25.41085	78.89218		Tarichar Kalan						
+38317793248	village	25.42173	78.85533		Tarichar Khurd						
+38183786820	village	25.71673	78.73543		Tatarpur						
+47899186052	village	25.88894	78.83065		Tauri						
+38186999900	village	25.82759	78.69464		Tedot						
+38178855196	village	25.41485	78.17058		Teela						
+38317790988	village	25.28730	78.91729		Teharka Khas						
+18789926448	village	25.32764	78.96921		Tejpura						
+38199350416	village	25.95791	78.08524		Tekpur						
+38187000024	village	25.93613	78.73880		Telgaon						
+48029636260	village	25.15865	78.63606		Telpura						
+38180459244	village	25.49587	78.28347		Thanra						
+38180716484	village	25.68073	78.00126		Thati						
+38187313860	village	25.82466	78.47987		Theli						
+38188687036	village	25.91683	78.19549		Thethiyapura						
+38317791552	village	25.36191	78.90653		Thona						
+38178042964	village	25.34505	78.12105		Tidhari						
+38183786768	village	25.77661	78.76373		Tighra Kalan						
+38188686960	village	25.88311	78.35488		Tighru						
+38187313868	village	25.82106	78.50974		Tigra						
+38317794800	village	25.37975	78.80807		Tila						
+34676750456	village	25.45366	78.73373		Tilehta Bara						
+38187313828	village	25.87073	78.42318		Tiletha						
+38187029320	village	25.84986	78.76268		Tilhera						
+38178885328	village	25.64829	78.35022		Tiwari Ka Kua						
+38180511684	village	25.44932	78.19543		Toda Kareree						
+38179953500	village	25.59898	78.22463		Toda Pamar						
+38178855012	village	25.38781	78.07516		Toda Pichhor						
+48029636256	village	25.13846	78.63523		Todi						
+38178471292	village	25.25215	78.00658		Todi Karera						
+38179953496	village	25.55905	78.22176		Tokanpur						
+47899628028	village	25.89280	78.49764		Tora						
+38179953524	village	25.56153	78.25244		Toriya Kalan						
+38179953520	village	25.57157	78.22740		Toriya Khurd						
+38317791504	village	25.42358	78.90858		Uboura						
+38187313824	village	25.87892	78.44637		Uchad						
+48029568556	village	25.15686	78.89087		Udepura						
+38178885416	village	25.54666	78.35211		Udgawan						
+38188687108	village	25.84578	78.24772		Udhanua Ki Dhani						
+38187000008	village	25.98191	78.76708		Udi						
+38186999948	village	25.88830	78.68490		Udina						
+38317794920	village	25.31236	78.93289		Umri						
+38178185260	village	25.29420	78.02600		Umri Kalan						
+38178185264	village	25.28516	78.05660		Umri Khurd						
+38183129768	village	25.81900	78.57769		Unchiya						
+47916806692	village	25.70434	78.24270		Unna						
+38182951736	village	25.76915	78.40226		Uprain						
+47958059884	village	25.13703	78.33009		Urdana						
+48023889408	village	25.22202	78.61684		Urdora						
+38317792076	village	25.33625	78.92975		Urdoura						
+48014419820	village	25.28817	78.65831		Urdoura						
+38317790564	village	25.00162	78.87669		Vaidora Jangal						
+38317794164	village	25.05989	78.82249		Varana Khas						
+38317793212	village	25.01816	78.86309		Verau						
+38182951784	village	25.71717	78.42947		Vijaipur						
+38179953516	village	25.56798	78.25886		Virpur						
+38317795568	village	25.42426	78.87382		Virsinghpura						
+48023889464	village	25.22880	78.68378		Vishanpura Bhata						
+38180459260	village	25.45947	78.22766		Yurhera						
+48029636264	village	25.19823	78.64887		hhewala Mata						

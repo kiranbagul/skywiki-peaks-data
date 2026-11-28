@@ -1,0 +1,924 @@
+osm_id	kind	lat	lon	ele_m	name	name_en	alt_names	wikidata	wikipedia	prominence_m	range
+24947969788	peak	24.46819	93.66240	2109	Thangjing Hill		Thangching;Thang Ching;Thangting	Q26780100	en:Thangjing Hill		
+24947969780	peak	24.74179	93.72635	2014	Loijing	Loiching					
+48617766576	peak	24.87896	93.76346	1925	Kangchup Hill						
+50822304444	peak	24.18445	93.78221	1924	Haobi						
+46426821844	peak	24.44102	93.65593	1915	Nabil Khunou						
+44652912436	peak	24.63680	93.58472	1855	Phaorangba						
+43984884396	peak	24.33950	93.42096	1840	Kailam						
+46904922020	peak	24.63329	93.70189	1782	Point 5846						
+44652912448	peak	24.39203	93.59195	1709	Khaorang						
+25035091908	peak	24.15563	93.38681	1702	Songchal						
+43990500804	peak	24.38516	93.54644	1690	Khaorang		Mamun Lhang;Mamunlhang				
+48749106384	peak	24.69166	93.72380	1665	Laimaton						
+24946912528	peak	24.88114	93.47109	1658	Panckibot						
+53101200164	peak	24.44489	93.48320	1560	Nungsai						
+25009442276	peak	24.02808	93.19688	1551	Chiahpui						
+46904922028	peak	24.84408	93.76230	1520	Saheibung peak		Zero Point				
+53055421692	peak	24.69314	93.49046	1465	Khoupum						
+24992701648	peak	24.84687	93.30923	1421	Khaojo						
+24992701652	peak	24.78132	93.27689	1355	Khaoching		Khaojing				
+53417102244	peak	24.71450	93.74880	1355	Uyok Ching		Leimaram Uyok Ching				
+44686616888	peak	24.22179	93.52978	1320	Khaorang						
+24993236180	peak	24.78966	93.53316	1305	Phalpaleth						
+24951028900	peak	24.34029	93.79592	1296	Langshoi Ching						
+44346741564	peak	24.38138	93.73847	1295	Sandong						
+53159521532	peak	24.97815	93.99878	1265	Pukhao Ahallup						
+50833370660	peak	24.40346	93.66976	1256	Waishon		Tseklapi;Tseklapai;Cheklapai;Cheklaphai				
+53059839388	peak	24.29855	93.19564	1155	Khongjang						
+25033412056	peak	24.34163	93.17230	1106	Langkot						
+44346741568	peak	24.40768	93.72339	1000	Point 3404						
+44750940036	peak	24.90554	93.33836	1000	Tāokaonām	Taokaonam					
+44540758736	peak	24.39077	93.09000	989	Mynadhar						
+53441273708	peak	24.68318	93.83782	925	Ishak Chingphu Ching						
+52977149780	peak	24.53277	93.83213	890	Chaoba Ching						
+53441273704	peak	24.70314	93.81718	865	Maibam Ching						
+52967652320	peak	24.68349	93.94425	815	Chingei Ching		Chingkham Hill				
+52977149720	peak	24.66878	93.94484	815	Chingjao HIll						
+44671764088	peak	24.64543	93.01439	750	Bhuban						
+53059839384	peak	24.28941	93.19687		1165						
+24995743536	peak	24.95966	93.50586		1614						
+53059840808	peak	24.32276	93.17149		865						
+53059840812	peak	24.32675	93.16362		925						
+51389821856	peak	24.83202	93.30255		Chelonbut						
+52745462316	peak	24.73487	93.91673		Heibok Ching						
+52743261364	peak	24.88071	93.95535		Heingang Ching						
+48465637004	peak	24.89277	93.81396		Kadangband hill						
+49353193800	peak	24.71388	93.15442		Khedraga Mikir						
+52745462304	peak	24.94946	93.89971		Khumanthou Ching						
+52326243872	peak	24.90109	93.81954		Koutruk hill						
+48748741508	peak	24.64473	93.70860		Laimaton						
+52743261344	peak	24.83305	93.89395		Langol Hills						
+24794719492	peak	24.84536	93.89903		Langol Hills peak						
+52743261348	peak	24.84699	93.90920		Langol Hills peak						
+52255907596	peak	24.14220	93.04738		Senvon peak						
+29941253060	peak	24.11410	93.49783		Suangdoh Mualvumpi						
+482063169	fort	24.80434	93.94269		Kangla Palace			Q12060953	en:Kangla Palace		
+44540758732	range	24.03197	93.54727		Behangtang		Behang Tang				
+44671173284	range	24.68474	93.04345		Bhuban Range						
+44750940032	range	24.90977	93.34134		Kala Naga range						
+44652366340	range	24.49533	93.31598		Khongjai hills						
+44138145968	range	24.23631	93.11226		Lunglen Hills						
+44138386216	range	24.32971	93.74820		Mualbem Hills						
+43998313096	range	24.40767	93.09342		Nunjaibong range						
+51389164300	waterfall	24.88589	93.39279		Barak Falls						
+53291703120	waterfall	24.92688	93.80038		Konshakhul waterfall						
+3444412645	lake	24.77990	93.93511		Ebudhou Luwangpokpa Lamjao Pukhri						
+6090647581	lake	24.83608	93.97491		Ipum Pond						
+1464893457	lake	24.81400	93.94841		Kekrupat						
+6272755349	lake	24.84892	93.92950		Mantri Pukhri (Pond)						
+604464881	lake	24.79805	93.95359		Ningthem Pukhri						
+4991370505	lake	24.41755	93.67208		Patlian Dil						
+2662110221	lake	24.89451	93.81037		Singda Reservoir						
+2501050153	lake	24.79302	93.95127		Thanga Pat						
+2071990453	lake	24.79301	93.95132		Thangapat						
+2662253793	lake	24.82484	93.93730		Thangmeiband Community Pond (Pukhri)						
+4898272389	lake	24.59859	93.77175		public pond						
+52672735604	viewpoint	24.61617	93.69303	1410	Thas view point						
+28865630348	viewpoint	24.51900	93.79752		Boottour on the lake						
+25261109540	viewpoint	24.53261	93.83296		Chaoba ching						
+21157303296	viewpoint	24.47295	93.81665		Sangai viewpoint						
+53433787328	viewpoint	24.70725	93.73519		Tingkai viewpoint						
+34613419528	shelter	24.35498	93.70578		Apphia Digital Home						
+28865633140	shelter	24.96153	93.92057		The Giving Tree project						
+46339114668	village	24.46031	93.63744	1510	Ukha Loikhai						
+44689711564	village	24.14214	93.04672	1341	Senvon		Senvawn	Q124846591			
+46460584260	village	24.44021	93.49477	1240	Kolhen						
+8338388700	village	24.48326	93.52335	1130	Henglep			Q124514864	en:Henglep		
+46339114600	village	24.62773	93.68361	1110	Kungpi Naosen		Kungpinaosen				
+53103783196	village	24.44622	93.43901	1080	Nungsai						
+53417102180	village	24.73858	93.75343	1060	Sadu Chiru		Charoipandongba Chiru;Pandong Chiru;Pungtongba				
+46468322680	village	24.47250	93.56922	1040	Gouthang						
+47677553072	village	24.73276	93.76159	950	Loibol Khunou		Sajal Kuki;Sajal;Sadu Mongsaba Kuki				
+43993687916	village	24.47768	93.58984	925	K. Munpi		Chothe Munpi				
+52057890176	village	24.72444	93.76511	920	Ichum Keirap		Ishingkhong				
+46643770612	village	24.46909	93.69891	920	Tonglhang						
+54362630764	village	24.46998	93.70235	890	Bungpilon						
+53425465296	village	24.73030	93.76817	890	Leimaram Waroiching		Waroiching;Sadu Koireng;Sadu Monsaba;Sadu Mongsaba;Ishang Khuman				
+54483634800	village	24.46826	93.70614	870	Laimanai Kuki						
+52763462308	village	24.46502	93.70944	860	Masemjang		Pholjang				
+44348424964	village	24.40421	93.69888	855	Zolzam		Joljam;Zawlzam				
+49761791600	village	24.42110	93.69955	845	Zikpi Tampak						
+52763462312	village	24.46273	93.71614	835	P. Geljang						
+43989903984	village	24.35572	93.59287	820	Lhanjang						
+46505773916	village	24.33371	93.72565	815	Saikot						
+43750896924	village	24.42881	93.71683	800	Torbung						
+49557047236	village	24.75217	93.21240	403	Thingtatbung						
+47876291460	village	24.73074	93.20035	401	Kulbung		Kolbung				
+47915077912	village	24.78969	93.22374	331	Kaiphundai		New Kaiphundai				
+49452784112	village	24.78032	93.20014	236	Old Kaiphundai		Kaiphundai Kuki				
+49390855808	village	24.75416	93.17349	141	Vangaichungpao - Part 2						
+49582691268	village	24.74493	93.15103	110	Leishabithol Kuki		Laishabithol Kuki				
+47914566708	village	24.78413	93.15675	80	Phaitol		Phaitoul	Q131323409	en:Phaitol		
+49490276312	village	24.75498	93.15370	65	Mullargao						
+47905805048	village	24.74265	93.15427	61	Leishabithol		Leisanbithol;Leichabithol				
+47845659864	village	24.77854	93.14785	60	Uchathol			Q131323432	en:Uchathol		
+49584326168	village	24.78073	93.13354		Aglapur						
+49318564304	village	24.73182	93.13815		Ahamadabad						
+53500507452	village	24.71181	93.75270		Aigejang		Aigijang				
+53102219512	village	24.39692	93.45944		Aina						
+49131086728	village	24.97573	93.04274		Ainachera T.E.						
+46480586944	village	24.51745	93.51429		Ainujang						
+24995743532	village	24.91570	93.47334		Akhui		Aqui				
+52030028836	village	24.19215	93.55621		Allusingtam						
+53080780372	village	24.73296	93.04401		Alni						
+30385728976	village	24.17731	93.81942		Alpha						
+8338389040	village	24.56913	93.08202		Ankhasuo		Sibapurikhal				
+25511842340	village	24.92661	93.35066		Atengba		Maknol				
+52745462308	village	24.92743	93.89686		Awang Leikinthabi						
+43841034908	village	24.94262	93.88295		Awang Sekmai						
+46863059016	village	24.82573	93.56162		Awangkhul		Awangkhal				
+49528179068	village	24.67364	93.10567		B. Huonveng						
+53154697536	village	24.47525	93.72048		B. Khonom						
+31615511560	village	24.24562	93.45570		B. Munpi						
+49452784140	village	24.80190	93.18920		Babukhal						
+49398461776	village	24.77639	93.10182		Bakhal						
+53502964272	village	24.72222	93.81586		Balramkhul						
+25511842344	village	24.93587	93.39823		Bamgaijang						
+44256507124	village	24.41635	93.71374		Bangla		Torbung Bangla;T Bangla				
+56733570448	village	24.81450	93.18960		Baragaon						
+50822648520	village	24.25277	93.71788		Benazou Khoken						
+48683594400	village	24.73317	93.10488		Berabak						
+49398461836	village	24.74725	93.10047		Berabak						
+44061375536	village	24.88792	93.82153		Bethel						
+51845147696	village	24.97275	93.56566		Bhalok		Phailok				
+49335867360	village	24.62455	93.08236		Bhomikpara		Bhomipara;Bhowmik Para				
+46088410604	village	24.66098	93.11163		Bhutangkhal						
+54362630680	village	24.47684	93.72003		Bijang Gangte						
+54372620432	village	24.48734	93.71929		Bijang Tampak						
+48790088668	village	24.78341	93.02431		Binnākāndi	Binnakandi					
+49398461832	village	24.75413	93.09950		Binselu						
+43998312844	village	24.31462	93.58542		Boljang						
+44256473152	village	24.39631	93.70296		Boljol						
+53102218660	village	24.54092	93.53949		Bolkot						
+24948361316	village	24.77792	93.45144		Bolongdai						
+51191597340	village	24.36793	93.83747		Borayangbi						
+51191597336	village	24.36181	93.83143		Borayangbi Thoubal Leikai						
+47870080080	village	24.63290	93.09626		Borobekra			Q130724053			
+51139548148	village	24.85000	93.20828		Boroikhal		Baraikhal				
+52107571320	village	24.78986	93.73007		Boungjang		K. Senam;K. Sinam;Sinam Khaithong				
+14773871120	village	24.05601	93.57372		Bualkot		Bolkot				
+48013060160	village	24.61546	93.12216		Buangmun						
+9822450128	village	24.21186	93.23904		Bukpi		বুকপি				
+46426821840	village	24.20325	93.60335		Buksau		Buksao				
+9822701560	village	24.34597	93.32898		Bungjang						
+54362630624	village	24.50093	93.72492		Bunglon						
+33936369448	village	24.33705	93.68184		Bungmual						
+51191570360	village	24.35702	93.79593		Bungsanglian						
+48749106392	village	24.68155	93.76209		Bungte Chiru						
+52746114684	village	24.83980	93.75949		C. Phailen						
+46532177144	village	24.61477	93.73221		Chaiba		Chalungkhou				
+46437708556	village	24.34055	93.87771		Chairel						
+51192044748	village	24.35193	93.84499		Chairen						
+30385588252	village	24.14340	93.83999		Chakap						
+20324010152	village	24.20750	93.90415		Chakpi Karong						
+50822304452	village	24.15631	93.75779		Chaljang						
+48216204012	village	24.76814	93.11751		Champanagar						
+52745462216	village	24.94661	93.90951		Chanbirok						
+51179896240	village	24.40853	93.73666		Changpikot						
+39359225496	village	24.76991	93.63518		Charoi Chakoklong						
+46530119168	village	24.60885	93.72010		Charoi Khullen		Charoikhullen				
+52065870640	village	24.79209	93.66663		Charoipandongba Kabui		Pongringlong				
+25798281324	village	24.13588	93.49473		Chiangpi						
+51844860560	village	24.88078	93.70254		Chingchen						
+49336393448	village	24.78308	93.11602		Chingdong Leikai		Chindong Leikai				
+51371800104	village	24.87951	93.31077		Chingkao						
+52977176192	village	24.68252	93.94541		Chingkham Kabui						
+51191597332	village	24.35713	93.81752		Chinglangmei						
+53124944472	village	24.63890	93.45162		Chingmei Kabui						
+53270850456	village	24.60773	93.43315		Chingmei Kuki						
+46369237380	village	24.70199	93.17256		Chingmun		Tingmun;Tningmun				
+8338389208	village	24.68072	93.10447		Chotobekra						
+47923927136	village	24.58862	93.10522		Choudhurikhal						
+52057891420	village	24.66476	93.76323		Chuangphun Kabui						
+30385719800	village	24.21610	93.86042		D .Tuinol						
+47090947208	village	24.37567	93.78158		D Hermon						
+53576877076	village	24.37705	93.77417		D. Gellenjang		Dampi				
+30386088608	village	24.36578	93.74184		D. Moljang						
+53124944652	village	24.42852	93.52281		D. Munlui						
+52703263956	village	24.40556	93.68916		D. Vaison						
+49686349600	village	24.46129	93.54960		Dahtum						
+50822648512	village	24.29505	93.71692		Daijang						
+40459785596	village	24.32053	93.17512		Damdiei						
+53102218696	village	24.42312	93.50185		Damjawl						
+49566483896	village	24.70977	93.14934		Dawltang		Doltang;Dolakhal				
+49564712660	village	24.62138	93.11088		Dholakhal		Mikirpunji				
+46602629296	village	24.22876	93.29976		Dialkhai		Dyalkhai				
+49503338800	village	24.86585	93.12410		Digli						
+24989967032	village	24.87210	93.14999		Diglāng	Diglang					
+48790105280	village	24.86428	93.13234		Diglāng	Diglang					
+33936307932	village	24.08908	93.98489		Dingpi						
+53103114008	village	24.43972	93.52990		Dohjang						
+53439592024	village	24.66657	93.72061		Dolang Khunou		Khoirok				
+46530118968	village	24.67339	93.67462		Dollang						
+51204637196	village	24.28796	93.86721		Dongjang						
+51183707024	village	24.41494	93.74949		Dopkon						
+53550634900	village	24.34286	93.80536		Dumlian						
+47925081456	village	24.59668	93.09694		Durgapur		Lamtai Khunou;Lamdai Khunou	Q131443146	en:Durgapur, Manipur		
+48891949016	village	24.85654	93.02497		Dīwāngaon	Diwangaon					
+48891949020	village	24.86392	93.01354		Dīwāngaon	Diwangaon					
+48891949024	village	24.84711	93.02307		Dīwāngaon	Diwangaon					
+51844860556	village	24.89512	93.69653		Ejeirong		Ijeirong;Yelrong				
+25053446612	village	24.78964	93.02804		Fulertal						
+25798301520	village	24.13518	93.47379		G Bualzang						
+53492114220	village	24.08596	93.76768		G. Gamphazawl						
+51192044760	village	24.31157	93.85005		G. Songgel						
+45168768276	village	24.68278	93.51813		Gaidimjang						
+24946910388	village	24.69124	93.51407		Gaidimjang II						
+52248004332	village	24.34924	93.28098		Galkapkot						
+48602425152	village	24.95919	93.84727		Gamgiphai						
+52077841976	village	24.98690	93.89144		Gamgiphai						
+52248003844	village	24.35465	93.25925		Gamhui						
+52703381012	village	24.41397	93.68444		Gamnom						
+53775835348	village	24.41986	93.74679		Gamnomphai						
+49452784152	village	24.79558	93.17190		Gamphazol						
+52065870044	village	24.65506	93.59290		Gangluan						
+52065870048	village	24.64865	93.58855		Gangluan II						
+43998312832	village	24.40356	93.68033		Gangpichai						
+30385728980	village	24.14127	93.83968		Gelbungjang						
+29725618388	village	24.25852	93.65924		Geljang						
+54362630608	village	24.48080	93.73855		Gelmol		P. Gelmolkhunou;Phai Gelmual;Gelmual				
+30385719804	village	24.16781	93.85209		Gelngai						
+44279797952	village	24.25823	93.66138		Gelzang		Geljang				
+49384920880	village	24.69956	93.08528		Gilgal		Jirimukh				
+51183707004	village	24.41672	93.75050		Gotengphai						
+46643770596	village	24.45607	93.71280		Gothol						
+49509505136	village	24.62951	93.10267		Guakhal						
+47979806300	village	24.78564	93.14987		Gularthol						
+30385720736	village	24.15033	93.79947		H.Vangmun Village						
+30385100904	village	24.14753	93.84282		Haikha (L)		Haika				
+45572840612	village	24.15940	93.21207		Hanship						
+39359225544	village	24.88239	93.68459		Haochong		Haochang				
+53576877084	village	24.37803	93.77078		Haotak Keirap						
+51183707168	village	24.40004	93.78754		Haotak Khullen						
+51191570364	village	24.35302	93.80614		Haotak Khullen						
+51183707172	village	24.39482	93.79949		Haotak Phailen						
+46720612828	village	24.40126	93.78412		Haotak Tampha Khunou						
+51183707176	village	24.39369	93.80901		Haotak Vajang Khuman						
+48465695696	village	24.90748	93.82582		Haraothel		L. Tangnuam;Leilong Tangnuam				
+49336113360	village	24.62674	93.09368		Harinagar						
+49503338796	village	24.92097	93.12541		Harinagar						
+53159578036	village	24.91211	93.98191		Harourou						
+48801398900	village	24.92110	93.11598		Harīnagar	Harinagar					
+53329805932	village	24.83532	93.84519		Heibongpokpi						
+52120862856	village	24.52730	93.72691		Heichanglok						
+53040683304	village	24.84487	93.93991		Heingang						
+43998312828	village	24.40014	93.66957		Hengjang						
+51204636836	village	24.27753	93.87067		Hengken						
+52063695072	village	24.60315	93.62951		Hengmol						
+47443894112	village	24.51002	93.72715		Hermontlang		Hermontang				
+29725618400	village	24.23379	93.65421		Hiangdung						
+44686616892	village	24.25173	93.56868		Hiangmual						
+46655240352	village	24.05900	93.61888		Hiangtam K						
+14773871116	village	24.03125	93.57065		Hiangtam V						
+47914566960	village	24.79210	93.14629		Hilghat						
+30385727944	village	24.12825	93.77304		Hita Khunou						
+46863058752	village	24.85176	93.49738		Irang Khun						
+48599272136	village	24.88004	93.79646		Ireng Naga		Ireng Liangmai;Iring				
+47681009460	village	24.69847	93.78624		Irengbam						
+50506417120	village	24.96523	93.99354		Isingthembi						
+24951347756	village	24.42760	93.83795		Ithai						
+48790088672	village	24.90321	93.05814		Jaipur						
+48801398892	village	24.90778	93.05936		Jaipur						
+48801398896	village	24.89308	93.06236		Jaipur						
+49323495676	village	24.60975	93.09561		Jakuradhor Part-1						
+49323495680	village	24.60339	93.08030		Jakuradhor Part-2						
+30384928320	village	24.22436	93.87408		Jangmun						
+48221461180	village	24.75579	93.14096		Jarolpokpi		Jairolpokpi;Zairawn;Jairon	Q131320495			
+52255254608	village	24.49747	93.03896		Jeisuo		Zeisuo				
+24938289480	village	24.80721	93.10987		Jirighāt	Jirighat		Q6203057			
+30384876572	village	24.14175	93.78009		Jordan						
+52065870040	village	24.64885	93.70648		Joupi						
+53433787460	village	24.74201	93.75839		Joupi						
+51389821868	village	24.95134	93.36585		Joute						
+9822447228	village	24.20595	93.27924		Joutung						
+48890794888	village	24.65262	93.68659		Jouzangtek		Joujangtek				
+52057891428	village	24.64500	93.76552		Joypur Khunou						
+51827247740	village	24.31071	93.89715		Julbalching		Yulbagching				
+47734202860	village	24.23281	93.86992		K Molnom						
+52112550432	village	24.54363	93.70855		K. Geljang						
+48890794900	village	24.63124	93.68188		K. Hengmol						
+50822648556	village	24.14235	93.76808		K. Janglenphai						
+51191570348	village	24.29596	93.82705		K. Jangnomphai						
+49694256576	village	24.43993	93.70820		K. Kotlian		K. Kawtlian				
+52063695600	village	24.60794	93.68819		K. Lhangnom						
+55818940400	village	24.92664	93.83341		K. Lungwiram						
+50856077188	village	24.18017	93.85716		K. Phailen						
+51826969256	village	24.23565	93.87310		K. Phailen						
+46530118808	village	24.62781	93.69477		K. Songjang						
+53102219572	village	24.40103	93.47535		K. Tuiliphai						
+53502964196	village	24.72088	93.80719		Kabowakching						
+53502964268	village	24.72561	93.80190		Kabowakching Khunou						
+51844912996	village	24.98435	93.64515		Kabui Khullen						
+48465636900	village	24.87573	93.81575		Kadangband						
+51425713260	village	24.84463	93.44256		Kaikao						
+24948360400	village	24.72016	93.25965		Kaimai						
+56733521036	village	24.83068	93.20296		Kaiphundai						
+21927980396	village	24.40245	93.89719		Kakching Khunou						
+49587707868	village	24.80023	93.14005		Kamaranga		Kamarangkha;Kamranga				
+49579514744	village	24.77906	93.15212		Kamarangkha Khasiya		Kamarangka Khasi;Karamkha Khasi				
+46098090096	village	24.86269	93.88530		Kameng						
+53102218684	village	24.46596	93.46135		Kamkeilon						
+54362630620	village	24.50442	93.73908		Kangathei						
+52608741164	village	24.85945	93.80968		Kangchup						
+45325426924	village	24.85991	93.80770		Kangchup Chingkhong						
+48463131084	village	24.85724	93.79670		Kangchup Chiru						
+48617853228	village	24.86949	93.80567		Kangchup Geljang						
+48463131168	village	24.86742	93.80655		Kangchup Khomunnom		Kangchup Tuikun				
+56701044716	village	24.87523	93.77951		Kangchup Khul		Kangchup Khul Bangla				
+48463131088	village	24.85407	93.78889		Kangchup Makhong		Kangchup Makhom				
+52607402000	village	24.86101	93.80724		Kangchup Patjang						
+48463131120	village	24.86654	93.79163		Kangchup Ponlen						
+52607401756	village	24.86290	93.80372		Kangchup Songlung						
+48622319980	village	24.86528	93.80566		Kangchup Tuikon		Kangchup Tuikun				
+52077841972	village	24.97290	93.87389		Kanglatombi Tsipari						
+2276269188	village	24.97668	93.88843		Kanglatongbi		Kanglatombi				
+53424971856	village	24.73915	93.80442		Kangmong		Maisnam Kangmong				
+52057868616	village	24.75341	93.78119		Kangmong Langoljam						
+52063636924	village	24.43707	93.68197		Kangoi Paolian						
+38914925268	village	24.47460	93.04781		Kangreng		Kangrengdawr				
+49556749048	village	24.45521	93.10426		Kangreng						
+43780467256	village	24.44167	93.71354		Kangvai						
+46076793600	village	24.93836	93.85717		Kanto						
+46076793604	village	24.93482	93.86140		Kanto Khullen						
+45453477780	village	24.41007	93.70911		Kaprang						
+39720096048	village	24.54911	93.83200		Karang						
+48216204428	village	24.73788	93.13390		Kashimpur						
+49553331440	village	24.57056	93.06561		Kasurbali						
+47681119740	village	24.67453	93.78603		Keinou Thongkha						
+28643756020	village	24.73985	93.98061		Keirao Bitra						
+44755628056	village	24.54783	93.73050		Keirap Khullen						
+52120861932	village	24.58639	93.73571		Keirap Khuntak						
+56714461356	village	24.70440	93.40094		Kekru Naga		Tazeikaiphun;Tajeikaiphun				
+49556796936	village	24.49355	93.11437		Kh. Jaikhan						
+52120862152	village	24.59219	93.72685		Kha Aimol						
+53775835344	village	24.44677	93.79254		Kha Thingungei						
+39298496212	village	24.29806	93.89929		Khambathel						
+47877731160	village	24.55740	93.07382		Khangbor						
+46480586800	village	24.53746	93.48465		Khanpi						
+52065870644	village	24.81304	93.71270		Kharam Pallen						
+48465636904	village	24.88435	93.81830		Kharam Thadoi						
+56701044720	village	24.90136	93.79749		Kharam Vaiphei						
+52547669888	village	24.85270	93.81195		Kharang Koireng						
+30385100880	village	24.23751	93.85893		Khaukual Khuman						
+982912148	village	24.92272	93.54222		Khebuching						
+54953048776	village	24.17955	93.92383		Khebungphe						
+49596108232	village	24.72075	93.12383		Khedagar		Khedarga;Khedaghar				
+49596141552	village	24.72158	93.12827		Khedarga Khasi						
+49596141556	village	24.71797	93.12232		Khedraga Mikir		Khedarga Mikir				
+52077882084	village	24.99227	93.88542		Khengjang						
+53102218744	village	24.44172	93.46170		Khengjanglhang						
+51192044756	village	24.32996	93.84117		Khengmual		Khengmol				
+46433362900	village	24.41777	93.67383		Khochijang						
+51192044752	village	24.33663	93.84364		Khodang						
+44088899704	village	24.35860	93.83952		Khoijumantabi		Khojuman Tabi				
+30385727744	village	24.21559	93.85529		Khoinoi		Khuainuai				
+47443894104	village	24.51728	93.72607		Khoirentak Khuman						
+47443894108	village	24.51232	93.72999		Khoirentak Khunou						
+48268243704	village	24.81013	93.78591		Khoken						
+51904315804	village	24.99274	93.99662		Khokon						
+52235046232	village	24.13773	93.59539		Khomunnom						
+53270850516	village	24.59428	93.50089		Khongjanglok						
+24995746340	village	24.96609	93.48112		Khongjrong						
+52057868576	village	24.78183	93.78517		Khonglong Kabui						
+52745462248	village	24.95363	93.91441		Khongnangpokpi						
+53059839308	village	24.82299	93.47542		Khongsang						
+51183707196	village	24.36958	93.79292		Khonomphai						
+44138386220	village	24.31941	93.73757		Khopuibung						
+52057868676	village	24.75644	93.77767		Khoripok						
+8338651972	village	24.68235	93.47793		Khoupum						
+46091368048	village	24.50449	93.72835		Khousabung						
+25798400676	village	24.12640	93.32613		Khuanggin						
+44689711604	village	24.35184	93.27164		Khuangjang		Khuongjang				
+51183707040	village	24.41178	93.75083		Khuangmun						
+50822648496	village	24.30323	93.71666		Khuangnung						
+39298739120	village	24.45335	93.97734		Khudei Khunou						
+52547032572	village	24.76460	93.82969		Khumbong						
+53247015304	village	24.95776	93.71147		Khundong Khunkhaiba						
+46076793608	village	24.95271	93.83756		Khunkhu		Khunkho;Khunkhu Kuki				
+52065870940	village	24.96457	93.85237		Khunkhu Naga						
+56641031776	village	24.91901	93.85885		Khurkhul						
+29725618380	village	24.23881	93.65430		Killian village						
+52120862684	village	24.59232	93.73265		Kokodan Dahlon		Kokodan Kabui;Kokadan Kabui;Daruan				
+52120862688	village	24.59626	93.73429		Kokodan Khullen		Kokadan Khullen				
+46460631892	village	24.56120	93.56394		Kolchung						
+53103114700	village	24.43395	93.40199		Konpi		Kawnpi				
+47913811788	village	24.92000	93.80786		Konsakhul		Konsa Khul;Konsa Khun;Konsaram				
+39298496192	village	24.35387	93.91740		Konsen		Komsan;Kumsol				
+47900496776	village	24.81824	93.74932		Kotlen						
+51827247768	village	24.27307	93.88565		Kotsophai						
+55314082608	village	24.86391	93.76955		Kotzim						
+48598201476	village	24.89313	93.82957		Koutruk						
+52109054176	village	24.59219	93.68239		Kukimun						
+51183707068	village	24.42397	93.73628		Kulbung						
+33936307816	village	24.15270	93.90916		Kuljang new Mombi						
+24951341944	village	24.43231	93.80869		Kumbi						
+48801398884	village	24.94893	93.13244		Kumāchara	Kumachara					
+30385728488	village	24.26274	93.83150		Kuvan						
+52063695116	village	24.63150	93.64115		L. Boljol						
+51192044780	village	24.32336	93.84621		L. Cancnphai						
+52064766552	village	24.62251	93.65212		L. Gamnonphai						
+52063695564	village	24.60387	93.67367		L. Gelmol						
+44803847132	village	24.53444	93.59985		L. Hengjang						
+52107571400	village	24.80990	93.75832		L. Hengjol						
+52547669892	village	24.82853	93.79215		L. Jangnomphai		Veitumkhunou				
+49686349596	village	24.45623	93.55958		L. Khaopijang						
+52063695068	village	24.58342	93.66611		L. Khengjang						
+43998312824	village	24.40227	93.60440		L. Khongbung						
+54362630684	village	24.47000	93.71458		L. Maovom						
+33936307936	village	24.16891	93.86937		L. Molhoi						
+55857756000	village	24.91877	93.82928		L. Munlai						
+50941625984	village	24.91359	93.82539		L. Phaijang		Leilon Phaijang				
+46863815472	village	24.58741	93.66767		L. Phaikholum						
+46480586980	village	24.54220	93.54585		L. Phailen						
+54372620560	village	24.50335	93.73365		L. Phainom						
+54350140768	village	24.30923	93.47898		L. Phungchongjang		Phunchongjang				
+55858128848	village	24.92311	93.83223		L. Saronphai						
+51826969228	village	24.25045	93.87830		L. Thingkangphai						
+52064766532	village	24.63456	93.63901		L. Thingphai						
+30385729308	village	24.18627	93.83227		L.Molnoi						
+30385729652	village	24.20737	93.84607		L.Phainom						
+52763462368	village	24.47501	93.72643		Laikamualsau		Laika Mualsau;Laika				
+53752209688	village	24.40967	93.76276		Lailampat						
+53102218600	village	24.49738	93.43827		Lailong-L						
+53102218604	village	24.48320	93.42309		Lailong-L						
+53102218560	village	24.50838	93.43366		Lailong-S						
+53471636208	village	24.58362	93.70615		Laimanai						
+52057891432	village	24.55943	93.72831		Laimanai Kabui		Thingpui				
+48876571376	village	24.68746	93.74181		Laimaton Thangbuh						
+24989966656	village	24.83459	93.13167		Lakhichara						
+49336142368	village	24.76557	93.12679		Lalpani						
+52063695620	village	24.60611	93.69230		Lamdan						
+52063695672	village	24.59995	93.71048		Lamdan Kabui						
+46098090108	village	24.83452	93.87477		Lamdeng						
+39359225492	village	24.72650	93.65763		Lamdānmai	Lamdanmai					
+29724705928	village	24.24587	93.65710		Lamjang						
+52743261356	village	24.85326	93.92687		Lamlongei						
+24916801040	village	24.83541	93.91356		Lamphelpat			Q2341492			
+39297333416	village	24.30281	93.97861		Lamphou Pasna						
+24916801036	village	24.81970	93.87177		Lamshang		Lamsang	Q2235595			
+39291471780	village	24.13504	93.60670		Lanchah						
+43800365572	village	24.30240	93.87832		Langching						
+52607401764	village	24.85724	93.80854		Langdeibung						
+52120862816	village	24.53193	93.72483		Langjingmanbi		Langjing Manbi;Langchingmanbi				
+30385719548	village	24.28183	93.83858		Langvon						
+44089443508	village	24.36128	93.82048		Langza		Langsa				
+45455620144	village	24.32869	93.69077		Lanva						
+48683490232	village	24.72841	93.09785		Latingkhal						
+44686616880	village	24.36104	93.33561		Leijangphai		Leizangphai				
+48715336124	village	24.99124	93.87403		Leikhampokpi		Sak				
+50941625976	village	24.92769	93.82135		Leilon Khunou						
+55782674880	village	24.92651	93.81602		Leilon Munlui						
+47913811792	village	24.92717	93.81932		Leilon Vaiphei						
+44150699976	village	24.71547	93.78355		Leimaram						
+52057868612	village	24.76448	93.79022		Leingangpokpi						
+52763524004	village	24.47372	93.71840		Leisanbung						
+44378352412	village	24.40702	93.70880		Leisang						
+51192044764	village	24.31618	93.84948		Leisen Tampak						
+53102218720	village	24.42932	93.46423		Leitan						
+51183707036	village	24.41380	93.75453		Leitanpokpi						
+49353127600	village	24.78516	93.18150		Lhangnom						
+51180831088	village	24.40202	93.73599		Lhungjang						
+24947970248	village	24.72134	93.93962		Lilong Chajing		Lilong (Imphal West)	Q2240904			
+50980133892	village	24.30440	93.68041		Lingsiphai						
+52065318176	village	24.73230	93.71299		Loibol Khullen						
+52121749624	village	24.50767	93.70191		Loilamkot						
+45453477788	village	24.42247	93.71749		Loklaiphai		Torbung Loklaiphai				
+48876030784	village	24.77642	93.78974		Longa Koireng						
+52057890256	village	24.79446	93.78197		Longa Koireng						
+51139539292	village	24.92721	93.27695		Longchai						
+30385100888	village	24.16511	93.84687		Longja						
+52062381956	village	24.77734	93.77786		Longjang						
+51139539296	village	24.88000	93.26183		Longkhalong						
+56712257780	village	24.62014	93.33981		Longpi						
+48890794840	village	24.64297	93.66706		Longsai		Nungsai				
+33936337004	village	24.13189	93.91490		Lonpi		Mombi;Monbi;Lawnpi				
+49384920932	village	24.71381	93.09047		Lowarjiri P.T.V.						
+47876438344	village	24.51802	93.11294		Lower Kharkuplien						
+47978744548	village	24.75848	93.78565		Lower pholjang						
+53270850460	village	24.64489	93.47942		Luangpai						
+39359225472	village	24.89149	93.60584		Lukhambi						
+51183707180	village	24.37998	93.81690		Lukhumbi						
+51191597344	village	24.37005	93.81338		Lulumbung						
+53102219612	village	24.37925	93.48448		Lungchong						
+25798369908	village	24.15128	93.44178		Lungthul (D)						
+25798379864	village	24.14586	93.44353		Lungthul (L)						
+25798343720	village	24.11440	93.47562		Lungthul T						
+39359225464	village	24.81036	93.08076		Lālpāni	Lalpani					
+30384928316	village	24.30393	93.85974		M. B, Saiching						
+50822648524	village	24.22204	93.73648		M. Hapimollen						
+53458649752	village	24.29149	93.69794		M. Shimuol		M. Semol				
+30385704632	village	24.13748	93.84090		M.Tolpijang						
+47925442276	village	24.60217	93.09200		Madhupur						
+46438255080	village	24.36709	93.89684		Mahou						
+49694256572	village	24.42841	93.70852		Maichammun						
+54350140760	village	24.34334	93.48428		Maite						
+52109054172	village	24.59508	93.73105		Majuron Kabui						
+52063695112	village	24.60720	93.65875		Majuron Kuki						
+49384921160	village	24.71588	93.09385		Makhabosti						
+48602328896	village	24.98291	93.87010		Makhan		Makhen				
+30385704636	village	24.30087	93.86131		Makhao						
+30385721544	village	24.30944	93.85727		Makhao Bungmual		Makahau Bungmul				
+30385727784	village	24.30594	93.85833		Makhao Tampak						
+35625939124	village	24.80850	93.82468		Maklang						
+53270850544	village	24.57290	93.51469		Mamong						
+52062522208	village	24.75160	93.78002		Manamjang						
+24916796688	village	24.85032	93.93570		Mantripukhri						
+53103114728	village	24.42268	93.39759		Maomual		Maomuol				
+53148172116	village	24.90561	93.92673		Mapao Christian						
+52746596064	village	24.95481	93.92488		Mapao Khullen		Mapao Zingtun				
+52746596068	village	24.94083	93.92209		Mapao Thangal						
+29725618392	village	24.29688	93.67708		Mata						
+9822817032	village	24.33565	93.64568		Mata Lambulane						
+30385721352	village	24.28863	93.84108		Mateijang						
+49694256568	village	24.43111	93.70723		Matijang						
+25798252596	village	24.13812	93.53835		Maukot						
+24804268884	village	24.61088	93.88754		Mayang Imphal			Q2564021			
+46098090100	village	24.85770	93.86006		Mayang Langjing						
+53458649764	village	24.29835	93.69613		Misao Lhahvom						
+50822648516	village	24.27424	93.71336		Misao Lhavom						
+52255254612	village	24.54938	93.06796		Moinador						
+51183707116	village	24.44301	93.78111		Moirang Mantak						
+53102218656	village	24.56599	93.51225		Molcham						
+53124944768	village	24.39934	93.52247		Moldak		Mualdak				
+52065870968	village	24.95998	93.82904		Molhoi						
+49686349592	village	24.45729	93.58704		Mollungthu						
+48790088680	village	24.97263	93.14786		Molong						
+52063695596	village	24.60539	93.68456		Molphai						
+52057891536	village	24.47031	93.72099		Molpheitampak		Molphei Tampak;Khonglangphung				
+48212559780	village	24.75669	93.12713		Mongbung		Mongbum;Mongbung Kuki				
+48246744152	village	24.75852	93.13102		Mongbung Meitei		Mongbum				
+52057868540	village	24.73930	93.77562		Mongbung Tongneh						
+51857985868	village	24.14292	93.59535		Mongjang						
+25798247816	village	24.13622	93.53632		Mongken						
+43998312820	village	24.40165	93.60827		Monglham						
+53162550320	village	24.40382	93.70600		Monglianphai		Monglenphai				
+44690977104	village	24.28913	93.36369		Mongon						
+24946910612	village	24.79164	93.47773		Monjrong						
+24946910608	village	24.73857	93.46503		Monjrong Khulen						
+43794970120	village	24.99944	93.90446		Motbung						
+55809927512	village	24.44742	93.70751		Mualhoih		Moulhoi				
+53458649768	village	24.30585	93.69933		Mualkot		Molkot				
+29724705916	village	24.18779	93.62457		Muallum						
+53154697540	village	24.46861	93.72699		Mualngat		Molngat				
+25798384352	village	24.19467	93.38660		Mualnuam						
+53458649756	village	24.30227	93.69871		Mualpi						
+46587932484	village	24.48556	93.72013		Mualsang		Moulsang				
+53458649760	village	24.30210	93.69524		Mualsang		Molsang				
+30385100892	village	24.25722	93.83222		Mualvom Vangkho						
+53270850536	village	24.59502	93.48907		Muibung						
+24992701420	village	24.65056	93.40853		Mukti Khulen						
+56714461228	village	24.65418	93.39385		Mukti Khullen						
+56714461320	village	24.66760	93.40075		Muktina						
+49452784144	village	24.79164	93.17626		Muktokhal		Muktokhong;Leisangphai;Leisang				
+24918972444	village	24.32148	93.50837		Munpi						
+48774529004	village	24.33879	93.71625		Muolvaiphei						
+49375342888	village	24.74563	93.10562		Muolzawl						
+48896747616	village	24.69931	93.00900		Māchhkāl	Machhkal					
+48896747612	village	24.69614	93.00435		Māchhkāl Khās	Machhkal Khas					
+44755627844	village	24.54913	93.71974		N. Chingphei						
+15540357304	village	24.06780	93.02046		N. Khawlek						
+51857985872	village	24.14036	93.59485		N. Zalenphai						
+46554966624	village	24.50518	93.64225		Nabil Khuman						
+52109054468	village	24.54182	93.68479		Nahlon		Nalon				
+51139349132	village	24.93342	93.17621		Naithāng Punji	Naithang Punji					
+53119253760	village	24.51337	93.51339		Najang						
+48715553716	village	24.88007	93.81436		Nakhujang						
+24797186744	village	24.71502	93.83543		Nambol						
+47978744552	village	24.76613	93.79142		Namching						
+52057868608	village	24.76990	93.79309		Namgailong						
+47978751672	village	24.77749	93.78653		Namthanjang Rongmei						
+47443894044	village	24.51666	93.75633		Naranseina		Naransheina;Naransina				
+53124944444	village	24.57819	93.47002		Neilen						
+51242137968	village	24.99118	93.18303		Nenthe						
+51142079408	village	24.95665	93.31602		New Atengba						
+30384876440	village	24.22729	93.87389		New Bijang						
+52547669904	village	24.83341	93.78042		New Boljang						
+48876030780	village	24.77388	93.79198		New Keithelmanbi						
+52063695608	village	24.61154	93.68866		New Kungpi						
+44270088748	village	24.33019	93.69762		New Lamka						
+52077841932	village	24.96708	93.86013		New Makhan						
+52122083916	village	24.51303	93.71561		New Ningthiching		N. Ningthiching				
+49694256564	village	24.43289	93.71438		New Zalenphai						
+49579514748	village	24.77477	93.15524		Ngahmunphai				en:Ngahmunpai		
+51183707120	village	24.44145	93.75703		Ngairong						
+25033410796	village	24.41626	93.09497		Ngampabung						
+47453191928	village	24.50337	93.75784		Ngangkhalawai						
+51183707064	village	24.42078	93.74175		Nganukon						
+44465817772	village	24.32449	93.69376		Ngathal						
+50822648504	village	24.29843	93.71901		Ngurte						
+46080374192	village	24.88810	93.90570		Nilakuthi						
+49398496848	village	24.77187	93.10250		Ningthembam						
+52122083920	village	24.51036	93.71381		Ningthiching						
+24948744340	village	24.57179	93.76462		Ningthoukhong			Q2564060			
+51180831092	village	24.40108	93.73589		Nomjang						
+53439954596	village	24.67401	93.72901		Nungang Kabui						
+982900508	village	24.74352	93.41750		Nungba						
+49398496844	village	24.76578	93.10556		Nungchappi		Nungsekpi				
+51387726264	village	24.80101	93.28517		Nungkao		Longkao				
+51387726268	village	24.80314	93.28122		Nungkao		Longkao				
+49357661788	village	24.73279	93.14859		Nungkhal						
+52063695108	village	24.65504	93.62232		Nungleiband Gangluan Part III						
+24993236184	village	24.77552	93.52739		Nungnang		Nungba				
+39298496220	village	24.23057	93.90112		Nungpan						
+48650130744	village	24.74301	93.10873		Nungphou						
+48748742280	village	24.62789	93.72627		Nungsai Chiru						
+52109026152	village	24.63848	93.75975		Nungsai Chiru						
+55747141796	village	24.99907	93.72163		Nurathem						
+48801398888	village	24.87828	93.06910		Nutan Bāzār	Nutan Bazar					
+51844796136	village	24.93726	93.62888		Nāgājeng	Nagajeng					
+53752144744	village	24.39620	93.73381		O. Songlung						
+47681119744	village	24.69276	93.80683		Oinam						
+982902980	village	24.74216	93.26892		Oinamlong		Kālanāga	Q140434821			
+39359225488	village	24.68896	93.81292		Oinām	Oinam					
+24993242536	village	24.78409	93.40224		Okoklong						
+51844860568	village	24.92386	93.70101		Oktān	Oktan	Puichi				
+50052615288	village	24.35296	93.66168		Old Gelmol		Old Gelmuol				
+54362630688	village	24.46923	93.71848		P. Boljang						
+46076793612	village	24.94505	93.83217		P. Moulding		P. Molding				
+49548941428	village	24.60546	93.14437		P. Munlian						
+49549465304	village	24.56607	93.10784		P. Munte		Phaibok Hmunte				
+30385721196	village	24.15296	93.84299		P. Salem						
+51389821864	village	24.94649	93.36424		Pabram						
+50838152816	village	24.14842	93.84148		Paldai						
+44690977148	village	24.31784	93.37223		Pamzal						
+15556620480	village	24.91014	93.98468		Pangei						
+39359225476	village	24.87571	93.46601		Pangkibot						
+29724705932	village	24.22946	93.65371		Panglian singhat sub.div.						
+49452784020	village	24.77259	93.20292		Pangmol						
+30385719796	village	24.30270	93.85999		Pantha						
+9822048728	village	24.24734	93.10729		Parbung						
+51492447348	village	24.10543	93.12862		Parvachawm		Parvachom;Parbachang				
+51192044768	village	24.31626	93.84297		Patjang						
+44672359704	village	24.35343	93.07130		Patpuihmun						
+28642905824	village	24.78720	93.86693		Patsoi						
+33936369424	village	24.33281	93.67335		Pearsonmun		Pearson				
+46717035784	village	24.42518	93.70615		Pengjang						
+53270850412	village	24.57751	93.48295		Phaibong						
+53457887188	village	24.28030	93.69125		Phaikhothang						
+49522783684	village	24.63535	93.11845		Phailian		Phailien				
+35108221220	village	24.27547	93.46873		Phailianbung						
+8338386648	village	24.34084	93.45775		Phaipheng						
+30385100896	village	24.16389	93.80869		Phaisan						
+47734317488	village	24.21215	93.85383		Phaisan		Phaijang				
+24916803720	village	24.84624	93.81659		Phayeng	Phaiyeng		Q7181128			
+9822464552	village	24.25957	93.19060		Pherzawl						
+30385719684	village	24.13175	93.83756		Phoikon						
+54555747788	village	24.45733	93.71641		Phoisanbung						
+54895655572	village	24.44940	93.72298		Phoisenphai						
+52107571404	village	24.79365	93.76928		Pholjang						
+53154697548	village	24.45303	93.71385		Pholjang						
+44348266788	village	24.43583	93.72257		Phougakchao Ikhai		Phugakchao Ikhai				
+51844860564	village	24.93056	93.65265		Phuanchongjāng	Phuanchongjang					
+47453191908	village	24.53418	93.75628		Phubala						
+25033412124	village	24.38455	93.08482		Phulpui						
+46098089908	village	24.87807	93.85314		Phumlou						
+52057891532	village	24.49627	93.71898		Phunchonjang						
+44652912432	village	24.64707	93.63274		Pinjang Gangluan Part IV						
+52746596076	village	24.90138	93.90484		Potshangbam Khunou						
+52120861712	village	24.74893	93.67154		Puandaijang						
+53752175444	village	24.41008	93.75740		Pumkot Minjang		Pumkot Maiton				
+51446204824	village	24.89644	93.52646		Punglām	Punglam					
+52147242148	village	24.42512	93.95005		Purum Khullen						
+56040424604	village	24.85952	93.59030		Rangkhung Part 1		Langkhong				
+56040424608	village	24.87133	93.56931		Rangkhung Part 2						
+56040424612	village	24.87643	93.55438		Rangkhung Part 3		Langkhong Part 3				
+48650138904	village	24.76057	93.11458		Rashidpur		Rasidpur				
+49474078740	village	24.17239	93.03603		Rovakot		Rawvakawt				
+48790088676	village	24.88790	93.06882		Rāja Bāzār	Raja Bazar					
+51242247392	village	24.99565	93.20745		Rāmbhom	Rambhom					
+51179896244	village	24.40488	93.73574		S. Gangpijang						
+50822648528	village	24.19797	93.73454		S. Gelbung						
+29725618384	village	24.21255	93.65762		S. Geltui						
+44890419396	village	24.42309	93.71387		S. Kotlian		S. Kawtlian;S. Kotlien				
+52107571328	village	24.80474	93.76201		S. Laijang						
+52122083912	village	24.52544	93.71874		S. Lonphai						
+29724705924	village	24.22241	93.65063		S. Munhoih						
+46587932416	village	24.49608	93.70839		S. Nabil						
+53532611736	village	24.41221	93.70503		S. Phaipijang						
+29724705920	village	24.21043	93.65240		S.Zezaw						
+49452784116	village	24.82293	93.19218		Sabughat						
+52057868528	village	24.73712	93.77190		Sadar Joute						
+52120862160	village	24.57463	93.73445		Sadu Khoiroi		Sadu;Sadu Kabui;Raengdailuang				
+44089489172	village	24.38533	93.82824		Sagang						
+52547669872	village	24.82351	93.78330		Saheibung		Khonga Khul;Khongakhul				
+30385720732	village	24.24650	93.83907		Saiboh						
+39291471784	village	24.13244	93.61248		Saichang						
+52109026032	village	24.43160	93.36751		Saichang						
+53550504432	village	24.36803	93.71965		Saidan						
+48013055428	village	24.66604	93.13648		Saikulphai						
+44688531680	village	24.33876	93.35601		Sainouzang						
+44659202176	village	24.29489	93.69067		Saipum						
+51183707092	village	24.42305	93.75035		Saiton Khullen						
+51183707108	village	24.43011	93.73599		Saiton Khunou						
+30385722776	village	24.13858	93.83998		Sajik Tampak						
+39298739116	village	24.46547	93.97773		Sambum Phunal		Phunal Sambum				
+52066243952	village	24.93310	93.75371		Samuk		Tucha				
+47090775520	village	24.35843	93.80872		Samulamlan						
+30385722116	village	24.29353	93.83929		Sangaikot						
+52546811308	village	24.80637	93.79189		Sangaithel						
+53103114696	village	24.39737	93.43469		Santing						
+30385728308	village	24.18924	93.87982		Sarang Tampak						
+49556525936	village	24.29884	93.04190		Sartuinek						
+47877731156	village	24.57721	93.09391		Savomphai						
+54019536376	village	24.78963	93.69780		Sehjang		S. Sehjang				
+48216204260	village	24.75917	93.12521		Sejang		Seijang;Sizang;Sejang Kuki				
+45319717316	village	24.96558	93.88646		Sekmai						
+24916795704	village	24.94614	93.88101		Sekmai Bazar			Q2733590			
+53102218556	village	24.49137	93.48050		Selvung						
+56712249916	village	24.58748	93.30752		Sempat Gangte		Siempat				
+56714392892	village	24.58211	93.30639		Sempat Naga						
+39359225480	village	24.85604	93.43216		Sempāng	Sempang					
+48616846652	village	24.90272	93.84399		Senjam Chirang						
+48616846712	village	24.89980	93.84924		Senjam Khunou						
+54362630616	village	24.49586	93.74189		Senpangjar		Senpangjang				
+52010483384	village	24.26849	93.87559		Serou						
+51818020656	village	24.20351	93.88892		Shalluk						
+55842365412	village	24.98318	93.88275		Shantipur						
+31615488572	village	24.18449	93.45766		Sialbu		Saiboh				
+53492114288	village	24.11301	93.77135		Sialshi						
+52109026044	village	24.64673	93.76200		Siangai Namdai		Parengba				
+52122084036	village	24.63493	93.75046		Siangai Namkao						
+24992701568	village	24.80247	93.32462		Sibilong		Sibilon				
+49595815216	village	24.76820	93.32724		Sibilong						
+47090945992	village	24.37888	93.76646		Siden						
+51179896236	village	24.41110	93.73688		Siden						
+46637750892	village	24.35094	93.69692		Sielmat			Q125195087			
+53576877080	village	24.37820	93.78284		Sihjang		Sijang;Mongnanphai				
+52063636932	village	24.43682	93.67204		Sijang		Sihjang				
+46863815468	village	24.59116	93.66973		Silen						
+53148172124	village	24.94810	93.98522		Sinam						
+47486838000	village	24.95396	93.97067		Sinam Kom						
+48463131164	village	24.87495	93.80654		Singda		Singda Kuki				
+30385100900	village	24.18256	93.82532		Singheu						
+51826969264	village	24.26600	93.88785		Singtom						
+54350140780	village	24.30618	93.39175		Sinjang						
+10004242556	village	24.09342	93.29856		Sinzawl						
+9822056780	village	24.21439	93.03635		Sipuikawn						
+51827247764	village	24.28891	93.88399		Sokom						
+49369959220	village	24.77051	93.13025		Sonapur						
+44255885984	village	24.45040	93.70809		Songdo						
+30385722576	village	24.24048	93.85017		Songgual		Suanggual				
+53270851688	village	24.59579	93.52971		Songkong						
+53097711952	village	24.88676	93.72472		Songlung Kholui						
+53119254292	village	24.55047	93.54608		Songphu						
+982893392	village	24.48510	93.30915		Songsang						
+10004095660	village	24.16504	93.36897		Songtal						
+25798265272	village	24.08913	93.48124		Suangdoh						
+9822599428	village	24.31904	93.29338		Suangpekmun		Songpekmun;Suangpeehmun				
+48012996732	village	24.64989	93.17604		Suangphumun						
+51827247756	village	24.29451	93.87871		Sugnu Tribal						
+51827247760	village	24.29658	93.87878		Sugnu Zouveng						
+47453191912	village	24.52889	93.75558		Sunushiphai						
+50834304872	village	24.39540	93.68624		T, Kholep						
+47090945996	village	24.37953	93.77512		T. Boljang		New Dampi				
+53154697552	village	24.45249	93.71194		T. Chavangphai						
+53550936256	village	24.32061	93.74463		T. Gamnom						
+43998006416	village	24.34876	93.58908		T. Gangpijang						
+51180831096	village	24.40961	93.73192		T. Kananphai						
+53124944480	village	24.45181	93.54268		T. Khonomphai						
+30385721652	village	24.13392	93.77426		T. Khuangkhai						
+47900555360	village	24.81045	93.73458		T. Laijang		Tintong Laijang				
+30385729316	village	24.29824	93.86422		T. Lailoiphai		Lunggil				
+30385721348	village	24.27276	93.83478		T. Lamlai						
+51183707104	village	24.41342	93.72660		T. Molkot						
+33936347180	village	24.41485	93.73083		T. Munnomjang						
+30385719792	village	24.15931	93.84527		T. Phaicham						
+30385722772	village	24.14585	93.78771		T. Talnuam						
+52063636936	village	24.42581	93.69119		T. Thingjang						
+51191570344	village	24.30325	93.83000		T. Vajang		Tuitum;Tutum Vajang				
+53158970004	village	24.98839	93.99010		T. Wakanphai		T. Wakonphai				
+30385721540	village	24.18905	93.83610		T.K. Gunphai						
+56041113572	village	24.92730	93.39233		Taijijang						
+51390293024	village	24.89417	93.37969		Taijijong						
+25592878152	village	24.82476	93.80314		Tairenpokpi						
+9822194812	village	24.30122	93.12681		Taithu						
+51192044772	village	24.32174	93.85603		Tangjeng Khunjao						
+50980133896	village	24.30975	93.68456		Tangmual						
+50980133968	village	24.32663	93.68807		Tangnuam						
+52021763132	village	24.01796	93.13194		Tangnuam		Tlangnuam				
+53055443956	village	24.67867	93.49302		Taodaijang						
+53159578040	village	24.90446	93.95459		Taorem						
+52743261352	village	24.83675	93.93179		Tarung						
+49452784148	village	24.79061	93.17452		Tatbung						
+51142004328	village	24.98921	93.23862		Tatephāi	Tatephai					
+39291471764	village	24.03717	93.63332		Teigathang		Teigotang				
+46554496312	village	24.43800	93.69739		Teijang						
+51818020660	village	24.20910	93.87072		Teijang		Teiyang				
+56902072560	village	24.59575	93.36837		Teikhang						
+44659202172	village	24.12583	93.63707		Teikot						
+44343980432	village	24.45167	93.66449		Teiyang		Teijang				
+50856093260	village	24.16772	93.85878		Teljang						
+47453191900	village	24.46127	93.73999		Terakhongsongbi						
+47453178632	village	24.51020	93.75858		Thamnapokpi						
+24804268988	village	24.53440	93.83498		Thanga						
+49556042532	village	24.59558	93.08763		Thangboipunji						
+46435591456	village	24.71177	93.72072		Thangjing Chiru						
+52057890260	village	24.80239	93.78144		Thangjing Chiru						
+46863815128	village	24.51174	93.57848		Thangsi						
+982883180	village	24.26821	93.28323		Thanlon						
+51191597348	village	24.36771	93.81033		Theikakpi		Theikhakbi				
+50822648508	village	24.29363	93.72207		Thenmuol Khelmuol						
+48823691496	village	24.98365	93.39384		Thilon						
+48823691500	village	24.99199	93.39745		Thilon						
+49556749044	village	24.43830	93.10716		Thingkal						
+52255535740	village	24.44092	93.04033		Thingkaldor						
+50980133964	village	24.31873	93.68834		Thingkangphai						
+56758523132	village	24.79286	93.69431		Thingkhongjang		Thingkongjang				
+24993242540	village	24.80699	93.42636		Thingou						
+52255535744	village	24.39484	93.02786		Thingpuikuol						
+50895639216	village	24.98844	93.93130		Thingsat						
+52062374732	village	24.76732	93.79415		Thiyam						
+30385729312	village	24.13790	93.84344		Thompijang						
+53154697544	village	24.46436	93.71786		Thoroilok						
+25798382968	village	24.15463	93.40340		Thuangtam						
+51827247752	village	24.29188	93.89854		Thungcheng						
+52255208924	village	24.42284	93.04299		Tieulien						
+51425713256	village	24.85131	93.46271		Tingjang						
+52057890184	village	24.70757	93.77110		Tingkai Khunou						
+46435591460	village	24.71215	93.72145		Tingkhai Khullen						
+53148172112	village	24.92108	93.90754		Tingri						
+982885960	village	24.28978	93.19688		Tinsong		Tinsuong				
+25848648732	village	24.23604	93.02514		Tipaimukh						
+51827247744	village	24.30468	93.89809		Tokpa Ching		Tokpaching				
+53482735036	village	24.29730	93.90131		Tokpa Ching		Tokpaching				
+52120861936	village	24.58822	93.73344		Tokpa Kabui		Tokpa Khunou;Zeihkuluang				
+25033412060	village	24.38614	93.15152		Tolbung						
+49464467188	village	24.72115	93.26843		Tollen		Tolen;Tollen Kuki				
+53162550020	village	24.40221	93.70563		Tollen						
+52030028828	village	24.25655	93.54602		Tonglon (K)						
+50821236344	village	24.24113	93.53683		Tonglon (P)		Tonglawn;Losao				
+52030028824	village	24.24071	93.56213		Tonglon (T)						
+24947971428	village	24.62254	93.79275		Toubul			Q7828537			
+39298496216	village	24.25254	93.89777		Toupokpi						
+47453191904	village	24.47490	93.74663		Tronglaobi						
+48013055284	village	24.65437	93.17728		Tuaitengmun						
+45613262892	village	24.36103	93.70145		Tuibong		Tuibuong				
+50822648532	village	24.15932	93.75453		Tuidam						
+50822648500	village	24.30445	93.71436		Tuikham						
+52057890240	village	24.70081	93.77027		Tuikhang		Tuikhang Aimol;Aimol				
+48749001032	village	24.63938	93.72269		Tuikhang Aimol						
+25798329940	village	24.13445	93.47864		Tuilakzang						
+43998006412	village	24.34037	93.58902		Tuilaphai						
+54350140764	village	24.34064	93.48750		Tuilijang		Tuili;Tuili Leibul				
+25798360280	village	24.13150	93.41442		Tuima						
+39291471844	village	24.30730	93.81948		Tuining						
+52106915412	village	24.38207	93.34157		Tuipiphai						
+47090775644	village	24.37521	93.79934		Tuiringphaisen						
+48013055292	village	24.62333	93.11548		Tuisen		Notunlalpani				
+50834304868	village	24.40075	93.68674		Tuisomjang						
+25798247576	village	24.13452	93.53845		Tuivelzang						
+52063695064	village	24.59098	93.66321		Tumjangphai						
+7941346248	village	24.78222	93.66315		Tupul		Tuiphai				
+50838152812	village	24.13973	93.84234		Twilelon						
+51826969248	village	24.24106	93.87258		U. Thingkangphai						
+51827247748	village	24.29600	93.88444		Uchatampak						
+30431891908	village	24.58181	93.90599		Uchiwa						
+54362630612	village	24.49013	93.74105		Ujungmakhong		Uyungmakhong;Gangpibul				
+54895655576	village	24.45170	93.72340		Ukhatampak		Ukha Tampak				
+54350183276	village	24.21630	93.43752		Umtal						
+39298496208	village	24.30998	93.89953		Unopat						
+47876438348	village	24.50869	93.11686		Upper Kharkhuplien		Kharkhuplien				
+51827247772	village	24.27755	93.88402		Utangpokpi						
+51826969260	village	24.25480	93.87662		V. Haipijang						
+52063636928	village	24.43485	93.68451		V. Kolmun						
+43998312836	village	24.40734	93.67705		V. Sinai						
+52062381952	village	24.74899	93.77928		VK Mongbung						
+43984899572	village	24.24638	93.29822		Vaipheimual		Waipheimol				
+15540355304	village	24.04119	93.04981		Vanbawng		Vanbong				
+56041113576	village	24.90999	93.38146		Vanchengphai						
+49585946916	village	24.74612	93.18786		Vangaichungpao						
+53270850436	village	24.57251	93.41381		Vangtungbung						
+50052615284	village	24.34258	93.65319		Vaozang						
+55497522844	village	24.82065	93.75105		Veitum Khullen						
+43998312840	village	24.32293	93.58448		Vungbuk						
+51389825004	village	24.96511	93.41244		Vānchengphāi	Vanchengphai					
+30385100884	village	24.14320	93.78378		W.JouZang village						
+17617857948	village	24.53050	93.93786		Wabagal						
+52057890248	village	24.68693	93.76497		Wainem		Wainem Kabui				
+24993234384	village	24.93560	93.57402		Wairangba						
+38552161892	village	24.67358	93.96031		Waithou						
+39312882280	village	24.70454	93.97801		Waithou Phunal						
+53158774376	village	24.94495	93.97935		Wakan						
+51205355920	village	24.21344	93.85937		Walkhu						
+24939596736	village	24.67436	93.90062		Wangoi			Q1119925			
+46437708560	village	24.38496	93.84848		Wangoo		Wangu;Wangoo Ahallup				
+53096146976	village	24.89067	93.71260		Waphong Inthan		Vaiphong				
+47677553000	village	24.74043	93.76259		Waroiching		Waroiching Kuki				
+51826969224	village	24.25219	93.87476		Y. Thingkangphai						
+39312882348	village	24.73902	93.99993		Yaipharok						
+47681119672	village	24.68018	93.78441		Yanglem Leikai						
+44256473148	village	24.38318	93.72063		Yangnomphai						
+47681119580	village	24.68451	93.79242		Yumnam Khunou						
+53148172120	village	24.93263	93.99222		Yumnam Khunou						
+53148172192	village	24.90507	93.98793		Yumnam Khunou						
+30385719612	village	24.20054	93.84292		Z. Khomunnuom						
+46602629380	village	24.18143	93.56963		Zabellei		Zavellei				
+51204637268	village	24.24706	93.86141		Zalenkot						
+44279797956	village	24.25697	93.66648		Zoumun						
+53457886848	village	24.34860	93.70901		Zoumunnuam						
+52063694408	village	24.52971	93.65286		Zounoi						
+47888271512	village	24.98870	93.29981		Ābin	Aben	Phaipi Khullen				
+51065632048	village	24.00863	93.36079		တုန်ကျင်း	Tongciin	Tongcin				
+52623290576	village	24.07272	93.37002		ပန်မွာလ်	Pangmual					
+52623290572	village	24.06412	93.41719		ဘွာလ်တာလ်	Tualtel					

@@ -1,0 +1,101 @@
+osm_id	kind	lat	lon	ele_m	name	name_en	alt_names	wikidata	wikipedia	prominence_m	range
+4323734513	lake	23.82275	71.61109		Jethasar Talav						
+4852949617	lake	23.90847	71.91149		Kasara village lake						
+6111027209	lake	23.76818	71.20844		Pond, Par village						
+1062941045	lake	23.72789	71.72410		Varana Lake						
+24555285152	viewpoint	23.27986	71.53502		Agariya huts and salt pans						
+24555276048	viewpoint	23.34374	71.64775		Salt Piles						
+10121495020	village	23.88797	71.66269		Alhabad						
+10121494684	village	23.79294	71.62491		Amirpura						
+8274825192	village	23.13718	71.28931		Anjar						
+10121495056	village	23.90610	71.69803		Arjansar						
+49118754932	village	23.01048	71.98358		Babajipara						
+10121494608	village	23.72360	71.68335		Baspa						
+10121494636	village	23.72971	71.68493		Baspa Lake						
+10110527448	village	23.72236	71.92572		Boratwada			Q2766449	en:Boratwada		
+10121495092	village	23.93729	71.58947		Chalvada						
+13063461424	village	23.88125	71.18092		Charanka						
+10111184072	village	23.69264	71.93021		Dantarvada						
+2468779264	village	23.32389	71.83144		Dasada						
+10121494648	village	23.74719	71.67844		Daudpur						
+13212398572	village	23.01879	71.58737		Dudapur						
+49118449116	village	23.13149	71.97981		Dumana						
+10110526992	village	23.86997	71.96248		Dunavada						
+8274824960	village	23.12449	71.02532		Ghantila						
+10121494672	village	23.76137	71.63188		Gochanad						
+10110527380	village	23.74887	71.95447		Gokalpura						
+49118754948	village	23.13204	71.92614		Goraiya						
+982861472	village	23.69316	71.90087		Harij			Q1708423	en:Harij		
+13212398576	village	23.00309	71.51814		Haripar						
+18268321200	village	23.05014	71.97871		Hebatpur						
+13212398580	village	23.01135	71.56992		Hirapur						
+10121042256	village	23.70374	71.75696		Jalalabad						
+10111184088	village	23.67914	71.95353		Jasomav						
+10121495104	village	23.92230	71.54213		Javantri						
+10121042252	village	23.71868	71.81024		Jhilvana						
+13213304164	village	23.14485	71.21020		Jogad						
+2041541108	village	23.16891	71.71937		Kalaghoda						
+49382240704	village	23.07352	71.35667		Kankavati			Q2726324			
+44962422148	village	23.91282	71.91331		Kasara			Q2728211	en:Kasara, Gujarat		
+10121042244	village	23.70638	71.82933		Kathivada						
+10110527008	village	23.87411	71.99711		Khanpuda						
+32159201232	village	23.00355	71.74490		Kherva						
+9529590216	village	23.12495	71.20630		Kidi						
+10121495068	village	23.89650	71.62465		Kolapur						
+12784985960	village	23.15609	71.32539		Koparani						
+8274823188	village	23.13606	71.38187		Kuda						
+10110527360	village	23.77032	71.97828		Kureja						
+10110527476	village	23.76486	71.90707		Maaka						
+10121494624	village	23.72580	71.68537		Mahmadpur						
+12784985964	village	23.11947	71.25764		Malaniad						
+32159201252	village	23.06209	71.75083		Malvan						
+10110526964	village	23.86720	71.92104		Masha						
+32159202036	village	23.06406	71.08845		Mayurnagar						
+34109697012	village	23.60051	71.76600		Moti Chandur						
+10110527500	village	23.78898	71.90370		Nana						
+12784985968	village	23.11366	71.42066		Narali						
+10111184080	village	23.67416	71.99344		Naranpura						
+49118754944	village	23.18923	71.89838		Navrangpura						
+10111184084	village	23.66875	71.97636		Paloli						
+32159201256	village	23.06994	71.71103		Pipli						
+10121495008	village	23.86349	71.64515		Porana						
+49118754952	village	23.15351	71.88871		Porda						
+10121494988	village	23.86058	71.60837		Radhanpur Rural Premnagar						
+13212420552	village	23.00603	71.56407		Rajgadh						
+982873052	village	23.94372	71.79718		Ranakpur						
+10110527404	village	23.76145	71.94838		Ravindra						
+32159202032	village	23.05646	71.09976		Raysagpur						
+10110316668	village	23.85108	71.88925		Roda						
+22980247372	village	23.01627	71.92625		Sabli						
+2468779716	village	23.68415	71.77817		Sami			Q2774598	en:Sami, Gujarat		
+982856292	village	23.50873	71.78869		Sankeshvar						
+10110554524	village	23.82105	71.97459		Sankra						
+2468778780	village	23.76270	71.16761		Santalpur						
+10121494908	village	23.82264	71.62628		Sardarpura						
+10121042236	village	23.69787	71.86150		Sarval						
+10121042248	village	23.71385	71.82869		Savasda						
+32159201248	village	23.04372	71.77488		Sedla						
+10121495000	village	23.87354	71.62161		Serganj						
+10122475512	village	23.45290	71.99486		Sitapur						
+10111184076	village	23.67927	71.98200		Sodhav						
+10121495080	village	23.91426	71.60282		Surka						
+32159202168	village	23.06088	71.00500		Survadar						
+10121042240	village	23.67439	71.84377		Tarora						
+49118449028	village	23.13958	71.10072		Tikar						
+12784989240	village	23.10820	71.18083		Umija Nagar						
+10121495044	village	23.87472	71.69838		Vadnagar						
+18268321204	village	23.06928	71.98092		Vani						
+18268321344	village	23.42950	71.92472		Vanod						
+982866512	village	23.79124	71.44366		Varahi						
+10121042260	village	23.72757	71.72672		Varana						
+10110554476	village	23.83983	71.93020		Vasa						
+10110527520	village	23.82361	71.90585		Vejavada						
+10121495032	village	23.88259	71.67186		Vijaynagar						
+10121494964	village	23.83232	71.62411		Vinayak Nagar						
+12784989244	village	23.08158	71.44891		Virendragadh						
+2468778772	village	23.35370	71.65473		Zinzuwada			Q2758910	en:Zinzuwada		
+28026403612	village	23.56127	71.10730		નંદા	Nanda					
+28026403548	village	23.58397	71.00247		બામ્ભાન્સર	Bambhansar					
+28026403408	village	23.47441	71.03697		વારનું	Varnun		Q15135121			
+28026403492	village	23.52468	71.03593		વીજપર	Vijapar					
+28026403448	village	23.48764	71.07263		સુખપર	Sukhpar (Rapar)					

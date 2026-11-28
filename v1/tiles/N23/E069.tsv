@@ -1,0 +1,518 @@
+osm_id	kind	lat	lon	ele_m	name	name_en	alt_names	wikidata	wikipedia	prominence_m	range
+6137782892	peak	23.93355	69.81382	462	Kalo Dungar		Panchchhamayi	Q6354157	en:Kalo Dungar		
+4254894448	peak	23.24515	69.68711		Bhujiyo Hill						
+1292560681	fort	23.25537	69.66898		Aina Mahal			Q4697375	en:Aina Mahal		
+564658685	fort	23.25468	69.66860		Prag Mahal			Q2764994	en:Prag Mahal		
+3357421829	fort	23.25492	69.66905		Rani Mahal						
+27250551972	fort	23.23978	69.65759		Rani Mahal						
+3021787585	fort	23.20149	69.27391		Roha Fort			Q7359650	en:Roha Fort		
+564658585	lake	23.24680	69.66189		Chatedi Lake						
+564658689	lake	23.25467	69.68019		Dsalsar Lake						
+366246685	lake	23.25353	69.66761		Hamirsar Lake			Q5645334	en:Hamirsar Lake		
+564665849	lake	23.24806	69.66457		Hamisar Lake						
+5158463217	lake	23.22908	69.70250		Karimori Lake						
+580904997	lake	23.21912	69.77657		Kukma Lake						
+581003961	lake	23.21906	69.63783		Mirzapar lake						
+1465611837	lake	23.08440	69.34669		Rata Talav Gadhsisa						
+12727570364	viewpoint	23.93651	69.81445		Sunset Point Kala Dungar						
+17362354760	viewpoint	23.83042	69.52009		White Desert						
+6341717568	village	23.31785	69.41466		Bhadli						
+15501102344	village	23.67199	69.71366		Harijan Vas						
+27423011484	village	23.41684	69.61227		Juriya Purab						
+27943555512	village	23.14896	69.08916		Kalar Vandh						
+6180773680	village	23.23329	69.75008		SOS Childrens Village						
+28093836648	village	23.34919	69.12297		Ukheda						
+28606424240	village	23.18111	69.14893		add						
+28606424244	village	23.17307	69.13044		add						
+28093836848	village	23.01572	69.50109		punadi patia	Sorry					
+27405647484	village	23.30442	69.28631		અંગિયા નાના	Angiya Nana					
+27405647488	village	23.33981	69.30764		અંગિયા મોટા	Angiya Mota					
+27422915888	village	23.71590	69.86506		અંધૌ	Andhau					
+28026402884	village	23.76706	69.83856		અંધૌ	Andhau					
+27390714432	village	23.53649	69.11626		અંબાર (અમારા )	Ambara (Amara)					
+28026402908	village	23.39081	69.72625		અંબેધામ નગર	Ambedham Nagar					
+28026402756	village	23.77255	69.80961		અકાઉ	Akau					
+27433279936	village	23.40440	69.40511		અકાદના	Akadna					
+28026249332	village	23.29648	69.35570		અઘોચહાની	Adhochhani					
+27262894116	village	23.13013	69.41373		અજપાર	Ajapar (Mandvi)					
+30599585900	village	23.23305	69.79644		અજરખપુર	Ajarakhpur					
+28026402948	village	23.71111	69.57390		અઢિયાન્ગ	Adhiyang					
+27943584272	village	23.31663	69.05142		અમરપુર	Amarpur					
+27363040440	village	23.42804	69.30538		અરાલ નાની	Aral Nani		Q6963588			
+28026249380	village	23.45234	69.29384		અરાલ મોટી	Aral Moti					
+28026249504	village	23.42141	69.68167		અર્જુનવાસ	Arjunvas					
+27156730160	village	23.06919	69.36892		અસરાની	Asarani					
+27163642604	village	23.25558	69.35317		આણંદપર	Anandpar					
+27163642656	village	23.22577	69.42583		આનંદસર	Anandsar (Bhuj)					
+27314247548	village	23.31065	69.35823		આનંદસર	Anandsar					
+28026249488	village	23.11645	69.74742		આશ્રમ ચાકર	Ashram Chakar					
+27423011404	village	23.24521	69.95356		ઉખાડ મોરા	Ukhad Mora					
+27390711532	village	23.46482	69.13907		ઉગેડી	Ugedi					
+28026249448	village	23.80046	69.45655		ઉદ્યમો	Udhmo					
+28026249320	village	23.45972	69.20875		ઉમરાપર	Umrapar					
+28026402928	village	23.39271	69.91196		ઉમેદપર	Umedpar					
+28026249372	village	23.37655	69.45771		ઉલટ	Ulat					
+28026402900	village	23.86856	69.70220		એરંડાવાળી	Erandavali					
+27390668952	village	23.57641	69.20754		ઐયર	Aiyar					
+27320039928	village	23.43504	69.50232		ઓરીરો	Oriro					
+27943682020	village	23.27178	69.14148		કંઢાય	Kandhay					
+27943584432	village	23.17350	69.18944		કંધોક વળી	Kandhoka Vadi					
+27431859008	village	23.21723	69.87693		કંપારી	Kanderai					
+27405763000	village	23.27265	69.35510		કકળભીત	Kakadbhit					
+27341463856	village	23.38443	69.15037		કડિયા નાના	Kadiya Nana					
+27341463852	village	23.38285	69.13469		કડિયા મોટા	Kadiya Mota					
+27943421096	village	23.18029	69.08671		કનકપર	Kanakpar					
+30599585996	village	23.17256	69.13057		કનકપર નાના	Kanakpar Nana					
+27340409320	village	23.28172	69.98677		કનૈયાબે	Kanaiyabe					
+27320039068	village	23.37233	69.56011		કમાંગુના	Kamaguna					
+28026402796	village	23.24164	69.44361		કરણવાળી	Kanpar (Bhuj)					
+27431859124	village	23.05422	69.12615		કરોળિયા નાના	Karodiya Nana					
+27943421088	village	23.05644	69.10499		કરોળિયા મોટા	Karodiya Mota					
+6341717588	village	23.25378	69.42110		કલ્યાણપર	Kalyanpar (Nakhatrana)					
+28026402844	village	23.23131	69.59332		કલ્યાણપર	Kalyanpar					
+28026402800	village	23.40433	69.72693		કાઢવાંઢ	Kadhvandh					
+27261868220	village	23.02821	69.68907		કાનજર	Kanajra					
+27156666660	village	23.28369	69.79752		કાલી તલાવડી	Kali Talavdi					
+27016752808	village	23.09104	69.59371		કુંદનપર	Kundanpar					
+9367754272	village	23.21691	69.77842		કુકમા	Kukma		Q6442533			
+27422915860	village	23.82756	69.88613		કુનેરીયા જામ	Kunariya Jam					
+27319981968	village	23.39666	69.72123		કુનેરીયા નાના મોટા	Kunaria Nana Mota					
+28026402992	village	23.01173	69.95995		કુમ્ભારીયા	Kumbhariya		Q6443735			
+28026402740	village	23.21099	69.62465		કુરબાઈ	Kurbai					
+28026249472	village	23.96275	69.76721		કુરાન	Kuran					
+27352649656	village	23.28503	69.45926		કૂવાથાળા	Kuvathada					
+19754772856	village	23.07837	69.59689		કેરા	Kera					
+27156730808	village	23.02565	69.43477		કોજાચોરા	Kojachora					
+28026402872	village	23.12481	69.74751		કોટડા	Kotda (Bhuj)					
+27160795280	village	23.11017	69.72932		કોટડા આઠમના	Kotda Athamana					
+28026402924	village	23.10966	69.74956		કોટડા ઉગામના	Kotda Ugamana					
+27341497600	village	23.37628	69.19900		કોટડા જળોદર	Kotda Jadodar					
+27160721044	village	23.33813	69.42015		કોટડા થરાવડા	Kotda Tharavada					
+28026249296	village	23.14334	69.24035		કોટડા રોહા	Kotda Roha					
+27162144616	village	23.04675	69.18230		કોટડી	Kotdi					
+28026249460	village	23.39057	69.78587		કોટાય	Kotay					
+27943682156	village	23.04218	69.07860		કોટાયા	Kotaya					
+28087169260	village	23.42187	69.78598		કોટાયા	Kotaya					
+27320039164	village	23.24162	69.55689		કોડકી	Kodki		Q6425377			
+27409633104	village	23.10690	69.94087		ખંભરા	Khambhara					
+27363033580	village	23.48574	69.42782		ખરાડીયા	Kharadiya Nana					
+27363034044	village	23.49691	69.43031		ખરાડીયા	Kharadiya					
+27422915884	village	23.78862	69.80318		ખરી	Khari					
+27943421136	village	23.34423	69.05285		ખાણાય	Khanay					
+28026249316	village	23.40502	69.22220		ખામ્ભલા	Khambhla					
+27943584360	village	23.14481	69.12112		ખારુઆ	Kharua					
+9367673888	village	23.82450	69.72984		ખાવડા	Khavda		Q6401016			
+28026249352	village	23.45789	69.05444		ખીરસરા	Khirsara (Nakhatrana)					
+27163642628	village	23.19244	69.31515		ખીરસરા (નવા)	Khirsara (Nava)					
+27943682044	village	23.11450	69.04642		ખીરસરા વિંઝાણ	Khirsara (Vinjhan)					
+28026402832	village	23.31830	69.53451		ખીલના	Khilna					
+27249646632	village	23.06260	69.91856		ખેડોઇ	Khedoi		Q6401200			
+27423011408	village	23.22297	69.99548		ખોખરા	Khokhra					
+27405762984	village	23.42057	69.12623		ખોરંભડી નાની	Khombhdi Nani					
+27163642612	village	23.23046	69.29665		ગંગોણ ઉગમણી	Gangon Ugamani					
+28026402956	village	23.16475	69.86077		ગંધેર	Gandher					
+27156730148	village	23.03533	69.56800		ગજોડ	Gajod					
+14815095488	village	23.10178	69.34187		ગઢસીસ	Gadhsisa					
+27156666640	village	23.28958	69.76481		ગળપાદર	Galpadar					
+27405762928	village	23.53881	69.04693		ગાળાની	Gadani					
+27409692492	village	23.55428	69.02408		ગાળાની	Gadani Attamri					
+28086862048	village	23.56156	69.24424		ગાળાની	Gadani Attamri					
+27156719244	village	23.25113	69.74104		ગાળો	Gado					
+28026249508	village	23.37576	69.71246		ગુરુ સફારી લોએજ	Guru Safari Loadge					
+28047582080	village	23.11686	69.54438		ગોડપર	Godpar					
+27422915876	village	23.78800	69.77376		ગોડપર ખાવડા	Godpar (Khavda)					
+27431907244	village	23.10954	69.50870		ગોડપર સરલી	Godpar (Sarli)					
+27320172400	village	23.75325	69.50999		ગોરેવાલી	Gorewali					
+27156719240	village	23.24588	69.60779		ગોળસાર (રખલ)	Godsar (Rakhal)					
+28026402840	village	23.68018	69.60197		ઘડિયાળો	Ghadiado					
+27160795256	village	23.08897	69.84644		ચંદીયા	Chandiya		Q5071111			
+27160795240	village	23.00987	69.85575		ચંદ્રોડા	Chandroda		Q5071495			
+27390703576	village	23.46585	69.23947		ચરખડા	Charakhada					
+27943584456	village	23.20711	69.22949		ચરોપણી નાની	Charopdi Nani					
+27160795272	village	23.09388	69.74748		ચાકર	Chakar					
+27943682016	village	23.12879	69.16577		ચાવડાક	Chavadaka					
+27341192712	village	23.35474	69.34777		ચાવાડકા	Chavadka					
+27943681980	village	23.13339	69.14941		ચીયસાર	Chiyasar					
+27156730152	village	23.06260	69.54172		ચુનંદી	Chunadi					
+28026402788	village	23.17058	69.88472		ચુબડક	Chubdak					
+27156666664	village	23.30539	69.82110		છાપેલી	Chapreli					
+28047613948	village	23.30927	69.20915		જણાય	Jaday					
+27363033000	village	23.45669	69.25783		જતાવીરા	Jatavira					
+27249443416	village	23.15772	69.69075		જદુરા	Jadura					
+27156730816	village	23.09894	69.43203		જમથાળા	Jamthada					
+28026249308	village	23.14281	69.22131		જરજોક	Jarjok					
+28026402920	village	23.67541	69.57516		જરરવાળી	Jararwadi					
+27422915816	village	23.71187	69.01888		જરા	Jara		Q15242734			
+27341497596	village	23.36777	69.17602		જળોદર	Jadodar					
+27943584384	village	23.28012	69.18284		જવા વાંઢ	Java Vandh					
+28026249512	village	23.12280	69.75765		જાંબુડી	Jambudi		Q6127850			
+27363031876	village	23.50145	69.34193		જાળું	Jalu					
+27390714828	village	23.46976	69.19350		જિન્જાય	Jinjay					
+27405647480	village	23.36030	69.32751		જીંદાય	Jinday					
+27262798944	village	23.19816	69.36424		જીયાપાર	Jiyapar					
+27422915856	village	23.80739	69.91581		જુણાગીયા	Junagiya					
+27422915852	village	23.78004	69.92416		જુણાગીયા પૂરબ	Junagiya Purab					
+28026402852	village	23.77574	69.92304		જુના	Juna					
+28026249532	village	23.78779	69.89416		જુના કુનેરીયા	Juna Kunariya					
+28026402864	village	23.43853	69.68024		જુના કેમ્પ	Juna camp					
+28026249264	village	23.62626	69.02517		જુનાચાય	Junachay					
+28093836880	village	23.94421	69.75402		જૂની કુરાન	Juni Kuran	Koti Kuran	Q63358276			
+27320040488	village	23.43464	69.61558		જૂરિયા	Juriya					
+27943584396	village	23.24794	69.18466		જેઠાસરી	Jethasari					
+27363031420	village	23.16459	69.27572		જેસરવાંઢ	Jesarvandh					
+27363031416	village	23.16062	69.25765		જેસરવાંઢ પશ્ચિમ	Jesarvandh Paschim					
+27943584400	village	23.21176	69.19291		જોધાપર વાંઢ	Jodhapar Vandh					
+27943584412	village	23.13203	69.19464		જોધારી વાંઢ	Jodhari Vandh					
+28026402932	village	23.10077	69.47496		ઝિઝુ ટોમ્બો	Zizu Timbo					
+27320313840	village	23.33603	69.80713		ઝીક્ડી	Jikadi					
+27422915828	village	23.67265	69.07736		ઝુમ્મર	Jumara					
+28026402940	village	23.43715	69.60958		ઝુરા	Zura					
+27262719348	village	23.08115	69.64736		ઝૂમખાં	Jhumkha					
+27320039780	village	23.35488	69.53393		ટંકણસર	Tankanasar					
+27261868224	village	23.02046	69.66205		ટપ્પર	Tappar					
+27160857116	village	23.00102	69.56805		ટુંબદી મોટી	Tumbadi Moti					
+27156719248	village	23.27608	69.73964		ટ્રાય	Traya					
+28026402812	village	23.30629	69.75355		ટ્રાય ભાખરી	Traya Bhakhari					
+28026402808	village	23.75121	69.51478		ઠીકરીયાદો	Thikariyado					
+28026402916	village	23.30001	69.96531		ડગલાં	Dagala					
+27943421080	village	23.04216	69.04298		ડુમરા	Dumra					
+27341192372	village	23.40607	69.33150		ડેવિસર	Devisar					
+28026402856	village	23.32310	69.61511		ઢોંસા	Dhonsa					
+27422915864	village	23.83544	69.81434		ઢોરવાર	Dhoravar					
+27163642652	village	23.24647	69.40506		તારા	Tara					
+27363032060	village	23.51475	69.24834		તાલ	Tal					
+28026249464	village	23.81668	69.87205		તુંગા	Tuga					
+27405762988	village	23.40540	69.14881		તોડીયા	Todiya					
+27314247568	village	23.34769	69.73053		ત્રંબૌ	Trambau					
+6341719152	village	23.33813	69.40309		થરાવડા	Tharavada					
+27160795260	village	23.11145	69.83268		થરાવડા નાના	Tharavada Nana					
+27160795264	village	23.11076	69.82185		થરાવડા મોટા	Tharavada Mota					
+27409692340	village	23.45540	69.36041		થાન	Than					
+27422915896	village	23.69719	69.81151		દદ્ધર નાની	Daddhar Nani					
+27422915900	village	23.71399	69.84208		દદ્ધર મોટી	Daddhar Moti					
+27943421132	village	23.34513	69.08868		દબાણ	Daban					
+6341717576	village	23.07367	69.41417		દરશાણી	Darashadi					
+27117157740	village	23.09158	69.51889		દહીંસરા	Dahinsara		Q65067114	en:Dahinsara		
+27363031460	village	23.15515	69.28415		દાણાના	Danana					
+27363034688	village	23.49154	69.38255		દાદોર	Dador					
+27943421092	village	23.09990	69.16966		દાહ	Daha					
+27422915844	village	23.89361	69.73726		દિનારા	Dinara		Q15244499			
+28026249492	village	23.88924	69.74492		દિનારા નાના	Dinara Nana					
+30599587160	village	23.15827	69.21478		દુજા વાંઢ	Duja Vandh					
+27156811200	village	23.13188	69.34107		દુજાપર	Dujapar					
+28026402828	village	23.84991	69.72615		દુમાડો	Dumado					
+27422915848	village	23.72859	69.78554		દેઢિયા નાના મોટા	Dedhiya Nana-Mota					
+27161804588	village	23.12868	69.30639		દેવપર	Devpar					
+27314247544	village	23.29307	69.33965		દેવપર	Devpar (Nakhatrana)					
+24499176016	village	23.02769	69.99939		દેવળીયા	Devaliya		Q5266557			
+28026249340	village	23.37913	69.32116		દેવસર	Devsar					
+6341717580	village	23.20440	69.44139		દેશલપર	Deshalpar					
+27390714228	village	23.46140	69.16739		દેશલપર	Deshalpar (Nakhatrana)					
+27943555520	village	23.14415	69.00526		ધન વારા વાળા	Dhana Vara Vada					
+27390706076	village	23.49064	69.22601		ધમય	Dhamay		Q16960473			
+27390710588	village	23.48654	69.21759		ધમય નવી	Dhamay Navi					
+28026249368	village	23.31197	69.31873		ધવડા નાના	Dhavda Nana					
+27341244752	village	23.31790	69.32053		ધવડા મોટા	Dhavda Mota					
+6348459088	village	23.25676	69.91900		ધાણેટી	Dhaneti					
+27943555524	village	23.15839	69.02139		ધુજા વાંઢ	Duja Vandh					
+27156730156	village	23.05747	69.49383		ધુણઇ	Dhunai					
+27943421108	village	23.28211	69.00616		ધૂફી મોટી	Dhufi Moti					
+6180773044	village	23.75849	69.51056		ધોરડો	Dhordo		Q96376332			
+27341397744	village	23.43332	69.75220		ધોરી	Dhori					
+28026402952	village	23.39281	69.84208		ધ્રાંગ	Dhrang					
+27422915840	village	23.84318	69.73065		ધ્રોબાણા	Dhrobana					
+28047582132	village	23.92213	69.74117		ધ્રોબાણા	Dhrobana					
+27156666672	village	23.31901	69.90575		નંદપ	Nadapa		Q17076447			
+27409692472	village	23.54574	69.09508		નંદપર	Nadapar					
+27943681972	village	23.19871	69.22654		નંધરા નાના	Nandhra Nana					
+27943584404	village	23.20016	69.18472		નંધરા મોટા	Nandhra Mota					
+27405647460	village	23.33784	69.25116		નખત્રાણા નાના	Nakhatrana Nana					
+27160721040	village	23.31842	69.46436		નથ્થરકૂઇ	Natharkui					
+27163642660	village	23.17998	69.38332		નભોઈ	Nabhoi (Bhuj)					
+28026249404	village	23.14220	69.39694		નભોઈ	Nabhoi					
+27943681948	village	23.18159	69.18729		નરેડી	Naredi					
+28026402764	village	23.23316	69.71224		નવા વાસ	Nava Vas					
+27405762932	village	23.51729	69.04122		નવાવાસ રવાપર	Ravapar Navavas					
+27405763004	village	23.33772	69.27148		નાગલપર	Nagalpar (Nakhatrana)					
+27423011320	village	23.10652	69.99681		નાગલપર નાની	Nagalpar Nani					
+27423011316	village	23.10962	69.98995		નાગલપર મોટી	Nagalpar Moti		Q262499			
+3619178524	village	23.50657	69.04399		નાગવીરી	Nagviri					
+27314247556	village	23.20305	69.50511		નાગિયારી	Nagiyari					
+28026402748	village	23.19804	69.48367		નાગીરી	Nagiari					
+27409633124	village	23.32186	69.73083		નાગોર	Nagor		Q6958913			
+27943681944	village	23.16689	69.00059		નાગોર	Nagor (Abdasa)					
+27321887304	village	23.02093	69.21370		નાગ્રેચા	Nagrecha					
+27943555516	village	23.14174	69.02757		નાનાવાળા	Nanavada					
+28086922016	village	23.14271	69.27689		નાનાવાળા	Nanavada					
+27390708760	village	23.65287	69.11806		નારા	Nara					
+27163642592	village	23.25617	69.26313		નારાણપર	Naranpar (Nakhatrana)					
+27943681952	village	23.09145	69.06164		નારાણપર	Naranpar (Abdasa)					
+9524912084	village	23.11820	69.59052		નારાણપર પાસાયાટી	Naranpar Pasayati					
+27162940848	village	23.11260	69.57882		નારાણપર રાવલી	Naranpar Ravli					
+28026402944	village	23.32963	69.95332		નાળિયેરી ટોમ્બો	Naliyeri Timbo					
+27409633088	village	23.14296	69.91359		નિંગાળ	Ningal					
+6137220500	village	23.46524	69.52418		નીચેના	Nirona					
+27390701240	village	23.41262	69.05396		નેત્ર	Netra		Q15261822			
+28026402904	village	23.38855	69.69212		નોખણીયા	Nokhaniya					
+27320038752	village	23.36973	69.61218		નોતિયાર ભાખરી	Notiyar Bhakhari					
+27390710508	village	23.34421	69.00827		પટ	Pat					
+27156666676	village	23.24225	69.82395		પઢાર	Padhar					
+27160550100	village	23.04597	69.27262		પયક	Pyaka					
+27352649584	village	23.27504	69.48671		પયારકો	Payarko					
+27409633108	village	23.10126	69.91201		પાંતિયા	Pantiya		Q7131859			
+27314247580	village	23.33591	69.76190		પાઇયા	Paiya					
+28026249484	village	23.31017	69.68587		પાલારા	Palara					
+27163642608	village	23.25156	69.36574		પાલીવાડ	Palivad					
+28026249496	village	23.29077	69.53105		પિરવાળી	Pirvadi					
+27943681960	village	23.27836	69.18201		પીયોંની	Piyoni					
+27160857124	village	23.01220	69.46167		પુનડી	Punadi					
+27156666644	village	23.29408	69.72501		પુરાસર	Purasar					
+27160550104	village	23.06208	69.23219		પોલડિયા	Poladiya					
+28026402912	village	23.87044	69.81937		ફજાલવંધ	Fajalvandh					
+27160795228	village	23.00097	69.76872		ફાચરિયા	Fachariya					
+28026249392	village	23.13136	69.36444		ફિલોન	Filon					
+28026249452	village	23.25730	69.44095		ફુલર ટોમ્બો	Fulra Timbo					
+27363031872	village	23.52874	69.30347		ફુલાય	Fulay (Nakhatrana)		Q15221188			
+28026402784	village	23.39039	69.81170		ફુલાય	Fulay (Bhuj)		Q15244505			
+27363031700	village	23.56206	69.27206		ફુલાય અત્તામરુ	Fulay Attamru (Nakhatrana)					
+27363031868	village	23.53610	69.27258		ફુલાય નાના	Fulay Nana (Nakhatrana)					
+27363031756	village	23.55093	69.27082		ફુલાય મોટા	Fulay Mota (Nakhatrana)					
+23797927416	village	23.21680	69.48994		ફોટદી	Fotdi					
+28026402824	village	23.88445	69.71388		બંધ નાના મોટા	Bandha Nana Mota					
+27223026836	village	23.06686	69.73134		બંધારા નાના	Bandhara Nana					
+27350942488	village	23.06334	69.71852		બંધારા મોટા	Bandhara Mota					
+27422915820	village	23.72195	69.00410		બના	Bana					
+27220903988	village	23.01855	69.61890		બબિયા	Babiya					
+28026402768	village	23.40118	69.90819		બરડો	Berdo					
+27016752800	village	23.09818	69.61131		બળધિયા	Baladiya					
+28026249292	village	23.42576	69.00852		બાંડિયારા	Bandiyara					
+27943555404	village	23.39654	69.01122		બાંડીયા	Bandiya					
+28026249336	village	23.43053	69.21249		બાગપત	Bagpat					
+27943584424	village	23.23172	69.17605		બાલાચોડ નાની	Balachod Nani					
+27943584428	village	23.23089	69.18519		બાલાચોડ મોટી	Balachod Moti					
+27943421024	village	23.30206	69.06727		બાલાપર	Balapar					
+27409633128	village	23.44856	69.58604		બાળી (પાલનપુર )	Badi (Palanpur)					
+27390707496	village	23.26824	69.03873		બિટ્ટા	Bitta					
+6341717572	village	23.48560	69.46215		બિબ્બર	Bibbar					
+27943681940	village	23.19650	69.14190		બીરીયારી	Biriari					
+27943682144	village	23.19627	69.01422		બીરીયારી	Biriari					
+27943584276	village	23.27419	69.04452		બુડધ્રો	Budadhro					
+27943421104	village	23.21979	69.06272		બેરાચીયા	Berachiya					
+27405647476	village	23.31018	69.26052		બૈરું	Beru					
+28026402804	village	23.34557	69.82996		બોલડી	Boladi					
+27943421084	village	23.07991	69.15359		બોહઆ	Boha					
+27340777204	village	23.31307	69.59309		બૌખો ઓઢેજવાળો	Baukho (Odhejavalo)					
+27340785240	village	23.32937	69.59706		બૌખો સામાવાળો	Baukho (Samavalo)					
+28026402888	village	23.25013	69.55553		ભક્તિનગર	Bhaktinagar					
+27409633084	village	23.14126	69.93283		ભદ્રોઈ	Bhadroi					
+27943421112	village	23.22861	69.08210		ભવાનીપર	Bhavanipar (Abdasa)					
+28026249536	village	23.65345	69.24569		ભાગાડીઓ	Bhagadio					
+27363031608	village	23.63504	69.40642		ભાગાડીઓ નાના	Bhagadio Nanaa					
+27363031480	village	23.68941	69.20563		ભાગાડીઓ મોટા	Bhagadio Mota					
+27943681984	village	23.20122	69.00031		ભાચુંડા	Bhachunda					
+27117242136	village	23.12895	69.62864		ભારાપર	Bharapar					
+27363032948	village	23.39408	69.27171		ભારાપર	Bharapar (Nakhatrana)					
+27943682024	village	23.30494	69.00847		ભારાપર (અબડાસા)	Bharapar (Abdasa)					
+27156719224	village	23.19627	69.56273		ભારાસર	Bharasar		Q4901089			
+27160795252	village	23.04423	69.80290		ભાલોટ	Bhalot					
+28087169256	village	23.44234	69.82917		ભાલોટ	Bhalot					
+27314247228	village	23.15358	69.19147		ભીતર	Bhitara					
+27422915836	village	23.82555	69.24065		ભીતર મોટા	Bhitara Mota					
+28026249520	village	23.77750	69.44500		ભીતર મોટા	Bhitara Mota					
+27943681992	village	23.21304	69.16442		ભીમપર	Bhimpar					
+27363034172	village	23.43289	69.38094		ભીમાસર	Bhimsar					
+27363034176	village	23.45115	69.37806		ભીમાસર	Bhimsar					
+27320172408	village	23.66294	69.70578		ભીરંડિયારા	Bhirandiyara					
+28026249476	village	23.20612	69.66552		ભુજ (હરીપર) (OG)	Bhuj (Haripar) (OG)					
+6137272524	village	23.22484	69.73458		ભુજૉડી	Bhujodi					
+27160795236	village	23.02062	69.90167		ભુવડ	Bhuvad		Q4902291			
+28026249304	village	23.47304	69.01617		ભૂંજાય નાની	Bhunjay Nani					
+28026249328	village	23.45372	69.02375		ભૂંજાય મોટી	Bhunjay Moti					
+27163642664	village	23.10192	69.38772		ભેરાઇયાં	Bheraiya					
+27422915908	village	23.59258	69.81601		ભોજરદો	Bhojardo					
+27163642588	village	23.14697	69.24028		ભોજરાજ વાંઢ	Bhojraj Vandh					
+28026249424	village	23.00865	69.16786		ભોજાય	Bhojay					
+6341717592	village	23.23637	69.40704		મંજલ	Manjal		Q15242869	en:Manjal		
+27160550108	village	23.03211	69.30352		મંજલ	Manjal (Mandvi)					
+27340777200	village	23.32762	69.62810		મકાનપર	Makanpar					
+27405762996	village	23.40852	69.17765		મથલ	Mathal					
+27163642648	village	23.21197	69.39677		મથલપાદર	Mathalapadar					
+27156666668	village	23.27977	69.87146		મમુઆરા	Mamuara		Q15244406			
+28026249396	village	23.10658	69.24597		માંકડ	Makda					
+27163642644	village	23.21552	69.36540		માંગવાના	Mangvana					
+27161804580	village	23.10435	69.29378		માઉ નાની	Mau Nani					
+28086922012	village	23.14346	69.29378		માઉ નાની	Mau Nani					
+27161804584	village	23.10468	69.28966		માઉ મોટી	Mau Moti					
+28086922020	village	23.14681	69.28966		માઉ મોટી	Mau Moti					
+27320039168	village	23.26658	69.54041		માખણ	Makhna					
+27249542820	village	23.05981	69.82889		માખીયાના	Makhiana					
+27160795232	village	23.04554	69.87373		માથડાં	Mathda					
+28087169252	village	23.45537	69.87373		માથડાં	Mathda					
+5073478420	village	23.24038	69.70762		માધાપર	Madhapar		Q5810332	en:Madhapar		
+28026402936	village	23.23644	69.66661		માધાપર (સિટી)	Madhapar (CT)					
+27156719228	village	23.21009	69.56625		માનકુવા (સિટી)	Mankuva (CT)					
+27156730812	village	23.07112	69.41930		મામયમોરા	Mamaymora					
+28026402964	village	23.13929	69.93229		મારીંગના	Maringana					
+27390707224	village	23.50564	69.18085		મારુ મુરુ	Maru Muru					
+27390704088	village	23.51492	69.14253		મારુ મુરુ અત્તામરુ	Maru (Muru) Attamru					
+27943682004	village	23.12686	69.06039		મિયાની	Miyani					
+27422915904	village	23.63627	69.78619		મિસરીયાદો	Misariyado					
+27409633096	village	23.05826	69.96051		મીંડીયાળા	Mindiyala		Q6863843			
+28026402820	village	23.83480	69.87274		મીંઢીઆર	Mindhiara					
+27320148660	village	23.65482	69.48638		મીઠડી	Mithdi					
+6347488876	village	23.21673	69.63171		મીરઝાપર (સિટી)	Mirjhapar (CT)					
+27117151340	village	23.11062	69.56328		મેઘપર	Meghpar					
+27409692500	village	23.62840	69.00762		મેઘપર (લખપત)	Meghpar (Lakhpat)					
+27222404880	village	23.09912	69.56355		મેઘપર નાના	Meghpar Nana					
+27320040120	village	23.40699	69.49419		મેડિસર	Medisar					
+27423011400	village	23.20159	69.96566		મૉડસર	Modsar					
+27340361320	village	23.29922	69.99716		મોખાના	Mokhana					
+27320038756	village	23.37137	69.60144		મોઢ ભાખરી	Mod Bhakhari					
+27943681968	village	23.21095	69.13314		મોથાળા	Mothala		Q15216899			
+27352620384	village	23.25010	69.33966		મોરગર	Morgar (Nakhatrana)					
+27340822576	village	23.31952	69.36409		મોરઝર	Morjar					
+28026249384	village	23.44273	69.15015		મોરે	Moray					
+28026249312	village	23.40938	69.04495		રંગાયપદર	Rangaypadar					
+9287695176	village	23.18717	69.90402		રતનાલ	Ratnal		Q15273115	en:Ratnal		
+27390701568	village	23.49456	69.12512		રતાડીયા	Ratadiya Mota (Nakhatrana)					
+28026402836	village	23.85043	69.77698		રતાડીયા	Ratadiya (Bhuj)					
+27160550096	village	23.00584	69.27142		રતાડીયા નાના	Ratadiya Nana					
+27422915868	village	23.84946	69.77906		રતાડીયા મોટા	Ratadiya Mota (Bhuj)					
+28026249324	village	23.29962	69.39102		રનારા નાના	Ranara Nana					
+28026249364	village	23.29938	69.42061		રનારા મોટા	Ranara Mota					
+27160795296	village	23.13720	69.74758		રહે નાના	Reha Nana					
+28026249480	village	23.15204	69.75597		રહે મોટા	Reha Mota		Q7309730			
+27156811212	village	23.09323	69.37214		રાજપર	Rajpar					
+28026249348	village	23.41892	69.39059		રાતમિયા	Ratamiya					
+27156719236	village	23.26313	69.61566		રાતીયા	Ratiya					
+28026249192	village	23.08641	69.46455		રામપર	Rampar (Mandvi)					
+27314247536	village	23.26816	69.21421		રામપર રોહા	Rampar Roha					
+28026402780	village	23.21969	69.47653		રામવાડી	Ramwadi					
+27943681996	village	23.10207	69.11408		રાયધનજર	Raydhanjar					
+27156666648	village	23.29983	69.74647		રાયધનપર	Raydhanpar					
+27943421100	village	23.20467	69.03839		રાવ	Rava					
+27341463848	village	23.39026	69.09877		રાસલીયા	Rasaliya					
+28026249516	village	23.37553	69.70452		રુદ્રમાતા	Rudramata					
+28026249500	village	23.21189	69.70344		રેલડી	Reldi					
+28047582224	village	23.66950	69.72934		રેલડી	Reldi					
+28026402760	village	23.22204	69.83193		રેલડી નાની	Reldi Nani					
+28026402816	village	23.21910	69.81970		રેલડી મોટી	Reldi Moti					
+27943421072	village	23.08512	69.08160		રેલડીયા મંજલ	Reladiya Manjal					
+27163642596	village	23.19678	69.27109		રોહા તળેટી	Roha Taleti					
+27314247552	village	23.25976	69.41106		લક્ષ્મીપુરા (તારા )	Lakshmipur (Tara)					
+28026249288	village	23.43456	69.00259		લક્ષ્મીપુરા ભૂંજાય	Lakshmipur Bhunjay					
+28026249356	village	23.26579	69.36871		લાખાડી	Lakhadi					
+27341192484	village	23.38014	69.34476		લાખિયારવીરા	Lakhiyarvira					
+6180773404	village	23.25643	69.77720		લાખોંદ	Lakhond					
+27160795248	village	23.02668	69.76911		લીફારા	Lifara					
+27390660260	village	23.60636	69.15973		લુડબાય	Ludbay					
+9341124664	village	23.10042	69.40948		લુદ્વ	Ludva					
+27422915832	village	23.74422	69.30461		લુના	Luna					
+27422915872	village	23.81148	69.74158		લૂડિયાં	Ludiya					
+27249687684	village	23.23955	69.79586		લેર	Ler					
+28026402860	village	23.36777	69.99997		લોંઠિયા	Lothia					
+27340311984	village	23.39470	69.89042		લોડાઇ	Lodai					
+27319982024	village	23.42498	69.67686		લોરિયા	Loria					
+27409633112	village	23.09234	69.88465		લોહરીયા નાના	Lohariya Nana					
+28026402980	village	23.09856	69.86833		લોહરીયા મોટા	Lohariya Mota					
+27943421076	village	23.04907	69.04654		વંડી મોટી	Vandi Moti					
+27320039932	village	23.36597	69.50579		વટાછાડ	Vatachhad					
+27262719352	village	23.07610	69.67619		વડઝાર	Vadzar					
+27409633116	village	23.23993	69.88939		વડવારા	Vadvara					
+27162144600	village	23.12189	69.44402		વડસર	Vadasar					
+27160795244	village	23.01003	69.79865		વથૂરા	Vagura					
+28026402876	village	23.09716	69.77401		વથૂરા	Vagura					
+27409633132	village	23.41518	69.45940		વમરપદર	Vamrapadar					
+27943421128	village	23.31420	69.10632		વમોટી નાની	Vamoti Nani					
+27943583952	village	23.31394	69.16369		વમોટી નાની	Vamoti Nani					
+27943421124	village	23.30214	69.12145		વમોટી મોટી	Vamoti Moti					
+27156666652	village	23.31972	69.75803		વરનોરા નાના	Varnora Nana					
+27156666656	village	23.31120	69.78395		વરનોરા મોટા	Varnora Mota					
+27163642636	village	23.20550	69.34124		વરામસેદ	Varamseda					
+27409692496	village	23.58438	69.03108		વલક નાના	Valka Nana					
+27156730804	village	23.02516	69.40096		વાંઢ	Vandh (Mandvi)					
+27943421116	village	23.24247	69.08780		વાંઢ ટોમ્બો	Vandh Timbo					
+27943681988	village	23.25386	69.09560		વાંઢ ટોમ્બો	Vandh Timbo					
+27431858996	village	23.18799	69.58646		વાંઢ સિમ	Vandh Sim					
+27162144596	village	23.18794	69.44986		વાંઢાય	Vandhay		Q7914524			
+27363034040	village	23.50992	69.41052		વાન્ગ	Vang					
+28026249468	village	23.38040	69.94875		વાન્ત્રા	Vantra					
+28232050700	village	23.39619	69.98059		વાન્ત્રા	Vantra					
+27943555332	village	23.06674	69.04478		વારંદી નાની	Varandi Nani					
+27160795268	village	23.10065	69.80670		વારલી	Varli					
+6180773764	village	23.65596	69.64439		વાળ	Vad					
+27160795284	village	23.16487	69.78046		વાળવા	Vadva					
+27156811204	village	23.13720	69.34416		વાળવા કન્યાવાળા	Vadva Kanyavala					
+27262941312	village	23.16438	69.34937		વાળવા ભોપાવલા	Vadva Bhopavala					
+28026403004	village	23.11893	69.88094		વાળા	Vada					
+27431859000	village	23.18905	69.81799		વાવડી	Vavdi					
+27340878480	village	23.30590	69.47361		વિંછીયા	Vinchhiya					
+27409692488	village	23.49570	69.08624		વિગોડી	Vigodi		Q115363656			
+27340822580	village	23.32129	69.35025		વિથોણ	Vithon					
+27163642640	village	23.21023	69.37682		વિભાપર	Vibhapar					
+27433501792	village	23.35650	69.38832		વિરખાલ	Virkhal					
+28047582148	village	23.81994	69.73336		વિરખાલ	Virkhal					
+28047582188	village	23.33635	69.45244		વિરખાલ	Virkhal					
+27156811208	village	23.11944	69.37115		વિરાણી	Virani					
+28026249360	village	23.37054	69.26058		વિરાણી નાની	Virani Nani					
+27341497604	village	23.38142	69.26901		વિરાણી મોટી	Virani Moti					
+28026249440	village	23.11972	69.45509		વીંગનીયાં	Vinganiya					
+27163642620	village	23.22691	69.33146		વીજપસાર	Vijpasar					
+27409633092	village	23.06584	69.96595		વીડી	Vidi		Q7928080			
+27320039592	village	23.32896	69.53874		વીરે	Virai					
+27156730820	village	23.08636	69.45814		વેકરા	Vekra (Mandvi)					
+6341717600	village	23.43930	69.49901		વેધર	Vedhar					
+27163642624	village	23.18080	69.28880		વેરસાળપર	Versalpar					
+28026402744	village	23.33825	69.52579		વેરાઈ	Verai					
+27405647468	village	23.30576	69.21721		વેહર	Vehar					
+27340884580	village	23.32771	69.46076		વેહરો	Vehro					
+28026402752	village	23.34014	69.41912		વ્યારા	Vyara					
+27160550112	village	23.02567	69.34390		શેરડી	Sherdi					
+28026402848	village	23.61492	69.49949		શેરવો	Shervo					
+27405647472	village	23.30565	69.27554		સંગનારા	Sangnara					
+28026402960	village	23.34434	69.74242		સંગાડા ટોમ્બો	Sangada Timbo					
+6180773692	village	23.36062	69.69763		સંજોત નગર	Sanjot Nagar					
+28026402896	village	23.26733	69.48453		સડાઉં રખલ	Sadau Rakhal					
+27222907116	village	23.10942	69.69836		સણોસરા	Sanosara (Bhuj)					
+27422915892	village	23.75292	69.86058		સધારા	Sadhara					
+27943682056	village	23.20949	69.23005		સનોસરા	Sanosara					
+27160795304	village	23.12807	69.64540		સપર ટોમ્બો	Sapar Timbo					
+27943421120	village	23.31526	69.14860		સમંદ	Samanda					
+982848996	village	23.19144	69.49784		સમાંતર	Samatra		Q7408905			
+28026402792	village	23.75477	69.73210		સરગુ	Sargu					
+27943584420	village	23.25015	69.11500		સરગુરા	Sarguara					
+27156730828	village	23.09698	69.47857		સરલી	Sarli					
+27314247564	village	23.34899	69.69413		સરસ્પર	Sarspar					
+30599585992	village	23.10309	69.02508		સલમાન વાંઢ	Saleman Vandh					
+30599586264	village	23.11512	69.17189		સલમાન વાંઢ	Saleman Vandh					
+27258557524	village	23.01270	69.11223		સાંભરે નાની	Sabhrai Nani					
+27431859116	village	23.01744	69.11486		સાંભરે મોટી	Sabhrai Moti					
+27163642600	village	23.26914	69.34111		સાંયરા	Sanyra					
+28026402880	village	23.12186	69.79568		સાકરાઈ ટોમ્બો	Sakrai Timbo					
+27409633080	village	23.15384	69.96744		સાપેડા	Sapeda					
+27409633100	village	23.09634	69.96770		સિનુગરાં	Sinugra		Q7525161			
+9688138300	village	23.21714	69.60816		સુખપર (સિટી)	Sukhpar (CT)					
+27163642632	village	23.21548	69.32781		સુખપર રોહા	Sukhpar Roha					
+27409692344	village	23.38683	69.28821		સુખપર વિરાણી	Sukhpar Virani					
+27314247540	village	23.27033	69.30240		સુખસં	Sukhsan					
+27409633072	village	23.17936	69.95608		સુગરીયા	Sugariya					
+28026402868	village	23.94458	69.75784		સુમરાપોર વાંઢ	Sumrapor Vandh					
+27320039596	village	23.33960	69.53565		સુમરાસર જાટવાળી	Sumarasar (Jatvali)					
+27320194676	village	23.43490	69.70875		સુમરાસર શેખવાળી	Sumarasar -Shekhvali					
+9524914948	village	23.12938	69.63399		સુરાજપર	Surajpar					
+27249542824	village	23.14243	69.63064		સેડાતા	Sedata					
+27431859004	village	23.19287	69.86041		સૈયેદપાર	Saiyedpar					
+27422915880	village	23.78434	69.77699		સોયલાં	Soyla					
+27340311980	village	23.35175	69.85434		હબાય	Habay					
+14815636916	village	23.02738	69.30382		હમણાં	Hamla					
+28026402976	village	23.11163	69.88111		હમીરપર	Hamirpar					
+6341717584	village	23.46291	69.51293		હરિપુરા	Haripura (Nakhatrana)					
+27409633136	village	23.43468	69.39209		હરીપર (હીરાપર)	Haripar (Hirapar)					
+28026249344	village	23.44939	69.40021		હરીપર (હીરાપર)	Haripar (Hirapar)					
+27160795288	village	23.14805	69.77433		હરુદી	Harudi					
+28026249260	village	23.66781	69.01273		હરોળ	Haroda					
+27160795292	village	23.13894	69.76863		હાજાપર	Hajapar		Q15222536			
+27943584388	village	23.13499	69.05057		હાજાપર	Hajapar (Abdasa)					
+27258557564	village	23.02184	69.11340		હાલાપર	Halapar					
+27943584416	village	23.16022	69.16438		હિંગાણીએ	Hingania					
+6137782836	village	23.66431	69.59732		હોડકા	Hodka		Q131143464			

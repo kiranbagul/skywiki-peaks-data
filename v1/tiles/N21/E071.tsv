@@ -1,0 +1,91 @@
+osm_id	kind	lat	lon	ele_m	name	name_en	alt_names	wikidata	wikipedia	prominence_m	range
+5984451792	peak	21.48388	71.79463	610	શેત્રુંજય	Shetrunjay		Q1521057	en:Shatrunjaya		
+44127458812	peak	21.47379	71.76321		Bhaadvo Dungar						
+749323897	lake	21.48305	71.77540		Adpur Lake						
+749323825	lake	21.48077	71.79321		Bhim Kund						
+749323861	lake	21.48261	71.79400		Dharnidhar Kund						
+749323821	lake	21.48126	71.79413		Ishwar Kund						
+2087423053	lake	21.55717	71.06001		Jaliya lake						
+989158881	lake	21.48368	71.79439		Kund						
+989158905	lake	21.48387	71.79456		Kund						
+989158917	lake	21.48360	71.79422		Kund						
+989158969	lake	21.48383	71.79564		Kund						
+989158949	lake	21.48411	71.79610		Navo Kund						
+2246242197	lake	21.43083	71.71218		Shetrunji Dam						
+749323901	lake	21.48112	71.79379		Suraj Kund						
+2087423049	lake	21.56566	71.11607		Thordi lake						
+989158989	lake	21.48443	71.79659		Vallabh Kund						
+11022375644	shelter	21.71147	71.95370		Road And Building Rest House						
+20346047068	village	21.64587	71.32416		Aliudepur						
+20345824048	village	21.50261	71.31618		Amba						
+20346047048	village	21.58681	71.39077		Antaliya						
+20336326596	village	21.52198	71.11140		Babapur						
+982802636	village	21.84855	71.30367		Babra			Q8239185	en:Babra, Gujarat		
+32947186068	village	21.75913	71.12830		Balel Pipariya						
+20336461360	village	21.59165	71.06177		Baravala Bavishi						
+56726909860	village	21.46565	71.98975		Bhadraval No.3						
+20345824052	village	21.49165	71.35638		Bhenswadi						
+20336326580	village	21.46213	71.13425		Chadiya						
+20345574060	village	21.55187	71.24973		Chakkargadh						
+9278974412	village	21.41032	71.16548		Chalala			Q858287	en:Chalala		
+17951954916	village	21.80806	71.39784		Chavand			Q2747563	en:Chavand, Gujarat		
+27608254492	village	21.71998	71.51884		Dahinthara						
+982784772	village	21.69509	71.51603		Damnagar			Q1189805	en:Damnagar		
+10232679604	village	21.37835	71.00471		Danga Badar						
+20345574064	village	21.52525	71.25963		Devaliya						
+20336326588	village	21.50139	71.16182		Devrajiya						
+9270487316	village	21.80517	71.51534		Dhasa						
+20336326572	village	21.44247	71.14105		Dholarva						
+10232679560	village	21.15637	71.05546		Dudhada						
+20346047036	village	21.54104	71.34471		Godhavadar						
+20336326568	village	21.42773	71.09907		Gopalgram						
+20336326564	village	21.43242	71.06309		Halariya						
+10232679808	village	21.43152	71.00713		Hamapur						
+10232679576	village	21.31912	71.02881		Haribara						
+20346047076	village	21.62643	71.26434		Ishvariya						
+20336458452	village	21.55064	71.06066		Jaliya						
+20295308396	village	21.48370	71.00652		Jamka						
+20346047044	village	21.58843	71.36608		Jatroda						
+6271915732	village	21.04199	71.79799		Jegri						
+982778040	village	21.36991	71.66841		Jesar						
+10232679568	village	21.23584	71.08783		Jira						
+20345574048	village	21.60462	71.28268		Keriyanagas						
+982772512	village	21.14107	71.25371		Khambha						
+20295308388	village	21.44964	71.02755		Khijadiya						
+10232679564	village	21.18228	71.06780		Khisri						
+20346047052	village	21.61970	71.38015		Krishnagadh						
+20345574052	village	21.58451	71.27270		Lalavadar						
+20346047032	village	21.53551	71.36569		Liliya Mota						
+20345824056	village	21.49101	71.36573		Loka						
+20345824060	village	21.49545	71.37967		Loki						
+20346047056	village	21.61718	71.39966		Luvariya						
+20346047064	village	21.64665	71.32031		Malaviya Pipariya						
+20336326576	village	21.45265	71.16293		Malila						
+20346047060	village	21.63351	71.34191		Matirala						
+20336326600	village	21.54531	71.10068		Mota Bhandariya						
+20345824044	village	21.51375	71.29228		Mota Kankot						
+20295308408	village	21.50680	71.01584		Mota Mandvada						
+20345824064	village	21.50485	71.39391		Nana Liliya						
+20336428844	village	21.56967	71.16190		Nav Khidjadiya						
+20326703952	village	21.52002	71.04446		Paniya						
+32947186076	village	21.29267	71.96835		Pasvi						
+20326703960	village	21.52432	71.00937		Pipali						
+20345824068	village	21.52594	71.38778		Pipalva						
+20345824072	village	21.52975	71.36132		Punjapadar						
+20345574056	village	21.56200	71.29753		Putaliya (Dadma)						
+20336326584	village	21.48319	71.14433		Sajiyavadar						
+20346047040	village	21.56747	71.32443		Saldi						
+20295308400	village	21.49263	71.02864		Sanaliya						
+20336461356	village	21.57236	71.09161		Sanosara						
+10232679572	village	21.26751	71.04109		Sarsiha						
+20295308392	village	21.46863	71.03601		Silana						
+20336428840	village	21.56136	71.12070		Thordi						
+20295308404	village	21.49878	71.04540		Timala						
+10232679556	village	21.05131	71.02501		Tulsishyam			Q2760109	en:Tulsishyam		
+27053879780	village	21.99879	71.64750		Ugamedi			Q28169937	en:Ugamedi		
+9281609780	village	21.84374	71.80493		Umrala						
+982780900	village	21.51153	71.40578		Vaghaniya						
+20336326592	village	21.51673	71.13541		Vankiya						
+20346047072	village	21.64453	71.30437		Varsada						
+50082215044	village	21.01186	71.54661		Victor						
+17951954896	village	21.65923	71.23432		machhiyala nana						

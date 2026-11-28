@@ -1,0 +1,30 @@
+osm_id	kind	lat	lon	ele_m	name	name_en	alt_names	wikidata	wikipedia	prominence_m	range
+47118765504	peak	30.13649	82.19939	6721	库比岗日 / 拉查玛	Kubi Kangri / Rachama				1651	
+22448773332	peak	30.30259	82.12829	6563	藏拉山	Changla	强格拉山				
+22448770688	peak	30.32934	82.16130	6493	支玛雍丹夫山						
+22448773404	peak	30.06251	82.27834	6265	阿色甲果	Asajya Tuppa					
+47119536192	peak	30.34250	82.01148	6256	岗隆岗日	Ganglung Kangri	岗隆瀑日				
+40277251552	peak	30.08634	82.16816	6202	果拉科雪山 བྱང་ཀེ་ལ་རི	Changkela Ri					
+22448773296	peak	30.06582	82.23099	6088	果拉科雪山	Gorakh Himal					
+47119536200	peak	30.30880	82.00344	5771	Rakarbu						
+22448770708	peak	30.12355	82.16935		Langlachen						
+8477363152	peak	30.35692	82.06746		吉母章章						
+8477361608	peak	30.19069	82.18458		杰玛央宗康日						
+55923170680	peak	30.32220	82.12102		杰玛央宗康日						
+8477362452	peak	30.29220	82.11767		藏拉岗日						
+54875366736	peak	30.06784	82.20321		阿色甲康日						
+54959841744	pass	30.01539	82.40610		རྣམ་ཟེ་ལ	Nāmja Pass					
+13536781780	saddle	30.34909	82.09717	5293	藏拉	Changla Bhanjyang					
+1218196489	glacier	30.34314	82.00904		岗隆冰川	Ganglung Glacier					
+4698672653	glacier	30.14064	82.19680		库比冰川	Kubi Glacier					
+5274112193	glacier	30.33482	82.01107		康弄布嘎冰川	Kangnung Puka Glacier					
+4391986109	glacier	30.38005	82.04446		昂色冰川	Ngangsêr Glacier	Angse;Ngangser khyakrom;Nangser Glacier				
+1214523661	glacier	30.30144	82.13046		昂若冰川	Ngangro Glacier					
+4698672637	glacier	30.26791	82.13090		杂龙玛布冰川	Zalungmabo Glacier					
+4698672665	glacier	30.19721	82.14247		杰玛央宗冰川	Chemayungdung Glacier					
+4698672641	glacier	30.22594	82.11156		色龙直布冰川	êrlungzhibo Glacier					
+1226936409	glacier	30.32240	82.12583		藏拉冰川	Changla Glacier					
+4392105149	glacier	30.05106	82.29287		阿色甲冰川	Asajya Glacier					
+4698672649	glacier	30.08952	82.20198		阿色甲果冰川	Asajya Tuppa Glacier					
+3338263153	lake	30.37378	82.01937		Glacial lake						
+1218196497	lake	30.35339	82.05027		昂色错	Ngangsêr Co					

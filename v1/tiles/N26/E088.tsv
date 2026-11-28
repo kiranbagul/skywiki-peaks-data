@@ -1,0 +1,501 @@
+osm_id	kind	lat	lon	ele_m	name	name_en	alt_names	wikidata	wikipedia	prominence_m	range
+27801251544	fort	26.78955	88.31690		33 Corps						
+31857820892	fort	26.53875	88.71765		Jalpaiguri Rajbari Palace						
+2047295897	ridge	26.91016	88.01400		Jogmai						Himalayas
+51011750004	waterfall	26.86078	88.29091		Giddapahar Jharna						Himalayas
+1938170829	lake	26.88126	88.12836		Antu Pokhari	Antu Lake					Himalayas
+4247485073	lake	26.26014	88.18961		Bhagat’s Pond						
+2014311401	lake	26.89527	88.02780		Bhawani khane pani						Himalayas
+4315972697	lake	26.52212	88.24812		Bhimbhar Sayedabad Pukur						
+4146837161	lake	26.25134	88.18656		Block Pukur						
+4859859113	lake	26.39391	88.00044		Fish Point						
+4148163173	lake	26.26086	88.18392		Jhaljalia Pukur						
+1733186357	lake	26.67425	88.01330		Jheel						
+5643628257	lake	26.96636	88.31420		KaliPokhri Lake						Himalayas
+1324701253	lake	26.26010	88.87704		Montokura						
+3364471457	lake	26.54052	88.72227		Rajbari Dighi						
+4686913141	lake	26.53946	88.71923		Rajbari Pond						
+1401269613	lake	26.99371	88.26525		Senchal Lake						Himalayas
+1401269617	lake	26.99303	88.26620		Senchal Lake						Himalayas
+53880465392	lake	26.89489	88.05132		Simpani Conservation Field						Himalayas
+4151823517	lake	26.25605	88.17502		Sonar Pukar						
+4148156429	lake	26.24996	88.19032		Varveria Lake						
+55836078016	viewpoint	26.91382	88.80627		AIBHEEL MORE						Himalayas
+17122296360	viewpoint	26.64944	88.13750		Ayabari rent						
+55836076804	viewpoint	26.88537	88.80288		Chalsa, Sinclairs viewpoint						Himalayas
+17213174356	viewpoint	26.81111	88.10737		Chisapani						
+3320157440	viewpoint	26.90282	88.47312		Coronation Bridge						Himalayas
+30275912276	viewpoint	26.75909	88.06269		Dharagola view tower						
+51011718408	viewpoint	26.86214	88.28467		Kurseong Viewpoint						Himalayas
+27916857964	viewpoint	26.98729	88.12033		Maney Bhanjyang						Himalayas
+1401269621	viewpoint	26.99494	88.28534		Tiger Hill				en:Tiger Hill, Darjeeling		Himalayas
+31962860740	viewpoint	26.36106	88.00734		केचना	Kechana					
+50981319204	shelter	26.99881	88.26911		Abandoned Tourist Lodge(The Chalet)						Himalayas
+56326827676	shelter	26.34806	88.90740		Kishalay						
+39067541668	shelter	26.96619	88.55761		Pambringtar, Nimbong						Himalayas
+50981336008	shelter	26.99504	88.28039		Tiger Hill Gate						Himalayas
+39432090636	village	26.25056	88.16580		Adhibasipara						
+53337521384	village	26.24570	88.29592		Agdimti						
+39039614040	village	26.20335	88.15687		Agurasia						
+19211977476	village	26.69169	88.11430		Aiyabari						
+39037863920	village	26.23822	88.15398		Aliganj						
+39432024524	village	26.15824	88.09863		Alipur						
+39037327360	village	26.19473	88.17661		Amalijhari						
+20294209288	village	26.75289	88.18035		Amlise						
+30718551404	village	26.75990	88.69035		Anandapur			Q60794020			
+30718551408	village	26.75822	88.66687		Anandapur Tea Garden			Q60794024			
+53014181236	village	26.33359	88.82886		Anguldekha						
+30718551464	village	26.72670	88.61887		Apal Chand		Apalchand	Q60794037			
+53299649548	village	26.43999	88.35514		Ariagaon						
+53299728768	village	26.44337	88.41986		Athiala						
+39432024536	village	26.14139	88.08690		Bagladargi						
+26137038936	village	26.88125	88.57674		Bagrakote			Q4842101	en:Bagrakote		Himalayas
+53299728792	village	26.45044	88.44904		Baigargachh						
+30423364320	village	26.81182	88.70198		Bainguri Tea Garden			Q60793998			
+39346924892	village	26.31367	88.34319		Bairjhari						
+39432024620	village	26.18181	88.09619		Baisalbosti						
+39432024568	village	26.10903	88.07074		Banbari Nayabasti						
+39419382396	village	26.25974	88.27252		Baniani Kismat						
+39432024576	village	26.09481	88.07109		Baniatol						
+47469322804	village	26.50966	88.89602		Baniyarbāri	Baniyarbari					
+53299649596	village	26.47288	88.31892		Bara Dangapara						
+30718551396	village	26.76715	88.70236		Bara Gharia			Q60794018			
+39432024600	village	26.09797	88.08095		Bara Patna						
+53299688808	village	26.47968	88.30678		Barabilla						
+39054334028	village	26.21827	88.32672		Barakhanti						
+39037450932	village	26.10688	88.14936		Barbila						
+19205740444	village	26.79477	88.08935		Barhaghare						
+39037899344	village	26.24553	88.17444		Barhat						
+20313682952	village	26.75299	88.05960		Barne						
+19211977516	village	26.74415	88.07737		Barne Nayajhoda						
+20294209336	village	26.77469	88.16885		Base						
+30752319020	village	26.62210	88.74137		Basusuba			Q60794138			
+20313682968	village	26.76400	88.07613		Bawaritar						
+20313682972	village	26.75419	88.07926		Bawaritar						
+983000640	village	26.58825	88.59014		Belakoba			Q4881888			
+39432024608	village	26.15875	88.09496		Beltola Kelabari						
+39432024520	village	26.15865	88.10797		Bengbosti						
+39375113260	village	26.17041	88.18937		Benikandar						
+39375113256	village	26.16587	88.20727		Benikandar Alias Satvita						
+53013567872	village	26.41027	88.70394		Berubari						
+39434172084	village	26.12246	88.15087		Betbari						
+30423364308	village	26.85608	88.66463		Betbari Tea Garden			Q60793973			Himalayas
+53303457980	village	26.37880	88.29683		Bhagabati						
+53299649540	village	26.41270	88.30047		Bhagalpur Khas						
+53337521388	village	26.26032	88.32905		Bhagmahima						
+53337521396	village	26.25540	88.33300		Bhangamali						
+53299649560	village	26.44014	88.30304		Bhata						
+39375918580	village	26.21587	88.27174		Bhojpur						
+53303458000	village	26.39921	88.25686		Bhotamari						
+47469323060	village	26.52859	88.84708		Bhuskādānga	Bhuskadanga					
+47469323064	village	26.53490	88.84923		Bhuskādānga	Bhuskadanga					
+47469323068	village	26.53815	88.83663		Bhuskādānga	Bhuskadanga					
+39037343516	village	26.20118	88.18475		Bijekhor						
+39434100856	village	26.20515	88.17957		Bijukhor						
+53015421536	village	26.31234	88.68548		Binnaguri						
+39432024580	village	26.08826	88.08131		Biprit						
+39037997032	village	26.26189	88.21484		Bolhanja						
+53013567820	village	26.35890	88.73145		Bonapara						
+53299778020	village	26.47242	88.38999		Butijhari						
+3458775704	village	26.88138	88.79431		Chalsa						Himalayas
+30752319008	village	26.65365	88.73367		Chapadanga			Q60794108			
+39037943816	village	26.26995	88.23384		Chapasar						
+39037635920	village	26.23597	88.20917		Chaprajhar (P)						
+20313683092	village	26.78320	88.08621		Charbhaiya						
+19493521364	village	26.96698	88.31080		Chatakpur						Himalayas
+30718588292	village	26.66338	88.67750		Chengmari Dangapara			Q60794048			
+30720037064	village	26.67363	88.67530		Chengmari Hat		Chengmarihat	Q60794087			
+39037950468	village	26.22151	88.14711		Chhatish						
+53299649572	village	26.44890	88.31300		Chhota Dangapara						
+39346924880	village	26.31866	88.32888		Chhota Sapnikla						
+30752318976	village	26.70639	88.73195		Chikan Mati		Chikanmati	Q60794076			
+53299649580	village	26.46881	88.26716		Chitalghata						
+982988436	village	26.35880	88.31000		Chopra						
+53337521340	village	26.37096	88.31686		Chopra (CT)						
+53299728772	village	26.44306	88.40046		Chuagari						
+20313682992	village	26.75774	88.09295		Chulthe						
+20313682796	village	26.77316	88.00293		Chupekaijal						
+47469323028	village	26.52772	88.86887		Chy						
+47469323056	village	26.52642	88.85505		Chy						
+53337521364	village	26.40248	88.34227		Dakshin Ariagaon						
+53299728784	village	26.45290	88.43239		Dakshin Atharokhai						
+53337521332	village	26.40217	88.38364		Dakshin Besarbari						
+53303457988	village	26.39064	88.27761		Dakshin Bhagalpur						
+30752319000	village	26.65682	88.69508		Dakshin Chengmari			Q60794113			
+53299649568	village	26.44153	88.32149		Dakshin Dangapara						
+53337521352	village	26.38172	88.32476		Dakshin Dhamargachh						
+30718551448	village	26.74145	88.65910		Dakshin Hanskhali			Q60794029			
+53337521368	village	26.23938	88.30965		Dakshin Kadamgachhi						
+30718551424	village	26.71322	88.74991		Dakshin Kantadighi Kumarpara			Q60794074			
+30752318992	village	26.67381	88.70987		Dakshin Khalpara			Q60794090			
+39346788192	village	26.31228	88.29566		Dakshin Khojagaon						
+53299728764	village	26.44014	88.37128		Dakshin Kundal Pokhore						
+30752318980	village	26.69583	88.71915		Dakshin Majhgram			Q60794082			
+30419836264	village	26.83536	88.59204		Dakshin Phulbari			Q60793914			Himalayas
+30752319012	village	26.66983	88.73414		Dakshin Saripakuri			Q60794106			
+39040161868	village	26.19991	88.12451		Dakshin Thuthipakar						
+35899877608	village	26.99769	88.71775		Daling		Dalim Basti	Q109809661			
+30421155152	village	26.91655	88.72240		Dalingkote Tea Garden			Q60793941			Himalayas
+5393054608	village	26.86182	88.67047		Damdim			Q5211837	en:Dam Dim		Himalayas
+30423364300	village	26.85183	88.67175		Damdim Hat			Q60793972			Himalayas
+30423364312	village	26.82780	88.66569		Damdim Tea Garden			Q60793981			Himalayas
+39037339144	village	26.23318	88.19114		Damrulla						
+53299649564	village	26.45113	88.33068		Dangra Dangri						
+39037266764	village	26.17037	88.17730		Daribhir						
+51507497640	village	26.54630	88.60793		Dashdarga						
+39040192452	village	26.16156	88.12045		Daulatpur						
+30424548156	village	26.81564	88.72563		Demka Jhora			Q60793995			Himalayas
+42146956392	village	26.97425	88.95819		Depheling						Himalayas
+20294209284	village	26.76071	88.17520		Deviganj						
+53014079080	village	26.29630	88.85710		Dewanganj						
+39432024616	village	26.18024	88.10796		Dhakin Kachna						
+30718551432	village	26.74522	88.69302		Dhalabari			Q60794060			
+49991856420	village	26.68103	88.73077		Dhantala						
+31615183700	village	26.19348	88.10238		Dhantola						
+20313682936	village	26.77039	88.06523		Dharagola						
+53337521328	village	26.40617	88.39565		Dhiaghar						
+39434172068	village	26.18236	88.17295		Dholibosti						
+39346924888	village	26.31169	88.35917		Dholigoan						
+39432024540	village	26.14061	88.08938		Dohapara Nangranat						
+39346410344	village	26.28974	88.25388		Dohaso						
+51487737916	village	26.58228	88.76839		Domohani						
+4552589036	village	26.81822	88.24971		Dudhia						
+39434172072	village	26.15608	88.17181		Dulalivita						
+39375918576	village	26.23759	88.24313		Durgapur						
+47469492984	village	26.53463	88.80773		Dāngāpāra	Dangapara					
+30419836296	village	26.86228	88.53318		Ellenbury Tea Garden			Q60793891			Himalayas
+32101031132	village	26.57085	88.54021		Fatapukur						
+53299649600	village	26.48824	88.32506		Fatehabad						
+20774128088	village	26.89521	88.06615		Fikkal						Himalayas
+30718551456	village	26.72393	88.64283		Gachimari		Gochimari	Q60794032			
+20294209340	village	26.77623	88.15730		Gadagalli						
+20313682944	village	26.76498	88.06598		Gadalgairha						
+20313682996	village	26.75109	88.08866		Gadhigau						
+53337521380	village	26.25463	88.31943		Gadiatol						
+20313682956	village	26.75778	88.06456		Gairigau						
+39053685932	village	26.18294	88.09311		Gaisal						
+4532054472	village	26.52720	88.11783		Galgalia						
+19213985712	village	26.73170	88.07407		Ganeshbasti						
+39375113252	village	26.18262	88.18190		Gangamaila						
+39039892080	village	26.19967	88.14000		Garnabari						
+47469323032	village	26.53214	88.87110		Gartali						
+20313682816	village	26.76370	88.01111		Gaumukhi						
+53299728796	village	26.43937	88.46552		Gendagachh						
+39037325620	village	26.23611	88.19962		Ghoramara						
+6771551720	village	26.59529	88.28622		Ghospukur						
+20294209360	village	26.77132	88.15099		Giddhe						
+39432024604	village	26.09499	88.08226		Goabari Santalbasti						
+53337521408	village	26.25894	88.34244		Goalgachh						
+28627819800	village	26.08583	88.12505		Goalpokhar						
+20294209312	village	26.75967	88.14395		Gobindapur						
+39419395236	village	26.26578	88.28910		Gobindapur						
+39432024556	village	26.12772	88.09181		Gochinagar Nayabosti						
+30421155144	village	26.76213	88.60650		Gojaldoba Tea Garden			Q60793919			
+30718587956	village	26.69625	88.65183		Golabari			Q60794042			
+39434100860	village	26.19663	88.17593		Golapara Hat						
+20313682980	village	26.76546	88.08544		Golatar						
+39432024548	village	26.13182	88.08557		Gomari						
+50599585112	village	26.95548	88.07759		Gorkhe Bazar						Himalayas
+2789093492	village	26.95928	88.69729		Gorubathan			Q5586957			Himalayas
+39037370208	village	26.15083	88.16064		Gunabari						
+39037451148	village	26.22374	88.12700		Gunjaria						
+39432090632	village	26.21866	88.13584		Gunjaria Bazar						
+30422423196	village	26.90274	88.73044		Gurjang Jhora Tea Garden			Q60793946			Himalayas
+22677424072	village	26.82908	88.07914		Hans Pokhariहाँस पोखरी ६६७						Himalayas
+30421155140	village	26.79321	88.58688		Hanskhali			Q60793916			
+19213930820	village	26.72309	88.04965		Hattisude						
+30424548152	village	26.81166	88.74309		Hay Hay Pathar			Q60793993			
+30422423208	village	26.87262	88.72623		Hay Hay Pathar Tea Garden I			Q60793987			Himalayas
+30422423212	village	26.84897	88.72859		Hay Hay Pathar Tea Garden II			Q60793989			Himalayas
+39432024592	village	26.05840	88.06050		Hemdang Bamontola						
+39037938460	village	26.28096	88.22252		Illuabari						
+56192780328	village	26.48569	88.60983		Jahuri Talma		Johuri Talma				
+44646212828	village	26.69223	88.18616		Japujote						
+53299649588	village	26.45567	88.34604		Jeropani						
+53299649592	village	26.47787	88.29815		Jhanjri						
+30752318968	village	26.72933	88.70366		Jhar Majhgram			Q60794061			
+39054202208	village	26.22538	88.30403		Jhargaon						
+53299649556	village	26.43238	88.28055		Jiakhuri						
+53299649552	village	26.43253	88.26159		Jiakhurigachh (CT)						
+39432024528	village	26.15232	88.10084		Jinnatpur Dangibasti						
+42146956404	village	26.99888	88.95323		Joenleksa						
+20313682948	village	26.76299	88.06538		Jogidada						
+39434100864	village	26.19436	88.18006		Joilal Para						
+20294209308	village	26.75538	88.14953		Kaade						
+39040146840	village	26.17946	88.10649		Kachna						
+20294209348	village	26.77987	88.16648		Kadaghari						
+39037091200	village	26.19629	88.17082		Kadigaon						
+53299649584	village	26.46158	88.28596		Kaimari						
+39432090624	village	26.21374	88.18120		Kajibosti						
+30419836284	village	26.85523	88.55592		Kalagaity			Q60793897			Himalayas
+30419836288	village	26.85116	88.54756		Kalagaity Tea Garden			Q60793899			Himalayas
+39040161864	village	26.14968	88.13076		Kalanagin						
+39346788200	village	26.31662	88.29606		Kalugachh						
+39346788184	village	26.30547	88.35873		Kalughat						
+39432024628	village	26.19374	88.13904		Kamat bosti						
+39346788196	village	26.30730	88.34276		Kamlagaon						
+30424548164	village	26.76907	88.73968		Kantadighi Kumarpara			Q60794012			
+13543829120	village	26.86486	88.08181		Kanyam			Q518301	en:Kanyam		Himalayas
+37404742468	village	26.94930	88.99288		Kardo						Himalayas
+39432090628	village	26.21446	88.18478		Kasidanga						
+39432024564	village	26.11381	88.07078		Kathalbari						
+39432024624	village	26.18845	88.10687		Kathalguri						
+42146956416	village	26.99033	88.93197		Katrepakha						
+39054061188	village	26.22479	88.20596		Khabargaon						
+39432024596	village	26.07406	88.04744		Khagore Nayabosti						
+20313682800	village	26.75232	88.00306		Khaireni						
+42146956396	village	26.97480	88.94985		Khamzangling						Himalayas
+42146956400	village	26.98873	88.95036		Khangzhima						Himalayas
+28627695784	village	26.55563	88.19080		Kharibari						
+42146956408	village	26.99810	88.94185		Kharsaling						
+30421155168	village	26.87802	88.67563		Khasjangal-II			Q60793967			Himalayas
+53299728788	village	26.46197	88.42072		Khochabari						
+20294209328	village	26.76431	88.12833		Khombutar						
+20313682808	village	26.75508	88.00828		Khujunabari						
+20313682804	village	26.76569	88.00671		Khursanibari						
+30718551428	village	26.73370	88.72119		Kodal Kati		Kodalkati	Q60794065			
+30752318972	village	26.71041	88.71829		Kranti			Q60794078			
+39419607164	village	26.28850	88.30703		Kuargaon						
+53337521400	village	26.26863	88.30570		Kuchila						
+24511760080	village	26.27150	88.99140		Kuchlibari						
+39346410336	village	26.30357	88.25646		Kulthar						
+24516075056	village	26.97217	88.85297		Kumai						Himalayas
+30718551412	village	26.75769	88.74039		Kumial		Kumali	Q60794014			
+30423364304	village	26.84768	88.68131		Kumlai Tea Garden			Q60793982			Himalayas
+39039650856	village	26.18800	88.16443		Kunargaon						
+39040132784	village	26.17078	88.14685		Kundargoan						
+39375918584	village	26.22149	88.23337		Kurhila						
+13543829124	village	26.82961	88.07193		Kutidada			Q1938290	en:Kolbung		Himalayas
+39037343272	village	26.22345	88.18508		Kutumposa						
+20313682988	village	26.75615	88.08653		Laharegau						
+53337521324	village	26.41109	88.40355		Lalitgachh						
+39037409052	village	26.11297	88.13741		Lalpokhar						
+20313682812	village	26.75799	88.00909		Lapchebiran						
+24511755356	village	26.70654	88.76898		Lataguri						
+30419836272	village	26.85203	88.58718		Leesh River Tea Garden						Himalayas
+20294209320	village	26.75519	88.12795		Limbutar						
+39346410348	village	26.30857	88.26169		Madaripur						
+39432024588	village	26.08317	88.07285		Madhya Churakuthi						
+39037286976	village	26.12138	88.15121		Mahua						
+20313682836	village	26.75305	88.03928		Majhuwa						
+30718551444	village	26.71595	88.67543		Malhati Tea Garden						
+53013567868	village	26.37035	88.73067		Malkanihat						
+53013567844	village	26.36778	88.71190		Malkanipara						
+30422423200	village	26.90868	88.73793		Malnadi Tea Garden			Q60793944			Himalayas
+30414239628	village	26.90095	88.63397		Manabari			Q60793933			Himalayas
+30414239632	village	26.87663	88.62546		Manabari Tea Garden			Q60793928			Himalayas
+50599442880	village	26.96417	88.09311		Mangalbare						Himalayas
+39346410340	village	26.31684	88.26578		Manikpur						
+19205654460	village	26.83481	88.07078		Marse			Q1938290	en:Kolbung		Himalayas
+39039838276	village	26.19049	88.14251		Maruagaon						
+39346925208	village	26.31027	88.30834		Masid Kismat						
+20313682792	village	26.77063	88.02626		Mategau						
+20313682824	village	26.76393	88.02534		Mategau						
+39054201624	village	26.24989	88.25237		Matikunda						
+20294209292	village	26.75657	88.16554		Mechidagi						
+30421155148	village	26.91489	88.69520		Menglass Tea Garden			Q60793940			Himalayas
+39432024572	village	26.10299	88.06888		Moulabipara						
+2274425704	village	26.88737	88.91157		Nagrakata						Himalayas
+37389009476	village	26.91489	88.20891		Nagri				en:Nagri Farm Tea Garden		Himalayas
+39037701456	village	26.25982	88.25016		Nanchankula						
+53337521404	village	26.24354	88.34415		Nandoi						
+53337521336	village	26.39694	88.37076		Naogach						
+20294209300	village	26.76063	88.15601		Narayanganj						
+39039943376	village	26.20631	88.16533		Narayanpur						
+53337521356	village	26.38387	88.34690		Narayanpur						
+39434172080	village	26.12305	88.15517		Natabatoi						
+57327723184	village	26.96910	88.85426		Naya Busty Kumai Khasmahal						Himalayas
+39432024584	village	26.08438	88.07607		Nayabosti						
+44646212832	village	26.68704	88.18601		Nehaljote						
+30718551468	village	26.70642	88.64483		Neola Basti		Neolabasti	Q60794038			
+30718551416	village	26.75109	88.73973		Neora			Q60794066			
+30718551420	village	26.72844	88.74627		Neora Nadi Tea Garden		Neoranadi Tea Garden	Q60794069			
+30422423216	village	26.85140	88.71642		New Glenco Tea Garden						Himalayas
+30424548160	village	26.78788	88.75048		Nich Chalsa			Q60794009			
+30422423192	village	26.89089	88.71910		Nidam Jhora Tea Garden			Q60793950			Himalayas
+20294209420	village	26.79285	88.15679		Ninda						
+30424548140	village	26.77619	88.71976		Nipuchhapur			Q60794004			
+30424548144	village	26.79250	88.73471		Nipuchhapur Tea Garden			Q60794007			
+53337521372	village	26.26140	88.29815		Nondola Rokhoa						
+39432146676	village	26.21035	88.14796		Noontola						
+30414239640	village	26.83033	88.61890		Odlabari Tea Garden			Q60793925			Himalayas
+39040146832	village	26.15561	88.10976		Ojhapokhar						
+39037378372	village	26.23079	88.13046		Panasi						
+13543829136	village	26.87711	88.02223		Panchakanya Tingharey						Himalayas
+39054068796	village	26.24121	88.27877		Panchdimti						
+39037297636	village	26.21299	88.17224		Panditpota						
+4552554064	village	26.83358	88.26479		Pankhabari						Himalayas
+39432024612	village	26.17523	88.10402		Parbosti Kachna						
+17285362220	village	26.68487	88.00019		Parnami Tol						
+53299728748	village	26.41324	88.36441		Paschim Andharijhari						
+53299649544	village	26.42592	88.33240		Paschim Ariagaon						
+53299778016	village	26.47180	88.40973		Paschim Atharokhai						
+53337521344	village	26.36127	88.36063		Paschim Chutiakhore						
+30423364316	village	26.83439	88.64851		Paschim Damdim			Q60793975			Himalayas
+53299688812	village	26.49216	88.31383		Paschim Dangapara						
+53337521376	village	26.25817	88.30673		Paschim Gomadighi						
+53299728744	village	26.43154	88.43101		Paschim Jaipura						
+39040217956	village	26.19249	88.11289		Paschim Mankadanga						
+53303457992	village	26.40650	88.28981		Paschim Mokarandapur						
+39037943800	village	26.21235	88.14200		Paschim Pachhurasia						
+30419836308	village	26.87243	88.48606		Paschim Totgaon			Q60793882			Himalayas
+30718587952	village	26.70122	88.66571		Pashchim Dolaigaon		Paschim Dolaigaon	Q60794052			
+30752318996	village	26.63575	88.68322		Pashchim Mauamari		Paschim Mauamari	Q60794119			
+30752319028	village	26.62993	88.69527		Pashchim Premganj		Paschim Premganj	Q60794123			
+30752319004	village	26.65684	88.71529		Pashchim Sangapara		Paschim Sangapara				
+20294209344	village	26.77971	88.17983		Patapur						
+30413399708	village	26.94982	88.65528		Patharjhora Tea Garden			Q60793938			Himalayas
+20313682984	village	26.75897	88.08531		Phanphole						
+5254273596	village	26.58812	88.37333		Phansidewa Hat						
+53337521360	village	26.39571	88.35909		Photamari						
+39037780956	village	26.24279	88.22988		Phulbari						
+39037339460	village	26.20465	88.17829		Phulhar						
+39346410332	village	26.33197	88.28426		Phulhara						
+39419475988	village	26.30796	88.27810		Phulhara						
+27589380848	village	26.99766	88.19448		Poobong						Himalayas
+27914674340	village	26.31337	88.17698		Pothia						
+53337521392	village	26.24724	88.31755		Pothia						
+53299649576	village	26.45044	88.28939		Powakhali						
+30752319036	village	26.61571	88.72811		Premganj Majhiali			Q60794125			
+39040260560	village	26.19450	88.11971		Purab Mankadanga						
+53299728776	village	26.45536	88.38003		Purba Ariagaon						
+53299688804	village	26.49128	88.32102		Purba Dangapara						
+39432024532	village	26.15033	88.09552		Purba Nanda						
+39039810328	village	26.19833	88.15544		Purba Panchurasia						
+53299728756	village	26.42493	88.39840		Purbba Andharijhari						
+53337521348	village	26.36742	88.37934		Purbba Chutiakhore						
+30424548136	village	26.79567	88.70696		Purbba Damdim			Q60794002			
+30720037060	village	26.68307	88.67247		Purbba Dolaigaon		Purba Dolaicaon	Q60794050			
+23761899232	village	26.26769	88.34626		Purbba Gomaidighi						
+30752319024	village	26.63846	88.69713		Purbba Mauamari		Purba Mauamari	Q60794117			
+30752319032	village	26.62149	88.72335		Purbba Premganj		Purba Premganj	Q60794126			
+30752319016	village	26.64255	88.73852		Purbba Sangapara		Purba Sangapara	Q60794130			
+30419836304	village	26.85620	88.50318		Purbba Totgaon			Q60793887			Himalayas
+47469322800	village	26.50668	88.88197		Pūrba Sālnāri	Baniyarbari					
+38807984448	village	26.53963	88.10752		Rabindrapur						
+51507528264	village	26.62591	88.44500		Radhabari						
+30718551400	village	26.75692	88.72158		Raja Danga		Rajadanga	Q19736907	en:Rajadanga		
+28627721956	village	26.55560	88.51567		Rajganj						
+6771551732	village	26.32496	88.28732		Ramganj						
+39040067832	village	26.17274	88.13293		Rampur						
+2274425708	village	26.72430	88.85437		Ramshai						
+30421155164	village	26.89052	88.70001		Rangamati Tea Garden			Q60793956			Himalayas
+30421155160	village	26.87991	88.66959		Ranichera Tea Garden			Q60793963			Himalayas
+20313683060	village	26.78617	88.09048		Ratmate						
+39040081712	village	26.17969	88.12532		Rohia						
+39040088616	village	26.15008	88.11881		Sabudanga						
+20313682820	village	26.75174	88.01793		Sadhutar						
+20313682924	village	26.78093	88.06428		Saho Sunmai						
+39432024560	village	26.11491	88.07700		Sahyutola						
+4552580024	village	26.76471	88.38706		Salbari						
+39053746528	village	26.21999	88.17146		Samsergaon						
+24516075052	village	26.98917	88.80361		Samsing						Himalayas
+39432090644	village	26.22842	88.19092		Santalpara						
+20313683088	village	26.77897	88.08080		Santapur						
+30419836280	village	26.82415	88.56152		Saogaon			Q60793900			Himalayas
+30419836276	village	26.83048	88.57465		Saogaon Tea Garden			Q60793903			Himalayas
+39346924884	village	26.32133	88.32074		Sapnikla						
+3320157268	village	26.87972	88.47080		Sevoke		Sivok	Q7458106			Himalayas
+20313683112	village	26.79948	88.09349		Shantinagar						
+19569271696	village	26.88099	88.13074		Shri Antu						Himalayas
+39053648952	village	26.23592	88.16661		Sialtor Taranjanbari						
+30718551460	village	26.73017	88.63142		Sidabari			Q60794034			
+37389010168	village	26.98465	88.13569		Simana						Himalayas
+39432024516	village	26.15507	88.11041		Singhpara						
+53014017932	village	26.27334	88.82477		Sinjar Hat						
+30421155172	village	26.86204	88.69036		Sisubari Tea Garden			Q60793969			Himalayas
+51507528260	village	26.61291	88.47740		Sitaguri						
+6771551704	village	26.43740	88.26057		Sonapur						
+53015421472	village	26.30564	88.73961		South Berubari						
+4552570048	village	26.79011	88.36504		Sukna						
+30419836300	village	26.84565	88.52781		Sundaribasti			Q60793888			Himalayas
+20313682928	village	26.77694	88.07157		Sunmai						
+20294209388	village	26.76814	88.13380		Syanjyantar						
+30421155156	village	26.90372	88.67524		Syli Tea Garden			Q60793960			Himalayas
+47469322808	village	26.53136	88.88339		Sālbāri	Salbari					
+39432024512	village	26.15303	88.12108		Tabbari						
+39434172076	village	26.15715	88.17087		Talbosti						
+51507497644	village	26.55711	88.57994		Talma Haat						
+20313682932	village	26.77587	88.06613		Tamakotdada						
+39375918588	village	26.22999	88.26616		Tarabari						
+30419836260	village	26.82547	88.63142		Targhera			Q60793923			Himalayas
+39432090640	village	26.23334	88.16112		Tarinjibari						
+53299728800	village	26.45459	88.44870		Teligachh						
+20294209324	village	26.75864	88.13065		Telpani						
+30424548148	village	26.83705	88.73884		Tesimala			Q60793991			Himalayas
+42146956412	village	26.98934	88.93680		Tharphu						Himalayas
+20313683096	village	26.78810	88.08568		Thutebar						
+53303457984	village	26.40905	88.32419		Thutipokhore						
+6771664860	village	26.17085	88.06745		Tikarchula						
+20294209376	village	26.76740	88.14157		Timsine						
+3320157020	village	26.85413	88.33492		Tindharia			Q7808051			Himalayas
+20294209296	village	26.75994	88.16370		Tirinmod						
+39419424168	village	26.27446	88.27893		Topamari						
+39432090648	village	26.22853	88.18641		Tullyghar						
+30422423204	village	26.88618	88.74255		Tunbari Tea Garden			Q60793949			Himalayas
+30414239624	village	26.91860	88.64634		Turibari			Q60793935			Himalayas
+39432024552	village	26.13028	88.08886		Udaynagar						
+53299778024	village	26.47918	88.36767		Uttar Ariagaon						
+53299778012	village	26.46735	88.42827		Uttar Atharkhai						
+53299728760	village	26.42692	88.37952		Uttar Besarbari						
+53303457996	village	26.41415	88.28269		Uttar Bhagalpur						
+30718551440	village	26.72692	88.67296		Uttar Chengmari			Q60794058			
+53303457976	village	26.39538	88.33263		Uttar Dhamorgachh						
+53299778004	village	26.44752	88.47599		Uttar Gorasahid						
+30718551452	village	26.75756	88.65250		Uttar Hanskhali			Q60794027			
+53299728752	village	26.44183	88.43874		Uttar Jaypura						
+53299778008	village	26.46151	88.45058		Uttar Jibhakata						
+30752318984	village	26.68906	88.68952		Uttar Khalpara			Q60794083			
+39346788188	village	26.32659	88.30138		Uttar Khojagaon						
+53299728780	village	26.46642	88.37351		Uttar Kundalpokhar						
+30718551436	village	26.72280	88.68374		Uttar Majhgram			Q60794059			
+31133456300	village	26.69211	88.75067		Uttar Mitiali		Uttar Matiali	Q60794096			
+30419836268	village	26.87709	88.60728		Uttar Phulbari			Q60793913			Himalayas
+30752318988	village	26.68488	88.72653		Uttar Saripakuri			Q60794092			
+39038056272	village	26.25649	88.23208		Uttar Tuthipakar						
+30419836292	village	26.87134	88.55200		Washabari Tea Garden			Q60793893			Himalayas
+46003224276	village	26.93832	88.57098		Yelbong						Himalayas
+39432146680	village	26.20960	88.18237		Zeropani						
+40701291116	village	26.88427	88.03051		आईतबारे	Aitabare					Himalayas
+52591847924	village	26.43166	88.03615		कचनकवल	Kachankawal					
+17285360772	village	26.69434	88.00257		कटारडाँडा	Katardanda					
+19211979884	village	26.68629	88.10755		चियावलनिगाउ	Chiyawalnigau					
+20313682916	village	26.78994	88.07177		चिहन्ददा	Chihandada					
+37389010172	village	26.99088	88.15724		जोरेपोखरी	Jorepokhri	Jorpokhri				Himalayas
+20294196880	village	26.76925	88.15691		टोकले	Tokle					
+54145515836	village	26.90690	88.02595		तल्लो केराबारी गाउँ	Tallo Kerabari Village					Himalayas
+20294209332	village	26.77477	88.17992		तिरिन	Tirin					
+40701291112	village	26.87959	88.02204		तीनघरे	Tinghare					Himalayas
+20313682828	village	26.75477	88.03124		दामाटार	Damatar					
+20294209316	village	26.75504	88.13919		निरगंज	Nirganj					
+19030476340	village	26.77118	88.06996		पहरिटार	Paharitar					
+18954145068	village	26.75400	88.06713		पिपलचोक	Pipalchock					
+19220297852	village	26.61332	88.07222		पुहाटुबारी	Puhatubari		Q17047951	en:Puhatubari		
+22535462204	village	26.46502	88.06431		पृथ्वीनगर	Prithivinagar		Q7130331	en:Prithivinagar		
+20294209304	village	26.75270	88.15833		बहादुरगन्ज	Bahadurganj					
+19251912768	village	26.61086	88.10505		बिचारनी	Bicharni					
+52591847944	village	26.71956	88.05000		बुद्धशान्ति	Buddhashanti					
+14347977724	village	26.72249	88.04918		बुधबारे	Budhabare					
+57299113732	village	26.89349	88.02887		भवानीटोल भट्टराई गाउँ	Bhawanitole Bhattarai Gaun					Himalayas
+40701291120	village	26.87166	88.01264		भित्रीगाउँ	Bhitrigaun					Himalayas
+20313682832	village	26.76090	88.03237		भोटेटार	Bhotetar					
+19213985484	village	26.72872	88.08090		मंगलबारे	Mangalbare					
+52527628136	village	26.95524	88.02138		माईजोगमाई	Maijogmai					Himalayas
+54094130300	village	26.89424	88.02869		माघे गाउँ	Maghe Gaun					Himalayas
+54145373252	village	26.90120	88.01746		माघे तल्लो गाउँ	Lower Village Maghe					Himalayas
+54145586424	village	26.89881	88.04110		माथिल्लो केराबारी गाउँ						Himalayas
+19251648300	village	26.60780	88.07732		मिल्चोक	Milchok					
+20313682964	village	26.77037	88.07791		रामित	Ramite					
+52527628144	village	26.82186	88.06393		रोङ	Rong					
+20313682784	village	26.77707	88.02544		वोडारे	Wodare					
+20313682976	village	26.76251	88.08177		सन्तपुर	Santapur					
+19251632420	village	26.59312	88.07535		सिंगरीबिहित्ता	Singribihitta					
+54145511192	village	26.89265	88.01001		सुन्तले गाउँ						Himalayas
+40334635612	village	26.32523	88.93418		আঙ্গোরপোতা	Angorpota					
+24511760132	village	26.30407	88.94551		দহগ্রাম	Dahagram	দহগ্রাম-আঙ্গোরপোতা	Q3347229	bn:দহগ্রাম ইউনিয়ন		
+38678898732	village	26.01246	88.16091		ধর্মগড়	Dharmagar					
+52760687076	village	26.25619	88.87869		পশ্চিম ছাতনাই	Pashchim Chhatnai					
+21105300164	village	26.61190	88.39998		পাগলীডাঙ্গী	Paglidanghi					
+21105300168	village	26.59060	88.39487		বাংলাবান্ধা	Banglabandha					
+21105300124	village	26.47397	88.45110		বুড়াবুড়ি হাট	Buraburi Hat					
+52715938680	village	26.42884	88.95797		শ্রীরামপুর	Sreerampur					

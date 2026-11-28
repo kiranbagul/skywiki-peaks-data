@@ -1,0 +1,26 @@
+osm_id	kind	lat	lon	ele_m	name	name_en	alt_names	wikidata	wikipedia	prominence_m	range
+7903402184	peak	35.39956	76.84733	7742	萨尔托洛岗日峰 Saltoro Kangri	Saltoro Kangri	K10	Q728639	en:Saltoro Kangri	2144	
+20962372048	peak	35.40607	76.84720	7705	Saltoro Kangri II						
+13530960268	peak	35.66295	76.76121	7442	锡亚康戈里峰 سیا کانگری	Sia Kangri			zh:锡亚康戈里峰		
+18299282872	peak	35.51783	76.80012	7401	Ghent Kangri			Q1324750	de:Ghent Kangri	1491	
+18299282876	peak	35.47222	76.78437	7380	Sherpi Kangri			Q7495310	de:Sherpi Kangri		
+20962361780	peak	35.52755	76.80895	7343	Ghent Kangri 2						
+20961928704	peak	35.59905	76.98321	7207	Singhi Kangri			Q645621	zh:辛吉康日		
+20962373208	peak	35.63296	76.78958	7093	Mt Hardinge						
+20962354004	peak	35.54820	76.86774	6754	The Hawk						
+17866182068	peak	35.20856	76.98865	6754	چومیک	Chumik Kangri		Q25380765	en:Chumik Kangri		
+47999185476	peak	35.57965	76.77651	6216	Silver Throne						
+11592968024	pass	35.58123	76.79081	5598	Sia La			Q202463			
+30904718104	pass	35.01950	76.99081	5580	چولنگ لا	Chulung La					
+11592947140	pass	35.39186	76.94873	5450	Bilafond La		Bilafuni	Q860253			
+13530960264	saddle	35.66484	76.79731	5764	因地拉科里山口 Indira Col	Indira Col			en:Indira Col		
+25020566476	saddle	35.65827	76.85770		Turkestan La 图尔吉斯坦拉山口	Turkestan La					
+1385531237	glacier	35.50752	76.93390		Peak 36 Glacier						
+1493293297	glacier	35.33372	76.82660		ماہوری گلیشیر	Mahori Glacier					
+1510189841	glacier	35.22811	76.93293		چومیک گلیشیر	Chumik Glacier		Q5116169			
+5372411149	glacier	35.71701	76.73514		乌尔多克冰川	Urdok Glacier		Q19721018	de:Urdokgletscher		
+5372108237	glacier	35.59691	76.97899		斯坦格尔冰川	Staghar Glacier		Q19647259	de:Staghargletscher		
+2197859881	glacier	35.68710	76.99910		特拉木坎力冰川	Singhi Glacier	辛吉冰川	Q19720940	de:Singhigletscher		
+2178051525	glacier	35.65642	76.94826		第一特拉木坎力冰川	First Singhi Glacier					
+2197824861	glacier	35.65594	76.99927		第三特拉木坎力冰川	Third Singhi Glacier					
+2197105961	glacier	35.68607	76.99481		第二特拉木坎力冰川	Second Singhi Glacier					

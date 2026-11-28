@@ -1,0 +1,523 @@
+osm_id	kind	lat	lon	ele_m	name	name_en	alt_names	wikidata	wikipedia	prominence_m	range
+45540017848	pass	21.56606	75.05224		Bijasan Ghat						
+56832884804	spring	21.28778	75.56627		Manu Devi Lake						
+1251530005	lake	21.34473	75.27079		Ambapani Dam						
+982774968	village	21.22018	75.44474		Adavad						
+12738304672	village	21.28185	75.32555		Adgaon						
+12738924604	village	21.23829	75.55508		Adgaon						
+39455878136	village	21.09149	75.33569		Ahire Bk						
+39455878140	village	21.08930	75.33249		Ahire Kh						
+12740264872	village	21.33297	75.31703		Ajanti						
+4775251012	village	21.19982	75.04541		Ajanti Seem						
+4770056024	village	21.28719	75.03592		Ajnad						
+4770243028	village	21.26386	75.02831		Ajnad						
+4770703948	village	21.24667	75.25251		Akulkhede						
+4769537136	village	21.12802	75.11531		Amalgaon						
+4769687080	village	21.39967	75.20948		Amalwadi						
+39449917504	village	21.25669	75.34887		Ambade						
+39446831844	village	21.32390	75.59064		Ambapimpri						
+39450680676	village	21.11658	75.05734		Ambare						
+4769823496	village	21.43024	75.11287		Ambe						
+4762130260	village	21.14883	75.82888		Amoda						
+39450680704	village	21.08881	75.06341		Amode						
+39455878104	village	21.12298	75.37394		Amode Bk						
+39456731820	village	21.14841	75.49176		Amode Kh						
+39444343904	village	21.13979	75.94450		Andalwadi						
+39444471492	village	21.29668	75.81514		Andharmali						
+4840385680	village	21.09466	75.75182		Anjale						
+39455878120	village	21.09015	75.38956		Anjan Vihire						
+39458149280	village	21.03521	75.90423		Anjansonde						
+39455762004	village	21.02511	75.30870		Anore						
+39450680692	village	21.09389	75.06060		Antruli						
+4775250972	village	21.22428	75.08769		Anwarde						
+4775191360	village	21.18313	75.16410		Anwarde Khurd						
+4846107692	village	21.04118	75.60673		Asoda						
+4851289012	village	21.16339	75.73886		Atrawal						
+39450680080	village	21.05232	75.18825		Aurangpur Pada						
+39456731748	village	21.04658	75.51335		Avhane						
+39455878072	village	21.04385	75.50305		Avhani						
+39456731796	village	21.13126	75.55158		Awar						
+39455761996	village	21.03755	75.28382		Babhale Bk						
+4770056124	village	21.27974	75.05576		Babhla						
+39455878132	village	21.11409	75.32897		Babhulgaon						
+39450752548	village	21.00978	75.07155		Bahadarwadi						
+39444343900	village	21.13989	75.96799		Balwadi						
+39455717252	village	21.01960	75.50689		Bambhori P C						
+4762122904	village	21.13420	75.80395		Bamnode						
+4846107688	village	21.05077	75.64541		Bhadli Bk						
+12738924608	village	21.16842	75.38934		Bhadli Kh						
+982786104	village	21.62593	75.59785		Bhagwanpur						
+4821717944	village	21.16414	75.77083		Bhalod						
+12745348244	village	21.11767	75.68014		Bhalshiv						
+39444343748	village	21.13200	75.99520		Bhamalwadi						
+4775192464	village	21.22534	75.17773		Bhardu						
+39455878148	village	21.10186	75.31317		Bharmardi						
+39444471468	village	21.23177	75.99897		Bhatkheda						
+4770231528	village	21.26158	75.01353		Bhatpure						
+4770222020	village	21.22829	75.07009		Bhaver						
+4779968304	village	21.27154	75.13198		Bhawale						
+39455877680	village	21.00980	75.35289		Bhod Bk						
+39455877684	village	21.01175	75.35035		Bhod Kh						
+4769823924	village	21.38798	75.10973		Bhoiti						
+39455717248	village	21.03324	75.50790		Bhokani						
+12737573688	village	21.16794	75.37348		Bhokar						
+39456731768	village	21.10731	75.63468		Bholane						
+39455717256	village	21.01655	75.21635		Bhone Bk						
+12738924612	village	21.24793	75.51854		Bidgaon						
+44637034484	village	21.95927	75.76200		Bitnera						
+39457915044	village	21.01050	75.96762		Bohardi Bk						
+39457915040	village	21.01571	75.97214		Bohardi Kh						
+39450680644	village	21.17889	75.02057		Bohare						
+12752383284	village	21.39969	75.08730		Bomla Chauki						
+12741531452	village	21.20467	75.61989		Borale						
+12745348252	village	21.12366	75.70180		Boraval						
+12745348248	village	21.10443	75.69594		Boraval Bk						
+39450680648	village	21.12217	75.01870		Borgaon						
+12745348256	village	21.20462	75.76101		Borkheda						
+39449917512	village	21.25821	75.35785		Borkheda						
+39455878028	village	21.03682	75.38649		Borkheda						
+12740264876	village	21.34488	75.45329		Bormali						
+4769592452	village	21.17155	75.15249		Budhagaon						
+4770704296	village	21.22101	75.23015		Chahardi						
+39488177788	village	21.52260	75.04062		Chakachakipada						
+4775250952	village	21.41194	75.27951		Chaklia						
+39455920112	village	21.10130	75.34229		Chamgaon						
+12739476408	village	21.18976	75.47579		Chandsani						
+39455878088	village	21.11158	75.45339		Chandsar Bk						
+39488177800	village	21.54123	75.04358		Charanpada						
+4769637800	village	21.31195	75.21691		Chaugaon						
+39455762052	village	21.02781	75.35518		Chavalkhede						
+39488177720	village	21.50112	75.07398		Chikalipada						
+39446831816	village	21.12718	75.75713		Chikhali Bk						
+4840415816	village	21.12586	75.75229		Chikhali Kh						
+4769824060	village	21.39322	75.03900		Chilare						
+4841504452	village	21.19577	75.92693		Chinawal						
+4851193944	village	21.26435	75.90241		Chinchati						
+39419130708	village	21.07483	75.97793		Chinchol						
+12741531456	village	21.21753	75.48821		Chincholi						
+39446831828	village	21.21840	75.54652		Chincholi						
+39455878024	village	21.01553	75.37641		Chinchpure Bk						
+12745348568	village	21.18168	75.73203		Chitoda						
+39455878096	village	21.12286	75.42145		Chorgaon						
+39457915096	village	21.00054	75.77610		Chorwad						
+4770590156	village	21.28218	75.24820		Chunchale						
+39444471460	village	21.10144	75.85960		Chunwade						
+4775250980	village	21.22496	75.07378		Dagadi						
+12745348260	village	21.15418	75.60707		Dagadi						
+39455878128	village	21.10836	75.38365		Dahidule						
+39488177676	village	21.30244	75.12431		Dahidulepada						
+39450680076	village	21.07817	75.19004		Dahiwad						
+12745348264	village	21.21706	75.65485		Dahlgaon						
+44868463896	village	21.80081	75.52090		Dalka						
+12745348268	village	21.17209	75.55725		Dambhurni						
+39450671580	village	21.15339	75.21239		Dapori Bk						
+39450671664	village	21.10894	75.20985		Dapuri Bk						
+39450680672	village	21.11343	75.06428		Daregaon						
+39457915032	village	21.02917	75.93989		Daryapur						
+39444343912	village	21.14793	75.94514		Dasanur						
+30695707360	village	21.60323	75.63971		Dejla						
+39449917308	village	21.19279	75.51844		Deogaon						
+39455878100	village	21.13308	75.40198		Deogaon						
+12752383288	village	21.43408	75.26489		Deoli						
+39450752540	village	21.05571	75.11216		Deoli						
+39456731772	village	21.12141	75.62023		Deulwade						
+39450680192	village	21.05544	75.10747		Devali						
+39456731788	village	21.11551	75.56525		Dhamangaon						
+12738924616	village	21.21001	75.51877		Dhanora						
+39450752564	village	21.10629	75.01307		Dhanora						
+46298009032	village	21.62556	75.22890		Dhanora						
+39455762008	village	21.03858	75.30918		Dhanore						
+39456731828	village	21.15513	75.46706		Dhanore Kh						
+4779968292	village	21.26258	75.12112		Dhanore Pr. Chopda						
+12737595640	village	21.19786	75.31603		Dhanvadi						
+12740264880	village	21.38896	75.40599		Dhaoli						
+39450680684	village	21.08931	75.03984		Dhar						
+39455878048	village	21.07505	75.41582		Dhar						
+982781288	village	21.53036	75.69897		Dharampuri						
+39450671644	village	21.14391	75.25298		Dhavade						
+39450680284	village	21.05359	75.00552		Dheku Charam						
+39450680280	village	21.05589	75.00640		Dheku Seem						
+4770220644	village	21.20752	75.03815		Dhodasgaon						
+39079252528	village	21.61446	75.55334		Dhulkot						
+39449917460	village	21.27109	75.47604		Dhupamay Pada						
+4775191332	village	21.22362	75.19211		Dhupe Budruk						
+39449917292	village	21.20460	75.19152		Dhupe Kh						
+39450680204	village	21.08102	75.13174		Dhupi						
+39456731804	village	21.13785	75.52620		Diksai						
+4769536100	village	21.17341	75.10772		Dodhawad						
+39449917532	village	21.38502	75.47358		Doevhari						
+39449917528	village	21.37556	75.49201		Doeziri						
+39488177716	village	21.49255	75.02775		Dondawadipada						
+4775191224	village	21.16965	75.20501		Dondwade						
+39488177712	village	21.48265	75.02592		Dondwadwpada						
+12745348272	village	21.19819	75.55807		Dongaon						
+39455878076	village	21.05975	75.47532		Dongaon Bk						
+12746909436	village	21.06551	75.83673		Dujkheda						
+39449917516	village	21.27229	75.49498		Dukarnewadi						
+39455717260	village	21.06978	75.39267		Duskheda						
+39455878004	village	21.01669	75.42099		Ekalagne Bk						
+4769835636	village	21.38627	75.00753		Fattepur						
+39456731836	village	21.13064	75.44728		Fesardi						
+39458105944	village	21.02636	75.89775		Fhulgaon						
+39455878064	village	21.02985	75.47546		Fulpat						
+39456731760	village	21.07093	75.51041		Fupanagari						
+39446831848	village	21.37918	75.72933		Gadharya						
+39455878108	village	21.12398	75.38385		Gadhode						
+39450680208	village	21.08162	75.13767		Gadkhamb						
+4775250976	village	21.25186	75.11346		Galangi						
+39450764472	village	21.07121	75.01454		Galvade Bk						
+39450764468	village	21.07046	75.01227		Galvade Kh						
+4769536984	village	21.10316	75.10487		Gandhali						
+39450671560	village	21.16907	75.16438		Gangapuri						
+39455762012	village	21.04874	75.30235		Gangapuri Bk						
+4779996216	village	21.28457	75.13713		Ganpur						
+39444343920	village	21.32099	75.90898		Garbardi						
+39444471568	village	21.36113	75.86326		Garkhede						
+39455762000	village	21.02390	75.29626		Garkhede						
+39449917300	village	21.20249	75.29629		Gartad						
+8521429532	village	21.10735	75.91171		Gata						
+4846372636	village	21.23710	75.93882		Gaulkhede						
+44868464404	village	21.78520	75.50745		Gawson						
+4775191896	village	21.18987	75.19644		Ghadwel						
+39488177724	village	21.51343	75.02717		Gharbardipada						
+39456731824	village	21.15485	75.48240		Ghardi						
+4775250968	village	21.23701	75.10914		Ghodgaon						
+12737545876	village	21.21489	75.35203		Ghumaval BK						
+12737545880	village	21.21647	75.35648		Ghumaval Khurd						
+39446831824	village	21.19642	75.59467		Giragaon						
+12752383292	village	21.30305	75.00112		Godi						
+28399294700	village	21.91652	75.74738		Gogaon						
+39456634800	village	21.00923	75.70643		Gombhi						
+39455878272	village	21.07741	75.24216		Gondegaon						
+12739802548	village	21.20139	75.35363		Gorgawale Bk.						
+39444343756	village	21.12205	75.98913		Goulwade						
+39450680652	village	21.13212	75.02422		Govardhan						
+39444471572	village	21.36873	75.94851		Gulabwadi						
+4821566316	village	21.18357	75.80941		Hambardi						
+39455762036	village	21.04928	75.35610		Hanmantkhede Kh						
+39488177784	village	21.51804	75.01710		Hanumanpada						
+12745348276	village	21.26742	75.67420		Haripura						
+4769592968	village	21.24440	75.16899		Hatede Budruk						
+4769592484	village	21.23394	75.16763		Hatede Khurd						
+39458149284	village	21.06442	75.94210		Hatnur						
+39488177792	village	21.52340	75.05485		Hderya NV 38						
+39450752536	village	21.01158	75.10033		Hedawe						
+4769751012	village	21.40597	75.15617		Higaon						
+4846087228	village	21.19149	75.78281		Hingone						
+39450680668	village	21.11537	75.06979		Hingone Bk						
+39450752544	village	21.00588	75.05765		Hingone Kh Pr. A						
+4769536716	village	21.17416	75.10266		Hingone Khurd		Hingone Khurd Pr. Jalod				
+39491595420	village	21.17030	75.12431		Hingone sim						
+4770056752	village	21.26776	75.10070		Hisale						
+4770220212	village	21.22164	75.05515		Hol						
+39449917316	village	21.25428	75.57664		Ichakheda						
+39457915076	village	21.02114	75.87418		Jadgaon						
+12746909440	village	21.27868	75.58616		Jaghazira						
+39450603664	village	21.09529	75.00679		Jaitpur						
+39456634804	village	21.01026	75.69869		Jalgaon Kh						
+4769536548	village	21.16374	75.14174		Jalod						
+39446831852	village	21.36495	75.70746		Jamanya						
+12752383300	village	21.45882	75.09775		Jamnyapada						
+39456731852	village	21.12998	75.35576		Jamod						
+4817124464	village	21.25149	75.85931		Janori						
+982793280	village	21.64841	75.99461		Jhiranya						
+39444343924	village	21.33830	75.99512		Jinsi						
+39449917536	village	21.37804	75.44651		Jirayatpada						
+39457915132	village	21.07113	75.71179		Jokalkhede						
+12752383304	village	21.46614	75.02841		Joyade						
+39455761960	village	21.00820	75.19850		Junone						
+39455877676	village	21.00185	75.34340		KAlyane Kh						
+4846105080	village	21.05948	75.68973		Kadgaon						
+12737364156	village	21.15239	75.32849		Kadhore						
+39457915036	village	21.02517	75.96826		Kahurkhede						
+4769537140	village	21.17149	75.07377		Kalali						
+4776766280	village	21.20543	75.86168		Kalmoda						
+39455877672	village	21.00067	75.33986		Kalyane Bk						
+12739476412	village	21.18669	75.47525		Kamalgaon						
+39450479616	village	21.10957	75.30326		Kamatwadi						
+39456643996	village	21.09352	75.66001		Kanaswade						
+39450671652	village	21.04085	75.21335		Kandari Kh						
+39457915092	village	21.00234	75.80221		Kanhale k						
+22167050144	village	21.12490	75.06504		Karan Khede						
+12739476416	village	21.16152	75.44982		Karanj						
+39449917544	village	21.38070	75.40884		Karjane						
+39419130700	village	21.07027	75.99112		Kasarkhede						
+12746739028	village	21.07073	75.81703		Kaswe						
+39488177708	village	21.47100	75.01896		Kathewadipada						
+12739476420	village	21.17130	75.40660		Kathora						
+12745348280	village	21.21551	75.74050		Kathora						
+39457915016	village	21.05569	75.89514		Kathore Bk						
+39457915012	village	21.05574	75.89727		Kathore Kh						
+39455878092	village	21.11669	75.43198		Kavthal						
+4770703820	village	21.25640	75.21546		Kazipura						
+12737545884	village	21.15228	75.25664		Khachana						
+12737364160	village	21.20515	75.35189		Khadgaon						
+12752383308	village	21.49164	75.06553		Khairkhuti						
+39446831836	village	21.26517	75.57668		Khalkhot						
+12752383312	village	21.44529	75.07032		Khambale						
+4769751544	village	21.39776	75.14333		Khamkheda PR. Ambe						
+39455878116	village	21.08903	75.39404		Khamkhede						
+39449917524	village	21.27323	75.53847		Khandane						
+39456731784	village	21.11537	75.57620		Khaparkhede						
+39450680680	village	21.11223	75.05421		Khaparkhede Pr. Dangri						
+39450671564	village	21.18099	75.18040		Khaparkhede Pr. Jalod						
+39455878036	village	21.04686	75.38951		Khapat						
+39449917500	village	21.25457	75.34877		Kharag						
+39455878152	village	21.10340	75.30622		Kharde Bk						
+12738924620	village	21.23709	75.47514		Khardi						
+4770390476	village	21.44370	75.15196		Kharia						
+39449917556	village	21.38227	75.32523		Kharyapadaw						
+39450671556	village	21.12031	75.16062		Khausi Bk						
+12738924624	village	21.17989	75.38273		Khedi Bhokar						
+39457915100	village	21.00412	75.78385		Khedi Bk						
+39456731752	village	21.06009	75.51309		Khedi Kh						
+39450680184	village	21.02593	75.15431		Khedi Kh pr. Amalner						
+39450680216	village	21.12212	75.13372		Khedi Seem						
+39444343892	village	21.16100	75.99612		Khirdi Bk						
+39444343896	village	21.16052	75.99076		Khirdi Kh						
+4762212440	village	21.20810	75.88219		Khiroda						
+12752383316	village	21.43474	75.22839		Kibi						
+11663041748	village	21.21051	75.57761		Kingaon						
+12739476424	village	21.16917	75.42432		Kinod						
+4762196968	village	21.17829	75.89939		Kochur						
+12737364164	village	21.17148	75.34727		Kolambe						
+39488177804	village	21.54715	75.02684		Kolashapani						
+12745348284	village	21.21113	75.67690		Korbavli						
+12746739032	village	21.10226	75.81547		Kosgaon						
+4770582016	village	21.33661	75.25442		Krishnapur						
+4846348044	village	21.22107	75.93532		Kumbharkhede						
+39449917520	village	21.27520	75.51013		Kundyapani						
+39488177688	village	21.36334	75.03209		Kuntamali						
+24664370284	village	21.03597	75.13700		Kurhe Bk						
+39450680188	village	21.03905	75.13831		Kurhe Kh						
+12737545888	village	21.16042	75.28426		Kurvel						
+4851328992	village	21.26992	75.97070		Kusumba Bk						
+39444343916	village	21.27154	75.97278		Kusumba Kh						
+4775250964	village	21.23158	75.10586		Kusumbe						
+39456731808	village	21.11281	75.48473		Kuwarkhede						
+39450680708	village	21.08401	75.06498		Ladgaon						
+39455878084	village	21.10498	75.46599		Ladli						
+4779923200	village	21.30174	75.98434		Lalmati						
+4769638444	village	21.30616	75.19781		Lasur						
+4846368772	village	21.25837	75.93411		Lohare						
+39450680092	village	21.02511	75.22012		Lone						
+12738924628	village	21.22382	75.47191		Loni						
+39444343736	village	21.07373	75.93126		Lumkhede						
+12737545892	village	21.23157	75.35821		Machla						
+39488177684	village	21.33457	75.09429		Mahadeo Dondwade						
+39449917296	village	21.20030	75.27564		Majare Hol						
+12739476428	village	21.32706	75.37275		Malapur						
+12741531460	village	21.23304	75.58416		Malod						
+39450680688	village	21.08987	75.04261		Malpur						
+39488177680	village	21.30995	75.13119		Malpur Aner Dam						
+4770590148	village	21.29220	75.26253		Mamlade						
+39456731764	village	21.06689	75.56877		Mamurabad						
+39446831840	village	21.27025	75.56153		Manapur						
+39444343740	village	21.09071	75.95799		Mangalwadi						
+39450680376	village	21.02196	75.02205		Mangarul						
+12746922244	village	21.10566	75.85260		Mangi						
+12737364168	village	21.21346	75.39732		Mangrul						
+39457915028	village	21.05231	75.96806		Manpur						
+39457915072	village	21.01241	75.87003		Manyarkhede						
+4779996032	village	21.31064	75.15739		Maratha						
+4846387204	village	21.21956	75.81408		Marul						
+22167030992	village	21.13120	75.02665		Marwad						
+12746922248	village	21.13818	75.91113		Maskavad						
+39450671572	village	21.16317	75.19150		Mathagavhan						
+4770707716	village	21.26869	75.22802		Mauje Hingone						
+39450680220	village	21.12676	75.10689		Mehargaon						
+39419130704	village	21.08695	75.98773		Mehun						
+39449917540	village	21.37587	75.43611		Melane						
+4851297368	village	21.13214	75.78766		Mhaiswadi						
+39450680088	village	21.03007	75.20781		Mhasale						
+12739476432	village	21.16588	75.49257		Mitavali						
+39444471488	village	21.30556	75.79814		Mohamandali New						
+12738924632	village	21.24423	75.52986		Moharad						
+4775251004	village	21.21942	75.06598		Mohide						
+12755494524	village	21.53720	75.01044		Mohide						
+12741531464	village	21.23754	75.67572		Mohrale						
+4769638712	village	21.40092	75.17825		Morchida						
+39444343928	village	21.36293	75.96411		Morwhal						
+39450680664	village	21.12276	75.06964		Mudi Pr. Amalner						
+39449917548	village	21.38805	75.35822		Mulyaytar						
+39450671636	village	21.14849	75.21754		Mungase						
+39455878020	village	21.01277	75.39687		Musai Kh						
+39446831832	village	21.26704	75.63708		Nagadevi						
+4770634708	village	21.30619	75.29624		Nagalvadi						
+39450680200	village	21.06898	75.14151		Nagaon Bk						
+39450680196	village	21.06892	75.14421		Nagaon Kh						
+39450671568	village	21.16608	75.19042		Nalkhede						
+13055047188	village	21.14330	75.26949		Nanded						
+39450680712	village	21.07285	75.06926		Nandgaon						
+39456731844	village	21.12794	75.42685		Nandgaon						
+39456731812	village	21.11654	75.47494		Nandre Bk						
+39456731780	village	21.11151	75.58068		Nandre Kh						
+39450680068	village	21.11373	75.18605		Nandri						
+39450671640	village	21.12955	75.30770		Narne						
+39449917508	village	21.25458	75.35268		Narod						
+12738304676	village	21.27733	75.35106		Narvade						
+12745348288	village	21.18741	75.64213		Navre						
+12741531468	village	21.22973	75.59573		Naygaon						
+4769536956	village	21.14123	75.09112		Nimbhore						
+39455878112	village	21.11789	75.39868		Nimbhore						
+39444033636	village	21.16559	75.96576		Nimbhore Bk						
+39457915020	village	21.06033	75.91882		Nimbhore Kh						
+39444343932	village	21.34810	75.85266		Nimdya						
+4840389032	village	21.12204	75.72567		Nimgaon						
+4775169728	village	21.15450	75.23144		Nimgavhan						
+39455878044	village	21.06055	75.39658		Nimkhede						
+39450671656	village	21.06498	75.21828		Nimzari						
+39455878280	village	21.06703	75.26425		Nishane Bk						
+39455878284	village	21.06710	75.26147		Nishane Kh						
+4762117984	village	21.10599	75.79805		Padalsa						
+39450680640	village	21.18014	75.00307		Padalse						
+4779887140	village	21.36139	75.90252		Pal			Q19682425	en:Pal, Jalgaon district		
+39450680176	village	21.02486	75.12325		Palasdal						
+39455878000	village	21.01485	75.46427		Paldhi Bk						
+39455877996	village	21.01912	75.46361		Paldhi Kh						
+12752392944	village	21.52676	75.04620		Palsner						
+39456731856	village	21.14017	75.33877		Palsod						
+12752383320	village	21.50258	75.01646		Panakhed						
+39449917312	village	21.19898	75.51056		Pargaon						
+12745348292	village	21.22375	75.70965		Parsade Bk						
+39455762016	village	21.05380	75.31620		Pashtane Bk						
+39455762020	village	21.05705	75.31612		Pashtane Kh						
+39455878056	village	21.04152	75.42679		Patharad Bk						
+39455878060	village	21.03898	75.42486		Patharad Kh						
+39450680072	village	21.11557	75.19093		Patonda						
+39456731848	village	21.14517	75.41262		Phupani						
+39456731832	village	21.12816	75.45762		Pilkhede						
+4846101012	village	21.10140	75.77280		Piloda						
+4769536464	village	21.10139	75.11249		Pilode						
+12754512416	village	21.19336	75.01028		Pilode						
+39455878292	village	21.05056	75.25817		Pimpale Bk						
+39455762040	village	21.04295	75.36052		Pimpale Sim						
+39444471496	village	21.34899	75.86126		Pimparkund						
+12739476436	village	21.17361	75.47409		Pimpri						
+12745348296	village	21.11459	75.64947		Pimpri						
+39455877884	village	21.01962	75.35771		Pimpri Kh						
+39450680212	village	21.11489	75.13144		Pimpri Pr. Jalod						
+39457915008	village	21.05793	75.86816		Pimprisekam						
+12758455052	village	21.13564	75.08836		Pingalwade						
+39455878008	village	21.00471	75.42842		Pokhari						
+39450680660	village	21.15163	75.05202		Pragane Dangan						
+12739476440	village	21.15090	75.51558		Pungaon						
+4840411868	village	21.12528	75.73573		Rajore						
+28337481740	village	21.93948	75.13585		Rajpur						
+24664370272	village	21.01634	75.14772		Rameshwar Bk						
+39450680180	village	21.01868	75.14674		Rameshwar Kh						
+12746923892	village	21.06354	75.87695		Rangaon						
+39450680696	village	21.09079	75.05879		Ranjane						
+12746923896	village	21.06584	75.86902		Raypur						
+39455878080	village	21.08670	75.47127		Rel						
+48927479996	village	21.89084	75.16821		Rengaon						
+39488177796	village	21.53730	75.05155		Richapada						
+39456731816	village	21.13857	75.51047		Ridhur						
+4769823976	village	21.38895	75.09438		Rohini						
+39455920116	village	21.09129	75.24120		Rotwad						
+4762198736	village	21.19457	75.89121		Rozoda						
+39450671576	village	21.16042	75.19892		Rundhati						
+4769751260	village	21.40929	75.17801		Sagbati Chauki						
+4779920972	village	21.31862	75.95103		Sahastraling						
+39457915080	village	21.02318	75.83892		Sakari						
+39457915128	village	21.04190	75.73735		Sakegaon						
+12745348532	village	21.17066	75.63049		Sakli						
+39455878156	village	21.06689	75.23102		Sakre						
+39455878276	village	21.08130	75.26343		Salve						
+39446831812	village	21.12905	75.73275		Sangavi Kh						
+12745348536	village	21.18302	75.74889		Sangi Bk						
+12737378092	village	21.15484	75.31342		Sanpule						
+24664370280	village	21.00506	75.13603		Sarbete Budruk						
+24664370276	village	21.00635	75.13317		Sarbete Khurd						
+39455761968	village	21.00190	75.22586		Sarve Kh						
+39455762032	village	21.05719	75.35806		Satkhede						
+12745348540	village	21.20280	75.71316		Satod						
+4769638480	village	21.36131	75.14968		Satrasen						
+39450680656	village	21.15598	75.05326		Satri						
+4846348032	village	21.21951	75.90470		Savakheda						
+39450671648	village	21.14260	75.23375		Savakhede						
+4770231264	village	21.29627	75.01669		Saver						
+12745348544	village	21.23094	75.64332		Savkheda Sim						
+39456731840	village	21.17423	75.43824		Savkhede Kh						
+39488177780	village	21.52601	75.00932		Sayapada						
+982800704	village	21.81760	75.51510		Segaon						
+28399294696	village	21.85907	75.32892		Segaon						
+39487882652	village	21.53215	75.02128		Semlya						
+4851187348	village	21.08847	75.67944		Shelgaon						
+4775250956	village	21.17879	75.11545		Shendani						
+39449917552	village	21.37950	75.35514		Shenpani						
+39455878052	village	21.06818	75.42333		Sheri						
+39456731776	village	21.11275	75.60315		Sijde						
+39444343908	village	21.14761	75.95087		Singanur						
+12745348548	village	21.16610	75.63384		Sirsad						
+39450671660	village	21.09027	75.21094		Sonkhedi						
+39455762028	village	21.07683	75.34355		Sonwad Kh						
+39444471456	village	21.06738	75.85083		Sudgaon						
+44918611500	village	21.60079	75.56999		Sukhpuri						
+39456634796	village	21.00211	75.69655		Sunasgaon						
+39450752532	village	21.00602	75.09333		Sunderpatti						
+39444033644	village	21.11885	75.93630		Sunode						
+12738971532	village	21.18134	75.41555		Sutkar						
+39455878068	village	21.03422	75.47893		Tahakali Kh						
+39450680084	village	21.04161	75.18326		Takarkhede						
+39457915024	village	21.06078	75.95445		Takli						
+25464815112	village	21.00385	75.93138		Talwel						
+4775169352	village	21.15800	75.22264		Tandalwadi						
+39444343744	village	21.10936	75.95513		Tandalwadi						
+4770056876	village	21.26259	75.10962		Tande						
+39455762024	village	21.06880	75.33175		Tarde Kh						
+4770056568	village	21.27746	75.07374		Tardi						
+4851197280	village	21.02262	75.63279		Tarsod						
+12746923904	village	21.06771	75.89182		Taskheda						
+39450680700	village	21.09231	75.06392		Taskhede						
+12737563504	village	21.16072	75.27596		Tavsa						
+12746923908	village	21.11162	75.88048		Thorgavhan						
+39444471484	village	21.28296	75.81063		Tidya						
+39456634732	village	21.03503	75.73206		Tighre						
+39456731792	village	21.12582	75.55454		Turkhede						
+12746923912	village	21.07151	75.90100		Udhali						
+39444033648	village	21.08955	75.91514		Udhali Bk						
+39455878144	village	21.09615	75.32186		Ukhalwadi						
+4769686876	village	21.40401	75.24182		Umarti						
+4769687084	village	21.50101	75.28275		Umarti						
+12745348552	village	21.18586	75.54301		Untavad						
+4846376752	village	21.23712	75.97457		Utkheda						
+12738307540	village	21.27088	75.36404		Vadati						
+39449917304	village	21.18002	75.34630		Vadgaon Seem						
+12745348556	village	21.17900	75.65192		Vadhoda						
+4769537232	village	21.18569	75.06254		Vadhode						
+39456731756	village	21.06628	75.51174		Vadnagari						
+12745348560	village	21.22951	75.70924		Vadri						
+12737378096	village	21.38830	75.34298		Vaijapur						
+39455878032	village	21.04385	75.39136		Vanjari Bk						
+39457915124	village	21.01113	75.75396		Vanjole						
+12746758796	village	21.11137	75.81804		Vanoli						
+4770634704	village	21.32454	75.28616		Varad						
+39455878016	village	21.00221	75.40237		Varad Kh						
+12738307544	village	21.25825	75.39424		Vardi						
+12738971536	village	21.24756	75.49784		Varghavan						
+4770390060	village	21.43345	75.17620		Varla						
+12738971540	village	21.18360	75.42504		Vatar						
+4775168856	village	21.21593	75.26985		Vele						
+4775191584	village	21.18889	75.18236		Vichakhede						
+39456731800	village	21.13146	75.54017		Vidgaon						
+12745348564	village	21.18645	75.66964		Viravali						
+12746758800	village	21.13124	75.84605		Virodo						
+12738307548	village	21.30233	75.35372		Virvada						
+12739491376	village	21.29899	75.38701		Vishnapur						
+4775250996	village	21.18471	75.09234		Vitner						
+18446389152	village	21.20395	75.98848		Vivare Budrukh						
+18446360548	village	21.20251	75.98535		Vivare Khurd						
+12738971544	village	21.18380	75.44056		Wadgaon						
+39444471464	village	21.18894	75.95422		Wadgaon						
+39419130696	village	21.05195	75.99320		Wadwe						
+39455762048	village	21.03093	75.35699		Waghlud Bk						
+39455762044	village	21.03664	75.35496		Waghlud Kh						
+39446831820	village	21.18732	75.60788		Waghode						
+12746923916	village	21.16528	75.92273		Waghode Bk						
+39444033640	village	21.13328	75.89946		Waghode Kh						
+39455878124	village	21.09463	75.37252		Waktuki						
+4775250960	village	21.17917	75.12123		Walaki						
+4775250988	village	21.24444	75.11120		Welode						
+39455878040	village	21.06077	75.39413		Zurkheda						
+39455878288	village	21.05002	75.26015		impale Kh						
