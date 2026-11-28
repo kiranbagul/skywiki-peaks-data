@@ -2,7 +2,7 @@
 
 Names of peaks, volcanoes, hills, passes, saddles, ridges, glaciers and mountain ranges from OpenStreetMap, split into one small TSV file per 1°×1° cell. The SkyWiki Android app uses them for its "Peaks & terrain" layer, offline once downloaded.
 
-Published on GitHub Pages: <https://kiranbagul.github.io/skywiki-peaks-data/>
+Published on GitHub Pages: <https://kiranbagul.github.io/skywiki-peaks-data/>. The account's user site has the custom domain `www.kiranbagul.com`, so this URL answers with a 301 to <https://www.kiranbagul.com/skywiki-peaks-data/>. Clients must follow redirects (or use the second URL).
 
 ```
 index.json                      build version and totals
