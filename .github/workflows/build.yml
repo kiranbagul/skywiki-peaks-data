@@ -113,6 +113,8 @@ jobs:
       - name: Merge bands and write index.json
         run: |
           for f in bands/tiles-*.tar.gz; do tar -xzf "$f" -C site; done
+          # The new version must be above the live one (YYYYMMDD*100 + build of the day).
+          curl -fsSL https://kiranbagul.github.io/skywiki-peaks-data/index.json -o site/index.json || rm -f site/index.json
           python3 scripts/build_tiles.py --out site --index-only
           du -sh site; cat site/index.json
 

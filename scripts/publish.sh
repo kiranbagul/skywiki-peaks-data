@@ -24,6 +24,7 @@ TMP="$(mktemp -d)"
 trap 'rm -rf "$TMP"' EXIT
 
 cp -R "$SITE"/. "$TMP"/
+rm -rf "$TMP/.git"
 touch "$TMP/.nojekyll"
 find "$TMP" -name '*.tmp' -delete
 
